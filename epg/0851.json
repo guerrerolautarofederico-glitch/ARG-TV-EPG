@@ -1,192 +1,94 @@
 {
   "actual": {
-    "titulo": "Philharmonia • T1 E5",
-    "descripcion": "T1 E5 | El padre de Hélène le ha ofrecido tranquilidad, por lo que está decidida a seguir luchando y exponer a sus enemigos dentro de la Filarmónica.",
-    "inicio": "2026-11-27T14:00:00",
-    "fin": "2026-11-27T14:50:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/philharmonia.jpg"
+    "titulo": "The Square: la falsa del arte",
+    "descripcion": "Christian, mánager de un museo de arte contemporáneo, se encarga de una exhibición titulada \"The Square\" en la que hay una instalación que fomenta valores humanos y altruistas.",
+    "inicio": "2026-11-28T13:40:00",
+    "fin": "2026-11-28T16:30:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0851_fallback.jpg"
   },
   "siguiente": {
-    "titulo": "Philharmonia • T1 E6",
-    "descripcion": "T1 E6 | Selena tiene serios problemas y Helene acude a la madre de Selena para conocer su propio pasado. Pero el tiempo se acaba y el concierto final se acerca, por lo que Hélène debe jugar su última carta.",
-    "inicio": "2026-11-27T14:50:00",
-    "fin": "2026-11-27T15:40:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/philharmonia.jpg"
+    "titulo": "El vuelo del globo rojo",
+    "descripcion": "Suzanne es una madre separada que trabaja de narradora en un espectáculo de marionetas. Como dispone de poco tiempo para estar con su hijo Simón, contrata como niñera a Song Fang, una estudiante taiwanesa. Pronto entre ellos dos se establece un mundo propio y lleno de complicidades, en el que juega un papel importante un misterioso globo rojo.",
+    "inicio": "2026-11-28T16:30:00",
+    "fin": "2026-11-28T18:30:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elvuelodelgloborojo.jpg"
   },
   "lista": [
-    {
-      "titulo": "Philharmonia • T1 E5",
-      "descripcion": "T1 E5 | El padre de Hélène le ha ofrecido tranquilidad, por lo que está decidida a seguir luchando y exponer a sus enemigos dentro de la Filarmónica.",
-      "inicio": "2026-11-27T14:00:00",
-      "fin": "2026-11-27T14:50:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/philharmonia.jpg"
-    },
-    {
-      "titulo": "Philharmonia • T1 E6",
-      "descripcion": "T1 E6 | Selena tiene serios problemas y Helene acude a la madre de Selena para conocer su propio pasado. Pero el tiempo se acaba y el concierto final se acerca, por lo que Hélène debe jugar su última carta.",
-      "inicio": "2026-11-27T14:50:00",
-      "fin": "2026-11-27T15:40:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/philharmonia.jpg"
-    },
-    {
-      "titulo": "Remando como un solo hombre",
-      "descripcion": "Una historia ambientada en la década de 1930 centrada en el equipo de remo de la Universidad de Washington, desde sus comienzos en la era de la Depresión hasta ganar el oro en los Juegos Olímpicos de Berlín de 1936.",
-      "inicio": "2026-11-27T15:40:00",
-      "fin": "2026-11-27T18:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/remandocomounsolohombre.jpg"
-    },
-    {
-      "titulo": "Graham Norton y Madonna • Especial",
-      "descripcion": "Especial | Graham Norton abandona su silla de presentador para encontrarse con la incomparable Madonna, en el marco del lanzamiento de su último álbum Confessions II.",
-      "inicio": "2026-11-27T18:00:00",
-      "fin": "2026-11-27T19:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0851_fallback.jpg"
-    },
-    {
-      "titulo": "Hokusai",
-      "descripcion": "Katsushika Hokusai fue probablemente el pintor y grabador japonés más famoso y destacado de su generación, y el artista cuya fama cruzó los mares con mayor rapidez (su nombre ha sido popular en Europa durante mucho tiempo).",
-      "inicio": "2026-11-27T19:00:00",
-      "fin": "2026-11-27T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hokusai.jpg"
-    },
-    {
-      "titulo": "Hollywood Babylon",
-      "descripcion": "Antes de que la moralidad descendiera sobre Hollywood en 1934, la capital del cine se parecía mucho a Sodoma y Gomorra. La película 'Babylon', de Damien Chazelle, evoca esa época salvaje en la que la industria cinematográfica estaba impregnada de escándalos, orgías, asesinatos, mafia, drogas... nada estaba fuera de los límites.",
-      "inicio": "2026-11-27T20:00:00",
-      "fin": "2026-11-27T21:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0851_fallback.jpg"
-    },
-    {
-      "titulo": "El show de Graham Norton • Halle Berry / Chris Hemsworth / Rachel McAdams / John Bishop / Jessie Ware",
-      "descripcion": "Halle Berry / Chris Hemsworth / Rachel McAdams / John Bishop / Jessie Ware | Llegan al sofá de Graham: la ganadora del Óscar, Halle Berry y la estrella australiana de Thor, Chris Hemsworth, juntos en el nuevo thriller policial Crime 101. Además, Rachel McAdams, protagonista de Chicas pesadas y Spotlight.",
-      "inicio": "2026-11-27T21:00:00",
-      "fin": "2026-11-27T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0851_fallback.jpg"
-    },
-    {
-      "titulo": "El vuelo del globo rojo",
-      "descripcion": "Suzanne es una madre separada que trabaja de narradora en un espectáculo de marionetas. Como dispone de poco tiempo para estar con su hijo Simón, contrata como niñera a Song Fang, una estudiante taiwanesa. Pronto entre ellos dos se establece un mundo propio y lleno de complicidades, en el que juega un papel importante un misterioso globo rojo.",
-      "inicio": "2026-11-27T22:00:00",
-      "fin": "2026-11-28T00:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elvuelodelgloborojo.jpg"
-    },
-    {
-      "titulo": "The Square: la falsa del arte",
-      "descripcion": "Christian, mánager de un museo de arte contemporáneo, se encarga de una exhibición titulada \"The Square\" en la que hay una instalación que fomenta valores humanos y altruistas.",
-      "inicio": "2026-11-28T00:00:00",
-      "fin": "2026-11-28T02:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0851_fallback.jpg"
-    },
-    {
-      "titulo": "Graham Norton y Madonna • Especial",
-      "descripcion": "Especial | Graham Norton abandona su silla de presentador para encontrarse con la incomparable Madonna, en el marco del lanzamiento de su último álbum Confessions II.",
-      "inicio": "2026-11-28T02:45:00",
-      "fin": "2026-11-28T03:35:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0851_fallback.jpg"
-    },
-    {
-      "titulo": "Hokusai",
-      "descripcion": "Katsushika Hokusai fue probablemente el pintor y grabador japonés más famoso y destacado de su generación, y el artista cuya fama cruzó los mares con mayor rapidez (su nombre ha sido popular en Europa durante mucho tiempo).",
-      "inicio": "2026-11-28T03:35:00",
-      "fin": "2026-11-28T04:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hokusai.jpg"
-    },
-    {
-      "titulo": "Hollywood Babylon",
-      "descripcion": "Antes de que la moralidad descendiera sobre Hollywood en 1934, la capital del cine se parecía mucho a Sodoma y Gomorra. La película 'Babylon', de Damien Chazelle, evoca esa época salvaje en la que la industria cinematográfica estaba impregnada de escándalos, orgías, asesinatos, mafia, drogas... nada estaba fuera de los límites.",
-      "inicio": "2026-11-28T04:30:00",
-      "fin": "2026-11-28T05:20:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0851_fallback.jpg"
-    },
-    {
-      "titulo": "Locos por Moliere • T1 E8",
-      "descripcion": "T1 E8 | Víctor ha encontrado una oportunidad laboral para el grupo: una empresa que organiza una cena espectáculo con sus empleados. El grupo tendrá que preparar un espectáculo con bailes, canciones, momentos divertidos y cobrarán un buen dinero.",
-      "inicio": "2026-11-28T05:20:00",
-      "fin": "2026-11-28T06:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0851_fallback.jpg"
-    },
-    {
-      "titulo": "Film&Arts desde el West End • Tina Turner",
-      "descripcion": "Tina Turner | Desde sus humildes comienzos, hasta su transformación en la reina del rock& roll, Tina Turner no solo rompió las reglas. Una obra sobre la mujer que se atrevió a desafiar los límites de su edad, género y raza.",
-      "inicio": "2026-11-28T06:00:00",
-      "fin": "2026-11-28T06:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0851_fallback.jpg"
-    },
-    {
-      "titulo": "El show de Graham Norton • Julia Roberts/Colin Farrell/Gloria Estefan/Benedict Cumberbatch/Robbie Williams",
-      "descripcion": "Julia Roberts/Colin Farrell/Gloria Estefan/Benedict Cumberbatch/Robbie Williams | Julia Roberts, Colin Farrell, Gloria Estefan y Benedict Cumberbatch se unen a Graham en su sofá. Y hay música en vivo de Robbie Williams.",
-      "inicio": "2026-11-28T06:30:00",
-      "fin": "2026-11-28T07:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0851_fallback.jpg"
-    },
-    {
-      "titulo": "Infomerciales",
-      "descripcion": "Observa todos los productos electrodomésticos que dominan el mercado actual y que más se adaptan a tus necesidades. Además, conoce cómo obtenerlos de la manera más rápida y sencilla posible.",
-      "inicio": "2026-11-28T07:30:00",
-      "fin": "2026-11-28T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0851_fallback.jpg"
-    },
-    {
-      "titulo": "Infomerciales",
-      "descripcion": "Observa todos los productos electrodomésticos que dominan el mercado actual y que más se adaptan a tus necesidades. Además, conoce cómo obtenerlos de la manera más rápida y sencilla posible.",
-      "inicio": "2026-11-28T08:00:00",
-      "fin": "2026-11-28T08:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0851_fallback.jpg"
-    },
-    {
-      "titulo": "Infomerciales",
-      "descripcion": "Observa todos los productos electrodomésticos que dominan el mercado actual y que más se adaptan a tus necesidades. Además, conoce cómo obtenerlos de la manera más rápida y sencilla posible.",
-      "inicio": "2026-11-28T08:30:00",
-      "fin": "2026-11-28T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0851_fallback.jpg"
-    },
-    {
-      "titulo": "Infomerciales",
-      "descripcion": "Observa todos los productos electrodomésticos que dominan el mercado actual y que más se adaptan a tus necesidades. Además, conoce cómo obtenerlos de la manera más rápida y sencilla posible.",
-      "inicio": "2026-11-28T09:00:00",
-      "fin": "2026-11-28T09:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0851_fallback.jpg"
-    },
-    {
-      "titulo": "Infomerciales",
-      "descripcion": "Observa todos los productos electrodomésticos que dominan el mercado actual y que más se adaptan a tus necesidades. Además, conoce cómo obtenerlos de la manera más rápida y sencilla posible.",
-      "inicio": "2026-11-28T09:30:00",
-      "fin": "2026-11-28T10:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0851_fallback.jpg"
-    },
-    {
-      "titulo": "Infomerciales",
-      "descripcion": "Observa todos los productos electrodomésticos que dominan el mercado actual y que más se adaptan a tus necesidades. Además, conoce cómo obtenerlos de la manera más rápida y sencilla posible.",
-      "inicio": "2026-11-28T10:00:00",
-      "fin": "2026-11-28T10:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0851_fallback.jpg"
-    },
-    {
-      "titulo": "Infomerciales",
-      "descripcion": "Observa todos los productos electrodomésticos que dominan el mercado actual y que más se adaptan a tus necesidades. Además, conoce cómo obtenerlos de la manera más rápida y sencilla posible.",
-      "inicio": "2026-11-28T10:30:00",
-      "fin": "2026-11-28T11:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0851_fallback.jpg"
-    },
-    {
-      "titulo": "Norma en la nube • El crimen perfecto",
-      "descripcion": "El crimen perfecto | Norma Aleandro narra el cuento \"El crimen perfecto\".",
-      "inicio": "2026-11-28T11:00:00",
-      "fin": "2026-11-28T11:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0851_fallback.jpg"
-    },
-    {
-      "titulo": "El Lago de los Cisnes en 360º • Teatro",
-      "descripcion": "Teatro | Con 60 cisnes, trajes impresionantes e iluminación atmosférica, esta impresionante producción circular transforma el Royal Albert Hall en un lago mágico. Combinando un espectáculo magnífico, un drama cautivador y una intimidad conmovedora.",
-      "inicio": "2026-11-28T11:15:00",
-      "fin": "2026-11-28T13:40:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0851_fallback.jpg"
-    },
     {
       "titulo": "The Square: la falsa del arte",
       "descripcion": "Christian, mánager de un museo de arte contemporáneo, se encarga de una exhibición titulada \"The Square\" en la que hay una instalación que fomenta valores humanos y altruistas.",
       "inicio": "2026-11-28T13:40:00",
       "fin": "2026-11-28T16:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0851_fallback.jpg"
+    },
+    {
+      "titulo": "El vuelo del globo rojo",
+      "descripcion": "Suzanne es una madre separada que trabaja de narradora en un espectáculo de marionetas. Como dispone de poco tiempo para estar con su hijo Simón, contrata como niñera a Song Fang, una estudiante taiwanesa. Pronto entre ellos dos se establece un mundo propio y lleno de complicidades, en el que juega un papel importante un misterioso globo rojo.",
+      "inicio": "2026-11-28T16:30:00",
+      "fin": "2026-11-28T18:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elvuelodelgloborojo.jpg"
+    },
+    {
+      "titulo": "Vera • Las esposas oscuras",
+      "descripcion": "Las esposas oscuras | Un cuerpo se encuentra cerca de piedras locales. Vera investiga el asesinato de una joven estudiante, descubriendo conexiones con su infancia. Pasado y presente se entrelazan mientras resuelve el caso en una emotiva despedida.",
+      "inicio": "2026-11-28T18:30:00",
+      "fin": "2026-11-28T20:10:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/vera.jpg"
+    },
+    {
+      "titulo": "Foyle's War • Todo despejado",
+      "descripcion": "Todo despejado | En mayo de 1945, con el fin de la guerra cada vez más cerca, Foyle es parte de un comité para mantener el orden público durante las celebraciones.",
+      "inicio": "2026-11-28T20:10:00",
+      "fin": "2026-11-28T22:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/foyleswar.jpg"
+    },
+    {
+      "titulo": "Florence: la mejor peor de todas",
+      "descripcion": "Narra la historia de Florence Foster Jenkins, una mujer que estudió para ser soprano. El problema era que carecía de talento, pero la gente acudía a sus recitales para comprobar si era cierto.",
+      "inicio": "2026-11-28T22:00:00",
+      "fin": "2026-11-29T00:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0851_fallback.jpg"
+    },
+    {
+      "titulo": "El sonido del ruido",
+      "descripcion": "Amadeus Warnebring, un oficial de policía, con un oído musical nulo, proveniente de una distinguida y muy respetada familia en el mundo de la música. Tendrá como objetivo seguir y atrapar a un grupo de anárquicos.",
+      "inicio": "2026-11-29T00:00:00",
+      "fin": "2026-11-29T01:55:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0851_fallback.jpg"
+    },
+    {
+      "titulo": "Vera • Las esposas oscuras",
+      "descripcion": "Las esposas oscuras | Un cuerpo se encuentra cerca de piedras locales. Vera investiga el asesinato de una joven estudiante, descubriendo conexiones con su infancia. Pasado y presente se entrelazan mientras resuelve el caso en una emotiva despedida.",
+      "inicio": "2026-11-29T01:55:00",
+      "fin": "2026-11-29T02:55:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/vera.jpg"
+    },
+    {
+      "titulo": "Film & Arts",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-11-29T02:55:00",
+      "fin": "2026-11-29T03:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0851_fallback.jpg"
+    },
+    {
+      "titulo": "Film & Arts",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-11-29T03:00:00",
+      "fin": "2026-11-29T07:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0851_fallback.jpg"
+    },
+    {
+      "titulo": "Film & Arts",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-11-29T07:00:00",
+      "fin": "2026-11-29T11:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0851_fallback.jpg"
+    },
+    {
+      "titulo": "Film & Arts",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-11-29T11:00:00",
+      "fin": "2026-11-29T15:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0851_fallback.jpg"
     }
   ]

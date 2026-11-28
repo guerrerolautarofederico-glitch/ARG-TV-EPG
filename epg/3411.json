@@ -1,150 +1,94 @@
 {
   "actual": {
-    "titulo": "El show de la Fórmula 1",
-    "descripcion": "Repaso y análisis de los aconteciemientos destacados de cada Gran Premio, así como entrevistas a los pilotos de la Fórmula 1.",
-    "inicio": "2026-11-27T08:55:00",
-    "fin": "2026-11-27T22:00:00",
+    "titulo": "ESPN Knockout, el show",
+    "descripcion": "El show de box más importante del mundo, porque cuenta con una cobertura global del deporte de contacto más emblemático y porque ofrece la mayor variedad de voces y opiniones de habla hispana.",
+    "inicio": "2026-11-28T09:50:00",
+    "fin": "2026-11-28T22:00:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
   },
   "siguiente": {
-    "titulo": "SportsCenter",
-    "descripcion": "SportsCenter es todo el deporte nacional e internacional. Todos los días, todo el día, en las pantallas de ESPN.",
-    "inicio": "2026-11-27T22:00:00",
-    "fin": "2026-11-28T00:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
+    "titulo": "ESPN Knockout • Joel Mafauad vs Cristian Ayala",
+    "descripcion": "Joel Mafauad vs Cristian Ayala | Los mejores combates de boxeo y MMA.",
+    "inicio": "2026-11-28T22:00:00",
+    "fin": "2026-11-28T22:50:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/espnknockout.jpg"
   },
   "lista": [
-    {
-      "titulo": "El show de la Fórmula 1",
-      "descripcion": "Repaso y análisis de los aconteciemientos destacados de cada Gran Premio, así como entrevistas a los pilotos de la Fórmula 1.",
-      "inicio": "2026-11-27T08:55:00",
-      "fin": "2026-11-27T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
-    },
-    {
-      "titulo": "SportsCenter",
-      "descripcion": "SportsCenter es todo el deporte nacional e internacional. Todos los días, todo el día, en las pantallas de ESPN.",
-      "inicio": "2026-11-27T22:00:00",
-      "fin": "2026-11-28T00:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
-    },
-    {
-      "titulo": "Fecha 5 - Fase de Liga, Karaiskakis Stadium • Olympiacos (Gre) vs Milan (Ita)",
-      "descripcion": "Olympiacos (Gre) vs Milan (Ita) | Vive los partidos de la 56º edición de la UEFA Europa League, la segunda competición más importante de fútbol en la región que otorga un lugar en la UEFA Champions League al campeón.",
-      "inicio": "2026-11-28T00:00:00",
-      "fin": "2026-11-28T01:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
-    },
-    {
-      "titulo": "Fecha 12, City Ground • Nottingham Forest vs Chelsea",
-      "descripcion": "Nottingham Forest vs Chelsea | Vive los partidos de la 35º edición de la Premier League, la máxima competición de fútbol en Inglaterra con un total de veinte equipos participan en la competición, con diecisiete equipos de la temporada anterior y tres ascendidos.",
-      "inicio": "2026-11-28T01:30:00",
-      "fin": "2026-11-28T02:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
-    },
-    {
-      "titulo": "Goles de la UEFA Europa League",
-      "descripcion": "Los mejores momentos de la UEFA Europa League, el segundo torneo de clubes más importante del Viejo Continente.",
-      "inicio": "2026-11-28T02:00:00",
-      "fin": "2026-11-28T03:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
-    },
-    {
-      "titulo": "SportsCenter",
-      "descripcion": "SportsCenter es todo el deporte nacional e internacional. Todos los días, todo el día, en las pantallas de ESPN.",
-      "inicio": "2026-11-28T03:00:00",
-      "fin": "2026-11-28T03:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
-    },
-    {
-      "titulo": "UEFA Champions League Weekly",
-      "descripcion": "La revista semanal de la UEFA Champions League con entrevistas, notas y curiosidades del torneo de clubes más importante del mundo.",
-      "inicio": "2026-11-28T03:30:00",
-      "fin": "2026-11-28T04:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/uefachampionsleagueweekly.jpg"
-    },
-    {
-      "titulo": "Serie A - Preview Show",
-      "descripcion": "Toda la emoción previa a los grandes partidos de fútbol italiano: expectativas, comentarios, análisis, alineaciones y mucho más, para que puedas empezar el partido bien informado sobre tu equipo favorito.",
-      "inicio": "2026-11-28T04:00:00",
-      "fin": "2026-11-28T04:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
-    },
-    {
-      "titulo": "Bundesliga Preview Show",
-      "descripcion": "Toda la previa de la Primera División del fútbol alemán.",
-      "inicio": "2026-11-28T04:30:00",
-      "fin": "2026-11-28T04:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bundesligapreviewshow.jpg"
-    },
-    {
-      "titulo": "Fecha 13, Stadio Pier Luigi Penzo • Venezia vs Bologna",
-      "descripcion": "Venezia vs Bologna | Vive las emociones de los partidos de la 125º edición de la Serie A, la máxima competición futbolística de Italia, la cual es organizada por la Lega Nazionale Professionisti.",
-      "inicio": "2026-11-28T04:30:00",
-      "fin": "2026-11-28T05:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
-    },
-    {
-      "titulo": "Mundo Premier League",
-      "descripcion": "Un seguimiento detallado de todo lo que acontece en el campeonato más disputado y emocionante del mundo.",
-      "inicio": "2026-11-28T05:00:00",
-      "fin": "2026-11-28T05:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
-    },
-    {
-      "titulo": "ESPN F10",
-      "descripcion": "El fútbol desde adentro. Para cerrar el domingo deportivo de la mejor manera, este show estará enfocado en profundizar lo que sucedió en la fecha del fútbol local el fin de semana y la actuación de los jugadores colombianos en el exterior.",
-      "inicio": "2026-11-28T05:30:00",
-      "fin": "2026-11-28T06:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
-    },
-    {
-      "titulo": "F2: Season Climax • Chasing the Dream",
-      "descripcion": "Chasing the Dream | Un documental sobre la F2, una competencia que reúne a jóvenes pilotos cuyo sueño es llegar a la la Fórmula 1. El público será testigo de primera mano del compromiso inquebrantable de los corredores.",
-      "inicio": "2026-11-28T06:30:00",
-      "fin": "2026-11-28T06:40:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
-    },
-    {
-      "titulo": "SportsCenter",
-      "descripcion": "SportsCenter es todo el deporte nacional e internacional. Todos los días, todo el día, en las pantallas de ESPN.",
-      "inicio": "2026-11-28T06:40:00",
-      "fin": "2026-11-28T06:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
-    },
-    {
-      "titulo": "Gran Premio de la Comunidad Valenciana, Circuito Ricardo Tormo • Clasificación - Moto GP",
-      "descripcion": "Clasificación - Moto GP | Vive las carreras de clasificación de la 78º edición de la Moto GP, la categoría principal del Campeonato Mundial de Motociclismo.",
-      "inicio": "2026-11-28T06:45:00",
-      "fin": "2026-11-28T07:50:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
-    },
-    {
-      "titulo": "Fecha 12, City Ground • Nottingham Forest vs Chelsea",
-      "descripcion": "Nottingham Forest vs Chelsea | Vive los partidos de la 35º edición de la Premier League, la máxima competición de fútbol en Inglaterra con un total de veinte equipos participan en la competición, con diecisiete equipos de la temporada anterior y tres ascendidos.",
-      "inicio": "2026-11-28T07:50:00",
-      "fin": "2026-11-28T08:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
-    },
-    {
-      "titulo": "Acción de la NBA",
-      "descripcion": "Todos los protagonistas, los mejores momentos de la liga de básquet mas importante del mundo, la NBA.",
-      "inicio": "2026-11-28T08:30:00",
-      "fin": "2026-11-28T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/acciondelanba.jpg"
-    },
-    {
-      "titulo": "ESPN Knockout, el show",
-      "descripcion": "El show de box más importante del mundo, porque cuenta con una cobertura global del deporte de contacto más emblemático y porque ofrece la mayor variedad de voces y opiniones de habla hispana.",
-      "inicio": "2026-11-28T09:00:00",
-      "fin": "2026-11-28T09:50:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
-    },
     {
       "titulo": "ESPN Knockout, el show",
       "descripcion": "El show de box más importante del mundo, porque cuenta con una cobertura global del deporte de contacto más emblemático y porque ofrece la mayor variedad de voces y opiniones de habla hispana.",
       "inicio": "2026-11-28T09:50:00",
       "fin": "2026-11-28T22:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
+    },
+    {
+      "titulo": "ESPN Knockout • Joel Mafauad vs Cristian Ayala",
+      "descripcion": "Joel Mafauad vs Cristian Ayala | Los mejores combates de boxeo y MMA.",
+      "inicio": "2026-11-28T22:00:00",
+      "fin": "2026-11-28T22:50:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/espnknockout.jpg"
+    },
+    {
+      "titulo": "Fecha 13, Stadio Benito Stirpe • Frosinone vs Parma",
+      "descripcion": "Frosinone vs Parma | Vive las emociones de los partidos de la 125º edición de la Serie A, la máxima competición futbolística de Italia, la cual es organizada por la Lega Nazionale Professionisti.",
+      "inicio": "2026-11-28T22:50:00",
+      "fin": "2026-11-29T00:55:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
+    },
+    {
+      "titulo": "SportsCenter+",
+      "descripcion": "SportsCenter es todo el deporte nacional e internacional. Todos los días, todo el día, en las pantallas de ESPN.",
+      "inicio": "2026-11-29T00:55:00",
+      "fin": "2026-11-29T01:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
+    },
+    {
+      "titulo": "Mundo Premier League",
+      "descripcion": "Un seguimiento detallado de todo lo que acontece en el campeonato más disputado y emocionante del mundo.",
+      "inicio": "2026-11-29T01:00:00",
+      "fin": "2026-11-29T01:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
+    },
+    {
+      "titulo": "Fecha 12, City Ground • Nottingham Forest vs Chelsea",
+      "descripcion": "Nottingham Forest vs Chelsea | Vive los partidos de la 35º edición de la Premier League, la máxima competición de fútbol en Inglaterra con un total de veinte equipos participan en la competición, con diecisiete equipos de la temporada anterior y tres ascendidos.",
+      "inicio": "2026-11-29T01:30:00",
+      "fin": "2026-11-29T01:55:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
+    },
+    {
+      "titulo": "UEFA Champions League Weekly",
+      "descripcion": "La revista semanal de la UEFA Champions League con entrevistas, notas y curiosidades del torneo de clubes más importante del mundo.",
+      "inicio": "2026-11-29T01:55:00",
+      "fin": "2026-11-29T02:20:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/uefachampionsleagueweekly.jpg"
+    },
+    {
+      "titulo": "Fecha 12, Portman Road • Ipswich Town vs Aston Villa",
+      "descripcion": "Ipswich Town vs Aston Villa | Vive los partidos de la 35º edición de la Premier League, la máxima competición de fútbol en Inglaterra con un total de veinte equipos participan en la competición, con diecisiete equipos de la temporada anterior y tres ascendidos.",
+      "inicio": "2026-11-29T02:20:00",
+      "fin": "2026-11-29T04:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
+    },
+    {
+      "titulo": "Fecha 13, Stadio Giuseppe Meazza • Inter vs Genoa",
+      "descripcion": "Inter vs Genoa | Vive las emociones de los partidos de la 125º edición de la Serie A, la máxima competición futbolística de Italia, la cual es organizada por la Lega Nazionale Professionisti.",
+      "inicio": "2026-11-29T04:30:00",
+      "fin": "2026-11-29T06:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
+    },
+    {
+      "titulo": "Gran Premio de la Comunidad Valenciana, Circuito Ricardo Tormo • Moto GP - Sprint Race",
+      "descripcion": "Moto GP - Sprint Race | Vive las emociones de la instancia de Sprint Race de la 78º edición de la Moto GP, la categoría principal del Campeonato Mundial de Motociclismo.",
+      "inicio": "2026-11-29T06:45:00",
+      "fin": "2026-11-29T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
+    },
+    {
+      "titulo": "Rugby Nations Championship • Inglaterra vs Nueva Zelanda",
+      "descripcion": "Inglaterra vs Nueva Zelanda | Doce equipos de rugby, del hemisferio norte contra el hemisferio sur, compiten en el Campeonato de Naciones. Seis rondas y un fin de semana de finales sin precedentes determinarán la nación dominante.",
+      "inicio": "2026-11-29T08:00:00",
+      "fin": "2026-11-29T22:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
     }
   ]

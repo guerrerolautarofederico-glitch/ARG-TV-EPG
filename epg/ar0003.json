@@ -1,115 +1,101 @@
 {
   "actual": {
-    "titulo": "La cocina rebelde",
-    "descripcion": "Con humor, recetas fáciles, consejos de nutrición e invitados especiales, el programa promete romper con el formato tradicional de cocina.",
-    "inicio": "2026-11-27T14:30:00",
-    "fin": "2026-11-27T16:15:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0003_fallback.jpg"
+    "titulo": "La familia Ingalls",
+    "descripcion": "Basada en las novelas infantiles de Laura Ingalls Wilder, fue una popular serie de televisión de los años setenta que narraba las aventuras y desventuras de los Ingalls, una ejemplar, bondadosa y cristiana familia establecida en un pueblo fronterizo del Oeste americano hacia 1870.",
+    "inicio": "2026-11-28T11:00:00",
+    "fin": "2026-11-28T17:57:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lafamiliaingalls.jpg"
   },
   "siguiente": {
-    "titulo": "Cuestión de peso",
-    "descripcion": "Personas con sobrepeso reciben ayuda para mejorar su calidad de vida.",
-    "inicio": "2026-11-27T16:15:00",
-    "fin": "2026-11-27T18:15:00",
+    "titulo": "La otra boda",
+    "descripcion": "Una mujer que planea la boda ideal de su hermana y el padre de una futura novia descubren que sus bodas están reservadas al mismo tiempo. Cuando ambas partes deciden compartir el pequeño lugar, sobreviene el caos y aguarda el desastre.",
+    "inicio": "2026-11-28T17:57:00",
+    "fin": "2026-11-28T19:53:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0003_fallback.jpg"
   },
   "lista": [
-    {
-      "titulo": "La cocina rebelde",
-      "descripcion": "Con humor, recetas fáciles, consejos de nutrición e invitados especiales, el programa promete romper con el formato tradicional de cocina.",
-      "inicio": "2026-11-27T14:30:00",
-      "fin": "2026-11-27T16:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0003_fallback.jpg"
-    },
-    {
-      "titulo": "Cuestión de peso",
-      "descripcion": "Personas con sobrepeso reciben ayuda para mejorar su calidad de vida.",
-      "inicio": "2026-11-27T16:15:00",
-      "fin": "2026-11-27T18:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0003_fallback.jpg"
-    },
-    {
-      "titulo": "¡Ahora caigo!",
-      "descripcion": "Un concurso de agilidad mental, conocimientos de cultura general y rapidez en dónde los concursantes competirán para convertirse en el líder y conseguir el gran premio final.",
-      "inicio": "2026-11-27T18:15:00",
-      "fin": "2026-11-27T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ahoracaigo.jpg"
-    },
-    {
-      "titulo": "Telenoche",
-      "descripcion": "El mejor equipo de profesionales, primero estás vos.",
-      "inicio": "2026-11-27T20:00:00",
-      "fin": "2026-11-27T21:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/telenoche.jpg"
-    },
-    {
-      "titulo": "Es mi sueño",
-      "descripcion": "En busca de la nueva estrella que brille en todo el país y que, con su talento e historia, conmueva a todos los argentinos. El objetivo es descubrir esa voz, esa presencia, ese artista capaz de trascender la pantalla y conquistar corazones.",
-      "inicio": "2026-11-27T21:00:00",
-      "fin": "2026-11-27T22:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0003_fallback.jpg"
-    },
-    {
-      "titulo": "Otro día perdido",
-      "descripcion": "Un espacio para romper con lo establecido, cuestionar la actualidad desde una mirada ácida y divertida, y ofrecer un diálogo con el espectador.",
-      "inicio": "2026-11-27T22:30:00",
-      "fin": "2026-11-28T00:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/otrodiaperdido.jpg"
-    },
-    {
-      "titulo": "Síntesis",
-      "descripcion": "Un programa que muestra un resumen con la información más importante de la jornada de manera ágil y clara. La actualidad argentina y del mundo.",
-      "inicio": "2026-11-28T00:15:00",
-      "fin": "2026-11-28T01:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0003_fallback.jpg"
-    },
-    {
-      "titulo": "Cucinare",
-      "descripcion": "Un programa compuesto de videos breves que explican el paso a paso para realizar las mejores y más sencillas recetas de cocina.",
-      "inicio": "2026-11-28T01:00:00",
-      "fin": "2026-11-28T01:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0003_fallback.jpg"
-    },
-    {
-      "titulo": "Cierre de transmisiones",
-      "descripcion": "El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.",
-      "inicio": "2026-11-28T01:15:00",
-      "fin": "2026-11-28T07:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
-    },
-    {
-      "titulo": "Apertura de transmisiones",
-      "descripcion": "Inicio de emisión diaria del canal.",
-      "inicio": "2026-11-28T07:30:00",
-      "fin": "2026-11-28T07:40:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0003_fallback.jpg"
-    },
-    {
-      "titulo": "Gigantes: Una aventura extraordinaria",
-      "descripcion": "Alfonso, un niño de 11 años, heredero de don Quijote, y sus tres conejos imaginarios y musicales, se unen a Pancho y Victoria, para salvar a su querido pueblo manchego de una gran tormenta.",
-      "inicio": "2026-11-28T07:40:00",
-      "fin": "2026-11-28T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0003_fallback.jpg"
-    },
-    {
-      "titulo": "Agro TV",
-      "descripcion": "Toda la tecnología agropecuaria, exhibiendo las experiencias más exitosas y rentables de los productores de punta. Con la opinión de los productores y los agentes del cambio del agro argentino.",
-      "inicio": "2026-11-28T09:00:00",
-      "fin": "2026-11-28T10:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0003_fallback.jpg"
-    },
-    {
-      "titulo": "Los Tres Chiflados",
-      "descripcion": "Serie de TV (1930-1970). 26 temporadas. 190 episodios. Serie cómica que alcanzó un reconocimiento mundial. El conjunto conoció varias formaciones, y sus integrantes más festejados son mejor conocidos por sus apodos que por sus nombres.",
-      "inicio": "2026-11-28T10:00:00",
-      "fin": "2026-11-28T11:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lostreschiflados.jpg"
-    },
     {
       "titulo": "La familia Ingalls",
       "descripcion": "Basada en las novelas infantiles de Laura Ingalls Wilder, fue una popular serie de televisión de los años setenta que narraba las aventuras y desventuras de los Ingalls, una ejemplar, bondadosa y cristiana familia establecida en un pueblo fronterizo del Oeste americano hacia 1870.",
       "inicio": "2026-11-28T11:00:00",
       "fin": "2026-11-28T17:57:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lafamiliaingalls.jpg"
+    },
+    {
+      "titulo": "La otra boda",
+      "descripcion": "Una mujer que planea la boda ideal de su hermana y el padre de una futura novia descubren que sus bodas están reservadas al mismo tiempo. Cuando ambas partes deciden compartir el pequeño lugar, sobreviene el caos y aguarda el desastre.",
+      "inicio": "2026-11-28T17:57:00",
+      "fin": "2026-11-28T19:53:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0003_fallback.jpg"
+    },
+    {
+      "titulo": "Un novato en apuros 2",
+      "descripcion": "Unos días antes de su boda, el agente Ben Barber y su cuñado, el detective James Payton, son enviados a Miami para colaborar con la policía de la ciudad en la captura de un traficante de drogas.",
+      "inicio": "2026-11-28T19:53:00",
+      "fin": "2026-11-28T21:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0003_fallback.jpg"
+    },
+    {
+      "titulo": "Todo sigue igual",
+      "descripcion": "Espacio que combina actualidad, análisis y humor para repasar los acontecimientos que marcaron la semana con un invitado especial en cada edición.",
+      "inicio": "2026-11-28T21:30:00",
+      "fin": "2026-11-28T22:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0003_fallback.jpg"
+    },
+    {
+      "titulo": "La noche de Mirtha",
+      "descripcion": "Una cena entre la conductora y prestigiosas figuras de todos los campos, en una charla amena sobre la actualidad del mundo y de los invitados.",
+      "inicio": "2026-11-28T22:30:00",
+      "fin": "2026-11-29T00:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0003_fallback.jpg"
+    },
+    {
+      "titulo": "Premios Abanderados 2026",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-11-29T00:00:00",
+      "fin": "2026-11-29T01:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0003_fallback.jpg"
+    },
+    {
+      "titulo": "Cucinare",
+      "descripcion": "Un programa compuesto de videos breves que explican el paso a paso para realizar las mejores y más sencillas recetas de cocina.",
+      "inicio": "2026-11-29T01:00:00",
+      "fin": "2026-11-29T01:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0003_fallback.jpg"
+    },
+    {
+      "titulo": "Cierre de transmisiones",
+      "descripcion": "El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.",
+      "inicio": "2026-11-29T01:15:00",
+      "fin": "2026-11-29T08:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
+    },
+    {
+      "titulo": "Apertura de transmisiones",
+      "descripcion": "Inicio de emisión diaria del canal.",
+      "inicio": "2026-11-29T08:30:00",
+      "fin": "2026-11-29T08:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0003_fallback.jpg"
+    },
+    {
+      "titulo": "El Garage TV",
+      "descripcion": "Como hace más de 25 años, El Garage sigue descubriendo y mostrando las 'joyitas' clásicas y actuales del mundo automotor, que dan vida a la inexplicable pasión argentina por los motores.",
+      "inicio": "2026-11-29T08:45:00",
+      "fin": "2026-11-29T09:28:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0003_fallback.jpg"
+    },
+    {
+      "titulo": "Gigi y Nate: Una gran amistad",
+      "descripcion": "La vida de un joven da un giro cuando una enfermedad lo deja tetrapléjico. Ahora todo le parece imposible, hasta que conoce a un insólito animal de servicio, Gigi, un curioso e inteligente mono capuchino.",
+      "inicio": "2026-11-29T09:28:00",
+      "fin": "2026-11-29T11:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0003_fallback.jpg"
+    },
+    {
+      "titulo": "La familia Ingalls",
+      "descripcion": "Basada en las novelas infantiles de Laura Ingalls Wilder, fue una popular serie de televisión de los años setenta que narraba las aventuras y desventuras de los Ingalls, una ejemplar, bondadosa y cristiana familia establecida en un pueblo fronterizo del Oeste americano hacia 1870.",
+      "inicio": "2026-11-29T11:00:00",
+      "fin": "2026-11-29T14:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lafamiliaingalls.jpg"
     }
   ]
