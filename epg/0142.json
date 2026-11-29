@@ -1,123 +1,130 @@
 {
   "actual": {
-    "titulo": "Enfoque social",
-    "descripcion": "Un espacio para hablar libremente sobre la realidad social y económica de Chile.",
-    "inicio": "2026-11-28T13:50:00",
-    "fin": "2026-11-28T14:25:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enfoquesocial.jpg"
-  },
-  "siguiente": {
     "titulo": "Especiales del Senado",
     "descripcion": "Asuntos que interpelan al Senado de Chile.",
-    "inicio": "2026-11-28T14:25:00",
-    "fin": "2026-11-28T16:55:00",
+    "inicio": "2026-11-29T13:00:00",
+    "fin": "2026-11-29T14:05:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especialesdelsenado.jpg"
   },
+  "siguiente": {
+    "titulo": "Aula media",
+    "descripcion": "Un espacio para aprender acerca de diversos contenidos relacionados con la música, la historia, el arte y la interpretación.",
+    "inicio": "2026-11-29T14:05:00",
+    "fin": "2026-11-29T15:05:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/aulamedia.jpg"
+  },
   "lista": [
-    {
-      "titulo": "Enfoque social",
-      "descripcion": "Un espacio para hablar libremente sobre la realidad social y económica de Chile.",
-      "inicio": "2026-11-28T13:50:00",
-      "fin": "2026-11-28T14:25:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enfoquesocial.jpg"
-    },
-    {
-      "titulo": "Especiales del Senado",
-      "descripcion": "Asuntos que interpelan al Senado de Chile.",
-      "inicio": "2026-11-28T14:25:00",
-      "fin": "2026-11-28T16:55:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especialesdelsenado.jpg"
-    },
-    {
-      "titulo": "Alquimistas",
-      "descripcion": "Una serie protagonizada por niños, niñas y adolescentes, que nos presentan un nuevo universo de creación, participación y transformación, desde múltiples y diversas expresiones.",
-      "inicio": "2026-11-28T16:55:00",
-      "fin": "2026-11-28T17:35:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/alquimistas.jpg"
-    },
-    {
-      "titulo": "Especiales del Senado",
-      "descripcion": "Asuntos que interpelan al Senado de Chile.",
-      "inicio": "2026-11-28T17:35:00",
-      "fin": "2026-11-28T19:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especialesdelsenado.jpg"
-    },
-    {
-      "titulo": "Despierta conciencia",
-      "descripcion": "Análisis de las problemáticas ambientales que afectan la vida de todos los seres vivos del planeta, las energías renovables y la sustentabilidad que están al servicio de la humanidad.",
-      "inicio": "2026-11-28T19:15:00",
-      "fin": "2026-11-28T19:40:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/despiertaconciencia.jpg"
-    },
-    {
-      "titulo": "Especiales del Senado",
-      "descripcion": "Asuntos que interpelan al Senado de Chile.",
-      "inicio": "2026-11-28T19:40:00",
-      "fin": "2026-11-28T20:20:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especialesdelsenado.jpg"
-    },
-    {
-      "titulo": "Congreso futuro",
-      "descripcion": "Un debate respecto a la urgente necesidad de que en Chile se cuente con más y mejor ciencia y tecnología.",
-      "inicio": "2026-11-28T20:20:00",
-      "fin": "2026-11-28T21:25:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/congresofuturo.jpg"
-    },
-    {
-      "titulo": "Especiales del Senado",
-      "descripcion": "Asuntos que interpelan al Senado de Chile.",
-      "inicio": "2026-11-28T21:25:00",
-      "fin": "2026-11-28T23:55:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especialesdelsenado.jpg"
-    },
-    {
-      "titulo": "Aula media",
-      "descripcion": "Un espacio para aprender acerca de diversos contenidos relacionados con la música, la historia, el arte y la interpretación.",
-      "inicio": "2026-11-28T23:55:00",
-      "fin": "2026-11-29T01:36:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/aulamedia.jpg"
-    },
-    {
-      "titulo": "Cierre de transmisiones",
-      "descripcion": "El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.",
-      "inicio": "2026-11-29T01:36:00",
-      "fin": "2026-11-29T07:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
-    },
-    {
-      "titulo": "Apertura de transmisiones",
-      "descripcion": "Inicio de emisión diaria del canal.",
-      "inicio": "2026-11-29T07:00:00",
-      "fin": "2026-11-29T07:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/iniciotx.jpg"
-    },
-    {
-      "titulo": "Congreso futuro",
-      "descripcion": "Un debate respecto a la urgente necesidad de que en Chile se cuente con más y mejor ciencia y tecnología.",
-      "inicio": "2026-11-29T07:30:00",
-      "fin": "2026-11-29T08:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/congresofuturo.jpg"
-    },
-    {
-      "titulo": "Sesión infantil",
-      "descripcion": "Un espacio dedicado al entretenimiento y a la educación de los infantes.",
-      "inicio": "2026-11-29T08:30:00",
-      "fin": "2026-11-29T12:35:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesioninfantil.jpg"
-    },
-    {
-      "titulo": "Enfoque social",
-      "descripcion": "Un espacio para hablar libremente sobre la realidad social y económica de Chile.",
-      "inicio": "2026-11-29T12:35:00",
-      "fin": "2026-11-29T13:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enfoquesocial.jpg"
-    },
     {
       "titulo": "Especiales del Senado",
       "descripcion": "Asuntos que interpelan al Senado de Chile.",
       "inicio": "2026-11-29T13:00:00",
       "fin": "2026-11-29T14:05:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especialesdelsenado.jpg"
+    },
+    {
+      "titulo": "Aula media",
+      "descripcion": "Un espacio para aprender acerca de diversos contenidos relacionados con la música, la historia, el arte y la interpretación.",
+      "inicio": "2026-11-29T14:05:00",
+      "fin": "2026-11-29T15:05:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/aulamedia.jpg"
+    },
+    {
+      "titulo": "Entrevistas CF 2023",
+      "descripcion": "Un programa para conocer más sobre distintas disciplinas, con especialistas destacados a nivel nacional e internacional.",
+      "inicio": "2026-11-29T15:05:00",
+      "fin": "2026-11-29T15:40:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/entrevistascf2023.jpg"
+    },
+    {
+      "titulo": "Especiales del Senado",
+      "descripcion": "Asuntos que interpelan al Senado de Chile.",
+      "inicio": "2026-11-29T15:40:00",
+      "fin": "2026-11-29T18:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especialesdelsenado.jpg"
+    },
+    {
+      "titulo": "Alquimistas",
+      "descripcion": "Una serie protagonizada por niños, niñas y adolescentes, que nos presentan un nuevo universo de creación, participación y transformación, desde múltiples y diversas expresiones.",
+      "inicio": "2026-11-29T18:45:00",
+      "fin": "2026-11-29T19:25:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/alquimistas.jpg"
+    },
+    {
+      "titulo": "Congreso futuro",
+      "descripcion": "Un debate respecto a la urgente necesidad de que en Chile se cuente con más y mejor ciencia y tecnología.",
+      "inicio": "2026-11-29T19:25:00",
+      "fin": "2026-11-29T21:10:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/congresofuturo.jpg"
+    },
+    {
+      "titulo": "Despierta conciencia",
+      "descripcion": "Análisis de las problemáticas ambientales que afectan la vida de todos los seres vivos del planeta, las energías renovables y la sustentabilidad que están al servicio de la humanidad.",
+      "inicio": "2026-11-29T21:10:00",
+      "fin": "2026-11-29T21:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/despiertaconciencia.jpg"
+    },
+    {
+      "titulo": "Especiales del Senado",
+      "descripcion": "Asuntos que interpelan al Senado de Chile.",
+      "inicio": "2026-11-29T21:30:00",
+      "fin": "2026-11-29T22:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especialesdelsenado.jpg"
+    },
+    {
+      "titulo": "Noticiero UESTV",
+      "descripcion": "Charlas con investigadores, escritores y académicos sobre temas de interés para la sociedad de Latinoamérica.",
+      "inicio": "2026-11-29T22:30:00",
+      "fin": "2026-11-29T23:40:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticierouestv.jpg"
+    },
+    {
+      "titulo": "Aula media",
+      "descripcion": "Un espacio para aprender acerca de diversos contenidos relacionados con la música, la historia, el arte y la interpretación.",
+      "inicio": "2026-11-29T23:40:00",
+      "fin": "2026-11-30T01:05:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/aulamedia.jpg"
+    },
+    {
+      "titulo": "Cierre de transmisiones",
+      "descripcion": "El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.",
+      "inicio": "2026-11-30T01:05:00",
+      "fin": "2026-11-30T07:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
+    },
+    {
+      "titulo": "Apertura de transmisiones",
+      "descripcion": "Inicio de emisión diaria del canal.",
+      "inicio": "2026-11-30T07:00:00",
+      "fin": "2026-11-30T07:20:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/iniciotx.jpg"
+    },
+    {
+      "titulo": "Congreso futuro",
+      "descripcion": "Un debate respecto a la urgente necesidad de que en Chile se cuente con más y mejor ciencia y tecnología.",
+      "inicio": "2026-11-30T07:20:00",
+      "fin": "2026-11-30T09:05:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/congresofuturo.jpg"
+    },
+    {
+      "titulo": "Noticiero UESTV",
+      "descripcion": "Charlas con investigadores, escritores y académicos sobre temas de interés para la sociedad de Latinoamérica.",
+      "inicio": "2026-11-30T09:05:00",
+      "fin": "2026-11-30T09:55:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticierouestv.jpg"
+    },
+    {
+      "titulo": "Aula media",
+      "descripcion": "Un espacio para aprender acerca de diversos contenidos relacionados con la música, la historia, el arte y la interpretación.",
+      "inicio": "2026-11-30T09:55:00",
+      "fin": "2026-11-30T11:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/aulamedia.jpg"
+    },
+    {
+      "titulo": "Sesión Comisión",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-11-30T11:00:00",
+      "fin": "2026-11-30T14:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesioncomision.jpg"
     }
   ]
 }

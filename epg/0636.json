@@ -1,228 +1,186 @@
 {
   "actual": {
-    "titulo": "Audiencia Abierta",
-    "descripcion": "Programa que da a conocer las competencias, el funcionamiento y la acción cotidiana del Jefe del Estado, el Rey Felipe VI, en España.",
-    "inicio": "2026-11-28T13:45:00",
-    "fin": "2026-11-28T14:15:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/audienciaabierta.jpg"
-  },
-  "siguiente": {
     "titulo": "D corazón",
     "descripcion": "Magazine en directo, en donde hacemos un repaso a toda la actualidad social de nuestro país.",
-    "inicio": "2026-11-28T14:15:00",
-    "fin": "2026-11-28T16:10:00",
+    "inicio": "2026-11-29T12:20:00",
+    "fin": "2026-11-29T14:20:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/dcorazon.jpg"
   },
+  "siguiente": {
+    "titulo": "Saber y ganar - Fin de semana",
+    "descripcion": "Concursos que pone a prueba los conocimientos y agilidad mental de los concursantes a través de un auténtico bombardeo de preguntas de ámbito general.",
+    "inicio": "2026-11-29T14:20:00",
+    "fin": "2026-11-29T15:05:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/saberyganarfindesemana.jpg"
+  },
   "lista": [
-    {
-      "titulo": "Audiencia Abierta",
-      "descripcion": "Programa que da a conocer las competencias, el funcionamiento y la acción cotidiana del Jefe del Estado, el Rey Felipe VI, en España.",
-      "inicio": "2026-11-28T13:45:00",
-      "fin": "2026-11-28T14:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/audienciaabierta.jpg"
-    },
-    {
-      "titulo": "D corazón",
-      "descripcion": "Magazine en directo, en donde hacemos un repaso a toda la actualidad social de nuestro país.",
-      "inicio": "2026-11-28T14:15:00",
-      "fin": "2026-11-28T16:10:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/dcorazon.jpg"
-    },
-    {
-      "titulo": "Saber y ganar - Fin de semana",
-      "descripcion": "Concursos que pone a prueba los conocimientos y agilidad mental de los concursantes a través de un auténtico bombardeo de preguntas de ámbito general.",
-      "inicio": "2026-11-28T16:10:00",
-      "fin": "2026-11-28T16:55:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/saberyganarfindesemana.jpg"
-    },
-    {
-      "titulo": "Telediario 2",
-      "descripcion": "Programa informativo cuyo objetivo es resumir las noticias nacionales e internacionales más relevantes de la jornada. Tras un sumario en el que se recopilan los temas que se van a tratar, se suceden las piezas informativas agrupadas por temáticas.",
-      "inicio": "2026-11-28T16:55:00",
-      "fin": "2026-11-28T17:25:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/telediario2.jpg"
-    },
-    {
-      "titulo": "Deportes 2",
-      "descripcion": "Programa informativo que recoge toda la actualidad deportiva del momento con entrevistas y debates sobre los protagonistas de las próximas jornadas.",
-      "inicio": "2026-11-28T17:25:00",
-      "fin": "2026-11-28T17:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0636_fallback.jpg"
-    },
-    {
-      "titulo": "Informe semanal",
-      "descripcion": "Programa que ofrece reportajes de actualidad nacional, internacional, cultura, sociedad y deportes. Se presentan todos aquellos temas que están a debate y que interesan a la ciudadanía.",
-      "inicio": "2026-11-28T17:30:00",
-      "fin": "2026-11-28T18:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/informesemanal.jpg"
-    },
-    {
-      "titulo": "La cena de los idiotas • ¿Antes se vivía mejor?",
-      "descripcion": "¿Antes se vivía mejor? | ¿De verdad se vivía mejor antes? Miguel Ángel Revilla, Cristina Almeida, Baltasar Garzón y José Manuel García-Margallo lo debaten con Gonzalo Miró. Entre recuerdos, humor y discrepancias, comparan la España de ayer y la de hoy.",
-      "inicio": "2026-11-28T18:00:00",
-      "fin": "2026-11-28T19:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lacenadelosidiotas.jpg"
-    },
-    {
-      "titulo": "Viaje al centro de la tele",
-      "descripcion": "Las caras más frescas y sorprendentes de algunas de las mejores imágenes que Televisión Española ha mostrado en las últimas décadas.",
-      "inicio": "2026-11-28T19:15:00",
-      "fin": "2026-11-28T20:25:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/viajealcentrodelatele.jpg"
-    },
-    {
-      "titulo": "Cosas nuestras",
-      "descripcion": "Magacín de actualidad y entretenimiento dedicado a todo lo que nos une. Información en directo, participación ciudadana, meteorología, música, costumbres, las historias de nuestra gente y mucho más.",
-      "inicio": "2026-11-28T20:25:00",
-      "fin": "2026-11-28T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cosasnuestras.jpg"
-    },
-    {
-      "titulo": "TD Internacional 24 Horas",
-      "descripcion": "Informativo que prioriza las noticias internacionales sobre las nacionales, asumiendo su edición y realización. El programa tiene autonomía propia y los contenidos son elaborados por periodistas especializados en información internacional.",
-      "inicio": "2026-11-28T22:00:00",
-      "fin": "2026-11-28T22:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tdinternacional24horas.jpg"
-    },
-    {
-      "titulo": "La suerte en tus manos",
-      "descripcion": "Se hace un análisis de los juegos de loterías y apuestas del Estado, y se retransmite el sorteo de Bonoloto y de Euromillones del viernes.",
-      "inicio": "2026-11-28T22:30:00",
-      "fin": "2026-11-28T22:35:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lasuerteentusmanos.jpg"
-    },
-    {
-      "titulo": "Historia de nuestro cine",
-      "descripcion": "Espacio que ofrece un recorrido por lo mejor del cine español, desde los años 30 hasta nuestros días. Para ello, expertos del panorama cultural y cinematográfico recuperan muchas de sus joyas y muestran otras cintas menos conocidas.",
-      "inicio": "2026-11-28T22:35:00",
-      "fin": "2026-11-29T01:10:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/historiadenuestrocine.jpg"
-    },
-    {
-      "titulo": "Días de cine",
-      "descripcion": "Un espacio dedicado a la crítica cinematográfica desde un punto de vista sencillo, ameno y divertido, que invierta, además, al espectador a acercarse a las salas de cine.",
-      "inicio": "2026-11-29T01:10:00",
-      "fin": "2026-11-29T02:10:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/diasdecine.jpg"
-    },
-    {
-      "titulo": "Atención Obras",
-      "descripcion": "El magacín semanal donde entrevistamos en plató a los principales protagonistas de la escena cultural. Un programa con reportajes de música, teatro, danza, arte, fotografía, agenda y planes culturales.",
-      "inicio": "2026-11-29T02:10:00",
-      "fin": "2026-11-29T02:40:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/atencionobras.jpg"
-    },
-    {
-      "titulo": "Sukha",
-      "descripcion": "Espacio diario para el conocimiento, la cultura y el bienestar con una mirada entretenida, con humor, nuevos formatos, conexiones en directo, tertulias y arte en vivo. Un lugar de encuentro para personas con curiosidad.",
-      "inicio": "2026-11-29T02:40:00",
-      "fin": "2026-11-29T03:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sukha.jpg"
-    },
-    {
-      "titulo": "Tendido cero",
-      "descripcion": "Programa de referencia de la información taurina en todo el mundo. La actualidad, el campo bravo, otras caras de la Fiesta de los toros, la opinión y la información son sus soportes semanales enfocados para atraer a La Tauromaquia.",
-      "inicio": "2026-11-29T03:30:00",
-      "fin": "2026-11-29T04:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tendidocero.jpg"
-    },
-    {
-      "titulo": "Noticias 24h",
-      "descripcion": "Noticias de los servicios informativos que está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.",
-      "inicio": "2026-11-29T04:30:00",
-      "fin": "2026-11-29T07:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias24h.jpg"
-    },
-    {
-      "titulo": "Shalom",
-      "descripcion": "Programa semanal en el que la comunidad judía española muestra su identidad, sus costumbres, tradiciones y valores, contribuyendo a divulgar parte de su legado histórico sefardí y al desarrollo de la España actual.",
-      "inicio": "2026-11-29T07:30:00",
-      "fin": "2026-11-29T07:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/shalom.jpg"
-    },
-    {
-      "titulo": "Medina en TVE",
-      "descripcion": "Espacio que se ocupa de los temas de actualidad del colectivo islámico en España y de la recuperación del Islam histórico hispano.",
-      "inicio": "2026-11-29T07:45:00",
-      "fin": "2026-11-29T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/medinaentve.jpg"
-    },
-    {
-      "titulo": "Buenas noticias TV",
-      "descripcion": "Programa que comparte el mensaje de Jesucristo de una manera actual y relevante. A través del lenguaje audiovisual, se muestran las acciones de personas comunes que llevan la luz del Evangelio, transforman su entorno y crean un mundo mejor.",
-      "inicio": "2026-11-29T08:00:00",
-      "fin": "2026-11-29T08:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/buenasnoticiastv.jpg"
-    },
-    {
-      "titulo": "Últimas preguntas",
-      "descripcion": "El programa busca dar respuesta a preguntas habituales que solemos hacernos, desde la perspectiva del cristianismo, pero también en diálogo con los fieles de otras religiones.",
-      "inicio": "2026-11-29T08:15:00",
-      "fin": "2026-11-29T08:40:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ultimaspreguntas.jpg"
-    },
-    {
-      "titulo": "Testimonio",
-      "descripcion": "Espacio católico en el que una persona da testimonio público de su fe. Como afirmaba Pablo VI, \"el hombre contemporáneo escucha más a gusto a los testigos que a los maestros, o si escucha a los maestros lo hace porque son testigos\".",
-      "inicio": "2026-11-29T08:40:00",
-      "fin": "2026-11-29T08:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/testimonio.jpg"
-    },
-    {
-      "titulo": "Pueblo de Dios",
-      "descripcion": "Serie de reportajes sobre personas que tienen fe y demuestran que, con espiritualidad, un mundo mejor es posible. Asimismo, se comparten experiencias e iniciativas de grupos y personas comprometidas con acciones de solidaridad.",
-      "inicio": "2026-11-29T08:45:00",
-      "fin": "2026-11-29T09:10:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pueblodedios.jpg"
-    },
-    {
-      "titulo": "Imprescindibles • Almudena",
-      "descripcion": "Almudena | A lo largo de los años, Almudena Grandes cuenta su manera de entender la vida y la escritura. Pero Almudena ya no está. El anhelo de este documental es mantener viva su memoria. Celebrar su vida y su obra, sin olvidar el doloroso vacío que ha dejado su muerte.",
-      "inicio": "2026-11-29T09:10:00",
-      "fin": "2026-11-29T10:10:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/imprescindibles.jpg"
-    },
-    {
-      "titulo": "Objetivo igualdad • Enferdad Laboral",
-      "descripcion": "Enferdad Laboral | A través de reportajes y entrevistas, este programa pretende impulsar la igualdad real entre mujeres y hombres.",
-      "inicio": "2026-11-29T10:10:00",
-      "fin": "2026-11-29T10:25:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/objetivoigualdad.jpg"
-    },
-    {
-      "titulo": "Conversatorios en Casa de América",
-      "descripcion": "Un programa de entrevistas a personajes de reconocido prestigio que pretende profundizar en la riqueza y la diversidad de las sociedades latinoamericanas.",
-      "inicio": "2026-11-29T10:25:00",
-      "fin": "2026-11-29T10:55:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conversatoriosencasadeamerica.jpg"
-    },
-    {
-      "titulo": "Telediario 1",
-      "descripcion": "Espacio informativo que presenta las noticias más relevantes en los ámbitos nacional, internacional, social, deportivo y meteorológico. La primera edición repasa la actualidad de la jornada de lunes a viernes aportando análisis y contexto.",
-      "inicio": "2026-11-29T10:55:00",
-      "fin": "2026-11-29T11:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/telediario1.jpg"
-    },
-    {
-      "titulo": "Deportes 1",
-      "descripcion": "Programa informativo que recoge toda la actualidad deportiva del momento.",
-      "inicio": "2026-11-29T11:45:00",
-      "fin": "2026-11-29T11:50:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/deportes1.jpg"
-    },
-    {
-      "titulo": "RTVE Responde",
-      "descripcion": "En cada programa, los responsables, directivos y profesionales de RTVE escucharán las opiniones de los ciudadanos y contestarán a sus quejas en plató.",
-      "inicio": "2026-11-29T11:50:00",
-      "fin": "2026-11-29T12:20:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/rtveresponde.jpg"
-    },
     {
       "titulo": "D corazón",
       "descripcion": "Magazine en directo, en donde hacemos un repaso a toda la actualidad social de nuestro país.",
       "inicio": "2026-11-29T12:20:00",
       "fin": "2026-11-29T14:20:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/dcorazon.jpg"
+    },
+    {
+      "titulo": "Saber y ganar - Fin de semana",
+      "descripcion": "Concursos que pone a prueba los conocimientos y agilidad mental de los concursantes a través de un auténtico bombardeo de preguntas de ámbito general.",
+      "inicio": "2026-11-29T14:20:00",
+      "fin": "2026-11-29T15:05:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/saberyganarfindesemana.jpg"
+    },
+    {
+      "titulo": "España decide",
+      "descripcion": "Seguimiento de las elecciones generales, que tienen lugar el 29 de noviembre, con análisis de la actualidad política.",
+      "inicio": "2026-11-29T15:05:00",
+      "fin": "2026-11-29T16:55:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0636_fallback.jpg"
+    },
+    {
+      "titulo": "Telediario 2",
+      "descripcion": "Programa informativo cuyo objetivo es resumir las noticias nacionales e internacionales más relevantes de la jornada. Tras un sumario en el que se recopilan los temas que se van a tratar, se suceden las piezas informativas agrupadas por temáticas.",
+      "inicio": "2026-11-29T16:55:00",
+      "fin": "2026-11-29T17:25:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/telediario2.jpg"
+    },
+    {
+      "titulo": "Deportes 2",
+      "descripcion": "Programa informativo que recoge toda la actualidad deportiva del momento con entrevistas y debates sobre los protagonistas de las próximas jornadas.",
+      "inicio": "2026-11-29T17:25:00",
+      "fin": "2026-11-29T17:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0636_fallback.jpg"
+    },
+    {
+      "titulo": "España decide",
+      "descripcion": "Seguimiento de las elecciones generales, que tienen lugar el 29 de noviembre, con análisis de la actualidad política.",
+      "inicio": "2026-11-29T17:30:00",
+      "fin": "2026-11-29T21:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0636_fallback.jpg"
+    },
+    {
+      "titulo": "Esto es España",
+      "descripcion": "Un recorrido por la geografía española desde una perspectiva joven y moderna de la mano de Enrique Alex, con el foco puesto en la sostenibilidad, la diversidad y la oferta natural, cultural y social de la España del siglo XXI.",
+      "inicio": "2026-11-29T21:30:00",
+      "fin": "2026-11-29T22:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0636_fallback.jpg"
+    },
+    {
+      "titulo": "TD Internacional 24 Horas",
+      "descripcion": "Informativo que prioriza las noticias internacionales sobre las nacionales, asumiendo su edición y realización. El programa tiene autonomía propia y los contenidos son elaborados por periodistas especializados en información internacional.",
+      "inicio": "2026-11-29T22:00:00",
+      "fin": "2026-11-29T22:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tdinternacional24horas.jpg"
+    },
+    {
+      "titulo": "La suerte en tus manos",
+      "descripcion": "Se hace un análisis de los juegos de loterías y apuestas del Estado, y se retransmite el sorteo de Bonoloto y de Euromillones del viernes.",
+      "inicio": "2026-11-29T22:30:00",
+      "fin": "2026-11-29T22:35:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lasuerteentusmanos.jpg"
+    },
+    {
+      "titulo": "Imprescindibles • Paloma Chamorro",
+      "descripcion": "Paloma Chamorro | La periodista de TVE Paloma Chamorro simbolizó la apertura y modernidad en la España de los primeros años 80. Su personalidad y sus programas en la entonces única televisión la convirtieron en un icono, influyente y transgresor.",
+      "inicio": "2026-11-29T22:35:00",
+      "fin": "2026-11-29T23:35:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/imprescindibles.jpg"
+    },
+    {
+      "titulo": "Cachitos de hierro y cromo • \"Destape\", vuelven los rombos a TVE",
+      "descripcion": "\"Destape\", vuelven los rombos a TVE | Bienvenidos a nuestra particular 'Escuela de calor'. Una clase magistral, a cargo de la doctora Virginia Díaz, sobre educación musical y sexual. Siga meticulosamente nuestras instrucciones y comprobará con éxito cómo el contacto físico es fácil y placentero.",
+      "inicio": "2026-11-29T23:35:00",
+      "fin": "2026-11-30T00:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cachitosdehierroycromo.jpg"
+    },
+    {
+      "titulo": "Cachitos de hierro y cromo • Cara al 'soul'",
+      "descripcion": "Cara al 'soul' | Echamos la vista atrás para conocer cómo se introdujo el \"soul\" en la España de los años 60. Ángel Carmona coge el papel de censor para actuar de guardián de la moral con la apertura del país a las nuevas modas y músicas.",
+      "inicio": "2026-11-30T00:45:00",
+      "fin": "2026-11-30T01:55:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cachitosdehierroycromo.jpg"
+    },
+    {
+      "titulo": "Plano general • José Antonio Marina",
+      "descripcion": "José Antonio Marina | Jenaro Castro muestra el lado humano de personajes relevantes de todos los ámbitos. El programa ofrece un viaje introspectivo con voluntad de homenajear la trayectoria de los distintos invitados.",
+      "inicio": "2026-11-30T01:55:00",
+      "fin": "2026-11-30T02:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/planogeneral.jpg"
+    },
+    {
+      "titulo": "Cachitos de hierro y cromo",
+      "descripcion": "Muestra musical del variado legado sonoro de RTVE en forma de actuaciones en plató y algún videoclip; una polifonía de imágenes y recuerdos en la que cabe desde James Brown a Camela, desde Perales a REM, desde Gabinete a Violent Femmes.",
+      "inicio": "2026-11-30T02:00:00",
+      "fin": "2026-11-30T02:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cachitosdehierroycromo.jpg"
+    },
+    {
+      "titulo": "Plano general",
+      "descripcion": "Jenaro Castro muestra el lado humano de personajes relevantes de todos los ámbitos. El programa ofrece un viaje introspectivo con voluntad de homenajear la trayectoria de los distintos invitados.",
+      "inicio": "2026-11-30T02:45:00",
+      "fin": "2026-11-30T03:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/planogeneral.jpg"
+    },
+    {
+      "titulo": "Metrópolis",
+      "descripcion": "En una megalópolis del año 2000, los obreros están condenados a vivir recluidos en un gueto subterráneo, donde se encuentra el corazón industrial de la ciudad. Sin embargo, incitados por un robot, se rebelan contra la clase dominante y amenazan con destruir la ciudad exterior. Freder (Gustav Frölich), el hijo del soberano de Metrópolis, y María, una muchacha de origen humilde, intentarán evitar la destrucción apelando a los sentimientos y al amor.",
+      "inicio": "2026-11-30T03:15:00",
+      "fin": "2026-11-30T03:50:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/metropolis.jpg"
+    },
+    {
+      "titulo": "La hora de la 1",
+      "descripcion": "Programa con información sobre temas variados ligados a la actualidad, desde política hasta sociedad.",
+      "inicio": "2026-11-30T03:50:00",
+      "fin": "2026-11-30T06:35:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lahoradela1.jpg"
+    },
+    {
+      "titulo": "Mañaneros 360",
+      "descripcion": "Analizamos los temas de actualidad y entretenimiento, sin dejar de lado la actualidad política con expertos y analistas. Además, un amplio equipo de profesionales se despliega por toda España y el mundo para informar sobre los temas de interés.",
+      "inicio": "2026-11-30T06:35:00",
+      "fin": "2026-11-30T10:55:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0636_fallback.jpg"
+    },
+    {
+      "titulo": "Telediario 1",
+      "descripcion": "Espacio informativo que presenta las noticias más relevantes en los ámbitos nacional, internacional, social, deportivo y meteorológico. La primera edición repasa la actualidad de la jornada de lunes a viernes aportando análisis y contexto.",
+      "inicio": "2026-11-30T10:55:00",
+      "fin": "2026-11-30T11:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/telediario1.jpg"
+    },
+    {
+      "titulo": "Deportes 1",
+      "descripcion": "Programa informativo que recoge toda la actualidad deportiva del momento.",
+      "inicio": "2026-11-30T11:30:00",
+      "fin": "2026-11-30T11:35:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/deportes1.jpg"
+    },
+    {
+      "titulo": "El tiempo",
+      "descripcion": "Presentación de la información sobre el pronóstico meteorológico de todas las provincias a nivel nacional.",
+      "inicio": "2026-11-30T11:35:00",
+      "fin": "2026-11-30T11:40:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/eltiempo.jpg"
+    },
+    {
+      "titulo": "Aquí la Tierra",
+      "descripcion": "Una mirada sobre cómo la salud, la arquitectura, la conducta, incluso el arte o la economía, pueden estar condicionados por la meteorología.",
+      "inicio": "2026-11-30T11:40:00",
+      "fin": "2026-11-30T11:50:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/aquilatierra.jpg"
+    },
+    {
+      "titulo": "Directo al grano",
+      "descripcion": "Programa de opinión que aborda de manera directa los acontecimientos más relevantes de la actualidad nacional.",
+      "inicio": "2026-11-30T11:50:00",
+      "fin": "2026-11-30T13:50:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/directoalgrano.jpg"
+    },
+    {
+      "titulo": "Programa a determinar",
+      "descripcion": "Espacio con programación a determinar por la cadena de emisión.",
+      "inicio": "2026-11-30T13:50:00",
+      "fin": "2026-11-30T14:50:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0636_fallback.jpg"
     }
   ]
 }
