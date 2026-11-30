@@ -1,67 +1,109 @@
 {
   "actual": {
-    "titulo": "ESPN 2",
-    "descripcion": "La información de este programa no se encuentra disponible.",
-    "inicio": "2026-11-29T12:00:00",
-    "fin": "2026-11-29T16:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
+    "titulo": "SportsCenter",
+    "descripcion": "Los hechos principales, las imágenes que marcaron el día, temas fundamentales y controvertidos. Información veraz y opinión transparente del mundo del deporte, sin renunciar al buen humor.",
+    "inicio": "2026-11-30T16:30:00",
+    "fin": "2026-11-30T18:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
   },
   "siguiente": {
-    "titulo": "ESPN 2",
-    "descripcion": "La información de este programa no se encuentra disponible.",
-    "inicio": "2026-11-29T16:00:00",
-    "fin": "2026-11-29T20:00:00",
+    "titulo": "ESPN F360",
+    "descripcion": "Con Matías Martin, Pablo González y gran equipo encontrarás lo mejor de la actualidad del fútbol argentino y del exterior. Aparte, toda la previa de Libertadores y Sudamericana.",
+    "inicio": "2026-11-30T18:00:00",
+    "fin": "2026-11-30T19:00:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
   },
   "lista": [
     {
-      "titulo": "ESPN 2",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-11-29T12:00:00",
-      "fin": "2026-11-29T16:00:00",
+      "titulo": "SportsCenter",
+      "descripcion": "Los hechos principales, las imágenes que marcaron el día, temas fundamentales y controvertidos. Información veraz y opinión transparente del mundo del deporte, sin renunciar al buen humor.",
+      "inicio": "2026-11-30T16:30:00",
+      "fin": "2026-11-30T18:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
+    },
+    {
+      "titulo": "ESPN F360",
+      "descripcion": "Con Matías Martin, Pablo González y gran equipo encontrarás lo mejor de la actualidad del fútbol argentino y del exterior. Aparte, toda la previa de Libertadores y Sudamericana.",
+      "inicio": "2026-11-30T18:00:00",
+      "fin": "2026-11-30T19:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
     },
     {
-      "titulo": "ESPN 2",
+      "titulo": "Equipo F",
       "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-11-29T16:00:00",
-      "fin": "2026-11-29T20:00:00",
+      "inicio": "2026-11-30T19:00:00",
+      "fin": "2026-11-30T20:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/equipof.jpg"
+    },
+    {
+      "titulo": "SportsCenter Night",
+      "descripcion": "Un nuevo SportsCenter en versión nocturna con todo el análisis y la información de la actualidad deportiva.",
+      "inicio": "2026-11-30T20:30:00",
+      "fin": "2026-11-30T22:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
     },
     {
-      "titulo": "ESPN 2",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-11-29T20:00:00",
-      "fin": "2026-11-30T00:00:00",
+      "titulo": "SportsCenter",
+      "descripcion": "Los hechos principales, las imágenes que marcaron el día, temas fundamentales y controvertidos. Información veraz y opinión transparente del mundo del deporte, sin renunciar al buen humor.",
+      "inicio": "2026-11-30T22:00:00",
+      "fin": "2026-11-30T23:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
+    },
+    {
+      "titulo": "ESPN F10",
+      "descripcion": "No hay mejor manera que terminar el día bien informado con el repaso de todo lo sucedido en materia fútbol. Sumate al equipo liderado por Martín Souto para encenderte con los debates de un gran panel de especialistas.",
+      "inicio": "2026-11-30T23:00:00",
+      "fin": "2026-12-01T00:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
     },
     {
-      "titulo": "ESPN 2",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-11-30T00:00:00",
-      "fin": "2026-11-30T04:00:00",
+      "titulo": "SportsCenter",
+      "descripcion": "Los hechos principales, las imágenes que marcaron el día, temas fundamentales y controvertidos. Información veraz y opinión transparente del mundo del deporte, sin renunciar al buen humor.",
+      "inicio": "2026-12-01T00:00:00",
+      "fin": "2026-12-01T06:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
+    },
+    {
+      "titulo": "SportsCenter",
+      "descripcion": "Los hechos principales, las imágenes que marcaron el día, temas fundamentales y controvertidos. Información veraz y opinión transparente del mundo del deporte, sin renunciar al buen humor.",
+      "inicio": "2026-12-01T06:00:00",
+      "fin": "2026-12-01T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
+    },
+    {
+      "titulo": "Buen día ESPN",
+      "descripcion": "Un formato novedoso con entrevistas, protagonistas y la mejor onda.",
+      "inicio": "2026-12-01T09:00:00",
+      "fin": "2026-12-01T11:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
     },
     {
-      "titulo": "ESPN 2",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-11-30T04:00:00",
-      "fin": "2026-11-30T08:00:00",
+      "titulo": "ESPN F12",
+      "descripcion": "Espacio informativo para analizar todo lo que sucede en el ámbito local e internacional, con periodistas en vivo desde los entrenamientos de los más destacados equipos del fútbol argentino.",
+      "inicio": "2026-12-01T11:00:00",
+      "fin": "2026-12-01T13:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
     },
     {
-      "titulo": "ESPN 2",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-11-30T08:00:00",
-      "fin": "2026-11-30T12:00:00",
+      "titulo": "ESPN F90",
+      "descripcion": "Toda la información del campeonato nacional. Un panel compuesto por destacados periodistas y exfutbolistas debaten sobre la actualidad de nuestro fútbol, pero también de los chilenos que nos representan en el extranjero.",
+      "inicio": "2026-12-01T13:00:00",
+      "fin": "2026-12-01T15:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
     },
     {
-      "titulo": "ESPN 2",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-11-30T12:00:00",
-      "fin": "2026-11-30T16:00:00",
+      "titulo": "ESPN F3",
+      "descripcion": "Un espacio que aborda la agenda futbolística de forma descontracturada y junto a diversos expertos invitados. Los panelistas deberán elegir sus podios de mejores futbolistas, equipos, jugadas, goles y mucho más.",
+      "inicio": "2026-12-01T15:00:00",
+      "fin": "2026-12-01T16:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
+    },
+    {
+      "titulo": "SportsCenter",
+      "descripcion": "Los hechos principales, las imágenes que marcaron el día, temas fundamentales y controvertidos. Información veraz y opinión transparente del mundo del deporte, sin renunciar al buen humor.",
+      "inicio": "2026-12-01T16:30:00",
+      "fin": "2026-12-01T18:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
     }
   ]
 }
