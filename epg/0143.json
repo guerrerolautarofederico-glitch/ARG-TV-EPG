@@ -1,87 +1,80 @@
 {
   "actual": {
-    "titulo": "🔴 Sesión de sala • Sesión Nº 100",
-    "descripcion": "En vivo ║ Sesión Nº 100 | Espacio donde se muestra el debate de los proyectos, diferentes opiniones y posturas de los Diputados. Entrevistas a sus autores y a quienes han participado en la elaboración de la norma.",
-    "inicio": "2026-11-30T12:00:00",
-    "fin": "2026-11-30T20:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesiondesala.jpg"
-  },
-  "siguiente": {
-    "titulo": "UESTV Noticiero",
-    "descripcion": "Presenta diversos formatos de programas informativos sobre el quehacer universitario y nacional.",
-    "inicio": "2026-11-30T20:00:00",
-    "fin": "2026-11-30T21:00:00",
+    "titulo": "CDTV",
+    "descripcion": "Sigue muy de cerca la gestión de los legisladores de Chile, a través de este espacio que da una amplia cobertura a las sesiones de la cámara de diputados en las que los parlamentarios debaten y llegan a acuerdos en cuanto a muchos temas de actualidad que aquejan al ciudadano.",
+    "inicio": "2026-12-01T15:00:00",
+    "fin": "2026-12-02T00:30:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0143_fallback.jpg"
   },
+  "siguiente": {
+    "titulo": "Cierre de transmisiones",
+    "descripcion": "El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.",
+    "inicio": "2026-12-02T00:30:00",
+    "fin": "2026-12-02T06:30:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
+  },
   "lista": [
-    {
-      "titulo": "🔴 Sesión de sala • Sesión Nº 100",
-      "descripcion": "En vivo ║ Sesión Nº 100 | Espacio donde se muestra el debate de los proyectos, diferentes opiniones y posturas de los Diputados. Entrevistas a sus autores y a quienes han participado en la elaboración de la norma.",
-      "inicio": "2026-11-30T12:00:00",
-      "fin": "2026-11-30T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesiondesala.jpg"
-    },
-    {
-      "titulo": "UESTV Noticiero",
-      "descripcion": "Presenta diversos formatos de programas informativos sobre el quehacer universitario y nacional.",
-      "inicio": "2026-11-30T20:00:00",
-      "fin": "2026-11-30T21:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0143_fallback.jpg"
-    },
-    {
-      "titulo": "Puntos de vista",
-      "descripcion": "Segmento en el cual el periodista Guillermo Navarro conversa sobre actualidad y política, con diferentes parlamentarios chilenos, quienes exponen su opinión y apreciaciones sobre los acontecimientos tanto nacionales como internacionales.",
-      "inicio": "2026-11-30T21:00:00",
-      "fin": "2026-11-30T21:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/puntosdevista.jpg"
-    },
-    {
-      "titulo": "La cámara en la radio",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-11-30T21:30:00",
-      "fin": "2026-11-30T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lacamaraenlaradio.jpg"
-    },
-    {
-      "titulo": "Comisión de deportes • Emisión del día 24/11/26",
-      "descripcion": "Repetición ║ Emisión del día 24/11/26 | La información de este programa no se encuentra disponible.",
-      "inicio": "2026-11-30T22:00:00",
-      "fin": "2026-12-01T00:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/comisiondedeportes.jpg"
-    },
-    {
-      "titulo": "Cierre de transmisiones",
-      "descripcion": "El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.",
-      "inicio": "2026-12-01T00:30:00",
-      "fin": "2026-12-01T07:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
-    },
-    {
-      "titulo": "CNTV infantil",
-      "descripcion": "Bloque de programación variada, entretenida, cultural y educativa, diseñada especialmente para estimular el aprendizaje de niños, niñas y adolescentes",
-      "inicio": "2026-12-01T07:00:00",
-      "fin": "2026-12-01T08:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cntvinfantil.jpg"
-    },
-    {
-      "titulo": "CDTV",
-      "descripcion": "Sigue muy de cerca la gestión de los legisladores de Chile, a través de este espacio que da una amplia cobertura a las sesiones de la cámara de diputados en las que los parlamentarios debaten y llegan a acuerdos en cuanto a muchos temas de actualidad que aquejan al ciudadano.",
-      "inicio": "2026-12-01T08:30:00",
-      "fin": "2026-12-01T10:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0143_fallback.jpg"
-    },
-    {
-      "titulo": "🔴 Sesión de sala",
-      "descripcion": "En vivo ║ Espacio donde se muestra el debate de los proyectos, diferentes opiniones y posturas de los Diputados. Entrevistas a sus autores y a quienes han participado en la elaboración de la norma.",
-      "inicio": "2026-12-01T10:00:00",
-      "fin": "2026-12-01T15:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesiondesala.jpg"
-    },
     {
       "titulo": "CDTV",
       "descripcion": "Sigue muy de cerca la gestión de los legisladores de Chile, a través de este espacio que da una amplia cobertura a las sesiones de la cámara de diputados en las que los parlamentarios debaten y llegan a acuerdos en cuanto a muchos temas de actualidad que aquejan al ciudadano.",
       "inicio": "2026-12-01T15:00:00",
       "fin": "2026-12-02T00:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0143_fallback.jpg"
+    },
+    {
+      "titulo": "Cierre de transmisiones",
+      "descripcion": "El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.",
+      "inicio": "2026-12-02T00:30:00",
+      "fin": "2026-12-02T06:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
+    },
+    {
+      "titulo": "CNTV infantil",
+      "descripcion": "Bloque de programación variada, entretenida, cultural y educativa, diseñada especialmente para estimular el aprendizaje de niños, niñas y adolescentes",
+      "inicio": "2026-12-02T06:30:00",
+      "fin": "2026-12-02T08:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cntvinfantil.jpg"
+    },
+    {
+      "titulo": "🔴 Comisión inv. Raciones Junaeb",
+      "descripcion": "En vivo ║ La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-02T08:30:00",
+      "fin": "2026-12-02T10:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0143_fallback.jpg"
+    },
+    {
+      "titulo": "🔴 Sesión de sala",
+      "descripcion": "En vivo ║ Espacio donde se muestra el debate de los proyectos, diferentes opiniones y posturas de los Diputados. Entrevistas a sus autores y a quienes han participado en la elaboración de la norma.",
+      "inicio": "2026-12-02T10:00:00",
+      "fin": "2026-12-02T15:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesiondesala.jpg"
+    },
+    {
+      "titulo": "CDTV",
+      "descripcion": "Sigue muy de cerca la gestión de los legisladores de Chile, a través de este espacio que da una amplia cobertura a las sesiones de la cámara de diputados en las que los parlamentarios debaten y llegan a acuerdos en cuanto a muchos temas de actualidad que aquejan al ciudadano.",
+      "inicio": "2026-12-02T15:00:00",
+      "fin": "2026-12-02T18:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0143_fallback.jpg"
+    },
+    {
+      "titulo": "Comisión de recursos hídricos",
+      "descripcion": "Repetición ║ Reunión de la Comisión de Recursos Hídricos en la que se tratará el problema del servicio de agua potable en algunas localidades, y de esta manera gestionar las posibles soluciones.",
+      "inicio": "2026-12-02T18:00:00",
+      "fin": "2026-12-02T20:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/comisionderecursoshidricos.jpg"
+    },
+    {
+      "titulo": "UESTV Noticiero",
+      "descripcion": "Presenta diversos formatos de programas informativos sobre el quehacer universitario y nacional.",
+      "inicio": "2026-12-02T20:00:00",
+      "fin": "2026-12-02T21:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0143_fallback.jpg"
+    },
+    {
+      "titulo": "CDTV",
+      "descripcion": "Sigue muy de cerca la gestión de los legisladores de Chile, a través de este espacio que da una amplia cobertura a las sesiones de la cámara de diputados en las que los parlamentarios debaten y llegan a acuerdos en cuanto a muchos temas de actualidad que aquejan al ciudadano.",
+      "inicio": "2026-12-02T21:00:00",
+      "fin": "2026-12-03T00:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0143_fallback.jpg"
     }
   ]
