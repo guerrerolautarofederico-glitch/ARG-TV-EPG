@@ -1,466 +1,396 @@
 {
   "actual": {
-    "titulo": "Megatiempo PM",
-    "descripcion": "Espacio de noticias.",
-    "inicio": "2026-12-01T23:10:00",
-    "fin": "2026-12-01T23:40:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg"
+    "titulo": "Super Alimentos",
+    "descripcion": "Programa de investigación, que busca enseñar el uso de alimentos beneficiosos para la buena salud de las personas, en especial para el control de enfermedades y que no son tan conocidos a nivel popular. A través de la tradición cultural de los...",
+    "inicio": "2026-12-03T04:10:00",
+    "fin": "2026-12-03T04:40:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/superalimentos.jpg"
   },
   "siguiente": {
-    "titulo": "Megaimpacto",
-    "descripcion": "Espacio de noticias.",
-    "inicio": "2026-12-01T23:40:00",
-    "fin": "2026-12-02T00:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megaimpacto.jpg"
+    "titulo": "Megatiempo te lo explica",
+    "descripcion": "Los fenómenos climáticos más complejos serán explicados de la manera más sencilla y clara para la comprensión de todos.",
+    "inicio": "2026-12-03T04:40:00",
+    "fin": "2026-12-03T05:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoteloexplica.jpg"
   },
   "lista": [
     {
-      "titulo": "Megatiempo PM",
-      "descripcion": "Espacio de noticias.",
-      "inicio": "2026-12-01T23:10:00",
-      "fin": "2026-12-01T23:40:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg"
-    },
-    {
-      "titulo": "Megaimpacto",
-      "descripcion": "Espacio de noticias.",
-      "inicio": "2026-12-01T23:40:00",
-      "fin": "2026-12-02T00:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megaimpacto.jpg"
-    },
-    {
-      "titulo": "Megatiempo a la Hora",
-      "descripcion": "Noticias, videos, pronóstico del tiempo y condiciones meteorológicas.",
-      "inicio": "2026-12-02T00:00:00",
-      "fin": "2026-12-02T00:10:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoalahora.jpg"
-    },
-    {
       "titulo": "Super Alimentos",
       "descripcion": "Programa de investigación, que busca enseñar el uso de alimentos beneficiosos para la buena salud de las personas, en especial para el control de enfermedades y que no son tan conocidos a nivel popular. A través de la tradición cultural de los...",
-      "inicio": "2026-12-02T00:10:00",
-      "fin": "2026-12-02T00:40:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/superalimentos.jpg"
-    },
-    {
-      "titulo": "Megatiempo en terreno",
-      "descripcion": "El pronóstico diario, las alertas climáticas y toda la cobertura en terreno del tiempo.",
-      "inicio": "2026-12-02T00:40:00",
-      "fin": "2026-12-02T01:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoenterreno.jpg"
-    },
-    {
-      "titulo": "Megatiempo a la Hora Chile",
-      "descripcion": "Noticias, videos, pronóstico del tiempo y condiciones meteorológicas para las principales regiones de Chile.",
-      "inicio": "2026-12-02T01:00:00",
-      "fin": "2026-12-02T01:10:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoalahorachile.jpg"
-    },
-    {
-      "titulo": "¿A qué costo?",
-      "descripcion": "Un espacio cuyo objetivo es el de generar conciencia sobre el precio oculto que tiene todo lo que consumimos en nuestra vida diaria y que termina afectando al planeta. En su búsqueda, el presentador recorrerá Chile de norte a sur para encontrar respuestas y soluciones.",
-      "inicio": "2026-12-02T01:10:00",
-      "fin": "2026-12-02T02:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/aquecosto.jpg"
-    },
-    {
-      "titulo": "Megatiempo a la Hora Mundo",
-      "descripcion": "Noticias, videos, pronóstico del tiempo y condiciones meteorológicas.",
-      "inicio": "2026-12-02T02:00:00",
-      "fin": "2026-12-02T02:10:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoalahoramundo.jpg"
-    },
-    {
-      "titulo": "La ruta verde",
-      "descripcion": "Un espacio que retrata a profundidad las iniciativas en materia de sostenibilidad, ciencia y educación ambiental.",
-      "inicio": "2026-12-02T02:10:00",
-      "fin": "2026-12-02T03:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/larutaverde.jpg"
-    },
-    {
-      "titulo": "Megatiempo a la Hora",
-      "descripcion": "Noticias, videos, pronóstico del tiempo y condiciones meteorológicas.",
-      "inicio": "2026-12-02T03:00:00",
-      "fin": "2026-12-02T03:10:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoalahora.jpg"
-    },
-    {
-      "titulo": "Megatiempo al día PM",
-      "descripcion": "La edición vespertina del pronóstico del clima para los próximos días en Chile.",
-      "inicio": "2026-12-02T03:10:00",
-      "fin": "2026-12-02T03:40:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoaldiapm.jpg"
-    },
-    {
-      "titulo": "Megaimpacto",
-      "descripcion": "Espacio de noticias.",
-      "inicio": "2026-12-02T03:40:00",
-      "fin": "2026-12-02T04:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megaimpacto.jpg"
-    },
-    {
-      "titulo": "Megatiempo a la Hora Chile",
-      "descripcion": "Noticias, videos, pronóstico del tiempo y condiciones meteorológicas para las principales regiones de Chile.",
-      "inicio": "2026-12-02T04:00:00",
-      "fin": "2026-12-02T04:10:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoalahorachile.jpg"
-    },
-    {
-      "titulo": "Super Alimentos",
-      "descripcion": "Programa de investigación, que busca enseñar el uso de alimentos beneficiosos para la buena salud de las personas, en especial para el control de enfermedades y que no son tan conocidos a nivel popular. A través de la tradición cultural de los...",
-      "inicio": "2026-12-02T04:10:00",
-      "fin": "2026-12-02T04:40:00",
+      "inicio": "2026-12-03T04:10:00",
+      "fin": "2026-12-03T04:40:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/superalimentos.jpg"
     },
     {
       "titulo": "Megatiempo te lo explica",
       "descripcion": "Los fenómenos climáticos más complejos serán explicados de la manera más sencilla y clara para la comprensión de todos.",
-      "inicio": "2026-12-02T04:40:00",
-      "fin": "2026-12-02T05:00:00",
+      "inicio": "2026-12-03T04:40:00",
+      "fin": "2026-12-03T05:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoteloexplica.jpg"
     },
     {
       "titulo": "Megatiempo a la Hora",
       "descripcion": "Noticias, videos, pronóstico del tiempo y condiciones meteorológicas.",
-      "inicio": "2026-12-02T05:00:00",
-      "fin": "2026-12-02T05:10:00",
+      "inicio": "2026-12-03T05:00:00",
+      "fin": "2026-12-03T05:10:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoalahora.jpg"
     },
     {
       "titulo": "La ruta verde",
       "descripcion": "Un espacio que retrata a profundidad las iniciativas en materia de sostenibilidad, ciencia y educación ambiental.",
-      "inicio": "2026-12-02T05:10:00",
-      "fin": "2026-12-02T06:00:00",
+      "inicio": "2026-12-03T05:10:00",
+      "fin": "2026-12-03T06:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/larutaverde.jpg"
     },
     {
       "titulo": "Megatiempo a la Hora Mundo",
       "descripcion": "Noticias, videos, pronóstico del tiempo y condiciones meteorológicas.",
-      "inicio": "2026-12-02T06:00:00",
-      "fin": "2026-12-02T06:09:00",
+      "inicio": "2026-12-03T06:00:00",
+      "fin": "2026-12-03T06:09:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoalahoramundo.jpg"
     },
     {
       "titulo": "Megatiempo al día PM",
       "descripcion": "La edición vespertina del pronóstico del clima para los próximos días en Chile.",
-      "inicio": "2026-12-02T06:09:00",
-      "fin": "2026-12-02T06:40:00",
+      "inicio": "2026-12-03T06:09:00",
+      "fin": "2026-12-03T06:40:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoaldiapm.jpg"
     },
     {
       "titulo": "Mega sostenible",
       "descripcion": "Se habla sobre el medio ambiente y la sostenibilidad.",
-      "inicio": "2026-12-02T06:40:00",
-      "fin": "2026-12-02T07:00:00",
+      "inicio": "2026-12-03T06:40:00",
+      "fin": "2026-12-03T07:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megasostenible.jpg"
     },
     {
       "titulo": "Megatiempo a la Hora",
       "descripcion": "Noticias, videos, pronóstico del tiempo y condiciones meteorológicas.",
-      "inicio": "2026-12-02T07:00:00",
-      "fin": "2026-12-02T07:10:00",
+      "inicio": "2026-12-03T07:00:00",
+      "fin": "2026-12-03T07:10:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoalahora.jpg"
     },
     {
       "titulo": "¿A qué costo?",
       "descripcion": "Un espacio cuyo objetivo es el de generar conciencia sobre el precio oculto que tiene todo lo que consumimos en nuestra vida diaria y que termina afectando al planeta. En su búsqueda, el presentador recorrerá Chile de norte a sur para encontrar respuestas y soluciones.",
-      "inicio": "2026-12-02T07:10:00",
-      "fin": "2026-12-02T08:00:00",
+      "inicio": "2026-12-03T07:10:00",
+      "fin": "2026-12-03T08:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/aquecosto.jpg"
     },
     {
       "titulo": "Megatiempo a la Hora",
       "descripcion": "Noticias, videos, pronóstico del tiempo y condiciones meteorológicas.",
-      "inicio": "2026-12-02T08:00:00",
-      "fin": "2026-12-02T08:10:00",
+      "inicio": "2026-12-03T08:00:00",
+      "fin": "2026-12-03T08:10:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoalahora.jpg"
     },
     {
       "titulo": "Cambio de grado",
       "descripcion": "Un análisis integral del clima, la crisis climática y las estrategias para afrontarla.",
-      "inicio": "2026-12-02T08:10:00",
-      "fin": "2026-12-02T08:40:00",
+      "inicio": "2026-12-03T08:10:00",
+      "fin": "2026-12-03T08:40:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cambiodegrado.jpg"
     },
     {
       "titulo": "Megaimpacto",
       "descripcion": "Espacio de noticias.",
-      "inicio": "2026-12-02T08:40:00",
-      "fin": "2026-12-02T09:00:00",
+      "inicio": "2026-12-03T08:40:00",
+      "fin": "2026-12-03T09:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megaimpacto.jpg"
     },
     {
       "titulo": "Megatiempo a la Hora",
       "descripcion": "Noticias, videos, pronóstico del tiempo y condiciones meteorológicas.",
-      "inicio": "2026-12-02T09:00:00",
-      "fin": "2026-12-02T09:10:00",
+      "inicio": "2026-12-03T09:00:00",
+      "fin": "2026-12-03T09:10:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoalahora.jpg"
     },
     {
       "titulo": "¿A qué costo?",
       "descripcion": "Un espacio cuyo objetivo es el de generar conciencia sobre el precio oculto que tiene todo lo que consumimos en nuestra vida diaria y que termina afectando al planeta. En su búsqueda, el presentador recorrerá Chile de norte a sur para encontrar respuestas y soluciones.",
-      "inicio": "2026-12-02T09:10:00",
-      "fin": "2026-12-02T10:00:00",
+      "inicio": "2026-12-03T09:10:00",
+      "fin": "2026-12-03T10:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/aquecosto.jpg"
     },
     {
       "titulo": "Megatiempo al día AM",
       "descripcion": "Espacio de noticias.",
-      "inicio": "2026-12-02T10:00:00",
-      "fin": "2026-12-02T10:30:00",
+      "inicio": "2026-12-03T10:00:00",
+      "fin": "2026-12-03T10:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoaldiaam.jpg"
     },
     {
       "titulo": "Super Alimentos",
       "descripcion": "Programa de investigación, que busca enseñar el uso de alimentos beneficiosos para la buena salud de las personas, en especial para el control de enfermedades y que no son tan conocidos a nivel popular. A través de la tradición cultural de los...",
-      "inicio": "2026-12-02T10:30:00",
-      "fin": "2026-12-02T11:00:00",
+      "inicio": "2026-12-03T10:30:00",
+      "fin": "2026-12-03T11:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/superalimentos.jpg"
     },
     {
       "titulo": "Megatiempo a la Hora Chile",
       "descripcion": "Noticias, videos, pronóstico del tiempo y condiciones meteorológicas para las principales regiones de Chile.",
-      "inicio": "2026-12-02T11:00:00",
-      "fin": "2026-12-02T11:10:00",
+      "inicio": "2026-12-03T11:00:00",
+      "fin": "2026-12-03T11:10:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoalahorachile.jpg"
     },
     {
       "titulo": "La ruta verde",
       "descripcion": "Un espacio que retrata a profundidad las iniciativas en materia de sostenibilidad, ciencia y educación ambiental.",
-      "inicio": "2026-12-02T11:10:00",
-      "fin": "2026-12-02T12:00:00",
+      "inicio": "2026-12-03T11:10:00",
+      "fin": "2026-12-03T12:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/larutaverde.jpg"
     },
     {
       "titulo": "Megatiempo al día AM",
       "descripcion": "Espacio de noticias.",
-      "inicio": "2026-12-02T12:00:00",
-      "fin": "2026-12-02T12:30:00",
+      "inicio": "2026-12-03T12:00:00",
+      "fin": "2026-12-03T12:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoaldiaam.jpg"
     },
     {
       "titulo": "Astronomía",
       "descripcion": "Información sobre ciencia, el cosmos y fenómenos del cielo.",
-      "inicio": "2026-12-02T12:30:00",
-      "fin": "2026-12-02T12:45:00",
+      "inicio": "2026-12-03T12:30:00",
+      "fin": "2026-12-03T12:45:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0226_fallback.jpg"
     },
     {
       "titulo": "Mega sostenible",
       "descripcion": "Se habla sobre el medio ambiente y la sostenibilidad.",
-      "inicio": "2026-12-02T12:45:00",
-      "fin": "2026-12-02T13:00:00",
+      "inicio": "2026-12-03T12:45:00",
+      "fin": "2026-12-03T13:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megasostenible.jpg"
     },
     {
       "titulo": "Megatiempo a la Hora",
       "descripcion": "Noticias, videos, pronóstico del tiempo y condiciones meteorológicas.",
-      "inicio": "2026-12-02T13:00:00",
-      "fin": "2026-12-02T13:10:00",
+      "inicio": "2026-12-03T13:00:00",
+      "fin": "2026-12-03T13:10:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoalahora.jpg"
     },
     {
       "titulo": "¿A qué costo?",
       "descripcion": "Un espacio cuyo objetivo es el de generar conciencia sobre el precio oculto que tiene todo lo que consumimos en nuestra vida diaria y que termina afectando al planeta. En su búsqueda, el presentador recorrerá Chile de norte a sur para encontrar respuestas y soluciones.",
-      "inicio": "2026-12-02T13:10:00",
-      "fin": "2026-12-02T14:00:00",
+      "inicio": "2026-12-03T13:10:00",
+      "fin": "2026-12-03T14:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/aquecosto.jpg"
     },
     {
       "titulo": "Megatiempo a la Hora Chile",
       "descripcion": "Noticias, videos, pronóstico del tiempo y condiciones meteorológicas para las principales regiones de Chile.",
-      "inicio": "2026-12-02T14:00:00",
-      "fin": "2026-12-02T14:10:00",
+      "inicio": "2026-12-03T14:00:00",
+      "fin": "2026-12-03T14:10:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoalahorachile.jpg"
     },
     {
       "titulo": "Megaimpacto",
       "descripcion": "Espacio de noticias.",
-      "inicio": "2026-12-02T14:10:00",
-      "fin": "2026-12-02T14:30:00",
+      "inicio": "2026-12-03T14:10:00",
+      "fin": "2026-12-03T14:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megaimpacto.jpg"
     },
     {
       "titulo": "Cambio de grado",
       "descripcion": "Un análisis integral del clima, la crisis climática y las estrategias para afrontarla.",
-      "inicio": "2026-12-02T14:30:00",
-      "fin": "2026-12-02T15:00:00",
+      "inicio": "2026-12-03T14:30:00",
+      "fin": "2026-12-03T15:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cambiodegrado.jpg"
     },
     {
       "titulo": "Megatiempo al día AM",
       "descripcion": "Espacio de noticias.",
-      "inicio": "2026-12-02T15:00:00",
-      "fin": "2026-12-02T15:30:00",
+      "inicio": "2026-12-03T15:00:00",
+      "fin": "2026-12-03T15:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoaldiaam.jpg"
     },
     {
       "titulo": "Megatiempo PM",
       "descripcion": "Espacio de noticias.",
-      "inicio": "2026-12-02T15:30:00",
-      "fin": "2026-12-02T15:34:00",
+      "inicio": "2026-12-03T15:30:00",
+      "fin": "2026-12-03T15:34:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg"
     },
     {
       "titulo": "Megatiempo en terreno",
       "descripcion": "El pronóstico diario, las alertas climáticas y toda la cobertura en terreno del tiempo.",
-      "inicio": "2026-12-02T15:34:00",
-      "fin": "2026-12-02T16:00:00",
+      "inicio": "2026-12-03T15:34:00",
+      "fin": "2026-12-03T16:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoenterreno.jpg"
     },
     {
       "titulo": "Megatiempo PM",
       "descripcion": "Espacio de noticias.",
-      "inicio": "2026-12-02T16:00:00",
-      "fin": "2026-12-02T16:30:00",
+      "inicio": "2026-12-03T16:00:00",
+      "fin": "2026-12-03T16:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg"
     },
     {
       "titulo": "Megatiempo a la Hora Chile",
       "descripcion": "Noticias, videos, pronóstico del tiempo y condiciones meteorológicas para las principales regiones de Chile.",
-      "inicio": "2026-12-02T16:30:00",
-      "fin": "2026-12-02T16:40:00",
+      "inicio": "2026-12-03T16:30:00",
+      "fin": "2026-12-03T16:40:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoalahorachile.jpg"
-    },
-    {
-      "titulo": "Ciencia hecha en Chile",
-      "descripcion": "Espacio dedicado a la investigación científica de Chile.",
-      "inicio": "2026-12-02T16:40:00",
-      "fin": "2026-12-02T17:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cienciahechaenchile.jpg"
-    },
-    {
-      "titulo": "Megatiempo al día PM",
-      "descripcion": "La edición vespertina del pronóstico del clima para los próximos días en Chile.",
-      "inicio": "2026-12-02T17:00:00",
-      "fin": "2026-12-02T17:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoaldiapm.jpg"
     },
     {
       "titulo": "Cambio de grado",
       "descripcion": "Un análisis integral del clima, la crisis climática y las estrategias para afrontarla.",
-      "inicio": "2026-12-02T17:30:00",
-      "fin": "2026-12-02T18:00:00",
+      "inicio": "2026-12-03T16:40:00",
+      "fin": "2026-12-03T17:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cambiodegrado.jpg"
+    },
+    {
+      "titulo": "Megatiempo al día PM",
+      "descripcion": "La edición vespertina del pronóstico del clima para los próximos días en Chile.",
+      "inicio": "2026-12-03T17:00:00",
+      "fin": "2026-12-03T17:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoaldiapm.jpg"
+    },
+    {
+      "titulo": "Ciencia hecha en Chile",
+      "descripcion": "Espacio dedicado a la investigación científica de Chile.",
+      "inicio": "2026-12-03T17:30:00",
+      "fin": "2026-12-03T18:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cienciahechaenchile.jpg"
     },
     {
       "titulo": "Megatiempo a la Hora Mundo",
       "descripcion": "Noticias, videos, pronóstico del tiempo y condiciones meteorológicas.",
-      "inicio": "2026-12-02T18:00:00",
-      "fin": "2026-12-02T18:10:00",
+      "inicio": "2026-12-03T18:00:00",
+      "fin": "2026-12-03T18:10:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoalahoramundo.jpg"
     },
     {
-      "titulo": "Super Alimentos",
-      "descripcion": "Programa de investigación, que busca enseñar el uso de alimentos beneficiosos para la buena salud de las personas, en especial para el control de enfermedades y que no son tan conocidos a nivel popular. A través de la tradición cultural de los...",
-      "inicio": "2026-12-02T18:10:00",
-      "fin": "2026-12-02T18:40:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/superalimentos.jpg"
+      "titulo": "Mundo infinito",
+      "descripcion": "Durante una hora, aborda los principales desafíos ambientales y sociales a nivel global, a través del diálogo con expertos y la presentación de iniciativas impulsadas por empresas y organizaciones comprometidas con el desarrollo sostenible.",
+      "inicio": "2026-12-03T18:10:00",
+      "fin": "2026-12-03T18:40:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundoinfinito.jpg"
     },
     {
       "titulo": "Megatiempo te lo explica",
       "descripcion": "Los fenómenos climáticos más complejos serán explicados de la manera más sencilla y clara para la comprensión de todos.",
-      "inicio": "2026-12-02T18:40:00",
-      "fin": "2026-12-02T19:00:00",
+      "inicio": "2026-12-03T18:40:00",
+      "fin": "2026-12-03T19:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoteloexplica.jpg"
     },
     {
       "titulo": "Megatiempo a la Hora",
       "descripcion": "Noticias, videos, pronóstico del tiempo y condiciones meteorológicas.",
-      "inicio": "2026-12-02T19:00:00",
-      "fin": "2026-12-02T19:10:00",
+      "inicio": "2026-12-03T19:00:00",
+      "fin": "2026-12-03T19:10:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoalahora.jpg"
     },
     {
       "titulo": "Megatiempo PM",
       "descripcion": "Espacio de noticias.",
-      "inicio": "2026-12-02T19:10:00",
-      "fin": "2026-12-02T19:40:00",
+      "inicio": "2026-12-03T19:10:00",
+      "fin": "2026-12-03T19:40:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg"
     },
     {
       "titulo": "Ciencia hecha en Chile",
       "descripcion": "Espacio dedicado a la investigación científica de Chile.",
-      "inicio": "2026-12-02T19:40:00",
-      "fin": "2026-12-02T20:00:00",
+      "inicio": "2026-12-03T19:40:00",
+      "fin": "2026-12-03T20:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cienciahechaenchile.jpg"
     },
     {
       "titulo": "Megatiempo a la Hora Chile",
       "descripcion": "Noticias, videos, pronóstico del tiempo y condiciones meteorológicas para las principales regiones de Chile.",
-      "inicio": "2026-12-02T20:00:00",
-      "fin": "2026-12-02T20:10:00",
+      "inicio": "2026-12-03T20:00:00",
+      "fin": "2026-12-03T20:10:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoalahorachile.jpg"
     },
     {
       "titulo": "Megatiempo en terreno",
       "descripcion": "El pronóstico diario, las alertas climáticas y toda la cobertura en terreno del tiempo.",
-      "inicio": "2026-12-02T20:10:00",
-      "fin": "2026-12-02T20:30:00",
+      "inicio": "2026-12-03T20:10:00",
+      "fin": "2026-12-03T20:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoenterreno.jpg"
     },
     {
       "titulo": "Megatiempo al día PM",
       "descripcion": "La edición vespertina del pronóstico del clima para los próximos días en Chile.",
-      "inicio": "2026-12-02T20:30:00",
-      "fin": "2026-12-02T21:00:00",
+      "inicio": "2026-12-03T20:30:00",
+      "fin": "2026-12-03T21:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoaldiapm.jpg"
     },
     {
       "titulo": "Megatiempo a la Hora",
       "descripcion": "Noticias, videos, pronóstico del tiempo y condiciones meteorológicas.",
-      "inicio": "2026-12-02T21:00:00",
-      "fin": "2026-12-02T21:10:00",
+      "inicio": "2026-12-03T21:00:00",
+      "fin": "2026-12-03T21:10:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoalahora.jpg"
     },
     {
       "titulo": "La ruta verde",
       "descripcion": "Un espacio que retrata a profundidad las iniciativas en materia de sostenibilidad, ciencia y educación ambiental.",
-      "inicio": "2026-12-02T21:10:00",
-      "fin": "2026-12-02T22:00:00",
+      "inicio": "2026-12-03T21:10:00",
+      "fin": "2026-12-03T22:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/larutaverde.jpg"
     },
     {
       "titulo": "Megatiempo a la Hora",
       "descripcion": "Noticias, videos, pronóstico del tiempo y condiciones meteorológicas.",
-      "inicio": "2026-12-02T22:00:00",
-      "fin": "2026-12-02T22:10:00",
+      "inicio": "2026-12-03T22:00:00",
+      "fin": "2026-12-03T22:10:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoalahora.jpg"
     },
     {
       "titulo": "Megatiempo en terreno",
       "descripcion": "El pronóstico diario, las alertas climáticas y toda la cobertura en terreno del tiempo.",
-      "inicio": "2026-12-02T22:10:00",
-      "fin": "2026-12-02T22:40:00",
+      "inicio": "2026-12-03T22:10:00",
+      "fin": "2026-12-03T22:40:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoenterreno.jpg"
     },
     {
       "titulo": "Tiempo Central",
       "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-02T22:40:00",
-      "fin": "2026-12-02T22:44:00",
+      "inicio": "2026-12-03T22:40:00",
+      "fin": "2026-12-03T22:44:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tiempocentral.jpg"
     },
     {
       "titulo": "Mega sostenible",
       "descripcion": "Se habla sobre el medio ambiente y la sostenibilidad.",
-      "inicio": "2026-12-02T22:44:00",
-      "fin": "2026-12-02T23:00:00",
+      "inicio": "2026-12-03T22:44:00",
+      "fin": "2026-12-03T23:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megasostenible.jpg"
     },
     {
       "titulo": "Megatiempo a la Hora Chile",
       "descripcion": "Noticias, videos, pronóstico del tiempo y condiciones meteorológicas para las principales regiones de Chile.",
-      "inicio": "2026-12-02T23:00:00",
-      "fin": "2026-12-02T23:10:00",
+      "inicio": "2026-12-03T23:00:00",
+      "fin": "2026-12-03T23:10:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoalahorachile.jpg"
     },
     {
       "titulo": "Megatiempo PM",
       "descripcion": "Espacio de noticias.",
-      "inicio": "2026-12-02T23:10:00",
-      "fin": "2026-12-02T23:40:00",
+      "inicio": "2026-12-03T23:10:00",
+      "fin": "2026-12-03T23:40:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg"
+    },
+    {
+      "titulo": "Megaimpacto",
+      "descripcion": "Espacio de noticias.",
+      "inicio": "2026-12-03T23:40:00",
+      "fin": "2026-12-04T00:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megaimpacto.jpg"
+    },
+    {
+      "titulo": "Megatiempo",
+      "descripcion": "Espacio dedicado al cambio climático, meteorología y fenómenos naturales.",
+      "inicio": "2026-12-04T00:00:00",
+      "fin": "2026-12-04T04:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempo.jpg"
+    },
+    {
+      "titulo": "Megatiempo",
+      "descripcion": "Espacio dedicado al cambio climático, meteorología y fenómenos naturales.",
+      "inicio": "2026-12-04T04:00:00",
+      "fin": "2026-12-04T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempo.jpg"
     }
   ]
 }
