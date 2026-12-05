@@ -1,130 +1,263 @@
 {
   "actual": {
-    "titulo": "Equipaje de mano",
-    "descripcion": "El día de Nochebuena, un pasajero misterioso chantajea a un joven agente de la Administración de Seguridad en el Transporte para que le deje subir un paquete peligroso al avión.",
-    "inicio": "2026-12-04T05:07:00",
-    "fin": "2026-12-04T07:03:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/equipajedemano.jpg"
+    "titulo": "Máxima Velocidad",
+    "descripcion": "Un oficial de policía es elegido para desactivar una bomba que fue colocada en un autobús de pasajeros por un extorsionador en busca de venganza. Pero mientras lo hace, él y una pasajera deben mantener el autobús andando por las calles de Los Ángeles a una velocidad no menor a los 80 kilómetros por hora, para evitar que el artefacto explote.",
+    "inicio": "2026-12-05T13:05:00",
+    "fin": "2026-12-05T14:20:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/maximavelocidad.jpg"
   },
   "siguiente": {
-    "titulo": "Jonh Wick",
-    "descripcion": "Peliculas",
-    "inicio": "2026-12-04T07:03:00",
-    "fin": "2026-12-04T08:42:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0980_fallback.jpg"
+    "titulo": "Ghost Rider: el vengador fantasma",
+    "descripcion": "Cuando el motociclista Johnny Blaze vende su alma al Diablo para salvar la vida de su padre, se transforma en el Vengador Fantasma, el cazador de recompensas del Diablo, y es enviado a cazar pecadores.",
+    "inicio": "2026-12-05T14:20:00",
+    "fin": "2026-12-05T14:58:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ghostriderelvengadorfantasma.jpg"
   },
   "lista": [
     {
-      "titulo": "Equipaje de mano",
-      "descripcion": "El día de Nochebuena, un pasajero misterioso chantajea a un joven agente de la Administración de Seguridad en el Transporte para que le deje subir un paquete peligroso al avión.",
-      "inicio": "2026-12-04T05:07:00",
-      "fin": "2026-12-04T07:03:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/equipajedemano.jpg"
+      "titulo": "Máxima Velocidad",
+      "descripcion": "Un oficial de policía es elegido para desactivar una bomba que fue colocada en un autobús de pasajeros por un extorsionador en busca de venganza. Pero mientras lo hace, él y una pasajera deben mantener el autobús andando por las calles de Los Ángeles a una velocidad no menor a los 80 kilómetros por hora, para evitar que el artefacto explote.",
+      "inicio": "2026-12-05T13:05:00",
+      "fin": "2026-12-05T14:20:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/maximavelocidad.jpg"
     },
     {
-      "titulo": "Jonh Wick",
-      "descripcion": "Peliculas",
-      "inicio": "2026-12-04T07:03:00",
-      "fin": "2026-12-04T08:42:00",
+      "titulo": "Ghost Rider: el vengador fantasma",
+      "descripcion": "Cuando el motociclista Johnny Blaze vende su alma al Diablo para salvar la vida de su padre, se transforma en el Vengador Fantasma, el cazador de recompensas del Diablo, y es enviado a cazar pecadores.",
+      "inicio": "2026-12-05T14:20:00",
+      "fin": "2026-12-05T14:58:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ghostriderelvengadorfantasma.jpg"
+    },
+    {
+      "titulo": "Sin piedad",
+      "descripcion": "En un futuro cercano, un detective es juzgado por el asesinato de su esposa. Tiene noventa minutos para demostrar su inocencia ante el Juez de Inteligencia Artificial que una vez defendió, antes de que este determine su destino.",
+      "inicio": "2026-12-05T14:58:00",
+      "fin": "2026-12-05T16:21:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sinpiedad.jpg"
+    },
+    {
+      "titulo": "Thor: Amor y Trueno",
+      "descripcion": "Mucho tiempo después de los eventos sucedidos en Avengers: Endgame, los Guardianes de la Galaxia deben convencer a Thor para que regrese al campo de batalla y se enfrente a un villano empeñado en matar a todas las criaturas divinas en todo el cosmos. Para luchar contra esta amenaza, Thor debe reclutar a sus amigos Valkyrie, Korg y su ex novia Jane Foster, quien misteriosamente puede empuñar el martillo de Thor y por ende poseer su gran poder.",
+      "inicio": "2026-12-05T16:21:00",
+      "fin": "2026-12-05T16:35:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/thoramorytrueno.jpg"
+    },
+    {
+      "titulo": "Star Wars: El despertar de la fuerza",
+      "descripcion": "Treinta años después de la victoria de la Alianza Rebelde sobre la segunda Estrella de la Muerte (hechos narrados en el Episodio VI: El retorno del Jedi), la galaxia está todavía en guerra. Una nueva República se ha constituido, pero una siniestra organización, la Primera Orden, ha resurgido de las cenizas del Imperio Galáctico. A los héroes de antaño, que luchan ahora en la Resistencia, se suman nuevos héroes: Poe Dameron, un piloto de caza, Finn, un desertor de la Primera Orden, Rey, una joven chatarrera, y BB-8, un androide rodante. Todos ellos luchan contra las fuerzas del Mal: el Capitán Phasma, de la Primera Orden, y Kylo Ren, un temible y misterioso personaje que empuña un sable de luz roja.",
+      "inicio": "2026-12-05T16:35:00",
+      "fin": "2026-12-05T18:16:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/starwarseldespertardelafuerza.jpg"
+    },
+    {
+      "titulo": "Máxima Velocidad",
+      "descripcion": "Un oficial de policía es elegido para desactivar una bomba que fue colocada en un autobús de pasajeros por un extorsionador en busca de venganza. Pero mientras lo hace, él y una pasajera deben mantener el autobús andando por las calles de Los Ángeles a una velocidad no menor a los 80 kilómetros por hora, para evitar que el artefacto explote.",
+      "inicio": "2026-12-05T18:16:00",
+      "fin": "2026-12-05T18:50:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/maximavelocidad.jpg"
+    },
+    {
+      "titulo": "Más rápido, más furioso",
+      "descripcion": "El expolicía Brian O'Conner es llamado a atrapar a un peligroso criminal y recluta la ayuda de un examigo de la infancia y corredor callejero que tiene la oportunidad de redimirse.",
+      "inicio": "2026-12-05T18:50:00",
+      "fin": "2026-12-05T20:09:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0980_fallback.jpg"
     },
     {
-      "titulo": "El Justiciero [The Equalizer]",
-      "descripcion": "Robert McCall, un antiguo agente de la CIA que lleva ahora una vida tranquila, abandona su retiro para ayudar a Teri, una joven prostituta que está siendo explotada por la mafia rusa. A pesar de que aseguró no volver a ser violento, contemplar tanta crueldad despertará en Robert un implacable y renovado deseo de justicia...",
-      "inicio": "2026-12-04T08:42:00",
-      "fin": "2026-12-04T10:51:00",
+      "titulo": "Sin piedad",
+      "descripcion": "En un futuro cercano, un detective es juzgado por el asesinato de su esposa. Tiene noventa minutos para demostrar su inocencia ante el Juez de Inteligencia Artificial que una vez defendió, antes de que este determine su destino.",
+      "inicio": "2026-12-05T20:09:00",
+      "fin": "2026-12-05T20:35:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sinpiedad.jpg"
+    },
+    {
+      "titulo": "Transformers 4: La Era de la Extinción",
+      "descripcion": "Han pasado 4 años desde la tragedia de Chicago y la humanidad sigue reparando los destrozos, pero tanto los Autobots como los Decepticons han desaparecido de la faz de la Tierra. Ahora el Gobierno de los Estados Unidos está utilizando la tecnología rescatada en el asedio de Chicago para desarrollar sus propios Transformers. Al frente del proyecto está Joshua Joyce, un arrogante diseñador que piensa que los Autobots son “basura tecnológica” y se cree capaz de fabricar unos robots infinitamente más avanzados. Mientras tanto, Cade Yeager, un mécánico inventor, encuentra un Marmon semi-trailer. Al intentar repararlo, descubre que el camión no solo era un Transformer, sino también el mismísimo Optimus Prime, líder de los Autobots. Lo que Cade ignora son las consecuencias que pueden derivarse de este hallazgo.",
+      "inicio": "2026-12-05T20:35:00",
+      "fin": "2026-12-05T21:46:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/transformers4laeradelaextincion.jpg"
+    },
+    {
+      "titulo": "Star Wars: El despertar de la fuerza",
+      "descripcion": "Treinta años después de la victoria de la Alianza Rebelde sobre la segunda Estrella de la Muerte (hechos narrados en el Episodio VI: El retorno del Jedi), la galaxia está todavía en guerra. Una nueva República se ha constituido, pero una siniestra organización, la Primera Orden, ha resurgido de las cenizas del Imperio Galáctico. A los héroes de antaño, que luchan ahora en la Resistencia, se suman nuevos héroes: Poe Dameron, un piloto de caza, Finn, un desertor de la Primera Orden, Rey, una joven chatarrera, y BB-8, un androide rodante. Todos ellos luchan contra las fuerzas del Mal: el Capitán Phasma, de la Primera Orden, y Kylo Ren, un temible y misterioso personaje que empuña un sable de luz roja.",
+      "inicio": "2026-12-05T21:46:00",
+      "fin": "2026-12-05T23:17:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/starwarseldespertardelafuerza.jpg"
+    },
+    {
+      "titulo": "Puños mortales",
+      "descripcion": "Isiah Bone, un ex-presidiario es la nueva promesa del mundo de las peleas callejeras clandestinas de Los Angeles. Cuando derrota al campeón actual, el jefe de la mafia local quiere que participe en una serie de peleas internacionales de alto riesgo. La negativa de Bone provoca un enfrentamiento entre dos enemigos poderosos que se lo juegan todo",
+      "inicio": "2026-12-05T23:17:00",
+      "fin": "2026-12-06T00:01:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/punosmortales.jpg"
+    },
+    {
+      "titulo": "Más rápido, más furioso",
+      "descripcion": "El expolicía Brian O'Conner es llamado a atrapar a un peligroso criminal y recluta la ayuda de un examigo de la infancia y corredor callejero que tiene la oportunidad de redimirse.",
+      "inicio": "2026-12-06T00:01:00",
+      "fin": "2026-12-06T00:25:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0980_fallback.jpg"
     },
     {
-      "titulo": "Lucy",
-      "descripcion": "Thriller de acción que sigue los pasos de una mujer envuelta involuntariamente en un asunto muy oscuro del que sabrá salir utilizando a sus captores, y que acabará transformándose en una guerrera despiadada cuya evolución supera la lógica humana.",
-      "inicio": "2026-12-04T10:51:00",
-      "fin": "2026-12-04T12:17:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lucy.jpg"
+      "titulo": "Puños mortales",
+      "descripcion": "Isiah Bone, un ex-presidiario es la nueva promesa del mundo de las peleas callejeras clandestinas de Los Angeles. Cuando derrota al campeón actual, el jefe de la mafia local quiere que participe en una serie de peleas internacionales de alto riesgo. La negativa de Bone provoca un enfrentamiento entre dos enemigos poderosos que se lo juegan todo",
+      "inicio": "2026-12-06T00:25:00",
+      "fin": "2026-12-06T00:47:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/punosmortales.jpg"
     },
     {
-      "titulo": "Justicia Implacable",
-      "descripcion": "El arresto por parte de un policía a un ladronzuelo sin importancia llamado Stephen es el principio de una importante operación destinada a desarticular una peligrosa organización criminal. Stephen promete al detective encargado del caso su colaboración a cambio de su libertad, pero más tarde escapa sin cumplir su promesa. En un intento de librar a Stephen de sus cargos y desarticular la organización, el detective intenta encontrarle y así colaborar juntos en la lucha contra el crimen organizado.",
-      "inicio": "2026-12-04T12:17:00",
-      "fin": "2026-12-04T14:13:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/justiciaimplacable.jpg"
+      "titulo": "El Justiciero: Capítulo final",
+      "descripcion": "Tercera parte de la saga que gira en torno al personaje del misterioso Robert McCall (Denzel Washington), un antiguo marine y ex agente de la Agencia de Inteligencia de Defensa que fingió su muerte para intentar comenzar de nuevo lejos de la acción, pero que termina recurriendo a sus habilidades para proteger a ciertas personas durante su retiro.",
+      "inicio": "2026-12-06T00:47:00",
+      "fin": "2026-12-06T01:46:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/eljusticierocapitulofinal.jpg"
     },
     {
-      "titulo": "Jonh Wick 3",
-      "descripcion": "Peliculas",
-      "inicio": "2026-12-04T14:13:00",
-      "fin": "2026-12-04T16:21:00",
+      "titulo": "Transformers 4: La Era de la Extinción",
+      "descripcion": "Han pasado 4 años desde la tragedia de Chicago y la humanidad sigue reparando los destrozos, pero tanto los Autobots como los Decepticons han desaparecido de la faz de la Tierra. Ahora el Gobierno de los Estados Unidos está utilizando la tecnología rescatada en el asedio de Chicago para desarrollar sus propios Transformers. Al frente del proyecto está Joshua Joyce, un arrogante diseñador que piensa que los Autobots son “basura tecnológica” y se cree capaz de fabricar unos robots infinitamente más avanzados. Mientras tanto, Cade Yeager, un mécánico inventor, encuentra un Marmon semi-trailer. Al intentar repararlo, descubre que el camión no solo era un Transformer, sino también el mismísimo Optimus Prime, líder de los Autobots. Lo que Cade ignora son las consecuencias que pueden derivarse de este hallazgo.",
+      "inicio": "2026-12-06T01:46:00",
+      "fin": "2026-12-06T01:56:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/transformers4laeradelaextincion.jpg"
+    },
+    {
+      "titulo": "El Justiciero: Capítulo final",
+      "descripcion": "Tercera parte de la saga que gira en torno al personaje del misterioso Robert McCall (Denzel Washington), un antiguo marine y ex agente de la Agencia de Inteligencia de Defensa que fingió su muerte para intentar comenzar de nuevo lejos de la acción, pero que termina recurriendo a sus habilidades para proteger a ciertas personas durante su retiro.",
+      "inicio": "2026-12-06T01:56:00",
+      "fin": "2026-12-06T02:33:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/eljusticierocapitulofinal.jpg"
+    },
+    {
+      "titulo": "El Protector 2",
+      "descripcion": "Kham se niega a vender a Khon, su elefante, a Suchart un comerciante que planea revenderlo a uno de los secuaces del gángster LC. Cuando Khon desaparece Kham va en busca de Suchart pero lo encuentra muerto. En ese momento, las dos sobrinas del comerciante entran y asumen que Kham es el asesino de su tío. A partir de entonces y con la única ayuda del agente de la Interpol Mark, Kham deberá iniciar una carrera contrarreloj para demostrar su inocencia y recuperar su elefante.",
+      "inicio": "2026-12-06T02:33:00",
+      "fin": "2026-12-06T03:13:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0980_fallback.jpg"
     },
     {
-      "titulo": "El puño del cóndor",
-      "descripcion": "Un grupo de artistas marciales de todo el mundo busca un libro que contenga los antiguos secretos de cómo superar los límites del cuerpo humano.",
-      "inicio": "2026-12-04T16:21:00",
-      "fin": "2026-12-04T17:39:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elpunodelcondor.jpg"
-    },
-    {
-      "titulo": "Interceptor",
-      "descripcion": "Una teniente del ejército usa sus años de entrenamiento táctico para salvar a la humanidad de dieciséis misiles nucleares lanzados contra los EE. UU. mientras un violento ataque coordinado amenaza simultáneamente su estación remota de interceptores de misiles.",
-      "inicio": "2026-12-04T17:39:00",
-      "fin": "2026-12-04T19:14:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/interceptor.jpg"
-    },
-    {
-      "titulo": "Jonh Wick 2",
-      "descripcion": "Peliculas",
-      "inicio": "2026-12-04T19:14:00",
-      "fin": "2026-12-04T21:14:00",
+      "titulo": "El Transportador",
+      "descripcion": "El ex operador de Fuerzas Especiales Frank Martin vive lo que parece ser una vida tranquila a orillas del Mediterráneo francés, donde presta sus servicios como un “transportador”, un mercenario que traslada bienes -humanos o de cualquier tipo- de un lugar a otro. Siempre sin preguntas de por medio. Frank, que en su BMW equipado lleva a cabo misiones secretas y a veces peligrosas, se apega a un estricto juego de 3 reglas que nunca rompe. Regla número uno: Nunca modifiques el trato. Dos: Omitir nombres, Frank no quiere saber para quién trabaja o qué es lo que transporta. Tres: Nunca ver qué hay dentro del paquete. La carga más reciente de Frank aparenta ser igual a los incontables paquetes que ha entregado en el pasado. Ha sido contratado por un norteamericano conocido solamente como “Wall Street” para que lleve a cabo una entrega. Pero cuando Frank se detiene en el trayecto, se percata que su “paquete” se mueve...",
+      "inicio": "2026-12-06T03:13:00",
+      "fin": "2026-12-06T03:42:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0980_fallback.jpg"
     },
     {
-      "titulo": "RoboCop",
-      "descripcion": "Año 2028. La compañía multinacional OmniCorp domina la tecnología robótica. Sus robots han ganado todo tipo de guerras fuera de los Estados Unidos y ahora quieren probarlos dentro del país. Por su parte, Alex Murphy, un policía de Detroit, trata de acabar con la ola de crímenes que arrasa la ciudad. Cuando Alex resulta gravemente herido en acto de servicio, OmniCorp utiliza sus conocimientos de ciencia robótica para salvarlo y también para dotarlo de extraordinarias habilidades que le permitirán afrontar problemas fuera de lo común.",
-      "inicio": "2026-12-04T21:14:00",
-      "fin": "2026-12-04T23:08:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/robocop.jpg"
+      "titulo": "El Protector 2",
+      "descripcion": "Kham se niega a vender a Khon, su elefante, a Suchart un comerciante que planea revenderlo a uno de los secuaces del gángster LC. Cuando Khon desaparece Kham va en busca de Suchart pero lo encuentra muerto. En ese momento, las dos sobrinas del comerciante entran y asumen que Kham es el asesino de su tío. A partir de entonces y con la única ayuda del agente de la Interpol Mark, Kham deberá iniciar una carrera contrarreloj para demostrar su inocencia y recuperar su elefante.",
+      "inicio": "2026-12-06T03:42:00",
+      "fin": "2026-12-06T04:22:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0980_fallback.jpg"
     },
     {
-      "titulo": "Guardianes de la Galaxia: Especial de las fiestas",
-      "descripcion": "Con la misión de darle a Quill una Navidad inolvidable, los Guardianes viajan a la Tierra en busca del regalo perfecto.",
-      "inicio": "2026-12-04T23:08:00",
-      "fin": "2026-12-04T23:47:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/guardianesdelagalaxiaespecialdelasfiestas.jpg"
+      "titulo": "El Transportador",
+      "descripcion": "El ex operador de Fuerzas Especiales Frank Martin vive lo que parece ser una vida tranquila a orillas del Mediterráneo francés, donde presta sus servicios como un “transportador”, un mercenario que traslada bienes -humanos o de cualquier tipo- de un lugar a otro. Siempre sin preguntas de por medio. Frank, que en su BMW equipado lleva a cabo misiones secretas y a veces peligrosas, se apega a un estricto juego de 3 reglas que nunca rompe. Regla número uno: Nunca modifiques el trato. Dos: Omitir nombres, Frank no quiere saber para quién trabaja o qué es lo que transporta. Tres: Nunca ver qué hay dentro del paquete. La carga más reciente de Frank aparenta ser igual a los incontables paquetes que ha entregado en el pasado. Ha sido contratado por un norteamericano conocido solamente como “Wall Street” para que lleve a cabo una entrega. Pero cuando Frank se detiene en el trayecto, se percata que su “paquete” se mueve...",
+      "inicio": "2026-12-06T04:22:00",
+      "fin": "2026-12-06T04:28:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0980_fallback.jpg"
     },
     {
-      "titulo": "Misión: Imposible - Sentencia mortal parte uno",
-      "descripcion": "Ethan Hunt y su equipo del FMI, se embarcan en su misión más peligrosa hasta la fecha: localizar, antes de que caiga en las manos equivocadas, una nueva y terrorífica arma que amenaza a toda la humanidad. En esta tesitura, y con unas fuerzas oscuras del pasado de Ethan acechando, comienza una carrera mortal alrededor del mundo en la que está en juego el control del futuro y el destino del planeta. Enfrentado a un enemigo misterioso y todopoderoso, Ethan se ve obligado a considerar que nada puede anteponerse a su misión, ni siquiera las vidas de aquellos que más le importan.",
-      "inicio": "2026-12-04T23:47:00",
-      "fin": "2026-12-05T00:17:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/misionimposiblesentenciamortalparteuno.jpg"
+      "titulo": "Puños mortales",
+      "descripcion": "Isiah Bone, un ex-presidiario es la nueva promesa del mundo de las peleas callejeras clandestinas de Los Angeles. Cuando derrota al campeón actual, el jefe de la mafia local quiere que participe en una serie de peleas internacionales de alto riesgo. La negativa de Bone provoca un enfrentamiento entre dos enemigos poderosos que se lo juegan todo",
+      "inicio": "2026-12-06T04:28:00",
+      "fin": "2026-12-06T04:43:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/punosmortales.jpg"
     },
     {
-      "titulo": "Guardianes de la Galaxia: Especial de las fiestas",
-      "descripcion": "Con la misión de darle a Quill una Navidad inolvidable, los Guardianes viajan a la Tierra en busca del regalo perfecto.",
-      "inicio": "2026-12-05T00:17:00",
-      "fin": "2026-12-05T00:55:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/guardianesdelagalaxiaespecialdelasfiestas.jpg"
+      "titulo": "Hasta el Final",
+      "descripcion": "Una excampeona de boxeo lleva a cabo la misión de su vida cuando decide buscar a su hermana desaparecida.",
+      "inicio": "2026-12-06T04:43:00",
+      "fin": "2026-12-06T05:58:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hastaelfinal.jpg"
     },
     {
-      "titulo": "Misión: Imposible - Sentencia mortal parte uno",
-      "descripcion": "Ethan Hunt y su equipo del FMI, se embarcan en su misión más peligrosa hasta la fecha: localizar, antes de que caiga en las manos equivocadas, una nueva y terrorífica arma que amenaza a toda la humanidad. En esta tesitura, y con unas fuerzas oscuras del pasado de Ethan acechando, comienza una carrera mortal alrededor del mundo en la que está en juego el control del futuro y el destino del planeta. Enfrentado a un enemigo misterioso y todopoderoso, Ethan se ve obligado a considerar que nada puede anteponerse a su misión, ni siquiera las vidas de aquellos que más le importan.",
-      "inicio": "2026-12-05T00:55:00",
-      "fin": "2026-12-05T02:27:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/misionimposiblesentenciamortalparteuno.jpg"
+      "titulo": "El Justiciero: Capítulo final",
+      "descripcion": "Tercera parte de la saga que gira en torno al personaje del misterioso Robert McCall (Denzel Washington), un antiguo marine y ex agente de la Agencia de Inteligencia de Defensa que fingió su muerte para intentar comenzar de nuevo lejos de la acción, pero que termina recurriendo a sus habilidades para proteger a ciertas personas durante su retiro.",
+      "inicio": "2026-12-06T05:58:00",
+      "fin": "2026-12-06T06:05:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/eljusticierocapitulofinal.jpg"
     },
     {
-      "titulo": "Invicto 3: Redención",
-      "descripcion": "En esta película Scott Adkins vuelve a encarnar a Boyka (el malo de Undisputed 2), que busca la libertad. Cuando se le ofrece la oportunidad de participar en un campeonato clandestino entre los 8 mejores luchadores reclusos del mundo, ni lo dudará.",
-      "inicio": "2026-12-05T02:27:00",
-      "fin": "2026-12-05T04:01:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/invicto3redencion.jpg"
+      "titulo": "Máquina de guerra",
+      "descripcion": "En su última misión de entrenamiento, un ingeniero de combate debe liderar a su unidad en una lucha por sobrevivir ante una amenaza inimaginable.",
+      "inicio": "2026-12-06T06:05:00",
+      "fin": "2026-12-06T07:44:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/maquinadeguerra.jpg"
     },
     {
-      "titulo": "Rápido y furioso",
-      "descripcion": "Para investigar una serie de robos, un policía de Los Angeles se introduce en el mundo de las carreras clandestinas de autos. Pero su vida peligra cuando su verdadera identidad es sospechada.",
-      "inicio": "2026-12-05T04:01:00",
-      "fin": "2026-12-05T05:44:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/rapidoyfurioso.jpg"
+      "titulo": "El Protector 2",
+      "descripcion": "Kham se niega a vender a Khon, su elefante, a Suchart un comerciante que planea revenderlo a uno de los secuaces del gángster LC. Cuando Khon desaparece Kham va en busca de Suchart pero lo encuentra muerto. En ese momento, las dos sobrinas del comerciante entran y asumen que Kham es el asesino de su tío. A partir de entonces y con la única ayuda del agente de la Interpol Mark, Kham deberá iniciar una carrera contrarreloj para demostrar su inocencia y recuperar su elefante.",
+      "inicio": "2026-12-06T07:44:00",
+      "fin": "2026-12-06T07:52:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0980_fallback.jpg"
+    },
+    {
+      "titulo": "Rápido y furioso: Reto Tokio",
+      "descripcion": "Shaun Boswell es un chico que no acaba de encajar en ningún grupo. En el instituto es un solitario, su única conexión con el mundo de indiferencia que le rodea es a través de las carreras ilegales, lo que no le ha convertido en el chico favorito de la policía. Cuando amenazan con encarcelarle, le mandan fuera del país a pasar una temporada con su tío, un militar destinado en Japón, que vive en un diminuto piso en un barrio barato de Tokio. En el país donde nacieron la mayoría de los coches modificados, las simples carreras en la calle principal han sido sustituidas por el último reto automovilístico que desafía la gravedad, las carreras de «drift» (arrastre), una peligrosa mezcla de velocidad en pistas con curvas muy cerradas y en zigzag.",
+      "inicio": "2026-12-06T07:52:00",
+      "fin": "2026-12-06T08:25:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0980_fallback.jpg"
+    },
+    {
+      "titulo": "El Transportador",
+      "descripcion": "El ex operador de Fuerzas Especiales Frank Martin vive lo que parece ser una vida tranquila a orillas del Mediterráneo francés, donde presta sus servicios como un “transportador”, un mercenario que traslada bienes -humanos o de cualquier tipo- de un lugar a otro. Siempre sin preguntas de por medio. Frank, que en su BMW equipado lleva a cabo misiones secretas y a veces peligrosas, se apega a un estricto juego de 3 reglas que nunca rompe. Regla número uno: Nunca modifiques el trato. Dos: Omitir nombres, Frank no quiere saber para quién trabaja o qué es lo que transporta. Tres: Nunca ver qué hay dentro del paquete. La carga más reciente de Frank aparenta ser igual a los incontables paquetes que ha entregado en el pasado. Ha sido contratado por un norteamericano conocido solamente como “Wall Street” para que lleve a cabo una entrega. Pero cuando Frank se detiene en el trayecto, se percata que su “paquete” se mueve...",
+      "inicio": "2026-12-06T08:25:00",
+      "fin": "2026-12-06T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0980_fallback.jpg"
+    },
+    {
+      "titulo": "Rápido y furioso: Reto Tokio",
+      "descripcion": "Shaun Boswell es un chico que no acaba de encajar en ningún grupo. En el instituto es un solitario, su única conexión con el mundo de indiferencia que le rodea es a través de las carreras ilegales, lo que no le ha convertido en el chico favorito de la policía. Cuando amenazan con encarcelarle, le mandan fuera del país a pasar una temporada con su tío, un militar destinado en Japón, que vive en un diminuto piso en un barrio barato de Tokio. En el país donde nacieron la mayoría de los coches modificados, las simples carreras en la calle principal han sido sustituidas por el último reto automovilístico que desafía la gravedad, las carreras de «drift» (arrastre), una peligrosa mezcla de velocidad en pistas con curvas muy cerradas y en zigzag.",
+      "inicio": "2026-12-06T09:00:00",
+      "fin": "2026-12-06T09:33:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0980_fallback.jpg"
+    },
+    {
+      "titulo": "Rescate implacable",
+      "descripcion": "Levon Cade dejó atrás una distinguida carrera militar en operaciones encubiertas para llevar una vida sencilla trabajando en la construcción. Pero cuando la hija de su jefe, quien es como familia para él, es capturada por traficantes de personas, su búsqueda para traerla de regreso revela un mundo de corrupción mucho mayor de lo que jamás pudo imaginar.",
+      "inicio": "2026-12-06T09:33:00",
+      "fin": "2026-12-06T09:54:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0980_fallback.jpg"
+    },
+    {
+      "titulo": "Hasta el Final",
+      "descripcion": "Una excampeona de boxeo lleva a cabo la misión de su vida cuando decide buscar a su hermana desaparecida.",
+      "inicio": "2026-12-06T09:54:00",
+      "fin": "2026-12-06T10:41:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hastaelfinal.jpg"
+    },
+    {
+      "titulo": "Rescate implacable",
+      "descripcion": "Levon Cade dejó atrás una distinguida carrera militar en operaciones encubiertas para llevar una vida sencilla trabajando en la construcción. Pero cuando la hija de su jefe, quien es como familia para él, es capturada por traficantes de personas, su búsqueda para traerla de regreso revela un mundo de corrupción mucho mayor de lo que jamás pudo imaginar.",
+      "inicio": "2026-12-06T10:41:00",
+      "fin": "2026-12-06T11:16:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0980_fallback.jpg"
+    },
+    {
+      "titulo": "Máquina de guerra",
+      "descripcion": "En su última misión de entrenamiento, un ingeniero de combate debe liderar a su unidad en una lucha por sobrevivir ante una amenaza inimaginable.",
+      "inicio": "2026-12-06T11:16:00",
+      "fin": "2026-12-06T11:28:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/maquinadeguerra.jpg"
+    },
+    {
+      "titulo": "Sisu",
+      "descripcion": "Durante los últimos y desesperados días de la Segunda Guerra Mundial, un solitario buscador de oro (Jorma Tommila) se cruza con los nazis en una retirada al norte de Finlandia. Cuando los nazis le roban el oro, descubren rápidamente que no se han metido con un minero cualquiera. Aunque no existe una traducción directa de la palabra finlandesa \"sisu\", este legendario ex-comando encarnará lo que significa sisu: una forma de coraje y determinación inimaginables frente a probabilidades abrumadoras. Y no importa lo que los nazis le echen encima, el escuadrón de la muerte de un solo hombre hará todo lo posible por recuperar su oro, aunque eso signifique matar a todos los nazis que se crucen en su camino.",
+      "inicio": "2026-12-06T11:28:00",
+      "fin": "2026-12-06T12:56:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sisu.jpg"
+    },
+    {
+      "titulo": "Red de Corrupción",
+      "descripcion": "Estamos en Detroit, y un policía taciturno y de mal genio es castigado y enviado a una comisaría de alto riesgo. Cincuenta kilos de heroína desaparecen, y el astuto detective sospecha que algunos de sus colegas están involucrados en negocios turbios. Luchará, al margen de la ley, hasta el final, con la ayuda de Latrell Walker, un genio de internet con un hermano en prisión.",
+      "inicio": "2026-12-06T12:56:00",
+      "fin": "2026-12-06T13:03:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/reddecorrupcion.jpg"
+    },
+    {
+      "titulo": "Rápido y furioso: Reto Tokio",
+      "descripcion": "Shaun Boswell es un chico que no acaba de encajar en ningún grupo. En el instituto es un solitario, su única conexión con el mundo de indiferencia que le rodea es a través de las carreras ilegales, lo que no le ha convertido en el chico favorito de la policía. Cuando amenazan con encarcelarle, le mandan fuera del país a pasar una temporada con su tío, un militar destinado en Japón, que vive en un diminuto piso en un barrio barato de Tokio. En el país donde nacieron la mayoría de los coches modificados, las simples carreras en la calle principal han sido sustituidas por el último reto automovilístico que desafía la gravedad, las carreras de «drift» (arrastre), una peligrosa mezcla de velocidad en pistas con curvas muy cerradas y en zigzag.",
+      "inicio": "2026-12-06T13:03:00",
+      "fin": "2026-12-06T14:05:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0980_fallback.jpg"
     }
   ]
 }

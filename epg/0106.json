@@ -1,88 +1,102 @@
 {
   "actual": {
-    "titulo": "Primera página",
-    "descripcion": "Las noticias más destacadas de la jornada de Chile y el mundo.",
-    "inicio": "2026-12-04T05:30:00",
-    "fin": "2026-12-04T06:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/primerapagina.jpg"
+    "titulo": "CHV noticias tarde",
+    "descripcion": "La más completa información de los principales acontecimientos que están marcando la jornada, con despachos y móviles en directo desde el lugar de los hechos.",
+    "inicio": "2026-12-05T13:00:00",
+    "fin": "2026-12-05T15:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chvnoticiastarde.jpg"
   },
   "siguiente": {
-    "titulo": "Contigo CHV noticias AM",
-    "descripcion": "Es un noticiero cuyo principal objetivo es convertirse en la mejor compañía de aquellos que comienzan a levantarse y que necesitan salir informados de sus hogares.",
-    "inicio": "2026-12-04T06:00:00",
-    "fin": "2026-12-04T08:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/contigochvnoticiasam.jpg"
+    "titulo": "Sabingo A",
+    "descripcion": "Vamos en busca de emprendedores a lo largo de Chile, contamos historias humanas, notas de viajes, disfrutamos de comidas típicas y también de fiestas costumbristas. Descubrimos el país a través del turismo rural, recorriendo distintas localidades y conociendo a los protagonistas de cada historia.",
+    "inicio": "2026-12-05T15:00:00",
+    "fin": "2026-12-05T18:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0106_fallback.jpg"
   },
   "lista": [
     {
-      "titulo": "Primera página",
-      "descripcion": "Las noticias más destacadas de la jornada de Chile y el mundo.",
-      "inicio": "2026-12-04T05:30:00",
-      "fin": "2026-12-04T06:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/primerapagina.jpg"
-    },
-    {
-      "titulo": "Contigo CHV noticias AM",
-      "descripcion": "Es un noticiero cuyo principal objetivo es convertirse en la mejor compañía de aquellos que comienzan a levantarse y que necesitan salir informados de sus hogares.",
-      "inicio": "2026-12-04T06:00:00",
-      "fin": "2026-12-04T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/contigochvnoticiasam.jpg"
-    },
-    {
-      "titulo": "Contigo en la mañana",
-      "descripcion": "Información y entretención para mantenerse al día sobre los temas que mueven la vida.",
-      "inicio": "2026-12-04T08:00:00",
-      "fin": "2026-12-04T13:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/contigoenlamanana.jpg"
-    },
-    {
       "titulo": "CHV noticias tarde",
       "descripcion": "La más completa información de los principales acontecimientos que están marcando la jornada, con despachos y móviles en directo desde el lugar de los hechos.",
-      "inicio": "2026-12-04T13:00:00",
-      "fin": "2026-12-04T15:30:00",
+      "inicio": "2026-12-05T13:00:00",
+      "fin": "2026-12-05T15:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chvnoticiastarde.jpg"
     },
     {
-      "titulo": "Contigo en directo",
-      "descripcion": "Análisis de la contingencia, con una amplia cobertura de los temas más relevantes del día a día.",
-      "inicio": "2026-12-04T15:30:00",
-      "fin": "2026-12-04T17:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/contigoendirecto.jpg"
+      "titulo": "Sabingo A",
+      "descripcion": "Vamos en busca de emprendedores a lo largo de Chile, contamos historias humanas, notas de viajes, disfrutamos de comidas típicas y también de fiestas costumbristas. Descubrimos el país a través del turismo rural, recorriendo distintas localidades y conociendo a los protagonistas de cada historia.",
+      "inicio": "2026-12-05T15:00:00",
+      "fin": "2026-12-05T18:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0106_fallback.jpg"
     },
     {
-      "titulo": "Plan perfecto",
-      "descripcion": "Un programa donde la entretención y el espectáculo son protagonistas.",
-      "inicio": "2026-12-04T17:30:00",
-      "fin": "2026-12-04T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/planperfecto.jpg"
+      "titulo": "Sabingo B",
+      "descripcion": "Vamos en busca de emprendedores a lo largo de Chile, contamos historias humanas, notas de viajes, disfrutamos de comidas típicas y también de fiestas costumbristas. Descubrimos el país a través del turismo rural, recorriendo distintas localidades y conociendo a los protagonistas de cada historia.",
+      "inicio": "2026-12-05T18:00:00",
+      "fin": "2026-12-05T20:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0106_fallback.jpg"
     },
     {
       "titulo": "CHV noticias central",
       "descripcion": "Todas las noticias de Chile y el mundo tratadas con seriedad, rigurosidad, profundidad y objetividad, con los temas que de verdad le interesan a la gente y un punto de vista crítico e independiente.",
-      "inicio": "2026-12-04T20:00:00",
-      "fin": "2026-12-04T22:25:00",
+      "inicio": "2026-12-05T20:30:00",
+      "fin": "2026-12-05T22:35:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chvnoticiascentral.jpg"
     },
     {
-      "titulo": "Primer plano",
-      "descripcion": "La noticia de cerca y con todos sus aspectos. Media hora de información de trasfondo sobre temas de política y actualidad. No nos limitamos a narrar acontecimientos, ahondamos en las causas y la evolución.\n\nPrimer plano: interesante, impactante, informativo.",
-      "inicio": "2026-12-04T22:25:00",
-      "fin": "2026-12-05T00:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/primerplano.jpg"
+      "titulo": "Divina comida desafio duplas",
+      "descripcion": "Desafiamos a los famosos para saber quién es el mejor anfitrión. Cuatro concursantes deberán sacar a relucir todas sus armas para sorprender a sus invitados con platillos exquisitos y una excelente atención.",
+      "inicio": "2026-12-05T22:35:00",
+      "fin": "2026-12-06T01:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/divinacomidadesafioduplas.jpg"
     },
     {
-      "titulo": "Traicionada",
-      "descripcion": "Asya es una doctora exitosa que tiene una vida perfecta con su esposo y su hijo. Pero tras encontrar un cabello rubio en el pañuelo de su esposo, descubre su aventura extramatrimonial su vida da un giro inesperado.",
-      "inicio": "2026-12-05T00:45:00",
-      "fin": "2026-12-05T01:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/traicionada.jpg"
+      "titulo": "Pasapalabra Trasnoche",
+      "descripcion": "Diana Bolocco conduce un espacio de concursos que pone a prueba a los concursantes. Cuatro famosos acompañarán a los concursantes, seleccionados en una nueva etapa de casting, en los equipos naranja y azul. Juntos buscarán conseguir la mayor cantidad de segundos para enfrentar el desafiante Rosco, el juego final que puede convertirlos en millonarios.",
+      "inicio": "2026-12-06T01:00:00",
+      "fin": "2026-12-06T03:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0106_fallback.jpg"
     },
     {
       "titulo": "Programación trasnoche",
       "descripcion": "Una selección de los mejores programas históricos de Chilevisión.",
-      "inicio": "2026-12-05T01:45:00",
-      "fin": "2026-12-05T06:00:00",
+      "inicio": "2026-12-06T03:15:00",
+      "fin": "2026-12-06T05:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/programaciontrasnoche.jpg"
+    },
+    {
+      "titulo": "Sabingo AM",
+      "descripcion": "Vamos en busca de emprendedores a lo largo de Chile, contamos historias humanas, notas de viajes, disfrutamos de comidas típicas y también de fiestas costumbristas. Descubrimos el país a través del turismo rural, recorriendo distintas localidades y conociendo a los protagonistas de cada historia.",
+      "inicio": "2026-12-06T05:30:00",
+      "fin": "2026-12-06T07:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0106_fallback.jpg"
+    },
+    {
+      "titulo": "Bolsillo",
+      "descripcion": "Un programa de contenido informativo con un resumen económico semanal, para entender cómo gastar y en qué gastar en el que se desarrollan notas de consumo y consejos prácticos para ayudar a la economía del individual y, también, del hogar.",
+      "inicio": "2026-12-06T07:00:00",
+      "fin": "2026-12-06T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0106_fallback.jpg"
+    },
+    {
+      "titulo": "Primera página",
+      "descripcion": "Las noticias más destacadas de la jornada de Chile y el mundo.",
+      "inicio": "2026-12-06T08:00:00",
+      "fin": "2026-12-06T08:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/primerapagina.jpg"
+    },
+    {
+      "titulo": "7 días",
+      "descripcion": "Claudio Caballero quiere dejar atrás los fracasos en su vida y hacerse rico de la noche a la mañana, para lo cual tiene la gran idea de pedirle prestado a su novia Gloria los ahorros de sus padres, con la finalidad de apostarle medio millón de dólares al Monterrey, que se enfrenta en la final del fútbol mexicano al América.",
+      "inicio": "2026-12-06T08:30:00",
+      "fin": "2026-12-06T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0106_fallback.jpg"
+    },
+    {
+      "titulo": "CHV noticias tarde",
+      "descripcion": "La más completa información de los principales acontecimientos que están marcando la jornada, con despachos y móviles en directo desde el lugar de los hechos.",
+      "inicio": "2026-12-06T13:00:00",
+      "fin": "2026-12-06T14:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chvnoticiastarde.jpg"
     }
   ]
 }

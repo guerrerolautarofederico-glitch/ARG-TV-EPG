@@ -1,102 +1,95 @@
 {
   "actual": {
-    "titulo": "Puranoticia Matinal",
-    "descripcion": "Primer informativo Matinal con las principales noticias sucedidas en las últimas horas en la región, Chile y el mundo en Puranoticia.cl",
-    "inicio": "2026-12-04T04:00:00",
-    "fin": "2026-12-04T06:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/puranoticiamatinal.jpg"
+    "titulo": "Hora de noticias",
+    "descripcion": "Resumen informativo con las principales noticias sucedidas en las últimas horas en la región, Chile y el mundo.",
+    "inicio": "2026-12-05T13:00:00",
+    "fin": "2026-12-05T15:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/horadenoticias.jpg"
   },
   "siguiente": {
-    "titulo": "Puranoticia Pm",
-    "descripcion": "Resumen informativo PM con las principales noticias sucedidas en las últimas horas en la región, Chile y el mundo en Puranoticia.cl",
-    "inicio": "2026-12-04T06:00:00",
-    "fin": "2026-12-04T08:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/puranoticiapm.jpg"
+    "titulo": "Especial Sebastián Piñera",
+    "descripcion": "En conmemoración del fallecimiento del ex Presidente Sebastián Piñera.",
+    "inicio": "2026-12-05T15:00:00",
+    "fin": "2026-12-05T16:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especialsebastianpinera.jpg"
   },
   "lista": [
     {
-      "titulo": "Puranoticia Matinal",
-      "descripcion": "Primer informativo Matinal con las principales noticias sucedidas en las últimas horas en la región, Chile y el mundo en Puranoticia.cl",
-      "inicio": "2026-12-04T04:00:00",
-      "fin": "2026-12-04T06:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/puranoticiamatinal.jpg"
+      "titulo": "Hora de noticias",
+      "descripcion": "Resumen informativo con las principales noticias sucedidas en las últimas horas en la región, Chile y el mundo.",
+      "inicio": "2026-12-05T13:00:00",
+      "fin": "2026-12-05T15:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/horadenoticias.jpg"
     },
     {
-      "titulo": "Puranoticia Pm",
-      "descripcion": "Resumen informativo PM con las principales noticias sucedidas en las últimas horas en la región, Chile y el mundo en Puranoticia.cl",
-      "inicio": "2026-12-04T06:00:00",
-      "fin": "2026-12-04T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/puranoticiapm.jpg"
-    },
-    {
-      "titulo": "Puranoticia Matinal",
-      "descripcion": "Primer informativo Matinal con las principales noticias sucedidas en las últimas horas en la región, Chile y el mundo en Puranoticia.cl",
-      "inicio": "2026-12-04T08:00:00",
-      "fin": "2026-12-04T10:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/puranoticiamatinal.jpg"
-    },
-    {
-      "titulo": "Puranoticia Matinal",
-      "descripcion": "Primer informativo Matinal con las principales noticias sucedidas en las últimas horas en la región, Chile y el mundo en Puranoticia.cl",
-      "inicio": "2026-12-04T10:00:00",
-      "fin": "2026-12-04T12:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/puranoticiamatinal.jpg"
+      "titulo": "Especial Sebastián Piñera",
+      "descripcion": "En conmemoración del fallecimiento del ex Presidente Sebastián Piñera.",
+      "inicio": "2026-12-05T15:00:00",
+      "fin": "2026-12-05T16:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especialsebastianpinera.jpg"
     },
     {
       "titulo": "Conexión Puranoticia",
       "descripcion": "Resumen de las conexiones que hemos tenido con diferentes invitados en Puranoticia.cl",
-      "inicio": "2026-12-04T12:00:00",
-      "fin": "2026-12-04T13:00:00",
+      "inicio": "2026-12-05T16:00:00",
+      "fin": "2026-12-05T21:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conexionpuranoticia.jpg"
     },
     {
       "titulo": "Hora de noticias",
       "descripcion": "Resumen informativo con las principales noticias sucedidas en las últimas horas en la región, Chile y el mundo.",
-      "inicio": "2026-12-04T13:00:00",
-      "fin": "2026-12-04T17:00:00",
+      "inicio": "2026-12-05T21:00:00",
+      "fin": "2026-12-05T23:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/horadenoticias.jpg"
+    },
+    {
+      "titulo": "Especial Sebastián Piñera",
+      "descripcion": "En conmemoración del fallecimiento del ex Presidente Sebastián Piñera.",
+      "inicio": "2026-12-05T23:00:00",
+      "fin": "2026-12-05T23:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especialsebastianpinera.jpg"
+    },
+    {
+      "titulo": "Documental Gabriel Boric",
+      "descripcion": "Los cuatro años del Expresidente Gabriel Boric",
+      "inicio": "2026-12-05T23:30:00",
+      "fin": "2026-12-06T00:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/documentalgabrielboric.jpg"
     },
     {
       "titulo": "Conexión Puranoticia",
       "descripcion": "Resumen de las conexiones que hemos tenido con diferentes invitados en Puranoticia.cl",
-      "inicio": "2026-12-04T17:00:00",
-      "fin": "2026-12-04T18:00:00",
+      "inicio": "2026-12-06T00:00:00",
+      "fin": "2026-12-06T05:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conexionpuranoticia.jpg"
     },
     {
-      "titulo": "Puranoticia Pm",
-      "descripcion": "Resumen informativo PM con las principales noticias sucedidas en las últimas horas en la región, Chile y el mundo en Puranoticia.cl",
-      "inicio": "2026-12-04T18:00:00",
-      "fin": "2026-12-04T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/puranoticiapm.jpg"
+      "titulo": "Hora de noticias",
+      "descripcion": "Resumen informativo con las principales noticias sucedidas en las últimas horas en la región, Chile y el mundo.",
+      "inicio": "2026-12-06T05:00:00",
+      "fin": "2026-12-06T07:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/horadenoticias.jpg"
     },
     {
-      "titulo": "Puranoticia Pm",
-      "descripcion": "Resumen informativo PM con las principales noticias sucedidas en las últimas horas en la región, Chile y el mundo en Puranoticia.cl",
-      "inicio": "2026-12-04T20:00:00",
-      "fin": "2026-12-04T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/puranoticiapm.jpg"
+      "titulo": "Especial Sebastián Piñera",
+      "descripcion": "En conmemoración del fallecimiento del ex Presidente Sebastián Piñera.",
+      "inicio": "2026-12-06T07:00:00",
+      "fin": "2026-12-06T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especialsebastianpinera.jpg"
     },
     {
-      "titulo": "Puranoticia Matinal",
-      "descripcion": "Primer informativo Matinal con las principales noticias sucedidas en las últimas horas en la región, Chile y el mundo en Puranoticia.cl",
-      "inicio": "2026-12-04T22:00:00",
-      "fin": "2026-12-05T00:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/puranoticiamatinal.jpg"
+      "titulo": "Conexión Puranoticia",
+      "descripcion": "Resumen de las conexiones que hemos tenido con diferentes invitados en Puranoticia.cl",
+      "inicio": "2026-12-06T08:00:00",
+      "fin": "2026-12-06T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conexionpuranoticia.jpg"
     },
     {
-      "titulo": "Puranoticia",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-05T00:00:00",
-      "fin": "2026-12-05T04:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0159_fallback.jpg"
-    },
-    {
-      "titulo": "Puranoticia",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-05T04:00:00",
-      "fin": "2026-12-05T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0159_fallback.jpg"
+      "titulo": "Hora de noticias",
+      "descripcion": "Resumen informativo con las principales noticias sucedidas en las últimas horas en la región, Chile y el mundo.",
+      "inicio": "2026-12-06T13:00:00",
+      "fin": "2026-12-06T15:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/horadenoticias.jpg"
     }
   ]
 }

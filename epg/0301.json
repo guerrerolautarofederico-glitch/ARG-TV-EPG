@@ -1,242 +1,221 @@
 {
   "actual": {
-    "titulo": "Cierre de transmisiones",
-    "descripcion": "El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.",
-    "inicio": "2026-12-04T01:00:00",
-    "fin": "2026-12-04T06:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
+    "titulo": "Historias de la casa del árbol",
+    "descripcion": "Un grupo de amigos se reúnen en una casa del árbol secreta para compartir sus cuentos favoritos.",
+    "inicio": "2026-12-05T13:30:00",
+    "fin": "2026-12-05T14:30:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/historiasdelacasadelarbol.jpg"
   },
   "siguiente": {
-    "titulo": "El payaso Plim Plim",
-    "descripcion": "La magia y la realidad se funden con un solo objetivo: aprender sonriendo. Un payasito mágico lleva a los niños a un mundo de alegría y colores.",
-    "inicio": "2026-12-04T06:00:00",
-    "fin": "2026-12-04T06:15:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elpayasoplimplim.jpg"
+    "titulo": "Zander",
+    "descripcion": "Mila y Leo construyen un robot y viajan a los lugares menos esperados, desde el fondo del mar hasta la era prehistórica o los anillos de Saturno.",
+    "inicio": "2026-12-05T14:30:00",
+    "fin": "2026-12-05T15:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/zander.jpg"
   },
   "lista": [
     {
-      "titulo": "Cierre de transmisiones",
-      "descripcion": "El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.",
-      "inicio": "2026-12-04T01:00:00",
-      "fin": "2026-12-04T06:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
-    },
-    {
-      "titulo": "El payaso Plim Plim",
-      "descripcion": "La magia y la realidad se funden con un solo objetivo: aprender sonriendo. Un payasito mágico lleva a los niños a un mundo de alegría y colores.",
-      "inicio": "2026-12-04T06:00:00",
-      "fin": "2026-12-04T06:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elpayasoplimplim.jpg"
-    },
-    {
-      "titulo": "Un cuento para soñar",
-      "descripcion": "Colección de fábulas originales donde se exploran valores como la paciencia y la empatía en un formato animado relajante.",
-      "inicio": "2026-12-04T06:15:00",
-      "fin": "2026-12-04T06:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/uncuentoparasonar.jpg"
-    },
-    {
-      "titulo": "Bluey",
-      "descripcion": "Las aventuras de una cachorra de pastor australiano que se divierte con su familia y amigos en situaciones de la vida cotidiana.",
-      "inicio": "2026-12-04T06:30:00",
-      "fin": "2026-12-04T07:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bluey.jpg"
-    },
-    {
-      "titulo": "Numberblocks",
-      "descripcion": "Los niños pequeños aprenden cómo funcionan los números a través de la música y el juego. Cuando amas los números, las matemáticas son fáciles.",
-      "inicio": "2026-12-04T07:00:00",
-      "fin": "2026-12-04T07:20:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/numberblocks.jpg"
-    },
-    {
-      "titulo": "Alfadeca TV",
-      "descripcion": "Programa en el que los niños aprenderán a leer y escribir distintas vocales, consonantes y sílabas.",
-      "inicio": "2026-12-04T07:20:00",
-      "fin": "2026-12-04T07:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/alfadecatv.jpg"
-    },
-    {
-      "titulo": "Mi perro Chocolo",
-      "descripcion": "Chocolo, un perro con un corazón inmenso, les enseña a los niños valiosas lecciones a través de divertidas canciones. Los escenarios chilenos naturales y la musicalidad de las distintas regiones crean un universo muy cercano a las infancias.",
-      "inicio": "2026-12-04T07:30:00",
-      "fin": "2026-12-04T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/miperrochocolo.jpg"
-    },
-    {
-      "titulo": "Hora NTV sorpresa",
-      "descripcion": "Un sorteo digital decide qué programación se verá en el segmento sorpresa de NTV.",
-      "inicio": "2026-12-04T08:00:00",
-      "fin": "2026-12-04T08:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0301_fallback.jpg"
-    },
-    {
-      "titulo": "Guitarra y Tambor",
-      "descripcion": "Dos grandes y afinados amigos juegan con sus melodías y ritmos para formar una pandilla musical que vive grandes aventuras.",
-      "inicio": "2026-12-04T08:30:00",
-      "fin": "2026-12-04T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/guitarraytambor.jpg"
-    },
-    {
-      "titulo": "Canciones NTV",
-      "descripcion": "Un espacio que cada mañana presenta una selección con las mejores canciones.",
-      "inicio": "2026-12-04T09:00:00",
-      "fin": "2026-12-04T09:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0301_fallback.jpg"
-    },
-    {
-      "titulo": "Momonsters",
-      "descripcion": "Los Momonsters, Haha, Hehe, Hihi, Hoho y Huhu, quieren ser los mejores amigos de los niños pero... ¿Dónde se aprende a serlo? En la Academia Momonsters, donde cada día un niño o niña diferente mostrará qué es lo que más le gusta del mundo: jugar al escondite, decorar unas cupcakes, jugar al fútbol, bailar el hulahoop, leer un cómic... Después les tocará a los Momonsters demostrar que son capaces de hacerlo ellos mismos.",
-      "inicio": "2026-12-04T09:30:00",
-      "fin": "2026-12-04T10:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/momonsters.jpg"
-    },
-    {
-      "titulo": "Bluey",
-      "descripcion": "Las aventuras de una cachorra de pastor australiano que se divierte con su familia y amigos en situaciones de la vida cotidiana.",
-      "inicio": "2026-12-04T10:00:00",
-      "fin": "2026-12-04T10:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bluey.jpg"
-    },
-    {
-      "titulo": "Numberblocks",
-      "descripcion": "Los niños pequeños aprenden cómo funcionan los números a través de la música y el juego. Cuando amas los números, las matemáticas son fáciles.",
-      "inicio": "2026-12-04T10:45:00",
-      "fin": "2026-12-04T11:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/numberblocks.jpg"
-    },
-    {
-      "titulo": "Petit",
-      "descripcion": "Un niño curioso cuyas preguntas abren mundos posibles y alternativas que nadie había imaginado antes. Sus compañeros de aventuras, Laura, Gregorio, Román y su perro Tadeo, lo acompañan en sus ocurrencias y travesuras, que surgen de compartir juegos y vivencias cotidianas propias de la infancia. En cada capítulo, Petit se enfrentará a un hecho del mundo cotidiano que lo llevará a sacar imaginativas conclusiones y resolverá los conflictos de manera inesperada.",
-      "inicio": "2026-12-04T11:30:00",
-      "fin": "2026-12-04T12:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/petit.jpg"
-    },
-    {
-      "titulo": "Alfadeca TV",
-      "descripcion": "Programa en el que los niños aprenderán a leer y escribir distintas vocales, consonantes y sílabas.",
-      "inicio": "2026-12-04T12:30:00",
-      "fin": "2026-12-04T13:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/alfadecatv.jpg"
-    },
-    {
-      "titulo": "Mundo perro",
-      "descripcion": "Ciro se muda a la ciudad luego de que Sofía lo adopta. Allí conoce a Vainilla y Fabio, dos perros con los que vive increíbles aventuras.",
-      "inicio": "2026-12-04T13:00:00",
-      "fin": "2026-12-04T14:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundoperro.jpg"
-    },
-    {
-      "titulo": "Mithy el explorador",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-04T14:00:00",
-      "fin": "2026-12-04T14:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mithyelexplorador.jpg"
-    },
-    {
       "titulo": "Historias de la casa del árbol",
-      "descripcion": "Después de la escuela, cuatro mejores amigos suben a su casa de árbol escondida que está llena de libros. Cada día, se cuentan historias y viajan a emocionantes mundos de cuento de hadas.",
-      "inicio": "2026-12-04T14:30:00",
-      "fin": "2026-12-04T15:00:00",
+      "descripcion": "Un grupo de amigos se reúnen en una casa del árbol secreta para compartir sus cuentos favoritos.",
+      "inicio": "2026-12-05T13:30:00",
+      "fin": "2026-12-05T14:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/historiasdelacasadelarbol.jpg"
     },
     {
-      "titulo": "Animales chilenos superasombrosos",
-      "descripcion": "Un programa que muestra las particularidades de la fauna chilena y sus hábitats.",
-      "inicio": "2026-12-04T15:00:00",
-      "fin": "2026-12-04T15:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/animaleschilenossuperasombrosos.jpg"
+      "titulo": "Zander",
+      "descripcion": "Mila y Leo construyen un robot y viajan a los lugares menos esperados, desde el fondo del mar hasta la era prehistórica o los anillos de Saturno.",
+      "inicio": "2026-12-05T14:30:00",
+      "fin": "2026-12-05T15:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/zander.jpg"
     },
     {
-      "titulo": "Guardianes del planeta",
-      "descripcion": "Un espacio protagonizado por niñas y niños en el que se conocen datos sobre las mascotas, su alimentación y los cuidados que requieren. Además, se busca concientizar sobre la tenencia responsable.",
-      "inicio": "2026-12-04T15:30:00",
-      "fin": "2026-12-04T16:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/guardianesdelplaneta.jpg"
+      "titulo": "Boca sucia",
+      "descripcion": "Ramón Boca Sucia es un niño que suele decir malas palabras. Un día, luego de mencionar algunos garabatos, su boca se convierte en water: se trata del mal de Waldo Cortez.",
+      "inicio": "2026-12-05T15:00:00",
+      "fin": "2026-12-05T15:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bocasucia.jpg"
     },
     {
-      "titulo": "Humanos",
-      "descripcion": "¿Una visita inesperada de otro planeta? Algo extraño está ocurriendo. Criaturas misteriosas, ruidos desconocidos y una nave aterrizando. ¿De dónde vienen? ¿Quiénes son? ¿A qué han venido? Ven a descubrir a los entretenidos y misteriosos 'Humanos'.",
-      "inicio": "2026-12-04T16:00:00",
-      "fin": "2026-12-04T16:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/humanos.jpg"
+      "titulo": "Cuestión de mente",
+      "descripcion": "En Ciudad Corteza, una metrópolis con forma de cerebro humano, Incógnita, Mala Espina y Bucle usarán todo su ingenio para evitar que el temido Dr. Dogma se apodere de ella. Un viaje lleno de humor, neurociencia y acción.",
+      "inicio": "2026-12-05T15:30:00",
+      "fin": "2026-12-05T16:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cuestiondemente.jpg"
     },
     {
-      "titulo": "Academia de superhéroes",
-      "descripcion": "Un grupo de alumnos de primer grado asiste a la escuela en un internado especial para futuros superhéroes.",
-      "inicio": "2026-12-04T16:30:00",
-      "fin": "2026-12-04T17:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/academiadesuperheroes.jpg"
+      "titulo": "Locos Lab",
+      "descripcion": "Las locas aventuras de Nina, su tío Dr. C, Niko, el cavernícola y Mauf, el odioso gato, quienes intentan ser una familia común y silvestre bajo las órdenes de su maternal y parlanchina vaca clonada.",
+      "inicio": "2026-12-05T16:00:00",
+      "fin": "2026-12-05T17:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/locoslab.jpg"
     },
     {
-      "titulo": "10 cosas que no sabías",
-      "descripcion": "Un viaje por el conocimiento en este hermoso mundo que está lleno de misterios y cosas que no se sabe la respuesta.",
-      "inicio": "2026-12-04T17:00:00",
-      "fin": "2026-12-04T17:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/10cosasquenosabias.jpg"
+      "titulo": "Puerto papel",
+      "descripcion": "Matilde, una niña de doce años, llega al puerto costero a pasar vacaciones con su abuelo. Pero, a medida que transcurre el tiempo, algo insólito sucede y cada día despierta con un nuevo poder que no puede controlar. Con su mejor amigo Carlos se meterá en problemas y vivirá aventuras en medio de los desafíos que le trae la adolescencia.",
+      "inicio": "2026-12-05T17:00:00",
+      "fin": "2026-12-05T17:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/puertopapel.jpg"
+    },
+    {
+      "titulo": "Inhumanamente hablando con el profesor Zork",
+      "descripcion": "Personajes extraterrestres que estudian y buscan entender los extraños hábitos, comportamientos y emociones de los seres humanos en la Tierra como si fueran un divertido documental de otro mundo.",
+      "inicio": "2026-12-05T17:30:00",
+      "fin": "2026-12-05T18:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/inhumanamentehablandoconelprofesorzork.jpg"
     },
     {
       "titulo": "Efecto N",
-      "descripcion": "Un espacio para jóvenes con noticias, juegos presenciales y juegos a distancia, ¡totalmente interactivo!",
-      "inicio": "2026-12-04T17:30:00",
-      "fin": "2026-12-04T20:00:00",
+      "descripcion": "Nuevo espacio en formato magazine en vivo con diversas notas, juegos en el piso y a la distancia. Se trata de un espacio para compartir con toda la familia conducido por Julio Robert y la periodista gamer Margarita Laruchan Huenuil.",
+      "inicio": "2026-12-05T18:00:00",
+      "fin": "2026-12-05T19:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/efecton.jpg"
     },
     {
-      "titulo": "¿Qué sucede?",
-      "descripcion": "Las noticias más relevantes del acontecer diario, a la vez que se conversa con personalidades relevantes para entender mejor.",
-      "inicio": "2026-12-04T20:00:00",
-      "fin": "2026-12-04T20:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/quesucede.jpg"
+      "titulo": "Lo mejor ¿Qué sucede?",
+      "descripcion": "Mira lo más destacado de ¿Qué sucede?, el programa para jóvenes que abarca temas de la actualidad para niños, niñas y adolescentes de 8 a 12 años, de la señal educativa NTV.",
+      "inicio": "2026-12-05T19:00:00",
+      "fin": "2026-12-05T20:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0301_fallback.jpg"
     },
     {
-      "titulo": "31 Minutos",
-      "descripcion": "El programa se centra en las aventuras del equipo de un noticiero de poco prestigio, donde siempre ocurre algo inesperado. Sus notas, mientras algunas son bastante ridículas, otras son educativas y dejan un mensaje tanto explícita como implícitamente. El noticiario es conducido por Tulio Triviño.",
-      "inicio": "2026-12-04T20:30:00",
-      "fin": "2026-12-04T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/31minutos.jpg"
+      "titulo": "Deportes sin límites",
+      "descripcion": "Un espacio que nos invita a ser parte de grandes historias de disciplinas deportivas de alto riesgo, al mismo tiempo que muestra a distintos atletas y lugares de nuestro país.",
+      "inicio": "2026-12-05T20:00:00",
+      "fin": "2026-12-05T21:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/deportessinlimites.jpg"
     },
     {
-      "titulo": "Chile conectado",
-      "descripcion": "Espacio en el que te presentamos los mejores reportajes y notas del acontecer local de la gran mayoría de regiones chilenas, narrados por periodistas de cada uno de los territorios.",
-      "inicio": "2026-12-04T22:00:00",
-      "fin": "2026-12-04T23:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chileconectado.jpg"
+      "titulo": "Entrada liberada",
+      "descripcion": "Programa que nos invita a descubrir curiosidades, datos y colecciones inéditas visitando los museos y diversos lugares de Chile.",
+      "inicio": "2026-12-05T21:00:00",
+      "fin": "2026-12-05T21:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/entradaliberada.jpg"
+    },
+    {
+      "titulo": "Voces de mujeres",
+      "descripcion": "Una serie documental que acerca ocho miradas indispensables para comprender el pasado, cuestionar el presente y celebrar la literatura hecha por mujeres en Chile.",
+      "inicio": "2026-12-05T21:30:00",
+      "fin": "2026-12-05T22:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/vocesdemujeres.jpg"
     },
     {
       "titulo": "Selva viva: Patagonia",
       "descripcion": "Una mirada a la flora y fauna de la Patagonia chilena, un lugar mágico y lleno de grandes sorpresas.",
-      "inicio": "2026-12-04T23:00:00",
-      "fin": "2026-12-05T00:00:00",
+      "inicio": "2026-12-05T22:00:00",
+      "fin": "2026-12-05T23:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/selvavivapatagonia.jpg"
+    },
+    {
+      "titulo": "Nunca es late para aprender",
+      "descripcion": "Eduardo Fuentes y Gabriel León reciben a diferentes especialistas para conversar sobre temas sorprendentes, explorar nuevas tecnologías, poner a prueba teorías y realizar experimentos impredecibles.",
+      "inicio": "2026-12-05T23:00:00",
+      "fin": "2026-12-06T00:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/nuncaeslateparaaprender.jpg"
     },
     {
       "titulo": "Hora 25",
       "descripcion": "Lo mejor y lo más destacado de la escena artística nacional y el espectáculo.",
-      "inicio": "2026-12-05T00:00:00",
-      "fin": "2026-12-05T00:10:00",
+      "inicio": "2026-12-06T00:00:00",
+      "fin": "2026-12-06T01:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hora25.jpg"
-    },
-    {
-      "titulo": "Tricao mágico",
-      "descripcion": "Jean Paul Olhaberry se embarca en un viaje fascinante entre el agua, las aves y los bosques nativos de Chile para revelar la magia que esconde la naturaleza.",
-      "inicio": "2026-12-05T00:10:00",
-      "fin": "2026-12-05T00:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tricaomagico.jpg"
-    },
-    {
-      "titulo": "Costa salvaje",
-      "descripcion": "Un vistazo a las increíbles especies marinas que habitan en la orilla del océano Pacífico. Cada cápsula es una invitación para descubrir la biodiversidad del mar chileno.",
-      "inicio": "2026-12-05T00:45:00",
-      "fin": "2026-12-05T01:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/costasalvaje.jpg"
     },
     {
       "titulo": "Cierre de transmisiones",
       "descripcion": "El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.",
-      "inicio": "2026-12-05T01:00:00",
-      "fin": "2026-12-05T06:00:00",
+      "inicio": "2026-12-06T01:00:00",
+      "fin": "2026-12-06T06:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
+    },
+    {
+      "titulo": "Cancionero NTV",
+      "descripcion": "Un espacio que presenta las mejores canciones de los artistas más populares. El público podrá acompañar sus actividades con los temas musicales más destacados y descubrir a su vez nuevos lanzamientos y artistas.",
+      "inicio": "2026-12-06T06:00:00",
+      "fin": "2026-12-06T07:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0301_fallback.jpg"
+    },
+    {
+      "titulo": "Mi orquesta en la casa",
+      "descripcion": "Espacio de iniciación musical para niñas y niños guiado por profesores de la Fundación de Orquestas Juveniles e Infantiles.",
+      "inicio": "2026-12-06T07:00:00",
+      "fin": "2026-12-06T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/miorquestaenlacasa.jpg"
+    },
+    {
+      "titulo": "Mi perro Chocolo",
+      "descripcion": "Chocolo, un perro con un corazón inmenso, les enseña a los niños valiosas lecciones a través de divertidas canciones. Los escenarios chilenos naturales y la musicalidad de las distintas regiones crean un universo muy cercano a las infancias.",
+      "inicio": "2026-12-06T08:00:00",
+      "fin": "2026-12-06T08:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/miperrochocolo.jpg"
+    },
+    {
+      "titulo": "Un cuento para soñar",
+      "descripcion": "Colección de fábulas originales y relajantes, creadas con especial atención al arte para llevar a todos a mundos llenos de belleza. Desde frondosos bosques hasta el espacio exterior, los personajes exploran ambientes seguros y tranquilos.",
+      "inicio": "2026-12-06T08:30:00",
+      "fin": "2026-12-06T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/uncuentoparasonar.jpg"
+    },
+    {
+      "titulo": "Los Wawies",
+      "descripcion": "Los Wawies, seres rechonchos, mágicos y divertidos, viven muchas aventuras en Wawaland, un diminuto mundo que viaja flotando dentro del planeta Tierra. Estas criaturas exploran libremente su mundo y, también, el nuestro.",
+      "inicio": "2026-12-06T09:00:00",
+      "fin": "2026-12-06T09:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/loswawies.jpg"
+    },
+    {
+      "titulo": "Guitarra y Tambor",
+      "descripcion": "A Guitarra y Tambor les encanta jugar, bailar y hacer música juntos. A pesar de ser muy diferentes, son los mejores amigos! Guitarra es muy extrovertida y parlanchina, mientras que Tambor es más tranquilo y observador.",
+      "inicio": "2026-12-06T09:30:00",
+      "fin": "2026-12-06T10:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/guitarraytambor.jpg"
+    },
+    {
+      "titulo": "Bluey",
+      "descripcion": "Las aventuras de una cachorra de pastor australiano que se divierte con su familia y amigos en situaciones de la vida cotidiana.",
+      "inicio": "2026-12-06T10:00:00",
+      "fin": "2026-12-06T11:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bluey.jpg"
+    },
+    {
+      "titulo": "Ruedas y aventuras",
+      "descripcion": "Una serie animada centrada en un grupo de cinco niñas y niños que juegan en un skatepark. La producción aborda temáticas como guías alimentarias, actividad física, situación de discapacidad, inclusión y salud ambiental, entre otras.",
+      "inicio": "2026-12-06T11:00:00",
+      "fin": "2026-12-06T11:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ruedasyaventuras.jpg"
+    },
+    {
+      "titulo": "Mundo perro",
+      "descripcion": "Las aventura de Ciro junto a Vainilla en la ciudad.",
+      "inicio": "2026-12-06T11:30:00",
+      "fin": "2026-12-06T12:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundoperro.jpg"
+    },
+    {
+      "titulo": "Papelina y Papelón",
+      "descripcion": "Descubra las aventuras de dos hermanos que viven con su abuela e interactúan con juegos, canciones y manualidades.",
+      "inicio": "2026-12-06T12:00:00",
+      "fin": "2026-12-06T12:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/papelinaypapelon.jpg"
+    },
+    {
+      "titulo": "Aventuras con los Patapelá",
+      "descripcion": "Isabel nos invita a jugar con la imaginación junto a la mejor música.",
+      "inicio": "2026-12-06T12:30:00",
+      "fin": "2026-12-06T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/aventurasconlospatapela.jpg"
+    },
+    {
+      "titulo": "Mithy el explorador",
+      "descripcion": "Una serie infantil que pone el foco en enseñanzas sobre la biosfera, la naturaleza y las profesiones. Junto a un simpático duende, los más pequeños exploran y conocen diversos rincones mágicos del planeta.",
+      "inicio": "2026-12-06T13:00:00",
+      "fin": "2026-12-06T13:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mithyelexplorador.jpg"
+    },
+    {
+      "titulo": "Tripulantes",
+      "descripcion": "Se trata de un espacio lleno de juegos, datos, enseñanzas y entretenidos desafíos, donde los más pequeños deberán ir descifrando pistas para alcanzar metas y divertidos logros.",
+      "inicio": "2026-12-06T13:30:00",
+      "fin": "2026-12-06T14:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0301_fallback.jpg"
     }
   ]
 }

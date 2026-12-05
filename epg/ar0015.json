@@ -1,116 +1,95 @@
 {
   "actual": {
-    "titulo": "Una batalla tras otra",
-    "descripcion": "El debate necesario para combatir la desinformación y acercarse a la verdad.",
-    "inicio": "2026-12-04T04:30:00",
-    "fin": "2026-12-04T06:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/unabatallatrasotra.jpg"
+    "titulo": "La robineta",
+    "descripcion": "Un recorrido en vivo por los lugares mas sorprendentes con el estilo único de su conductor.",
+    "inicio": "2026-12-05T13:00:00",
+    "fin": "2026-12-05T16:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/larobineta.jpg"
   },
   "siguiente": {
-    "titulo": "Pre mañana",
-    "descripcion": "El clima, el tránsito y todo lo que tenés que saber para arrancar el día.",
-    "inicio": "2026-12-04T06:00:00",
-    "fin": "2026-12-04T06:45:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/premanana.jpg"
+    "titulo": "+Noticias Finde",
+    "descripcion": "Cuando la tarde se pone en marcha, te contamos todo lo que necesitás saber.",
+    "inicio": "2026-12-05T16:00:00",
+    "fin": "2026-12-05T20:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
   },
   "lista": [
     {
-      "titulo": "Una batalla tras otra",
-      "descripcion": "El debate necesario para combatir la desinformación y acercarse a la verdad.",
-      "inicio": "2026-12-04T04:30:00",
-      "fin": "2026-12-04T06:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/unabatallatrasotra.jpg"
+      "titulo": "La robineta",
+      "descripcion": "Un recorrido en vivo por los lugares mas sorprendentes con el estilo único de su conductor.",
+      "inicio": "2026-12-05T13:00:00",
+      "fin": "2026-12-05T16:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/larobineta.jpg"
     },
     {
-      "titulo": "Pre mañana",
-      "descripcion": "El clima, el tránsito y todo lo que tenés que saber para arrancar el día.",
-      "inicio": "2026-12-04T06:00:00",
-      "fin": "2026-12-04T06:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/premanana.jpg"
-    },
-    {
-      "titulo": "Mañana mías",
-      "descripcion": "Un programa dinámico que acompaña tus mañanas con entretenimiento y rigor periodístico.",
-      "inicio": "2026-12-04T06:45:00",
-      "fin": "2026-12-04T10:00:00",
+      "titulo": "+Noticias Finde",
+      "descripcion": "Cuando la tarde se pone en marcha, te contamos todo lo que necesitás saber.",
+      "inicio": "2026-12-05T16:00:00",
+      "fin": "2026-12-05T20:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     },
     {
-      "titulo": "Buen día Nación",
-      "descripcion": "Francisco Olivera, Paula Rossi y equipo te acompañan todas las mañanas para vivir la actualidad minuto a minuto.",
-      "inicio": "2026-12-04T10:00:00",
-      "fin": "2026-12-04T13:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/buendianacion.jpg"
+      "titulo": "+Info Sábado",
+      "descripcion": "Las noticias y el análisis justo para entender la realidad.",
+      "inicio": "2026-12-05T20:00:00",
+      "fin": "2026-12-05T23:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/infosabado.jpg"
     },
     {
-      "titulo": "Noticias",
-      "descripcion": "Hugo Machiavelli y Viviana Valles cierran el día informando con responsabilidad sobre los hechos de la jornada.",
-      "inicio": "2026-12-04T13:00:00",
-      "fin": "2026-12-04T15:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
+      "titulo": "Resumen de noticias",
+      "descripcion": "La información más destacada de la semana en un solo programa.",
+      "inicio": "2026-12-05T23:30:00",
+      "fin": "2026-12-06T00:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/resumendenoticias.jpg"
     },
     {
-      "titulo": "Código Nación",
-      "descripcion": "La información más caliente contrastada con la frialdad de los datos.",
-      "inicio": "2026-12-04T15:00:00",
-      "fin": "2026-12-04T17:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/codigonacion.jpg"
+      "titulo": "Especiales - Eventos LN",
+      "descripcion": "La Nación te conecta con las tendencias del sector productivo. Conoce las voces y estrategias de los líderes de la Argentina.",
+      "inicio": "2026-12-06T00:00:00",
+      "fin": "2026-12-06T01:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especialeseventosln.jpg"
     },
     {
-      "titulo": "Clima de época",
-      "descripcion": "Un camino diferente para entender la actualidad.",
-      "inicio": "2026-12-04T17:00:00",
-      "fin": "2026-12-04T18:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/climadeepoca.jpg"
+      "titulo": "La robineta",
+      "descripcion": "Un recorrido en vivo por los lugares mas sorprendentes con el estilo único de su conductor.",
+      "inicio": "2026-12-06T01:00:00",
+      "fin": "2026-12-06T04:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/larobineta.jpg"
     },
     {
-      "titulo": "Siempre +",
-      "descripcion": "Cristina Pérez llega con compromiso, análisis y toda la información que necesitás saber.",
-      "inicio": "2026-12-04T18:30:00",
-      "fin": "2026-12-04T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/siempre.jpg"
+      "titulo": "+Info Sábado",
+      "descripcion": "Las noticias y el análisis justo para entender la realidad.",
+      "inicio": "2026-12-06T04:00:00",
+      "fin": "2026-12-06T06:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/infosabado.jpg"
     },
     {
-      "titulo": "La trama",
-      "descripcion": "Amores y odios de los protagonistas de la política argentina.",
-      "inicio": "2026-12-04T20:00:00",
-      "fin": "2026-12-04T21:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/latrama.jpg"
+      "titulo": "Hambre de futuro",
+      "descripcion": "La periodista Micaela Urdinez recorre el país para conocer las realidades y los sueños de los niños que viven en las comunidades más vulnerables.",
+      "inicio": "2026-12-06T06:00:00",
+      "fin": "2026-12-06T07:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hambredefuturo.jpg"
     },
     {
-      "titulo": "Una batalla tras otra",
-      "descripcion": "El debate necesario para combatir la desinformación y acercarse a la verdad.",
-      "inicio": "2026-12-04T21:30:00",
-      "fin": "2026-12-04T23:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/unabatallatrasotra.jpg"
+      "titulo": "+ Mañana",
+      "descripcion": "La mejor compañía para arrancar el fin de semana bien informado.",
+      "inicio": "2026-12-06T07:00:00",
+      "fin": "2026-12-06T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/manana.jpg"
     },
     {
-      "titulo": "Caso abierto",
-      "descripcion": "Relato detallado y análisis profundo de los casos más enigmáticos que conmovieron al país.",
-      "inicio": "2026-12-04T23:00:00",
-      "fin": "2026-12-05T00:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/casoabierto.jpg"
-    },
-    {
-      "titulo": "Mañana mías",
-      "descripcion": "Un programa dinámico que acompaña tus mañanas con entretenimiento y rigor periodístico.",
-      "inicio": "2026-12-05T00:00:00",
-      "fin": "2026-12-05T03:00:00",
+      "titulo": "+Info finde",
+      "descripcion": "Noticias, móviles, actualidad y color para vivir el finde bien informado.",
+      "inicio": "2026-12-06T09:00:00",
+      "fin": "2026-12-06T13:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     },
     {
-      "titulo": "La trama",
-      "descripcion": "Amores y odios de los protagonistas de la política argentina.",
-      "inicio": "2026-12-05T03:00:00",
-      "fin": "2026-12-05T04:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/latrama.jpg"
-    },
-    {
-      "titulo": "Una batalla tras otra",
-      "descripcion": "El debate necesario para combatir la desinformación y acercarse a la verdad.",
-      "inicio": "2026-12-05T04:00:00",
-      "fin": "2026-12-05T06:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/unabatallatrasotra.jpg"
+      "titulo": "La robineta",
+      "descripcion": "Un recorrido en vivo por los lugares mas sorprendentes con el estilo único de su conductor.",
+      "inicio": "2026-12-06T13:00:00",
+      "fin": "2026-12-06T16:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/larobineta.jpg"
     }
   ]
 }
