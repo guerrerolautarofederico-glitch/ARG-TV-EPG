@@ -1,66 +1,73 @@
 {
   "actual": {
-    "titulo": "Fútbol a lo Grande",
-    "descripcion": "Primera edición con toda la información deportiva nacional e internacional.",
-    "inicio": "2026-12-05T12:00:00",
-    "fin": "2026-12-05T14:00:00",
+    "titulo": "Fútbol a lo Grande - Cobertura Deportiva",
+    "descripcion": "Transmisión deportiva, previa y análisis de los partidos de la fecha.",
+    "inicio": "2026-12-06T14:00:00",
+    "fin": "2026-12-06T20:00:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
   },
   "siguiente": {
-    "titulo": "Fútbol a lo Grande - Cobertura Deportiva",
-    "descripcion": "Transmisión deportiva, previa y análisis de los partidos de la fecha.",
-    "inicio": "2026-12-05T14:00:00",
-    "fin": "2026-12-05T20:00:00",
+    "titulo": "Noche Monumental",
+    "descripcion": "Resumen de noticias, música y repeticiones destacadas.",
+    "inicio": "2026-12-06T20:00:00",
+    "fin": "2026-12-07T00:00:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
   },
   "lista": [
     {
-      "titulo": "Fútbol a lo Grande",
-      "descripcion": "Primera edición con toda la información deportiva nacional e internacional.",
-      "inicio": "2026-12-05T12:00:00",
-      "fin": "2026-12-05T14:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
       "titulo": "Fútbol a lo Grande - Cobertura Deportiva",
       "descripcion": "Transmisión deportiva, previa y análisis de los partidos de la fecha.",
-      "inicio": "2026-12-05T14:00:00",
-      "fin": "2026-12-05T20:00:00",
+      "inicio": "2026-12-06T14:00:00",
+      "fin": "2026-12-06T20:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     },
     {
       "titulo": "Noche Monumental",
       "descripcion": "Resumen de noticias, música y repeticiones destacadas.",
-      "inicio": "2026-12-05T20:00:00",
-      "fin": "2026-12-06T00:00:00",
+      "inicio": "2026-12-06T20:00:00",
+      "fin": "2026-12-07T00:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     },
     {
       "titulo": "Madrugada Monumental",
       "descripcion": "Música, resúmenes y retransmisiones de Monumental 1080 AM.",
-      "inicio": "2026-12-06T00:00:00",
-      "fin": "2026-12-06T06:00:00",
+      "inicio": "2026-12-07T00:00:00",
+      "fin": "2026-12-07T05:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     },
     {
-      "titulo": "La Lupa Fin de Semana",
-      "descripcion": "Edición especial de noticias, análisis y actualidad del fin de semana.",
-      "inicio": "2026-12-06T06:00:00",
-      "fin": "2026-12-06T09:00:00",
+      "titulo": "Monumental AM",
+      "descripcion": "Primeros espacios informativos y resumen de noticias de la jornada.",
+      "inicio": "2026-12-07T05:00:00",
+      "fin": "2026-12-07T07:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     },
     {
-      "titulo": "Monumental Fin de Semana",
-      "descripcion": "Actualidad, entretenimiento y flashes informativos en Monumental TV.",
-      "inicio": "2026-12-06T09:00:00",
-      "fin": "2026-12-06T12:00:00",
+      "titulo": "La Lupa",
+      "descripcion": "Noticias, actualidad y debate político para arrancar el día.",
+      "inicio": "2026-12-07T07:00:00",
+      "fin": "2026-12-07T09:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Va con Onda",
+      "descripcion": "Información general, entrevistas y análisis de la actualidad nacional.",
+      "inicio": "2026-12-07T09:30:00",
+      "fin": "2026-12-07T11:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     },
     {
       "titulo": "Fútbol a lo Grande",
       "descripcion": "Primera edición con toda la información deportiva nacional e internacional.",
-      "inicio": "2026-12-06T12:00:00",
-      "fin": "2026-12-06T14:00:00",
+      "inicio": "2026-12-07T11:30:00",
+      "fin": "2026-12-07T14:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "En Voz Alta",
+      "descripcion": "Actualidad, entrevistas y análisis de la tarde en Monumental.",
+      "inicio": "2026-12-07T14:00:00",
+      "fin": "2026-12-07T16:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     }
   ]

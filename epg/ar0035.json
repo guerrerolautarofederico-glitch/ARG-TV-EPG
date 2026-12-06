@@ -2,58 +2,72 @@
   "actual": {
     "titulo": "Lo Mejor de la Semana",
     "descripcion": "Selección y repetición de los mejores contenidos del canal.",
-    "inicio": "2026-12-05T13:30:00",
-    "fin": "2026-12-05T18:00:00",
+    "inicio": "2026-12-06T13:00:00",
+    "fin": "2026-12-06T18:00:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
   },
   "siguiente": {
     "titulo": "Especiales +Perfil",
     "descripcion": "Selección y repetición de los mejores contenidos del canal.",
-    "inicio": "2026-12-05T18:00:00",
-    "fin": "2026-12-05T23:59:00",
+    "inicio": "2026-12-06T18:00:00",
+    "fin": "2026-12-06T23:59:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
   },
   "lista": [
     {
       "titulo": "Lo Mejor de la Semana",
       "descripcion": "Selección y repetición de los mejores contenidos del canal.",
-      "inicio": "2026-12-05T13:30:00",
-      "fin": "2026-12-05T18:00:00",
+      "inicio": "2026-12-06T13:00:00",
+      "fin": "2026-12-06T18:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     },
     {
       "titulo": "Especiales +Perfil",
       "descripcion": "Selección y repetición de los mejores contenidos del canal.",
-      "inicio": "2026-12-05T18:00:00",
-      "fin": "2026-12-05T23:59:00",
+      "inicio": "2026-12-06T18:00:00",
+      "fin": "2026-12-06T23:59:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     },
     {
       "titulo": "Cierre de transmisiones",
       "descripcion": "El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.",
-      "inicio": "2026-12-05T23:59:00",
-      "fin": "2026-12-06T00:00:00",
+      "inicio": "2026-12-06T23:59:00",
+      "fin": "2026-12-07T00:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
     },
     {
       "titulo": "Programación trasnoche",
       "descripcion": "Selección y repetición de los mejores contenidos del canal.",
-      "inicio": "2026-12-06T00:00:00",
-      "fin": "2026-12-06T08:00:00",
+      "inicio": "2026-12-07T00:00:00",
+      "fin": "2026-12-07T06:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/programaciontrasnoche.jpg"
+    },
+    {
+      "titulo": "La mañana informativa",
+      "descripcion": "Espacio informativo en el que se abordan los acontecimientos más relevantes de la actualidad, datos de servicios como el tiempo y el tráfico vehicular.",
+      "inicio": "2026-12-07T06:00:00",
+      "fin": "2026-12-07T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lamananainformativa.jpg"
+    },
+    {
+      "titulo": "Longobardi",
+      "descripcion": "Noticias, análisis y entrevistas con la conducción de Marcelo Longobardi.",
+      "inicio": "2026-12-07T08:00:00",
+      "fin": "2026-12-07T10:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     },
     {
       "titulo": "Modo Fontevecchia",
       "descripcion": "Periodismo y análisis de la realidad política, económica y social, conducido por Jorge Fontevecchia.",
-      "inicio": "2026-12-06T08:00:00",
-      "fin": "2026-12-06T13:00:00",
+      "inicio": "2026-12-07T10:00:00",
+      "fin": "2026-12-07T13:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/modofontevecchia.jpg"
     },
     {
-      "titulo": "Lo Mejor de la Semana",
-      "descripcion": "Selección y repetición de los mejores contenidos del canal.",
-      "inicio": "2026-12-06T13:00:00",
-      "fin": "2026-12-06T18:00:00",
+      "titulo": "Ronda de Investigación",
+      "descripcion": "Investigaciones periodísticas y análisis profundo con la conducción de Natalia Volosin.",
+      "inicio": "2026-12-07T13:00:00",
+      "fin": "2026-12-07T14:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     }
   ]

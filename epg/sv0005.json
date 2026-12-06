@@ -1,186 +1,137 @@
 {
   "actual": {
-    "titulo": "El Conciertazo",
-    "descripcion": "Espacio de música clásica dirigido a los más jóvenes, con un enfoque ameno y divertido que permite cautivar a niñas y niños sobre la música docta.",
-    "inicio": "2026-12-05T13:00:00",
-    "fin": "2026-12-05T14:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elconciertazo.jpg"
-  },
-  "siguiente": {
     "titulo": "El correcaminos",
     "descripcion": "En las desiertas carreteras del desierto al suroeste de Estados Unidos, Wile E. Coyote agota cada una de sus ideas, todas fallidas, para lograr atrapar al mega veloz Correcaminos. Ambos viven en una constante persecución.",
-    "inicio": "2026-12-05T14:00:00",
-    "fin": "2026-12-05T14:30:00",
+    "inicio": "2026-12-06T14:00:00",
+    "fin": "2026-12-06T14:30:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elcorrecaminos.jpg"
+  },
+  "siguiente": {
+    "titulo": "Don Gato y su pandilla",
+    "descripcion": "Don Gato es el líder de un grupo de gatos de callejón de Nueva York, que siempre busca salirse con la suya.",
+    "inicio": "2026-12-06T14:30:00",
+    "fin": "2026-12-06T15:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/dongatoysupandilla.jpg"
   },
   "lista": [
     {
-      "titulo": "El Conciertazo",
-      "descripcion": "Espacio de música clásica dirigido a los más jóvenes, con un enfoque ameno y divertido que permite cautivar a niñas y niños sobre la música docta.",
-      "inicio": "2026-12-05T13:00:00",
-      "fin": "2026-12-05T14:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elconciertazo.jpg"
-    },
-    {
       "titulo": "El correcaminos",
       "descripcion": "En las desiertas carreteras del desierto al suroeste de Estados Unidos, Wile E. Coyote agota cada una de sus ideas, todas fallidas, para lograr atrapar al mega veloz Correcaminos. Ambos viven en una constante persecución.",
-      "inicio": "2026-12-05T14:00:00",
-      "fin": "2026-12-05T14:30:00",
+      "inicio": "2026-12-06T14:00:00",
+      "fin": "2026-12-06T14:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elcorrecaminos.jpg"
     },
     {
       "titulo": "Don Gato y su pandilla",
       "descripcion": "Don Gato es el líder de un grupo de gatos de callejón de Nueva York, que siempre busca salirse con la suya.",
-      "inicio": "2026-12-05T14:30:00",
-      "fin": "2026-12-05T15:00:00",
+      "inicio": "2026-12-06T14:30:00",
+      "fin": "2026-12-06T15:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/dongatoysupandilla.jpg"
     },
     {
       "titulo": "El triángulo",
       "descripcion": "Un millonario está preocupado por el número de barcos que está perdiendo en el Triángulo de las Bermudas. Por eso organiza una expedición un equipo de profesionales. Si el equipo tiene éxito, cada uno recibirá cinco millones de dólares.",
-      "inicio": "2026-12-05T15:00:00",
-      "fin": "2026-12-05T16:00:00",
+      "inicio": "2026-12-06T15:00:00",
+      "fin": "2026-12-06T16:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/eltriangulo.jpg"
     },
     {
       "titulo": "El show de Tom y Jerry",
       "descripcion": "¡Acompaña a Tom y Jerry en el show en el que vivirán nuevas y divertidísimas aventuras mientras pelean por su territorio! Este travieso dúo está listo para volver a la acción con nuevas diabluras. ¿Los atraparán esta vez?",
-      "inicio": "2026-12-05T16:00:00",
-      "fin": "2026-12-05T17:00:00",
+      "inicio": "2026-12-06T16:00:00",
+      "fin": "2026-12-06T17:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elshowdetomyjerry.jpg"
     },
     {
       "titulo": "Los cinco ángeles de Dios",
       "descripcion": "Espacio de contenido religioso.",
-      "inicio": "2026-12-05T17:00:00",
-      "fin": "2026-12-05T17:15:00",
+      "inicio": "2026-12-06T17:00:00",
+      "fin": "2026-12-06T17:15:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     },
     {
       "titulo": "Factor miedo",
       "descripcion": "Competencia entre seis participantes que tratan de superar desafíos repugnantes, de miedo y de resistencia, por un premio de hasta cincuenta mil dólares.",
-      "inicio": "2026-12-05T17:15:00",
-      "fin": "2026-12-05T18:00:00",
+      "inicio": "2026-12-06T17:15:00",
+      "fin": "2026-12-06T18:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     },
     {
       "titulo": "Comisario Rex",
       "descripcion": "Esta es la historia de un perro que trabaja para la policía, resolviendo los casos más extraordinarios. En compañía de Marc y de Niki, deberá enfrentar una serie de situaciones peligrosas en su lucha contra el crimen.",
-      "inicio": "2026-12-05T18:00:00",
-      "fin": "2026-12-05T19:00:00",
+      "inicio": "2026-12-06T18:00:00",
+      "fin": "2026-12-06T19:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/comisariorex.jpg"
     },
     {
       "titulo": "Los hombres de Paco",
       "descripcion": "La historia de la familia del inspector Paco Miranda, que es trasladado a la comisaría de San Antonio, junto a los subinspectores y amigos, Lucas y Mariano.",
-      "inicio": "2026-12-05T19:00:00",
-      "fin": "2026-12-05T20:00:00",
+      "inicio": "2026-12-06T19:00:00",
+      "fin": "2026-12-06T20:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/loshombresdepaco.jpg"
     },
     {
       "titulo": "El novato",
       "descripcion": "En una edad en la que la mayoría de la gente está en el momento culminante de su carrera, Nolan deja de lado su cómoda vida pueblerina y se muda a Los Ángeles para hacer realidad su sueño de ser policía.",
-      "inicio": "2026-12-05T20:00:00",
-      "fin": "2026-12-05T21:00:00",
+      "inicio": "2026-12-06T20:00:00",
+      "fin": "2026-12-06T21:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elnovato.jpg"
     },
     {
-      "titulo": "Amor de peluche",
-      "descripcion": "El único amigo de la pequeña Laney era su perro Aussie, un adorable perro callejero, hasta el día en que conoció a Ted, un oso de peluche muy especial. Cuando Teddy desaparece, el valiente Aussie se hace cargo de devolverlo a su dueña.",
-      "inicio": "2026-12-05T21:00:00",
-      "fin": "2026-12-05T22:30:00",
+      "titulo": "Pizarrón deportivo",
+      "descripcion": "Análisis y comentarios sobre las distintas disciplinas competitivas, en este espacio que también te brinda contenido nacional e internacional enfocado en la participación y opinión del televidente.",
+      "inicio": "2026-12-06T21:00:00",
+      "fin": "2026-12-06T22:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     },
     {
       "titulo": "Noticiero hechos - Fin de semana",
       "descripcion": "Presentamos detalladamente los acontecimientos con un enfoque profesional, pluralista y objetivo, a la vanguardia de la actualidad, con el propósito de satisfacer el derecho de información de los ciudadanos.",
-      "inicio": "2026-12-05T22:30:00",
-      "fin": "2026-12-05T23:30:00",
+      "inicio": "2026-12-06T22:30:00",
+      "fin": "2026-12-06T23:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     },
     {
-      "titulo": "Lucha Libre TNA",
-      "descripcion": "Vive lo más emocionante de los encuentros de lucha organizados por Total Nonstop Action Wrestling. A través del espacio, el público podrá disfrutar de los combates más emocionantes junto a los luchadores de mayor nivel.",
-      "inicio": "2026-12-05T23:30:00",
-      "fin": "2026-12-06T02:15:00",
+      "titulo": "Al sur de la frontera",
+      "descripcion": "Analizamos la inmigración ilegal desde diversas aristas y en toda su complejidad. Debatimos las causas que llevan a una persona a aspirar al sueño americano, abordamos el drama humano que conlleva y las consecuencias políticas de esto.",
+      "inicio": "2026-12-06T23:30:00",
+      "fin": "2026-12-07T00:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     },
     {
-      "titulo": "Alto al crimen",
-      "descripcion": "Ciclo que emite reportajes de operativos policiales contra la delincuencia, drogas y terrorismo con el fin de mantener informada a la población.",
-      "inicio": "2026-12-06T02:15:00",
-      "fin": "2026-12-06T03:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+      "titulo": "Smitty",
+      "descripcion": "Smitty es un perro abandonado y Ben es un joven problemático que pasa sus vacaciones en la granja de su abuelo, para evitar ir a la correccional. No es fácil para Ben adaptarse, pero tiene la ayuda de su abuelo, un vecino y el perro.",
+      "inicio": "2026-12-07T00:30:00",
+      "fin": "2026-12-07T02:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/smitty.jpg"
+    },
+    {
+      "titulo": "Mar de plástico",
+      "descripcion": "Investigación del asesinato de Ainhoa, hija de la alcaldesa de un pueblo del sur de España, donde conviven diversas culturas.",
+      "inicio": "2026-12-07T02:30:00",
+      "fin": "2026-12-07T03:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mardeplastico.jpg"
     },
     {
       "titulo": "Cierre de transmisiones",
       "descripcion": "El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.",
-      "inicio": "2026-12-06T03:00:00",
-      "fin": "2026-12-06T09:00:00",
+      "inicio": "2026-12-07T03:00:00",
+      "fin": "2026-12-07T08:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
     },
     {
-      "titulo": "3, 2, 1, ¡Vamos!",
-      "descripcion": "Algunos de los personajes más queridos del mundo de Plaza Sésamo, reunidos en esta serie. Cada episodio incluye segmentos de Juega Conmigo Sésamo y El Mundo de Archibaldo, entre otros.",
-      "inicio": "2026-12-06T09:00:00",
-      "fin": "2026-12-06T09:30:00",
+      "titulo": "Noticiero Hechos A. M",
+      "descripcion": "Un completo equipo de periodistas listos para brindarle lo último en el acontecer nacional e internacional de la manera más oportuna. Reporte del tráfico, clima, noticias de última hora y la entrevista con temas de suma importancia.",
+      "inicio": "2026-12-07T08:30:00",
+      "fin": "2026-12-07T11:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     },
     {
-      "titulo": "Beyblade",
-      "descripcion": "Tyson es fanático de las batallas de Beyblade, fabulosas competencias en las que debe demostrar sus habilidades en el uso del trompo. Dispuesto a convertirse en el gran campeón, decide buscar en sus antepasados japoneses el secreto.",
-      "inicio": "2026-12-06T09:30:00",
-      "fin": "2026-12-06T10:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/beyblade.jpg"
-    },
-    {
-      "titulo": "Los defensores Di Gata",
-      "descripcion": "Sigue las aventuras de un cuarteto de guerreros en el combate contra el maléfico Orden del Infinito. Gracias a la ayuda de poderosos guardianes, nuestros héroes van a luchar para que las cuatro piedras puras estén seguras.",
-      "inicio": "2026-12-06T10:00:00",
-      "fin": "2026-12-06T10:30:00",
+      "titulo": "Hola El Salvador",
+      "descripcion": "Magazine matutino con un variado contenido y las mejores secciones de las manos de dinámicos presentadores.",
+      "inicio": "2026-12-07T11:30:00",
+      "fin": "2026-12-07T16:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Heidi",
-      "descripcion": "Heidi es una alegre y charlatana huérfana de ocho años que vive con su abuelo en el idílico escenario de los Alpes Suizos. Heidi hace amistades rápidamente, y todo el mundo sabe que puede confiar en ella cuando precisa ayuda.",
-      "inicio": "2026-12-06T10:30:00",
-      "fin": "2026-12-06T11:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heidi.jpg"
-    },
-    {
-      "titulo": "Bakugan",
-      "descripcion": "No te pierdas cómo Dan y sus amigos pelean con todas sus fuerzas contra Masquerade y Hal-G. ¿Podrán Dan y Drago llegar hasta el final?",
-      "inicio": "2026-12-06T11:00:00",
-      "fin": "2026-12-06T11:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bakugan.jpg"
-    },
-    {
-      "titulo": "Plaza Sésamo",
-      "descripcion": "Serie infantil para niños en edad preescolar, donde se combinan la educación y el entretenimiento para que los pequeños puedan desarrollar sus habilidades cognitivas, sociales y emocionales.",
-      "inicio": "2026-12-06T11:30:00",
-      "fin": "2026-12-06T12:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/plazasesamo.jpg"
-    },
-    {
-      "titulo": "Medabots",
-      "descripcion": "En un mundo donde los robots son compañeros de batalla, un niño y su Medabot viven combates llenos de humor, amistad y aventura.",
-      "inicio": "2026-12-06T12:00:00",
-      "fin": "2026-12-06T12:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/medabots.jpg"
-    },
-    {
-      "titulo": "Kamen Rider",
-      "descripcion": "Un cyborg con forma de saltamontes y en motocicleta lucha contra la organización malvada que lo transformó por sus malas acciones.",
-      "inicio": "2026-12-06T12:30:00",
-      "fin": "2026-12-06T13:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/kamenrider.jpg"
-    },
-    {
-      "titulo": "Saber y ganar",
-      "descripcion": "En la edición de sábados y domingos, el espacio adopta una mecánica diferente de la edición diaria: un mayor número de concursantes, diferentes retos y pruebas por equipos marcan la diferencia.",
-      "inicio": "2026-12-06T13:00:00",
-      "fin": "2026-12-06T14:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/saberyganar.jpg"
     }
   ]
 }
