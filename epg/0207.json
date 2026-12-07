@@ -1,214 +1,228 @@
 {
   "actual": {
-    "titulo": "🔴 CHV noticias tarde",
-    "descripcion": "En vivo ║ La más completa información de los principales acontecimientos que están marcando la jornada, con despachos y móviles en directo desde el lugar de los hechos.",
-    "inicio": "2026-12-06T13:00:00",
-    "fin": "2026-12-06T14:45:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chvnoticiastarde.jpg"
-  },
-  "siguiente": {
     "titulo": "Reportajes CHV Noticias",
     "descripcion": "Un espacio que presenta los reportajes que han marcardo la agenda de noticias en las últimas semanas. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.",
-    "inicio": "2026-12-06T14:45:00",
-    "fin": "2026-12-06T15:00:00",
+    "inicio": "2026-12-07T16:00:00",
+    "fin": "2026-12-07T17:00:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/reportajeschvnoticias.jpg"
+  },
+  "siguiente": {
+    "titulo": "🔴 Hoy en el mundo",
+    "descripcion": "En vivo ║ Todas las informaciones y noticias internacionales junto a Rafael Cavada.",
+    "inicio": "2026-12-07T17:00:00",
+    "fin": "2026-12-07T17:30:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hoyenelmundo.jpg"
   },
   "lista": [
     {
-      "titulo": "🔴 CHV noticias tarde",
-      "descripcion": "En vivo ║ La más completa información de los principales acontecimientos que están marcando la jornada, con despachos y móviles en directo desde el lugar de los hechos.",
-      "inicio": "2026-12-06T13:00:00",
-      "fin": "2026-12-06T14:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chvnoticiastarde.jpg"
-    },
-    {
       "titulo": "Reportajes CHV Noticias",
       "descripcion": "Un espacio que presenta los reportajes que han marcardo la agenda de noticias en las últimas semanas. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.",
-      "inicio": "2026-12-06T14:45:00",
-      "fin": "2026-12-06T15:00:00",
+      "inicio": "2026-12-07T16:00:00",
+      "fin": "2026-12-07T17:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/reportajeschvnoticias.jpg"
     },
     {
-      "titulo": "Espectacular CHV Noticias",
-      "descripcion": "Repetición ║ Todas las noticias del cine, la música y el espectáculo junto a Humberto Sichel.",
-      "inicio": "2026-12-06T15:00:00",
-      "fin": "2026-12-06T15:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0207_fallback.jpg"
+      "titulo": "🔴 Hoy en el mundo",
+      "descripcion": "En vivo ║ Todas las informaciones y noticias internacionales junto a Rafael Cavada.",
+      "inicio": "2026-12-07T17:00:00",
+      "fin": "2026-12-07T17:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hoyenelmundo.jpg"
     },
     {
-      "titulo": "CHV futuro",
-      "descripcion": "Noticias e historias de ciencia, tecnología y combate a la crisis climática. Datos de salud, calidad de vida y mucho más.",
-      "inicio": "2026-12-06T15:30:00",
-      "fin": "2026-12-06T16:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chvfuturo.jpg"
+      "titulo": "🔴 Avance - CHV noticias PM",
+      "descripcion": "En vivo ║ Actualización de las noticias que han marcado la jornada con el estilo propio de CHV Noticias junto a Pablo Torres.",
+      "inicio": "2026-12-07T17:30:00",
+      "fin": "2026-12-07T18:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/avancechvnoticiaspm.jpg"
     },
     {
-      "titulo": "Team Chile al día",
-      "descripcion": "Espacio de conversación para conocer en profundidad a los protagonistas del deporte chileno.",
-      "inicio": "2026-12-06T16:30:00",
-      "fin": "2026-12-06T17:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0207_fallback.jpg"
+      "titulo": "🔴 Deportes en CHV Noticias",
+      "descripcion": "En vivo ║ Todas las novedades e informaciones deportivas del día para los amantes de las diversas disciplinas. A través del espacio, los fanáticos podrán informarse sobre competencias, eventos, partidos, jugadas y mucho más.",
+      "inicio": "2026-12-07T18:00:00",
+      "fin": "2026-12-07T18:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/deportesenchvnoticias.jpg"
     },
     {
-      "titulo": "Bolsillo - CHV Noticias",
-      "descripcion": "Un programa de contenido informativo con un resumen económico semanal, para entender cómo gastar y en qué gastar en el que se desarrollan notas de consumo y consejos prácticos para ayudar a la economía del individual y, también, del hogar.",
-      "inicio": "2026-12-06T17:00:00",
-      "fin": "2026-12-06T18:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0207_fallback.jpg"
-    },
-    {
-      "titulo": "CHV Noticias te ayuda",
-      "descripcion": "Repetición ║ Segmento informativo para orientar a la ciudadanía en trámites, derechos, economía doméstica y servicios.",
-      "inicio": "2026-12-06T18:00:00",
-      "fin": "2026-12-06T18:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chvnoticiasteayuda.jpg"
-    },
-    {
-      "titulo": "Hoy en el mundo - Resumen semanal",
-      "descripcion": "Sofía Norman acerca el resumen semanal con los más importante del acontecer internacional.",
-      "inicio": "2026-12-06T18:30:00",
-      "fin": "2026-12-06T19:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0207_fallback.jpg"
-    },
-    {
-      "titulo": "Pelota al piso",
-      "descripcion": "Un pódcast de conversación para conocer en profundidad a los protagonistas del deporte nacional.",
-      "inicio": "2026-12-06T19:00:00",
-      "fin": "2026-12-06T19:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pelotaalpiso.jpg"
-    },
-    {
-      "titulo": "CHV futuro",
-      "descripcion": "Noticias e historias de ciencia, tecnología y combate a la crisis climática. Datos de salud, calidad de vida y mucho más.",
-      "inicio": "2026-12-06T19:30:00",
-      "fin": "2026-12-06T20:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chvfuturo.jpg"
-    },
-    {
-      "titulo": "Reportajes CHV Noticias",
-      "descripcion": "Un espacio que presenta los reportajes que han marcardo la agenda de noticias en las últimas semanas. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.",
-      "inicio": "2026-12-06T20:30:00",
-      "fin": "2026-12-06T21:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/reportajeschvnoticias.jpg"
+      "titulo": "🔴 CHV Noticias PM",
+      "descripcion": "En vivo ║ Actualización de las noticias que han marcado la jornada con el estilo propio de CHV Noticias junto a Pablo Torres.",
+      "inicio": "2026-12-07T18:30:00",
+      "fin": "2026-12-07T20:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chvnoticiaspm.jpg"
     },
     {
       "titulo": "🔴 CHV noticias central",
       "descripcion": "En vivo ║ Todas las noticias de Chile y el mundo tratadas con seriedad, rigurosidad, profundidad y objetividad, con los temas que de verdad le interesan a la gente y un punto de vista crítico e independiente.",
-      "inicio": "2026-12-06T21:00:00",
-      "fin": "2026-12-06T22:30:00",
+      "inicio": "2026-12-07T20:00:00",
+      "fin": "2026-12-07T22:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chvnoticiascentral.jpg"
     },
     {
-      "titulo": "La entrevista de Macarena Pizarro • Cristián Donoso",
-      "descripcion": "Cristián Donoso | Macarena Pizarro entrevista a diversas personalidades.",
-      "inicio": "2026-12-06T22:30:00",
-      "fin": "2026-12-06T23:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/laentrevistademacarenapizarro.jpg"
+      "titulo": "Hoy en el mundo",
+      "descripcion": "Repetición ║ Todas las informaciones y noticias internacionales junto a Rafael Cavada.",
+      "inicio": "2026-12-07T22:30:00",
+      "fin": "2026-12-07T23:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hoyenelmundo.jpg"
     },
     {
-      "titulo": "Reportajes CHV Noticias",
-      "descripcion": "Un espacio que presenta los reportajes que han marcardo la agenda de noticias en las últimas semanas. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.",
-      "inicio": "2026-12-06T23:00:00",
-      "fin": "2026-12-07T00:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/reportajeschvnoticias.jpg"
+      "titulo": "🔴 CHV Noticias informa",
+      "descripcion": "En vivo ║ Resumen completo de las informaciones nacionales e internacionales que marcaron el día y la actualización de todo lo que ocurre durante la noche con la conducción de Pablo Torres para que ningún chileno se quede afuera de lo que tiene que saber.",
+      "inicio": "2026-12-07T23:00:00",
+      "fin": "2026-12-08T00:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0207_fallback.jpg"
     },
     {
       "titulo": "Team Chile al día",
       "descripcion": "Espacio de conversación para conocer en profundidad a los protagonistas del deporte chileno.",
-      "inicio": "2026-12-07T00:00:00",
-      "fin": "2026-12-07T00:30:00",
+      "inicio": "2026-12-08T00:00:00",
+      "fin": "2026-12-08T00:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0207_fallback.jpg"
     },
     {
-      "titulo": "Hoy en el mundo - Resumen semanal",
-      "descripcion": "Sofía Norman acerca el resumen semanal con los más importante del acontecer internacional.",
-      "inicio": "2026-12-07T00:30:00",
-      "fin": "2026-12-07T01:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0207_fallback.jpg"
+      "titulo": "Reportajes CHV Noticias",
+      "descripcion": "Repetición ║ Un espacio que presenta los reportajes que han marcardo la agenda de noticias en las últimas semanas. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.",
+      "inicio": "2026-12-08T00:30:00",
+      "fin": "2026-12-08T01:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/reportajeschvnoticias.jpg"
     },
     {
       "titulo": "Espectacular CHV Noticias",
       "descripcion": "Repetición ║ Todas las noticias del cine, la música y el espectáculo junto a Humberto Sichel.",
-      "inicio": "2026-12-07T01:00:00",
-      "fin": "2026-12-07T01:30:00",
+      "inicio": "2026-12-08T01:00:00",
+      "fin": "2026-12-08T01:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0207_fallback.jpg"
     },
     {
       "titulo": "CHV futuro",
       "descripcion": "Noticias e historias de ciencia, tecnología y combate a la crisis climática. Datos de salud, calidad de vida y mucho más.",
-      "inicio": "2026-12-07T01:30:00",
-      "fin": "2026-12-07T02:30:00",
+      "inicio": "2026-12-08T01:30:00",
+      "fin": "2026-12-08T02:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chvfuturo.jpg"
     },
     {
       "titulo": "CHV Noticias te ayuda",
       "descripcion": "Repetición ║ Segmento informativo para orientar a la ciudadanía en trámites, derechos, economía doméstica y servicios.",
-      "inicio": "2026-12-07T02:30:00",
-      "fin": "2026-12-07T03:00:00",
+      "inicio": "2026-12-08T02:30:00",
+      "fin": "2026-12-08T03:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chvnoticiasteayuda.jpg"
     },
     {
       "titulo": "Reportajes CHV Noticias",
-      "descripcion": "Un espacio que presenta los reportajes que han marcardo la agenda de noticias en las últimas semanas. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.",
-      "inicio": "2026-12-07T03:00:00",
-      "fin": "2026-12-07T03:30:00",
+      "descripcion": "Repetición ║ Un espacio que presenta los reportajes que han marcardo la agenda de noticias en las últimas semanas. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.",
+      "inicio": "2026-12-08T03:00:00",
+      "fin": "2026-12-08T03:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/reportajeschvnoticias.jpg"
     },
     {
       "titulo": "Pelota al piso",
       "descripcion": "Un pódcast de conversación para conocer en profundidad a los protagonistas del deporte nacional.",
-      "inicio": "2026-12-07T03:30:00",
-      "fin": "2026-12-07T04:00:00",
+      "inicio": "2026-12-08T03:30:00",
+      "fin": "2026-12-08T04:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pelotaalpiso.jpg"
     },
     {
       "titulo": "Bolsillo - CHV Noticias",
       "descripcion": "Un programa de contenido informativo con un resumen económico semanal, para entender cómo gastar y en qué gastar en el que se desarrollan notas de consumo y consejos prácticos para ayudar a la economía del individual y, también, del hogar.",
-      "inicio": "2026-12-07T04:00:00",
-      "fin": "2026-12-07T05:00:00",
+      "inicio": "2026-12-08T04:00:00",
+      "fin": "2026-12-08T05:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0207_fallback.jpg"
     },
     {
       "titulo": "Reportajes CHV Noticias",
       "descripcion": "Un espacio que presenta los reportajes que han marcardo la agenda de noticias en las últimas semanas. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.",
-      "inicio": "2026-12-07T05:00:00",
-      "fin": "2026-12-07T05:30:00",
+      "inicio": "2026-12-08T05:00:00",
+      "fin": "2026-12-08T06:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/reportajeschvnoticias.jpg"
+    },
+    {
+      "titulo": "La entrevista de Macarena Pizarro • María José Ferrada",
+      "descripcion": "Repetición ║ María José Ferrada | Macarena Pizarro entrevista a diversas personalidades.",
+      "inicio": "2026-12-08T06:00:00",
+      "fin": "2026-12-08T06:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/laentrevistademacarenapizarro.jpg"
+    },
+    {
+      "titulo": "La entrevista de Daniel Matamala • Juan Pablo Meneses",
+      "descripcion": "Repetición ║ Juan Pablo Meneses | Daniel Matamala conversa con diversas figuras destacadas en ámbitos como la política, la cultura, la ciencia y el medio ambiente.",
+      "inicio": "2026-12-08T06:30:00",
+      "fin": "2026-12-08T07:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0207_fallback.jpg"
     },
     {
       "titulo": "🔴 Primera página",
       "descripcion": "En vivo ║ Las noticias más destacadas de la jornada de Chile y el mundo.",
-      "inicio": "2026-12-07T05:30:00",
-      "fin": "2026-12-07T06:30:00",
+      "inicio": "2026-12-08T07:00:00",
+      "fin": "2026-12-08T08:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/primerapagina.jpg"
     },
     {
-      "titulo": "🔴 CHV Noticias AM",
-      "descripcion": "En vivo ║ Matilde Burgos hace un repaso con todas las informaciones de la semana, de manera entretenida y con información en vivo.",
-      "inicio": "2026-12-07T06:30:00",
-      "fin": "2026-12-07T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chvnoticiasam.jpg"
+      "titulo": "Team Chile al día",
+      "descripcion": "Espacio de conversación para conocer en profundidad a los protagonistas del deporte chileno.",
+      "inicio": "2026-12-08T08:00:00",
+      "fin": "2026-12-08T08:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0207_fallback.jpg"
     },
     {
-      "titulo": "🔴 CHV Noticias en la mañana",
-      "descripcion": "En vivo ║ Un espacio para empezar la mañana bien informados.",
-      "inicio": "2026-12-07T08:00:00",
-      "fin": "2026-12-07T09:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chvnoticiasenlamanana.jpg"
+      "titulo": "Pelota al piso",
+      "descripcion": "Un pódcast de conversación para conocer en profundidad a los protagonistas del deporte nacional.",
+      "inicio": "2026-12-08T08:30:00",
+      "fin": "2026-12-08T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pelotaalpiso.jpg"
     },
     {
-      "titulo": "🔴 Alerta CHV noticias AM",
-      "descripcion": "En vivo ║ El análisis más importante de la jornada con la conducción de Marianela Estrada y Patricio Angulo.",
-      "inicio": "2026-12-07T09:30:00",
-      "fin": "2026-12-07T13:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/alertachvnoticiasam.jpg"
+      "titulo": "Reportajes CHV Noticias",
+      "descripcion": "Un espacio que presenta los reportajes que han marcardo la agenda de noticias en las últimas semanas. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.",
+      "inicio": "2026-12-08T09:00:00",
+      "fin": "2026-12-08T10:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/reportajeschvnoticias.jpg"
     },
     {
-      "titulo": "CHV noticias tarde",
-      "descripcion": "La más completa información de los principales acontecimientos que están marcando la jornada, con despachos y móviles en directo desde el lugar de los hechos.",
-      "inicio": "2026-12-07T13:00:00",
-      "fin": "2026-12-07T15:30:00",
+      "titulo": "CHV futuro",
+      "descripcion": "Noticias e historias de ciencia, tecnología y combate a la crisis climática. Datos de salud, calidad de vida y mucho más.",
+      "inicio": "2026-12-08T10:00:00",
+      "fin": "2026-12-08T11:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chvfuturo.jpg"
+    },
+    {
+      "titulo": "Bolsillo - CHV Noticias",
+      "descripcion": "Un programa de contenido informativo con un resumen económico semanal, para entender cómo gastar y en qué gastar en el que se desarrollan notas de consumo y consejos prácticos para ayudar a la economía del individual y, también, del hogar.",
+      "inicio": "2026-12-08T11:00:00",
+      "fin": "2026-12-08T12:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0207_fallback.jpg"
+    },
+    {
+      "titulo": "Espectacular CHV Noticias",
+      "descripcion": "Repetición ║ Todas las noticias del cine, la música y el espectáculo junto a Humberto Sichel.",
+      "inicio": "2026-12-08T12:00:00",
+      "fin": "2026-12-08T12:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0207_fallback.jpg"
+    },
+    {
+      "titulo": "Reportajes CHV Noticias",
+      "descripcion": "Un espacio que presenta los reportajes que han marcardo la agenda de noticias en las últimas semanas. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.",
+      "inicio": "2026-12-08T12:30:00",
+      "fin": "2026-12-08T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/reportajeschvnoticias.jpg"
+    },
+    {
+      "titulo": "🔴 CHV noticias tarde",
+      "descripcion": "En vivo ║ La más completa información de los principales acontecimientos que están marcando la jornada, con despachos y móviles en directo desde el lugar de los hechos.",
+      "inicio": "2026-12-08T13:00:00",
+      "fin": "2026-12-08T15:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chvnoticiastarde.jpg"
+    },
+    {
+      "titulo": "CHV futuro",
+      "descripcion": "Noticias e historias de ciencia, tecnología y combate a la crisis climática. Datos de salud, calidad de vida y mucho más.",
+      "inicio": "2026-12-08T15:30:00",
+      "fin": "2026-12-08T16:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chvfuturo.jpg"
+    },
+    {
+      "titulo": "Team Chile al día",
+      "descripcion": "Espacio de conversación para conocer en profundidad a los protagonistas del deporte chileno.",
+      "inicio": "2026-12-08T16:30:00",
+      "fin": "2026-12-08T17:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0207_fallback.jpg"
     }
   ]
 }

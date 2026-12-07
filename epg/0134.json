@@ -1,171 +1,206 @@
 {
   "actual": {
-    "titulo": "Resumen semanal de noticias",
-    "descripcion": "Un espacio que ofrece un resumen de las noticias más importante de la semana.",
-    "inicio": "2026-12-06T14:00:00",
-    "fin": "2026-12-06T15:00:00",
+    "titulo": "Foco positivo",
+    "descripcion": "Un programa que se enfoca en diversas temáticas con un enfoque positivo con la conducción de la periodista Michele Canales. El principal objetivo de este espacio es charlar y conocer con la comunidad para saber cuáles son sus necesidades.",
+    "inicio": "2026-12-07T16:00:00",
+    "fin": "2026-12-07T17:30:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0134_fallback.jpg"
   },
   "siguiente": {
-    "titulo": "Cinevisión clásico familia",
-    "descripcion": "Un espacio que presenta diversas producciones del séptimo arte para compartir en familia.",
-    "inicio": "2026-12-06T15:00:00",
-    "fin": "2026-12-06T17:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0134_fallback.jpg"
+    "titulo": "Forever",
+    "descripcion": "Espacio musical con una selección de baladas y clásicos románticos de todos los tiempos.",
+    "inicio": "2026-12-07T17:30:00",
+    "fin": "2026-12-07T18:30:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/forever.jpg"
   },
   "lista": [
     {
-      "titulo": "Resumen semanal de noticias",
-      "descripcion": "Un espacio que ofrece un resumen de las noticias más importante de la semana.",
-      "inicio": "2026-12-06T14:00:00",
-      "fin": "2026-12-06T15:00:00",
+      "titulo": "Foco positivo",
+      "descripcion": "Un programa que se enfoca en diversas temáticas con un enfoque positivo con la conducción de la periodista Michele Canales. El principal objetivo de este espacio es charlar y conocer con la comunidad para saber cuáles son sus necesidades.",
+      "inicio": "2026-12-07T16:00:00",
+      "fin": "2026-12-07T17:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0134_fallback.jpg"
     },
     {
-      "titulo": "Cinevisión clásico familia",
-      "descripcion": "Un espacio que presenta diversas producciones del séptimo arte para compartir en familia.",
-      "inicio": "2026-12-06T15:00:00",
-      "fin": "2026-12-06T17:00:00",
+      "titulo": "Forever",
+      "descripcion": "Espacio musical con una selección de baladas y clásicos románticos de todos los tiempos.",
+      "inicio": "2026-12-07T17:30:00",
+      "fin": "2026-12-07T18:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/forever.jpg"
+    },
+    {
+      "titulo": "Yo te acompaño",
+      "descripcion": "Un espacio en el que se abordan distintas temáticas sociales como emprendimientos, salud, deporte, cocina, y muchos más.",
+      "inicio": "2026-12-07T18:30:00",
+      "fin": "2026-12-07T19:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/yoteacompano.jpg"
+    },
+    {
+      "titulo": "En modo podcast",
+      "descripcion": "Un espacio creado para quienes viven, sueñan y respiran emprendimiento. En cada episodio, María José Bon abre conversaciones profundas, honestas y llenas de valor.",
+      "inicio": "2026-12-07T19:30:00",
+      "fin": "2026-12-07T20:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0134_fallback.jpg"
     },
     {
-      "titulo": "Cododocuvisión",
+      "titulo": "Estación AM",
+      "descripcion": "Espacio de música que abarca de los años 60s a los 80s, colocando en pantalla todos los éxitos latinos que las radios AM estrenadas en aquellas décadas, esto acompañado de fotografías del recuerdo Rancagua y la región.",
+      "inicio": "2026-12-07T20:00:00",
+      "fin": "2026-12-07T21:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0134_fallback.jpg"
+    },
+    {
+      "titulo": "Sextavisión noticias",
+      "descripcion": "Manténgase informado sobre todo el acontecer local e internacional.",
+      "inicio": "2026-12-07T21:30:00",
+      "fin": "2026-12-07T22:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0134_fallback.jpg"
+    },
+    {
+      "titulo": "Los protagonistas",
       "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-06T17:00:00",
-      "fin": "2026-12-06T18:00:00",
+      "inicio": "2026-12-07T22:00:00",
+      "fin": "2026-12-07T23:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/losprotagonistas.jpg"
+    },
+    {
+      "titulo": "Cinevisión clásico",
+      "descripcion": "Selección de películas clásicas.",
+      "inicio": "2026-12-07T23:00:00",
+      "fin": "2026-12-08T01:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0134_fallback.jpg"
+    },
+    {
+      "titulo": "Creadores",
+      "descripcion": "Creadores recoge el testimonio de los grandes nombres de la cultura española en primera persona. Los cineastas Isabel Coixet y Fernando Trueba, el artista Antonio López, el cocinero Juan Mari Arzak, los arquitectos internacionales RCR y Patricia Urquiola, el fotógrafo Alberto García-Alix o el escritor Antonio Muñoz Molina hablan de sus experiencias, sus procesos creativos y su visión del mundo.",
+      "inicio": "2026-12-08T01:00:00",
+      "fin": "2026-12-08T01:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0134_fallback.jpg"
+    },
+    {
+      "titulo": "Sextavisión noticias",
+      "descripcion": "Manténgase informado sobre todo el acontecer local e internacional.",
+      "inicio": "2026-12-08T01:30:00",
+      "fin": "2026-12-08T02:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0134_fallback.jpg"
+    },
+    {
+      "titulo": "Cover Land",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-08T02:00:00",
+      "fin": "2026-12-08T03:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0134_fallback.jpg"
+    },
+    {
+      "titulo": "Sin pelos en la lengua",
+      "descripcion": "Espacio de entrevistas a artistas del género urbano y más.",
+      "inicio": "2026-12-08T03:00:00",
+      "fin": "2026-12-08T04:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0134_fallback.jpg"
+    },
+    {
+      "titulo": "Los protagonistas",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-08T04:00:00",
+      "fin": "2026-12-08T05:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/losprotagonistas.jpg"
+    },
+    {
+      "titulo": "Sextavisión noticias",
+      "descripcion": "Manténgase informado sobre todo el acontecer local e internacional.",
+      "inicio": "2026-12-08T05:00:00",
+      "fin": "2026-12-08T05:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0134_fallback.jpg"
+    },
+    {
+      "titulo": "Ochenteando",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-08T05:30:00",
+      "fin": "2026-12-08T06:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ochenteando.jpg"
+    },
+    {
+      "titulo": "Foco positivo",
+      "descripcion": "Un programa que se enfoca en diversas temáticas con un enfoque positivo con la conducción de la periodista Michele Canales. El principal objetivo de este espacio es charlar y conocer con la comunidad para saber cuáles son sus necesidades.",
+      "inicio": "2026-12-08T06:30:00",
+      "fin": "2026-12-08T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0134_fallback.jpg"
+    },
+    {
+      "titulo": "Sextavisión noticias",
+      "descripcion": "Manténgase informado sobre todo el acontecer local e internacional.",
+      "inicio": "2026-12-08T08:00:00",
+      "fin": "2026-12-08T08:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0134_fallback.jpg"
+    },
+    {
+      "titulo": "Conversando",
+      "descripcion": "Entrevistas con las grandes personalidades del momento.",
+      "inicio": "2026-12-08T08:30:00",
+      "fin": "2026-12-08T09:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0134_fallback.jpg"
+    },
+    {
+      "titulo": "Estación AM",
+      "descripcion": "Espacio de música que abarca de los años 60s a los 80s, colocando en pantalla todos los éxitos latinos que las radios AM estrenadas en aquellas décadas, esto acompañado de fotografías del recuerdo Rancagua y la región.",
+      "inicio": "2026-12-08T09:30:00",
+      "fin": "2026-12-08T11:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0134_fallback.jpg"
+    },
+    {
+      "titulo": "Sextavisión noticias",
+      "descripcion": "Manténgase informado sobre todo el acontecer local e internacional.",
+      "inicio": "2026-12-08T11:00:00",
+      "fin": "2026-12-08T11:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0134_fallback.jpg"
     },
     {
       "titulo": "BlowUp Podcast",
       "descripcion": "Música, cultura pop y emociones se cruzan en charlas entre amigos e invitados.",
-      "inicio": "2026-12-06T18:00:00",
-      "fin": "2026-12-06T19:00:00",
+      "inicio": "2026-12-08T11:30:00",
+      "fin": "2026-12-08T12:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0134_fallback.jpg"
     },
     {
-      "titulo": "Cinevisión clásico western",
-      "descripcion": "Un espacio que presenta diversas producciones del séptimo arte para compartir en familia.",
-      "inicio": "2026-12-06T19:00:00",
-      "fin": "2026-12-06T21:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0134_fallback.jpg"
-    },
-    {
-      "titulo": "Ruteros",
+      "titulo": "SV Especiales",
       "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-06T21:00:00",
-      "fin": "2026-12-06T21:30:00",
+      "inicio": "2026-12-08T12:30:00",
+      "fin": "2026-12-08T13:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0134_fallback.jpg"
     },
     {
-      "titulo": "Resumen semanal de noticias",
-      "descripcion": "Un espacio que ofrece un resumen de las noticias más importante de la semana.",
-      "inicio": "2026-12-06T21:30:00",
-      "fin": "2026-12-06T22:30:00",
+      "titulo": "Salud 360",
+      "descripcion": "Una mirada de la salud desde distintos ángulos. Impactantes testimonios, consejos de especialistas y muchos segmentos que nos guiarán para tener una mejor calidad de vida.",
+      "inicio": "2026-12-08T13:00:00",
+      "fin": "2026-12-08T14:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0134_fallback.jpg"
     },
     {
-      "titulo": "Cinevisión clásico scifi",
-      "descripcion": "Un espacio que presenta las películas de ciencia ficción más destacadas y populares.",
-      "inicio": "2026-12-06T22:30:00",
-      "fin": "2026-12-07T00:30:00",
+      "titulo": "Sextavisión noticias",
+      "descripcion": "Manténgase informado sobre todo el acontecer local e internacional.",
+      "inicio": "2026-12-08T14:00:00",
+      "fin": "2026-12-08T14:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0134_fallback.jpg"
     },
     {
-      "titulo": "Misceláneos",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-07T00:30:00",
-      "fin": "2026-12-07T01:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0134_fallback.jpg"
+      "titulo": "Raíces",
+      "descripcion": "Kunta Kinte, un chico que, en 1767, fue raptado en África y trasladado a América, se negó siempre a aceptar su nombre de esclavo (Toby). Sus descendientes mantuvieron vivo su heroico sentido de la rebeldía, susurrando su nombre generación tras generación hasta que llegó a oídos de Alex Haley, un chico de Tennessee, que dio a conocer la epopeya de Kunta Kinte a través de su novela \"Raíces\" (ganadora del premio Pulitzer). Marcó un hito en la televisión americana al convertirse en el programa más visto hasta ese momento.",
+      "inicio": "2026-12-08T14:30:00",
+      "fin": "2026-12-08T15:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/raices.jpg"
     },
     {
-      "titulo": "Resumen semanal de noticias",
-      "descripcion": "Un espacio que ofrece un resumen de las noticias más importante de la semana.",
-      "inicio": "2026-12-07T01:30:00",
-      "fin": "2026-12-07T02:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0134_fallback.jpg"
+      "titulo": "Doctor en casa",
+      "descripcion": "Un programa dedicado a la salud física y mental, con un lenguaje sencillo para todas las edades, que enseña a reconocer síntomas y prevenir enfermedades.",
+      "inicio": "2026-12-08T15:00:00",
+      "fin": "2026-12-08T16:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/doctorencasa.jpg"
     },
     {
       "titulo": "Foco positivo",
       "descripcion": "Un programa que se enfoca en diversas temáticas con un enfoque positivo con la conducción de la periodista Michele Canales. El principal objetivo de este espacio es charlar y conocer con la comunidad para saber cuáles son sus necesidades.",
-      "inicio": "2026-12-07T02:30:00",
-      "fin": "2026-12-07T04:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0134_fallback.jpg"
-    },
-    {
-      "titulo": "Misceláneos",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-07T04:00:00",
-      "fin": "2026-12-07T05:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0134_fallback.jpg"
-    },
-    {
-      "titulo": "Resumen semanal de noticias",
-      "descripcion": "Un espacio que ofrece un resumen de las noticias más importante de la semana.",
-      "inicio": "2026-12-07T05:00:00",
-      "fin": "2026-12-07T06:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0134_fallback.jpg"
-    },
-    {
-      "titulo": "Estrellas del cobre",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-07T06:00:00",
-      "fin": "2026-12-07T06:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0134_fallback.jpg"
-    },
-    {
-      "titulo": "Estación AM",
-      "descripcion": "Espacio de música que abarca de los años 60s a los 80s, colocando en pantalla todos los éxitos latinos que las radios AM estrenadas en aquellas décadas, esto acompañado de fotografías del recuerdo Rancagua y la región.",
-      "inicio": "2026-12-07T06:30:00",
-      "fin": "2026-12-07T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0134_fallback.jpg"
-    },
-    {
-      "titulo": "Resumen semanal de noticias",
-      "descripcion": "Un espacio que ofrece un resumen de las noticias más importante de la semana.",
-      "inicio": "2026-12-07T08:00:00",
-      "fin": "2026-12-07T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0134_fallback.jpg"
-    },
-    {
-      "titulo": "En modo podcast",
-      "descripcion": "Un espacio creado para quienes viven, sueñan y respiran emprendimiento. En cada episodio, María José Bon abre conversaciones profundas, honestas y llenas de valor.",
-      "inicio": "2026-12-07T09:00:00",
-      "fin": "2026-12-07T09:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0134_fallback.jpg"
-    },
-    {
-      "titulo": "Estación AM",
-      "descripcion": "Espacio de música que abarca de los años 60s a los 80s, colocando en pantalla todos los éxitos latinos que las radios AM estrenadas en aquellas décadas, esto acompañado de fotografías del recuerdo Rancagua y la región.",
-      "inicio": "2026-12-07T09:30:00",
-      "fin": "2026-12-07T11:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0134_fallback.jpg"
-    },
-    {
-      "titulo": "Resumen semanal de noticias",
-      "descripcion": "Un espacio que ofrece un resumen de las noticias más importante de la semana.",
-      "inicio": "2026-12-07T11:00:00",
-      "fin": "2026-12-07T12:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0134_fallback.jpg"
-    },
-    {
-      "titulo": "Fotos rancagua antiguo",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-07T12:00:00",
-      "fin": "2026-12-07T13:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0134_fallback.jpg"
-    },
-    {
-      "titulo": "Docuvision",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-07T13:00:00",
-      "fin": "2026-12-07T14:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0134_fallback.jpg"
-    },
-    {
-      "titulo": "Resumen semanal de noticias",
-      "descripcion": "Un espacio que ofrece un resumen de las noticias más importante de la semana.",
-      "inicio": "2026-12-07T14:00:00",
-      "fin": "2026-12-07T15:00:00",
+      "inicio": "2026-12-08T16:00:00",
+      "fin": "2026-12-08T17:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0134_fallback.jpg"
     }
   ]
