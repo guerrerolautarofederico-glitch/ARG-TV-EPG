@@ -1,508 +1,480 @@
 {
   "actual": {
-    "titulo": "Bob's Beach • Ho Ho Ho",
-    "descripcion": "Ho Ho Ho | St. Nick aterriza repentinamente en Irie Beach y les pregunta a sus amigos si pueden ayudarlo a distribuir todos sus regalos porque él y sus dos renos se han enfermado. Bob reemplaza a St. Nick, con Loubabi y Magda como sus dos renos. Su misión es un éxito y regresan a Irie Beach como héroes, recibiendo unos merecidos regalos de un muy feliz San Nicolás.",
-    "inicio": "2026-12-09T18:30:00",
-    "fin": "2026-12-09T18:42:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    "titulo": "Wicked • Emplumado",
+    "descripcion": "Emplumado | Dawn tiene una nueva mascota: un loro. Se la pasa parloteando toda la noche y Rory no puede dormir. Quiere que Dawn se deshaga de él, pero ella se rehúsa.",
+    "inicio": "2026-12-10T20:30:00",
+    "fin": "2026-12-10T21:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/wicked.jpg"
   },
   "siguiente": {
-    "titulo": "Bob's Beach • Robinson Bob",
-    "descripcion": "Robinson Bob | Bob cae de la Estatua de la Libertad directamente a un barco. Como polizón, tiene que hacer los trabajos sucios a bordo hasta que el barco se detiene frente a la costa de la isla de Irie. Se divierte muchísimo en la idílica isla hasta que descubre que no hay forma de regresar nunca a Nueva York.",
-    "inicio": "2026-12-09T18:42:00",
-    "fin": "2026-12-09T19:00:00",
+    "titulo": "Adventures Masters of Time • Aventuras en el tiempo",
+    "descripcion": "Aventuras en el tiempo | ¡Bienvenidos a la Academia Sheldrake! Aquí conocerás a nuestros cuatro amigos: Nevin, Chispa, Kikko y Paul. El Hacker infecta el ingenioso programa informático del profesor Krupnik con sus malvados agentes.",
+    "inicio": "2026-12-10T21:00:00",
+    "fin": "2026-12-10T21:30:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
   },
   "lista": [
     {
-      "titulo": "Bob's Beach • Ho Ho Ho",
-      "descripcion": "Ho Ho Ho | St. Nick aterriza repentinamente en Irie Beach y les pregunta a sus amigos si pueden ayudarlo a distribuir todos sus regalos porque él y sus dos renos se han enfermado. Bob reemplaza a St. Nick, con Loubabi y Magda como sus dos renos. Su misión es un éxito y regresan a Irie Beach como héroes, recibiendo unos merecidos regalos de un muy feliz San Nicolás.",
-      "inicio": "2026-12-09T18:30:00",
-      "fin": "2026-12-09T18:42:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "Bob's Beach • Robinson Bob",
-      "descripcion": "Robinson Bob | Bob cae de la Estatua de la Libertad directamente a un barco. Como polizón, tiene que hacer los trabajos sucios a bordo hasta que el barco se detiene frente a la costa de la isla de Irie. Se divierte muchísimo en la idílica isla hasta que descubre que no hay forma de regresar nunca a Nueva York.",
-      "inicio": "2026-12-09T18:42:00",
-      "fin": "2026-12-09T19:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "Bob's Beach • Problemas en ciudad Sunken",
-      "descripcion": "Problemas en ciudad Sunken | Bob construye un elaborado aparato de radio en su intento de escapar de la isla y capta un mensaje codificado de un submarino. Después de descifrar el mensaje, descubren que un malvado arqueólogo está planeando romper en pedazos la ciudad hundida y venderla al mejor postor. La pandilla convence al viejo y cansado guardián de la ciudad, Kala-Moo, de que todavía tiene potencial para ser un héroe y que debe ayudarlos antes de que sea demasiado tarde.",
-      "inicio": "2026-12-09T19:00:00",
-      "fin": "2026-12-09T19:12:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "Bob's Beach • Tornado sobre Irie",
-      "descripcion": "Tornado sobre Irie | Cuando un tornado azota la isla; Bob escucha una voz que viene del interior. Asegurados con una cuerda, la pandilla aterriza en el centro del tornado y se encuentra con un viejo capitán que ha quedado atrapado.",
-      "inicio": "2026-12-09T19:12:00",
-      "fin": "2026-12-09T19:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "Fix and Foxi • Pez patata",
-      "descripcion": "Pez patata | Fix y Foxi le juegan una broma a Lupo. Mientras tanto, su bote se pierde. Los tres se van de viaje para recuperarlo.",
-      "inicio": "2026-12-09T19:30:00",
-      "fin": "2026-12-09T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fixandfoxi.jpg"
-    },
-    {
-      "titulo": "Wakkaville • Pijamada",
-      "descripcion": "Pijamada | Jaz y Flick van a la piyamada de Missy, que resulta ser la piyamada más aburrida del mundo.",
-      "inicio": "2026-12-09T20:00:00",
-      "fin": "2026-12-09T20:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/wakkaville.jpg"
-    },
-    {
-      "titulo": "Wicked • Trampa de arena",
-      "descripcion": "Trampa de arena | Dawn está por rerpobar su clase de ciencia. Estudia mucho, pero su cabeza está en otro lado. No le quiere contar a sus padres, así que le promete a la maestra que va a mejorar.",
-      "inicio": "2026-12-09T20:30:00",
-      "fin": "2026-12-09T21:00:00",
+      "titulo": "Wicked • Emplumado",
+      "descripcion": "Emplumado | Dawn tiene una nueva mascota: un loro. Se la pasa parloteando toda la noche y Rory no puede dormir. Quiere que Dawn se deshaga de él, pero ella se rehúsa.",
+      "inicio": "2026-12-10T20:30:00",
+      "fin": "2026-12-10T21:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/wicked.jpg"
-    },
-    {
-      "titulo": "Shadow of the Elves • El asalto de los escarabajos",
-      "descripcion": "El asalto de los escarabajos | Para mejorar su caballería elfa, Daiman y Balabust conducen una manada de escarabajos voladores a Las Praderas. Todo el mundo se divierte mucho, sobre todo porque una hembra de escarabajo se enamora de Balabust. Sin embargo, el inmenso apetito de los insectos tiene un efecto devastador en los prados floridos. Balabust, disfrazado de insecto, desempeña el papel de insecto líder que arrea a los escarabajos de regreso a casa.",
-      "inicio": "2026-12-09T21:00:00",
-      "fin": "2026-12-09T21:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/shadowoftheelves.jpg"
-    },
-    {
-      "titulo": "MP4ORCE • Arenas del destino - Parte 1",
-      "descripcion": "Arenas del destino - Parte 1 | Las tormentas de arena digitales convierten la Fidelidad en un desierto virtual cuando Tenebrous ejecuta su nivel Arenas del Destino y captura a Klaxxon. ¡MP4ORCE necesita de la ayuda de íconos para luchar contra el Capitán Calavera y sus malvados Terroboots!",
-      "inicio": "2026-12-09T21:30:00",
-      "fin": "2026-12-09T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "Mission Odyssey • El regreso de la Atlántida",
-      "descripcion": "El regreso de la Atlántida | Debido a uno de los malvados trucos de Poseidón, Ulises, Titán, Nisa y Filón quedan atrapados en la ciudad perdida de Atlántida. En este lugar, conocen al rey Lepas, él único ciudadano que queda.",
-      "inicio": "2026-12-09T22:00:00",
-      "fin": "2026-12-09T22:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "Bob's Beach • Ho Ho Ho",
-      "descripcion": "Ho Ho Ho | St. Nick aterriza repentinamente en Irie Beach y les pregunta a sus amigos si pueden ayudarlo a distribuir todos sus regalos porque él y sus dos renos se han enfermado. Bob reemplaza a St. Nick, con Loubabi y Magda como sus dos renos. Su misión es un éxito y regresan a Irie Beach como héroes, recibiendo unos merecidos regalos de un muy feliz San Nicolás.",
-      "inicio": "2026-12-09T22:30:00",
-      "fin": "2026-12-09T22:42:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "Bob's Beach • Robinson Bob",
-      "descripcion": "Robinson Bob | Bob cae de la Estatua de la Libertad directamente a un barco. Como polizón, tiene que hacer los trabajos sucios a bordo hasta que el barco se detiene frente a la costa de la isla de Irie. Se divierte muchísimo en la idílica isla hasta que descubre que no hay forma de regresar nunca a Nueva York.",
-      "inicio": "2026-12-09T22:42:00",
-      "fin": "2026-12-09T23:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "Jay Jay the Jet Plane • Atrapa el zumbido",
-      "descripcion": "Atrapa el zumbido | Una abeja atrapada en Big Jake lo enferma, así que cancela sus planes con Jay Jay. Pensando que Jake no lo quiere, Jay Jay se siente herido, hasta que Brenda Blue descubre la causa y Jay Jay aprende que una enfermedad no es rechazo.",
-      "inicio": "2026-12-09T23:00:00",
-      "fin": "2026-12-09T23:12:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/jayjaythejetplane.jpg"
-    },
-    {
-      "titulo": "Jay Jay the Jet Plane • El gruñón O'malley",
-      "descripcion": "El gruñón O'malley | El tímido Snuffy debe llevar al gruñón O'Malley a una reunión. Al principio está nervioso, pero pronto descubre que ambos aman dibujar y se hacen amigos.",
-      "inicio": "2026-12-09T23:12:00",
-      "fin": "2026-12-09T23:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/jayjaythejetplane.jpg"
-    },
-    {
-      "titulo": "Jay Jay the Jet Plane • El primer día de clases de Snuffy",
-      "descripcion": "El primer día de clases de Snuffy | Snuffy teme su primer día de escuela hasta que el viejo Oscar le cuenta que él también sintió lo mismo. Con la ayuda de Jay Jay y Tracy, Snuffy va -y para su sorpresa, ¡se divierte mucho!",
-      "inicio": "2026-12-09T23:30:00",
-      "fin": "2026-12-09T23:42:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/jayjaythejetplane.jpg"
-    },
-    {
-      "titulo": "Jay Jay the Jet Plane • Jay jay supersónico",
-      "descripcion": "Jay jay supersónico | Jay Jay usa el combustible secreto de Savannah para volar superrápido, pero no puede frenar. Savannah lo rescata y Jay Jay aprende a no usar las cosas de otros sin permiso.",
-      "inicio": "2026-12-09T23:42:00",
-      "fin": "2026-12-10T00:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/jayjaythejetplane.jpg"
-    },
-    {
-      "titulo": "Magical Tooth Fairies • Fiesta de verano en el pueblo de las hadas de los dientes",
-      "descripcion": "Fiesta de verano en el pueblo de las hadas de los dientes | La serie sigue a las hadas de los dientes en sus aventuras por todo el mundo mientras ayudan a los niños y luchan contra el malvado McCavity. El verano es época de fiesta y diversión y los cuatro amigos tocan música con su famosa banda. Para la gran fiesta de verano han invitado a una famosa estrella invitada a unirse a su banda.",
-      "inicio": "2026-12-10T00:00:00",
-      "fin": "2026-12-10T00:14:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "Magical Tooth Fairies • El cocodrilo del Nilo: un bebé cocodrilo encuentra a su familia",
-      "descripcion": "El cocodrilo del Nilo: un bebé cocodrilo encuentra a su familia | Una serie que sigue a las hadas de los dientes en sus aventuras por todo el mundo mientras ayudan a los niños y luchan contra el malvado McCavity. En este episodio, las hadas viajan a Egipto para ayudar a tres niños que encuentran un extraño huevo en las arenas del desierto.",
-      "inicio": "2026-12-10T00:14:00",
-      "fin": "2026-12-10T00:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "Albert Says • Energía - Hay mejores formas",
-      "descripcion": "Energía - Hay mejores formas | Albert y un lagarto relajado se dispusieron a encontrar la fuente de energía. Su búsqueda de la fuente sagrada los lleva a las plantas de energía nuclear y de combustibles fósiles. Juntos, observan los aspectos positivos y negativos de la energía.",
-      "inicio": "2026-12-10T00:30:00",
-      "fin": "2026-12-10T01:01:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "Mission Odyssey • El espejo de la atracción",
-      "descripcion": "El espejo de la atracción | Ulises y Titán encuentran a dos pequeñas y traviesas dríadas, o hadas del agua, en una isla. Poseidón les ordena que lleven a Ulises ante la hermosa Nausica, quien se encuentra bajo los efectos de un hechizo maligno.",
-      "inicio": "2026-12-10T01:01:00",
-      "fin": "2026-12-10T01:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "Fix and Foxi • Carrera de globos",
-      "descripcion": "Carrera de globos | Fix y Foxi ganan una competencia de globos, aunque dos chicos malos intentan aventajarlos con unas cuantas artimañas.",
-      "inicio": "2026-12-10T01:30:00",
-      "fin": "2026-12-10T02:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fixandfoxi.jpg"
-    },
-    {
-      "titulo": "Crocadoo • Robodrilo",
-      "descripcion": "Robodrilo | Cruelón consigue un cocodrilo robótico y lo envía con los cocodrilos. Su intención es que se gane su confianza y los lleve a su perdición. El único que piensa que algo no anda bien es Jazz.",
-      "inicio": "2026-12-10T02:00:00",
-      "fin": "2026-12-10T02:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/crocadoo.jpg"
-    },
-    {
-      "titulo": "MP4ORCE • Rápida caída libre",
-      "descripcion": "Rápida caída libre | MP4ORCE lleva al trabajo en equipo a nuevas alturas cuando Kickblast y Reverb rescatan a Laylen y Cooder de la montaña rusa. Deben completar el cuarteto MP para luchar contra Tenebrous y su nivel Caída Libre, que, de otro modo, mandaría a la ciudad por las nubes.",
-      "inicio": "2026-12-10T02:30:00",
-      "fin": "2026-12-10T03:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "Shadow of the Elves • Los reflejos del mal",
-      "descripcion": "Los reflejos del mal | Cuando uno de los hechizos mágicos de Fedón falla, el reflejo de Thalía en un estanque cobra vida. El doble malvado ocupa el lugar de Thalía. Aunque las hadas quedan asombradas por el extraño comportamiento de Thalía, sólo Daiman se da cuenta de que Thalía no es ella misma. Cuando Lord Kann intenta utilizar el doble en beneficio de los elfos, las hadas capturan a Daiman. Los amigos de Thalía son los únicos que pueden ayudarla a liberarla y derrotar a la gemela malvada.",
-      "inicio": "2026-12-10T03:00:00",
-      "fin": "2026-12-10T03:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/shadowoftheelves.jpg"
-    },
-    {
-      "titulo": "Recipes for Kids • 4 maneras de hacer sorbete /... / Cakesicles de avengers /.",
-      "descripcion": "4 maneras de hacer sorbete /... / Cakesicles de avengers /. | Nyam Nyam ofrece recetas fáciles e ideas creativas para pasteles, incluyendo el Pastel de Calabaza de Otoño, Cakesicles de los Vengadores y decoraciones festivas de muñecos de nieve, perfectas para impresionar a tu paladar dulce.",
-      "inicio": "2026-12-10T03:30:00",
-      "fin": "2026-12-10T03:43:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "Recipes for Kids • Pastel de burbujas / Pastel de ilusión de hamburguesa / Pastel de mariposa pop it /",
-      "descripcion": "Pastel de burbujas / Pastel de ilusión de hamburguesa / Pastel de mariposa pop it / | Nyam Nyam ofrece pasteles creativos como el Pastel de Burbujas, Pastel Ilusión de Hamburguesa, Pastel Butterfly PopIt, Pastel de Bizcocho de Chocolate, Pastel de Sorpresa de Dulces, Donas de Dibujos Animados y Cupcakes de las Chicas Superpoderosas, todos diseñados para deleitar e impresionar.",
-      "inicio": "2026-12-10T03:43:00",
-      "fin": "2026-12-10T04:01:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "Jay Jay the Jet Plane • Atrapa el zumbido",
-      "descripcion": "Atrapa el zumbido | Una abeja atrapada en Big Jake lo enferma, así que cancela sus planes con Jay Jay. Pensando que Jake no lo quiere, Jay Jay se siente herido, hasta que Brenda Blue descubre la causa y Jay Jay aprende que una enfermedad no es rechazo.",
-      "inicio": "2026-12-10T04:01:00",
-      "fin": "2026-12-10T04:13:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/jayjaythejetplane.jpg"
-    },
-    {
-      "titulo": "Jay Jay the Jet Plane • El gruñón O'malley",
-      "descripcion": "El gruñón O'malley | El tímido Snuffy debe llevar al gruñón O'Malley a una reunión. Al principio está nervioso, pero pronto descubre que ambos aman dibujar y se hacen amigos.",
-      "inicio": "2026-12-10T04:13:00",
-      "fin": "2026-12-10T04:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/jayjaythejetplane.jpg"
-    },
-    {
-      "titulo": "Jay Jay the Jet Plane • El primer día de clases de Snuffy",
-      "descripcion": "El primer día de clases de Snuffy | Snuffy teme su primer día de escuela hasta que el viejo Oscar le cuenta que él también sintió lo mismo. Con la ayuda de Jay Jay y Tracy, Snuffy va -y para su sorpresa, ¡se divierte mucho!",
-      "inicio": "2026-12-10T04:30:00",
-      "fin": "2026-12-10T04:42:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/jayjaythejetplane.jpg"
-    },
-    {
-      "titulo": "Jay Jay the Jet Plane • Jay jay supersónico",
-      "descripcion": "Jay jay supersónico | Jay Jay usa el combustible secreto de Savannah para volar superrápido, pero no puede frenar. Savannah lo rescata y Jay Jay aprende a no usar las cosas de otros sin permiso.",
-      "inicio": "2026-12-10T04:42:00",
-      "fin": "2026-12-10T05:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/jayjaythejetplane.jpg"
-    },
-    {
-      "titulo": "Magical Tooth Fairies • Fiesta de verano en el pueblo de las hadas de los dientes",
-      "descripcion": "Fiesta de verano en el pueblo de las hadas de los dientes | La serie sigue a las hadas de los dientes en sus aventuras por todo el mundo mientras ayudan a los niños y luchan contra el malvado McCavity. El verano es época de fiesta y diversión y los cuatro amigos tocan música con su famosa banda. Para la gran fiesta de verano han invitado a una famosa estrella invitada a unirse a su banda.",
-      "inicio": "2026-12-10T05:00:00",
-      "fin": "2026-12-10T05:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "Magical Tooth Fairies • El cocodrilo del Nilo: un bebé cocodrilo encuentra a su familia",
-      "descripcion": "El cocodrilo del Nilo: un bebé cocodrilo encuentra a su familia | Una serie que sigue a las hadas de los dientes en sus aventuras por todo el mundo mientras ayudan a los niños y luchan contra el malvado McCavity. En este episodio, las hadas viajan a Egipto para ayudar a tres niños que encuentran un extraño huevo en las arenas del desierto.",
-      "inicio": "2026-12-10T05:15:00",
-      "fin": "2026-12-10T05:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "Albert Says • Energía - Hay mejores formas",
-      "descripcion": "Energía - Hay mejores formas | Albert y un lagarto relajado se dispusieron a encontrar la fuente de energía. Su búsqueda de la fuente sagrada los lleva a las plantas de energía nuclear y de combustibles fósiles. Juntos, observan los aspectos positivos y negativos de la energía.",
-      "inicio": "2026-12-10T05:30:00",
-      "fin": "2026-12-10T06:01:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "Bob's Beach • Problemas en ciudad Sunken",
-      "descripcion": "Problemas en ciudad Sunken | Bob construye un elaborado aparato de radio en su intento de escapar de la isla y capta un mensaje codificado de un submarino. Después de descifrar el mensaje, descubren que un malvado arqueólogo está planeando romper en pedazos la ciudad hundida y venderla al mejor postor. La pandilla convence al viejo y cansado guardián de la ciudad, Kala-Moo, de que todavía tiene potencial para ser un héroe y que debe ayudarlos antes de que sea demasiado tarde.",
-      "inicio": "2026-12-10T06:01:00",
-      "fin": "2026-12-10T06:13:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "Bob's Beach • Tornado sobre Irie",
-      "descripcion": "Tornado sobre Irie | Cuando un tornado azota la isla; Bob escucha una voz que viene del interior. Asegurados con una cuerda, la pandilla aterriza en el centro del tornado y se encuentra con un viejo capitán que ha quedado atrapado.",
-      "inicio": "2026-12-10T06:13:00",
-      "fin": "2026-12-10T06:31:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "Fix and Foxi • Pez patata",
-      "descripcion": "Pez patata | Fix y Foxi le juegan una broma a Lupo. Mientras tanto, su bote se pierde. Los tres se van de viaje para recuperarlo.",
-      "inicio": "2026-12-10T06:31:00",
-      "fin": "2026-12-10T07:01:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fixandfoxi.jpg"
-    },
-    {
-      "titulo": "Wakkaville • Pijamada",
-      "descripcion": "Pijamada | Jaz y Flick van a la piyamada de Missy, que resulta ser la piyamada más aburrida del mundo.",
-      "inicio": "2026-12-10T07:01:00",
-      "fin": "2026-12-10T07:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/wakkaville.jpg"
-    },
-    {
-      "titulo": "Wicked • Trampa de arena",
-      "descripcion": "Trampa de arena | Dawn está por rerpobar su clase de ciencia. Estudia mucho, pero su cabeza está en otro lado. No le quiere contar a sus padres, así que le promete a la maestra que va a mejorar.",
-      "inicio": "2026-12-10T07:30:00",
-      "fin": "2026-12-10T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/wicked.jpg"
-    },
-    {
-      "titulo": "Mission Odyssey • El regreso de la Atlántida",
-      "descripcion": "El regreso de la Atlántida | Debido a uno de los malvados trucos de Poseidón, Ulises, Titán, Nisa y Filón quedan atrapados en la ciudad perdida de Atlántida. En este lugar, conocen al rey Lepas, él único ciudadano que queda.",
-      "inicio": "2026-12-10T08:00:00",
-      "fin": "2026-12-10T08:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "Fix and Foxi • Pez patata",
-      "descripcion": "Pez patata | Fix y Foxi le juegan una broma a Lupo. Mientras tanto, su bote se pierde. Los tres se van de viaje para recuperarlo.",
-      "inicio": "2026-12-10T08:30:00",
-      "fin": "2026-12-10T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fixandfoxi.jpg"
-    },
-    {
-      "titulo": "Crocadoo • Bebé a bordo",
-      "descripcion": "Bebé a bordo | Kevin encuentra un huevo de cocodrilo a punto de romper el cascarón. Lo lleva a escondidas al hotel y cría al bebé como si fuera suyo. Cuando Cruelón se entera de esto, trata de separarlos.",
-      "inicio": "2026-12-10T09:00:00",
-      "fin": "2026-12-10T09:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/crocadoo.jpg"
-    },
-    {
-      "titulo": "MP4ORCE • Arenas del destino - Parte 1",
-      "descripcion": "Arenas del destino - Parte 1 | Las tormentas de arena digitales convierten la Fidelidad en un desierto virtual cuando Tenebrous ejecuta su nivel Arenas del Destino y captura a Klaxxon. ¡MP4ORCE necesita de la ayuda de íconos para luchar contra el Capitán Calavera y sus malvados Terroboots!",
-      "inicio": "2026-12-10T09:30:00",
-      "fin": "2026-12-10T10:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "Shadow of the Elves • El asalto de los escarabajos",
-      "descripcion": "El asalto de los escarabajos | Para mejorar su caballería elfa, Daiman y Balabust conducen una manada de escarabajos voladores a Las Praderas. Todo el mundo se divierte mucho, sobre todo porque una hembra de escarabajo se enamora de Balabust. Sin embargo, el inmenso apetito de los insectos tiene un efecto devastador en los prados floridos. Balabust, disfrazado de insecto, desempeña el papel de insecto líder que arrea a los escarabajos de regreso a casa.",
-      "inicio": "2026-12-10T10:00:00",
-      "fin": "2026-12-10T10:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/shadowoftheelves.jpg"
-    },
-    {
-      "titulo": "Recipes for Kids • Cakesicles de gato y perro / Pastel con lazo de celebración",
-      "descripcion": "Cakesicles de gato y perro / Pastel con lazo de celebración | Nyam Nyam ofrece recetas como Cakesicles de Perro y Gato, Pastel de Lazo de Celebración, Pastel de Colores de Chocolate, Crepe de Chocolate, Pastel de Línea de Fallo de Tres Capas y Pastel de Chocolate Fluido, todos fáciles de hacer y perfectos para cualquier ocasión.",
-      "inicio": "2026-12-10T10:30:00",
-      "fin": "2026-12-10T10:43:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "Recipes for Kids • Cupcake con decoraciones / Caja de corazón de chocolate",
-      "descripcion": "Cupcake con decoraciones / Caja de corazón de chocolate | Nyam Nyam ofrece postres divertidos y fáciles como Cupcakes con Adorno de Chocolate, Cajas de Corazón de Chocolate Rompibles, Pasteles Piñata de Corazón de Chocolate, Cake Pops de Navidad, Pasteles de Regalo de Navidad, Pasteles de Navidad y un Pastel de Coca-Cola.",
-      "inicio": "2026-12-10T10:43:00",
-      "fin": "2026-12-10T11:01:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "Agi Bagi • El bosque nuevo",
-      "descripcion": "El bosque nuevo | Se está poniendo un poco frío en Bagi, de manera que los Bagingas cortan algunas raíces para hacer una fogata. Mientras tanto, Strongy juega a las escondidas con Gleeglucks. Al ser fuerte y torpe, accidentalmente cae sobre algunos de los árboles.",
-      "inicio": "2026-12-10T11:01:00",
-      "fin": "2026-12-10T11:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/agibagi.jpg"
-    },
-    {
-      "titulo": "Rainbow Rangers • La tarde del perrito de la pradera / Las hormigas de fuego",
-      "descripcion": "La tarde del perrito de la pradera / Las hormigas de fuego | Las Rangers salvan a una especie clave. / Las Rangers se libran de hormigas de fuego invasoras.",
-      "inicio": "2026-12-10T11:15:00",
-      "fin": "2026-12-10T11:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/rainbowrangers.jpg"
-    },
-    {
-      "titulo": "Stan Lee's Superhero Kindergarten • Náufragos",
-      "descripcion": "Náufragos | ¡Varados! Los Súper K's despegan accidentalmente en un globo aerostático sin el Sr. Arnold y se estrellan en una isla desierta. Quieren salir de allí. - ¡¿Qué son esas misteriosas huellas?!",
-      "inicio": "2026-12-10T11:45:00",
-      "fin": "2026-12-10T12:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/stanleessuperherokindergarten.jpg"
-    },
-    {
-      "titulo": "Albert Asks • Aventuras sobre ruedas",
-      "descripcion": "Aventuras sobre ruedas | Albert cree que las ruedas hacen al mundo girar, pero Zora vuelve atrás en el tiempo para darle un giro diferente al asunto.",
-      "inicio": "2026-12-10T12:15:00",
-      "fin": "2026-12-10T12:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "Thomas Edison's Secret Lab • Química cero / Von Dropout",
-      "descripcion": "Química cero / Von Dropout | Cuando los chicos pillan a Von Bolt 'llorando', le construyen una novia robot para que le haga compañía. / Von Bolt, sintiéndose subestimado y sobreutilizado, abandona el equipo.",
-      "inicio": "2026-12-10T12:30:00",
-      "fin": "2026-12-10T13:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/thomasedisonssecretlab.jpg"
-    },
-    {
-      "titulo": "Fix and Foxi • Lancha sorpresa",
-      "descripcion": "Lancha sorpresa | Durante sus vacaciones en la playa, Fix y Foxi ven a una lancha de carreras fuera de control que se dirige directamente a la parte más poblada de la playa.",
-      "inicio": "2026-12-10T13:00:00",
-      "fin": "2026-12-10T13:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fixandfoxi.jpg"
-    },
-    {
-      "titulo": "Ping & Roar • Noche de cine",
-      "descripcion": "Noche de cine | Roar planea con entusiasmo una noche de cine en su casa para su mejor amigo, Ping. ¡Mamá y papá también están invitados! Se abastecen de todos los refrigerios esenciales y se aseguran de tener el sofá más cómodo para vivir la mejor experiencia viendo películas. Sin embargo, tan pronto como llegan Ping y Cassie, se produce una serie de contratiempos divertidos que les impiden ver películas.",
-      "inicio": "2026-12-10T13:30:00",
-      "fin": "2026-12-10T13:36:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "Ping & Roar • Día de las profesiones",
-      "descripcion": "Día de las profesiones | Los niños deciden jugar a ser adultos, pero ¿qué tipo de adultos? ¿Científicos? ¿Artistas? Hay tantos tipos diferentes. Y todos son muy divertidos. Acompáñalos en su aventura y descubre qué significa ser adulto.",
-      "inicio": "2026-12-10T13:36:00",
-      "fin": "2026-12-10T13:41:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "Ping & Roar • Dino-Struct",
-      "descripcion": "Dino-Struct | Tremble es reconocido con el premio al papá del año por comprar un parque infantil para Roar. Él y Ping tienen muchas ganas de jugar en el lugar. Sin embargo hay un detalle: tiene 106 piezas y hay que montarlo en el jardín.",
-      "inicio": "2026-12-10T13:41:00",
-      "fin": "2026-12-10T13:47:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "Ping & Roar • La biblioteca laberinto",
-      "descripcion": "La biblioteca laberinto | A Ping y Roar les encantan los buenos misterios, y hoy recibieron algo muy especial por correo: han sido elegidos para participar en una aventura misteriosa en la biblioteca local. Pero deberán formar equipo para encontrar las pistas ocultas.",
-      "inicio": "2026-12-10T13:47:00",
-      "fin": "2026-12-10T14:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "The Treflik Family • Pequeñas mentiras",
-      "descripcion": "Pequeñas mentiras | Mamá le pide a Treflik que entregue el regalo del abuelo al revisor - el oso - para que él lo lleve al abuelo en el sanatorio. Treflik se distrae y llega demasiado tarde.",
-      "inicio": "2026-12-10T14:00:00",
-      "fin": "2026-12-10T14:09:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "The Treflik Family • El lejano Oeste",
-      "descripcion": "El lejano Oeste | Treflik sueña con conocer a indios de verdad, y el Pájaro quiere visitar su hogar. El Tío los lleva al desierto. Aunque las personas que encuentran son diferentes de lo que Treflik esperaba, aún le queda algo con lo que soñar.",
-      "inicio": "2026-12-10T14:09:00",
-      "fin": "2026-12-10T14:17:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "The Treflik Family • Amistad",
-      "descripcion": "Amistad | Treflik insulta al Tío Pequeño llamando fea a su casa de cartón. Ofendido, el Tío vuela de regreso a su planeta. Los niños toman prestado el cohete de Robobot para encontrarlo y disculparse.",
-      "inicio": "2026-12-10T14:17:00",
-      "fin": "2026-12-10T14:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "Digswell • Caza mafiosos",
-      "descripcion": "Caza mafiosos | Don Perroleone tiene bajo amenaza a Digswell. Si no usa su talento para cavar túneles para fines nefastos, estará en problemas. Digswell recurre a Al Capone por ayuda y gana su respeto luego de una serie de travesuras.",
-      "inicio": "2026-12-10T14:30:00",
-      "fin": "2026-12-10T15:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "Bob's Beach • Ho Ho Ho",
-      "descripcion": "Ho Ho Ho | St. Nick aterriza repentinamente en Irie Beach y les pregunta a sus amigos si pueden ayudarlo a distribuir todos sus regalos porque él y sus dos renos se han enfermado. Bob reemplaza a St. Nick, con Loubabi y Magda como sus dos renos. Su misión es un éxito y regresan a Irie Beach como héroes, recibiendo unos merecidos regalos de un muy feliz San Nicolás.",
-      "inicio": "2026-12-10T15:00:00",
-      "fin": "2026-12-10T15:12:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "Bob's Beach • Robinson Bob",
-      "descripcion": "Robinson Bob | Bob cae de la Estatua de la Libertad directamente a un barco. Como polizón, tiene que hacer los trabajos sucios a bordo hasta que el barco se detiene frente a la costa de la isla de Irie. Se divierte muchísimo en la idílica isla hasta que descubre que no hay forma de regresar nunca a Nueva York.",
-      "inicio": "2026-12-10T15:12:00",
-      "fin": "2026-12-10T15:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "Bob's Beach • Problemas en ciudad Sunken",
-      "descripcion": "Problemas en ciudad Sunken | Bob construye un elaborado aparato de radio en su intento de escapar de la isla y capta un mensaje codificado de un submarino. Después de descifrar el mensaje, descubren que un malvado arqueólogo está planeando romper en pedazos la ciudad hundida y venderla al mejor postor. La pandilla convence al viejo y cansado guardián de la ciudad, Kala-Moo, de que todavía tiene potencial para ser un héroe y que debe ayudarlos antes de que sea demasiado tarde.",
-      "inicio": "2026-12-10T15:30:00",
-      "fin": "2026-12-10T15:42:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "Bob's Beach • Tornado sobre Irie",
-      "descripcion": "Tornado sobre Irie | Cuando un tornado azota la isla; Bob escucha una voz que viene del interior. Asegurados con una cuerda, la pandilla aterriza en el centro del tornado y se encuentra con un viejo capitán que ha quedado atrapado.",
-      "inicio": "2026-12-10T15:42:00",
-      "fin": "2026-12-10T16:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "Crocadoo • Perro espacial",
-      "descripcion": "Perro espacial | Una noche, un meteorito que se dirigía hacia la tierra se estrella en Crocadoo. Los cocodrilos descubren que en realidad se trata de una nave espacial que proviene del hogar de un perro alienígena muy extraño. Cruelón trata de capturar al perro para conseguir una recompensa, pero los cocodrilos lo protegen.",
-      "inicio": "2026-12-10T16:00:00",
-      "fin": "2026-12-10T16:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/crocadoo.jpg"
-    },
-    {
-      "titulo": "Recipes for Kids • Pastel de bebida de coco / Pastel de degradado de color / Pastel de capas de colores y corazón",
-      "descripcion": "Pastel de bebida de coco / Pastel de degradado de color / Pastel de capas de colores y corazón | Nyam Nyam ofrece ideas creativas para decorar pasteles para cualquier ocasión, incluyendo Pastel de Gradación de Color, Pastel de Corazón de Capas de Color, Pastel de Azúcar Azul, Pastel de Crayón Arcoíris y Cupcakes con Cereza.",
-      "inicio": "2026-12-10T16:30:00",
-      "fin": "2026-12-10T16:42:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
-    },
-    {
-      "titulo": "Recipes for Kids • Cakesicles de supervillanos de DC / Pastel de bolso dior / Pastel de dibujo de flores /",
-      "descripcion": "Cakesicles de supervillanos de DC / Pastel de bolso dior / Pastel de dibujo de flores / | Nyam Nyam ofrece postres creativos para los fans de DC, un Pastel de Bolsa Dior hiperrealista, un Pastel de Dibujar Flores, Cakesicles de Pascua, un Pastel de Flores Comestibles, Galletas de Flores y Donas de Flores. ¡Perfectos para cualquier ocasión!",
-      "inicio": "2026-12-10T16:42:00",
-      "fin": "2026-12-10T17:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
     },
     {
       "titulo": "Adventures Masters of Time • Aventuras en el tiempo",
       "descripcion": "Aventuras en el tiempo | ¡Bienvenidos a la Academia Sheldrake! Aquí conocerás a nuestros cuatro amigos: Nevin, Chispa, Kikko y Paul. El Hacker infecta el ingenioso programa informático del profesor Krupnik con sus malvados agentes.",
-      "inicio": "2026-12-10T17:00:00",
-      "fin": "2026-12-10T17:30:00",
+      "inicio": "2026-12-10T21:00:00",
+      "fin": "2026-12-10T21:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
     },
     {
       "titulo": "Adventures Masters of Time • Escape de Pompeya",
       "descripcion": "Escape de Pompeya | El Hacker sigue adelante con su plan de destruir el tiempo. Tan pronto como los Aventureros llegan a Miseno, se encuentran con un joven, Gaius. Dos centuriones arrestan a los chicos y Gaius para luego llevarlos la arena de los gladiadores en la ciudad de Pompeya.",
-      "inicio": "2026-12-10T17:30:00",
-      "fin": "2026-12-10T18:00:00",
+      "inicio": "2026-12-10T21:30:00",
+      "fin": "2026-12-10T22:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
     },
     {
       "titulo": "Mission Odyssey • El pozo de los deseos",
       "descripcion": "El pozo de los deseos | Ulises y su tripulación encuentran accidentalmente un pozo y Filón dice que concede deseos. Será una forma excelente de volver a Ítaca. Sin embargo, encerrado en una jaula junto al pozo está Licaón, un hombre con cabeza de lobo.",
-      "inicio": "2026-12-10T18:00:00",
-      "fin": "2026-12-10T18:30:00",
+      "inicio": "2026-12-10T22:00:00",
+      "fin": "2026-12-10T22:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
     },
     {
       "titulo": "Bob's Beach • Pai-Papi y el maestro del ala",
       "descripcion": "Pai-Papi y el maestro del ala | Bob es un perro que tras viajar a una isla, descubre que ha quedado varado y que no puede volver a la civilización. Mientras organiza su regreso a la civilización, descubre nuevas amistades. En este episodio, Pai-Papi junto con todas las demás mariposas de la isla han sido capturadas por un científico despiadado. Está planeando diabólicamente el par perfecto de alas, para los humanos.",
-      "inicio": "2026-12-10T18:30:00",
-      "fin": "2026-12-10T18:42:00",
+      "inicio": "2026-12-10T22:30:00",
+      "fin": "2026-12-10T22:42:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "Bob's Beach • Alerta de pollo",
+      "descripcion": "Alerta de pollo | Bob es un perro que queda varado en una isla tropical. Mientras busca un modo de volver a la ciudad, va entablando amistad con diversos animales. En este episodio, totalmente histérico y casi llorando, Hurakan confía a la pandilla que ha perdido a su pollo mascota y les ruega que lo ayuden.",
+      "inicio": "2026-12-10T22:42:00",
+      "fin": "2026-12-10T23:01:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "Agi Bagi • El bosque nuevo",
+      "descripcion": "El bosque nuevo | Se está poniendo un poco frío en Bagi, de manera que los Bagingas cortan algunas raíces para hacer una fogata. Mientras tanto, Strongy juega a las escondidas con Gleeglucks. Al ser fuerte y torpe, accidentalmente cae sobre algunos de los árboles.",
+      "inicio": "2026-12-10T23:01:00",
+      "fin": "2026-12-10T23:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/agibagi.jpg"
+    },
+    {
+      "titulo": "Rainbow Rangers • La tarde del perrito de la pradera / Las hormigas de fuego",
+      "descripcion": "La tarde del perrito de la pradera / Las hormigas de fuego | Las Rangers salvan a una especie clave. / Las Rangers se libran de hormigas de fuego invasoras.",
+      "inicio": "2026-12-10T23:15:00",
+      "fin": "2026-12-10T23:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/rainbowrangers.jpg"
+    },
+    {
+      "titulo": "Stan Lee's Superhero Kindergarten • Náufragos",
+      "descripcion": "Náufragos | ¡Varados! Los Súper K's despegan accidentalmente en un globo aerostático sin el Sr. Arnold y se estrellan en una isla desierta. Quieren salir de allí. - ¡¿Qué son esas misteriosas huellas?!",
+      "inicio": "2026-12-10T23:45:00",
+      "fin": "2026-12-11T00:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/stanleessuperherokindergarten.jpg"
+    },
+    {
+      "titulo": "Albert Asks • Aventuras sobre ruedas",
+      "descripcion": "Aventuras sobre ruedas | Albert cree que las ruedas hacen al mundo girar, pero Zora vuelve atrás en el tiempo para darle un giro diferente al asunto.",
+      "inicio": "2026-12-11T00:15:00",
+      "fin": "2026-12-11T00:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "Thomas Edison's Secret Lab • Química cero / Von Dropout",
+      "descripcion": "Química cero / Von Dropout | Cuando los chicos pillan a Von Bolt 'llorando', le construyen una novia robot para que le haga compañía. / Von Bolt, sintiéndose subestimado y sobreutilizado, abandona el equipo.",
+      "inicio": "2026-12-11T00:30:00",
+      "fin": "2026-12-11T01:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/thomasedisonssecretlab.jpg"
+    },
+    {
+      "titulo": "Mission Odyssey • El regreso de la Atlántida",
+      "descripcion": "El regreso de la Atlántida | Debido a uno de los malvados trucos de Poseidón, Ulises, Titán, Nisa y Filón quedan atrapados en la ciudad perdida de Atlántida. En este lugar, conocen al rey Lepas, él único ciudadano que queda.",
+      "inicio": "2026-12-11T01:00:00",
+      "fin": "2026-12-11T01:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "Fix and Foxi • Pez patata",
+      "descripcion": "Pez patata | Fix y Foxi le juegan una broma a Lupo. Mientras tanto, su bote se pierde. Los tres se van de viaje para recuperarlo.",
+      "inicio": "2026-12-11T01:30:00",
+      "fin": "2026-12-11T02:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fixandfoxi.jpg"
+    },
+    {
+      "titulo": "Crocadoo • Bebé a bordo",
+      "descripcion": "Bebé a bordo | Kevin encuentra un huevo de cocodrilo a punto de romper el cascarón. Lo lleva a escondidas al hotel y cría al bebé como si fuera suyo. Cuando Cruelón se entera de esto, trata de separarlos.",
+      "inicio": "2026-12-11T02:00:00",
+      "fin": "2026-12-11T02:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/crocadoo.jpg"
+    },
+    {
+      "titulo": "MP4ORCE • Arenas del destino - Parte 1",
+      "descripcion": "Arenas del destino - Parte 1 | Las tormentas de arena digitales convierten la Fidelidad en un desierto virtual cuando Tenebrous ejecuta su nivel Arenas del Destino y captura a Klaxxon. ¡MP4ORCE necesita de la ayuda de íconos para luchar contra el Capitán Calavera y sus malvados Terroboots!",
+      "inicio": "2026-12-11T02:30:00",
+      "fin": "2026-12-11T03:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "Shadow of the Elves • El asalto de los escarabajos",
+      "descripcion": "El asalto de los escarabajos | Para mejorar su caballería elfa, Daiman y Balabust conducen una manada de escarabajos voladores a Las Praderas. Todo el mundo se divierte mucho, sobre todo porque una hembra de escarabajo se enamora de Balabust. Sin embargo, el inmenso apetito de los insectos tiene un efecto devastador en los prados floridos. Balabust, disfrazado de insecto, desempeña el papel de insecto líder que arrea a los escarabajos de regreso a casa.",
+      "inicio": "2026-12-11T03:00:00",
+      "fin": "2026-12-11T03:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/shadowoftheelves.jpg"
+    },
+    {
+      "titulo": "Recipes for Kids • Cakesicles de gato y perro / Pastel con lazo de celebración",
+      "descripcion": "Cakesicles de gato y perro / Pastel con lazo de celebración | Nyam Nyam ofrece recetas como Cakesicles de Perro y Gato, Pastel de Lazo de Celebración, Pastel de Colores de Chocolate, Crepe de Chocolate, Pastel de Línea de Fallo de Tres Capas y Pastel de Chocolate Fluido, todos fáciles de hacer y perfectos para cualquier ocasión.",
+      "inicio": "2026-12-11T03:30:00",
+      "fin": "2026-12-11T03:43:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "Recipes for Kids • Cupcake con decoraciones / Caja de corazón de chocolate",
+      "descripcion": "Cupcake con decoraciones / Caja de corazón de chocolate | Nyam Nyam ofrece postres divertidos y fáciles como Cupcakes con Adorno de Chocolate, Cajas de Corazón de Chocolate Rompibles, Pasteles Piñata de Corazón de Chocolate, Cake Pops de Navidad, Pasteles de Regalo de Navidad, Pasteles de Navidad y un Pastel de Coca-Cola.",
+      "inicio": "2026-12-11T03:43:00",
+      "fin": "2026-12-11T04:01:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "Agi Bagi • El bosque nuevo",
+      "descripcion": "El bosque nuevo | Se está poniendo un poco frío en Bagi, de manera que los Bagingas cortan algunas raíces para hacer una fogata. Mientras tanto, Strongy juega a las escondidas con Gleeglucks. Al ser fuerte y torpe, accidentalmente cae sobre algunos de los árboles.",
+      "inicio": "2026-12-11T04:01:00",
+      "fin": "2026-12-11T04:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/agibagi.jpg"
+    },
+    {
+      "titulo": "Rainbow Rangers • La tarde del perrito de la pradera / Las hormigas de fuego",
+      "descripcion": "La tarde del perrito de la pradera / Las hormigas de fuego | Las Rangers salvan a una especie clave. / Las Rangers se libran de hormigas de fuego invasoras.",
+      "inicio": "2026-12-11T04:15:00",
+      "fin": "2026-12-11T04:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/rainbowrangers.jpg"
+    },
+    {
+      "titulo": "Stan Lee's Superhero Kindergarten • Náufragos",
+      "descripcion": "Náufragos | ¡Varados! Los Súper K's despegan accidentalmente en un globo aerostático sin el Sr. Arnold y se estrellan en una isla desierta. Quieren salir de allí. - ¡¿Qué son esas misteriosas huellas?!",
+      "inicio": "2026-12-11T04:45:00",
+      "fin": "2026-12-11T05:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/stanleessuperherokindergarten.jpg"
+    },
+    {
+      "titulo": "Albert Asks • Aventuras sobre ruedas",
+      "descripcion": "Aventuras sobre ruedas | Albert cree que las ruedas hacen al mundo girar, pero Zora vuelve atrás en el tiempo para darle un giro diferente al asunto.",
+      "inicio": "2026-12-11T05:15:00",
+      "fin": "2026-12-11T05:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "Thomas Edison's Secret Lab • Química cero / Von Dropout",
+      "descripcion": "Química cero / Von Dropout | Cuando los chicos pillan a Von Bolt 'llorando', le construyen una novia robot para que le haga compañía. / Von Bolt, sintiéndose subestimado y sobreutilizado, abandona el equipo.",
+      "inicio": "2026-12-11T05:30:00",
+      "fin": "2026-12-11T06:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/thomasedisonssecretlab.jpg"
+    },
+    {
+      "titulo": "Bob's Beach • Ayuda soy un caniche",
+      "descripcion": "Ayuda soy un caniche | Bob es un perro de ciudad que termina naufragando en una isla tropical. Mientras trata de volver a la civilización, entablará amistad con los animales del lugar. En este episodio, cuando Bob se interpone en el camino de la malvada bruja Úrsula, su pesadilla más oscura se hace realidad: se convierte en un caniche blanco.",
+      "inicio": "2026-12-11T06:00:00",
+      "fin": "2026-12-11T06:12:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "Bob's Beach • Bob y el árbol gigante",
+      "descripcion": "Bob y el árbol gigante | Bob descubre tres semillas en un cofre del tesoro en el bosque. Después de plantar las semillas, brota un árbol gigante.",
+      "inicio": "2026-12-11T06:12:00",
+      "fin": "2026-12-11T06:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "Fix and Foxi • El secreto de las piedras mágicas",
+      "descripcion": "El secreto de las piedras mágicas | Fix, Foxi y Lupini pasean en sus bicicletas cuando dan con un círculo de piedras de aspecto extraño.",
+      "inicio": "2026-12-11T06:30:00",
+      "fin": "2026-12-11T07:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fixandfoxi.jpg"
+    },
+    {
+      "titulo": "Wakkaville • Misterio vertiginoso",
+      "descripcion": "Misterio vertiginoso | Cuando Martin construye un nido nuevo para la red de zorros voladores, el grupo descubre un teleférico viejo y en desuso entre los arbustos de Wakkaville.",
+      "inicio": "2026-12-11T07:00:00",
+      "fin": "2026-12-11T07:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/wakkaville.jpg"
+    },
+    {
+      "titulo": "Wicked • Emplumado",
+      "descripcion": "Emplumado | Dawn tiene una nueva mascota: un loro. Se la pasa parloteando toda la noche y Rory no puede dormir. Quiere que Dawn se deshaga de él, pero ella se rehúsa.",
+      "inicio": "2026-12-11T07:30:00",
+      "fin": "2026-12-11T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/wicked.jpg"
+    },
+    {
+      "titulo": "Mission Odyssey • El pozo de los deseos",
+      "descripcion": "El pozo de los deseos | Ulises y su tripulación encuentran accidentalmente un pozo y Filón dice que concede deseos. Será una forma excelente de volver a Ítaca. Sin embargo, encerrado en una jaula junto al pozo está Licaón, un hombre con cabeza de lobo.",
+      "inicio": "2026-12-11T08:00:00",
+      "fin": "2026-12-11T08:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "Fix and Foxi • Lancha sorpresa",
+      "descripcion": "Lancha sorpresa | Durante sus vacaciones en la playa, Fix y Foxi ven a una lancha de carreras fuera de control que se dirige directamente a la parte más poblada de la playa.",
+      "inicio": "2026-12-11T08:30:00",
+      "fin": "2026-12-11T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fixandfoxi.jpg"
+    },
+    {
+      "titulo": "Crocadoo • Perro espacial",
+      "descripcion": "Perro espacial | Una noche, un meteorito que se dirigía hacia la tierra se estrella en Crocadoo. Los cocodrilos descubren que en realidad se trata de una nave espacial que proviene del hogar de un perro alienígena muy extraño. Cruelón trata de capturar al perro para conseguir una recompensa, pero los cocodrilos lo protegen.",
+      "inicio": "2026-12-11T09:00:00",
+      "fin": "2026-12-11T09:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/crocadoo.jpg"
+    },
+    {
+      "titulo": "Adventures Masters of Time • Aventuras en el tiempo",
+      "descripcion": "Aventuras en el tiempo | ¡Bienvenidos a la Academia Sheldrake! Aquí conocerás a nuestros cuatro amigos: Nevin, Chispa, Kikko y Paul. El Hacker infecta el ingenioso programa informático del profesor Krupnik con sus malvados agentes.",
+      "inicio": "2026-12-11T09:30:00",
+      "fin": "2026-12-11T10:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "Adventures Masters of Time • Escape de Pompeya",
+      "descripcion": "Escape de Pompeya | El Hacker sigue adelante con su plan de destruir el tiempo. Tan pronto como los Aventureros llegan a Miseno, se encuentran con un joven, Gaius. Dos centuriones arrestan a los chicos y Gaius para luego llevarlos la arena de los gladiadores en la ciudad de Pompeya.",
+      "inicio": "2026-12-11T10:00:00",
+      "fin": "2026-12-11T10:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "Recipes for Kids • Pastel de bebida de coco / Pastel de degradado de color / Pastel de capas de colores y corazón",
+      "descripcion": "Pastel de bebida de coco / Pastel de degradado de color / Pastel de capas de colores y corazón | Nyam Nyam ofrece ideas creativas para decorar pasteles para cualquier ocasión, incluyendo Pastel de Gradación de Color, Pastel de Corazón de Capas de Color, Pastel de Azúcar Azul, Pastel de Crayón Arcoíris y Cupcakes con Cereza.",
+      "inicio": "2026-12-11T10:30:00",
+      "fin": "2026-12-11T10:42:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "Recipes for Kids • Cakesicles de supervillanos de DC / Pastel de bolso dior / Pastel de dibujo de flores /",
+      "descripcion": "Cakesicles de supervillanos de DC / Pastel de bolso dior / Pastel de dibujo de flores / | Nyam Nyam ofrece postres creativos para los fans de DC, un Pastel de Bolsa Dior hiperrealista, un Pastel de Dibujar Flores, Cakesicles de Pascua, un Pastel de Flores Comestibles, Galletas de Flores y Donas de Flores. ¡Perfectos para cualquier ocasión!",
+      "inicio": "2026-12-11T10:42:00",
+      "fin": "2026-12-11T11:01:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "Agi Bagi • Los pasillos de Bumbly",
+      "descripcion": "Los pasillos de Bumbly | Bumbly excava pasillos subterráneos en busca de deliciosas semillas. Así, debilita y derriba plantas. ¿Cómo pueden solucionar eso y ayudar a las plantas a sobrevivir?",
+      "inicio": "2026-12-11T11:01:00",
+      "fin": "2026-12-11T11:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/agibagi.jpg"
+    },
+    {
+      "titulo": "Rainbow Rangers • Cuidado Lemur / No muevas un mejillón",
+      "descripcion": "Cuidado Lemur / No muevas un mejillón | Los Rangers salvan a un lémur y enseñan a Preston Praxton sobre la agricultura en terrazas. Los Rangers salvan un lago del mejillón cebra invasor.",
+      "inicio": "2026-12-11T11:15:00",
+      "fin": "2026-12-11T11:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/rainbowrangers.jpg"
+    },
+    {
+      "titulo": "Stan Lee's Superhero Kindergarten • El anillo mágico",
+      "descripcion": "El anillo mágico | Un viaje para conocer a los amigos del Sr. Arnold, Penn y Teller, conduce a un misterio mágico que sólo los Súper K's pueden resolver: ¿qué pasó con el Anillo de Houdini?",
+      "inicio": "2026-12-11T11:45:00",
+      "fin": "2026-12-11T12:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/stanleessuperherokindergarten.jpg"
+    },
+    {
+      "titulo": "Albert Asks • Viaje ligero",
+      "descripcion": "Viaje ligero | Albert afirma que el viajar le ha expandido los horizontes, pero cada vez que usa su imaginación para viajar al pasado, Zora se encuentra con una versión diferente de los hechos.",
+      "inicio": "2026-12-11T12:15:00",
+      "fin": "2026-12-11T12:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "Thomas Edison's Secret Lab • Mascota mutante / Freaky Furry",
+      "descripcion": "Mascota mutante / Freaky Furry | Cuando su nuevo conejillo de indias muta en un gran monstruo peludo, los niños buscan una manera de revertir el efecto y encuentran la respuesta en la genética. Por otro lado, cuando un extraño accidente hace que Angie cambie de cuerpo con el de su perro, Skeezer se enamora perdidamente de la nueva Angie mientras la vieja Angie se vuelve rabiosa de frustración.",
+      "inicio": "2026-12-11T12:30:00",
+      "fin": "2026-12-11T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/thomasedisonssecretlab.jpg"
+    },
+    {
+      "titulo": "Fix and Foxi • El secreto de las piedras mágicas",
+      "descripcion": "El secreto de las piedras mágicas | Fix, Foxi y Lupini pasean en sus bicicletas cuando dan con un círculo de piedras de aspecto extraño.",
+      "inicio": "2026-12-11T13:00:00",
+      "fin": "2026-12-11T13:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fixandfoxi.jpg"
+    },
+    {
+      "titulo": "Ping & Roar • Bienvenidos al vecindario",
+      "descripcion": "Bienvenidos al vecindario | Una nueva familia se ha mudado a Forest Hills. Roar y su padre, Tremble, van a presentarse a sus nuevos vecinos. Lo que Roar no sabía era que pronto conocería a su nuevo mejor amigo.",
+      "inicio": "2026-12-11T13:30:00",
+      "fin": "2026-12-11T13:36:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "Ping & Roar • La pijamada",
+      "descripcion": "La pijamada | Nuestra pequeña unicornio favorita, Ping, está teniendo algunos problemas con la fiesta de pijamas. Después de todo, a todos nos da un poco de nostalgia a veces. Pero cuando Roar está tan emocionado de que se quede, ¿cómo podrá decirle a su MEJOR amiga que quiere irse a casa?",
+      "inicio": "2026-12-11T13:36:00",
+      "fin": "2026-12-11T13:41:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "Ping & Roar • Pesca muy divertida",
+      "descripcion": "Pesca muy divertida | Tremble, como buen padre, decide llevar a nuestros vecinos favoritos de pesca. Sin embargo, cuando la excursión se complica, nuestros héroes deben cambiar de planes, y deben hacerlo rápido.",
+      "inicio": "2026-12-11T13:41:00",
+      "fin": "2026-12-11T13:46:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "Ping & Roar • Rozilla desaparece",
+      "descripcion": "Rozilla desaparece | Roar ha extraviado su juguete favorito, Rozilla el Robot. La búsqueda del juguete se convierte rápidamente en una misión de rescate.",
+      "inicio": "2026-12-11T13:46:00",
+      "fin": "2026-12-11T14:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "The Treflik Family • El fantasma",
+      "descripcion": "El fantasma | Los niños van a la casa de la Tía para llevarle su escoba. Aunque la casa da miedo, ayudan tanto a la Tía como a un fantasma triste que vive allí.",
+      "inicio": "2026-12-11T14:00:00",
+      "fin": "2026-12-11T14:09:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "The Treflik Family • Un nuevo juego",
+      "descripcion": "Un nuevo juego | Aburrido, Papá construye una máquina para jugar al tres en raya. Nadie puede ganarle. Lord Weader llega para aceptar el desafío.",
+      "inicio": "2026-12-11T14:09:00",
+      "fin": "2026-12-11T14:17:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "The Treflik Family • La basura",
+      "descripcion": "La basura | La basura abandonada en el parque cobra vida y toma el control. La magia no funciona, pero limpiar y recoger los desechos sí.",
+      "inicio": "2026-12-11T14:17:00",
+      "fin": "2026-12-11T14:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "Digswell • en Australia",
+      "descripcion": "en Australia | Digswell y Daisy viajan a Australia para buscar oro. Digswell decide ayudar a encontrar una pepita de oro perdida. Luego de luchar contra el ladrón, se escapan dentro de una vieja mina en un carrito destartalado, lo que resulta en la mejor aventura de sus vidas...",
+      "inicio": "2026-12-11T14:30:00",
+      "fin": "2026-12-11T15:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "Bob's Beach • Pai-Papi y el maestro del ala",
+      "descripcion": "Pai-Papi y el maestro del ala | Bob es un perro que tras viajar a una isla, descubre que ha quedado varado y que no puede volver a la civilización. Mientras organiza su regreso a la civilización, descubre nuevas amistades. En este episodio, Pai-Papi junto con todas las demás mariposas de la isla han sido capturadas por un científico despiadado. Está planeando diabólicamente el par perfecto de alas, para los humanos.",
+      "inicio": "2026-12-11T15:00:00",
+      "fin": "2026-12-11T15:12:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "Bob's Beach • Alerta de pollo",
+      "descripcion": "Alerta de pollo | Bob es un perro que queda varado en una isla tropical. Mientras busca un modo de volver a la ciudad, va entablando amistad con diversos animales. En este episodio, totalmente histérico y casi llorando, Hurakan confía a la pandilla que ha perdido a su pollo mascota y les ruega que lo ayuden.",
+      "inicio": "2026-12-11T15:12:00",
+      "fin": "2026-12-11T15:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "Bob's Beach • Ayuda soy un caniche",
+      "descripcion": "Ayuda soy un caniche | Bob es un perro de ciudad que termina naufragando en una isla tropical. Mientras trata de volver a la civilización, entablará amistad con los animales del lugar. En este episodio, cuando Bob se interpone en el camino de la malvada bruja Úrsula, su pesadilla más oscura se hace realidad: se convierte en un caniche blanco.",
+      "inicio": "2026-12-11T15:30:00",
+      "fin": "2026-12-11T15:42:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "Bob's Beach • Bob y el árbol gigante",
+      "descripcion": "Bob y el árbol gigante | Bob descubre tres semillas en un cofre del tesoro en el bosque. Después de plantar las semillas, brota un árbol gigante.",
+      "inicio": "2026-12-11T15:42:00",
+      "fin": "2026-12-11T16:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "Crocadoo • Revolcada",
+      "descripcion": "Revolcada | Cuando los cocodrilos se enteran de que Cruelón ofrece comida y alojamiento gratis al ganador de la competencia anual de surf, deciden anotarse en el torneo para darle una lección. El único problema es que no saben surfear.",
+      "inicio": "2026-12-11T16:00:00",
+      "fin": "2026-12-11T16:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/crocadoo.jpg"
+    },
+    {
+      "titulo": "Recipes for Kids • Pastel de gelatina con flores comestibles / Cakesicles de animales fantásticos / Pastel",
+      "descripcion": "Pastel de gelatina con flores comestibles / Cakesicles de animales fantásticos / Pastel | Nyam Nyam ofrece una variedad de deliciosos postres: Pastel de Gelatina de Flores Comestibles, Cakesicles de Animales Fantásticos, Pastel de Chocolate sin Harina y Pastel de Chocolate Fluido. ¡Perfectos para cumpleaños, fiestas o fines de semana!",
+      "inicio": "2026-12-11T16:30:00",
+      "fin": "2026-12-11T16:42:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "Recipes for Kids • Pastel de capas de rosa de fondant / Pastel de calzado pop it /",
+      "descripcion": "Pastel de capas de rosa de fondant / Pastel de calzado pop it / | Nyam Nyam ofrece recetas fáciles e ideas para decorar pasteles como Pastel de Capas de Rosa de Fondant, Pastel de Frutas y Crema Fresca, Pastel de Gelatina de Sandía y un Pastel de Adorno Gigante. ¡Perfectos para cualquier ocasión, vamos a hornear e impresionar!",
+      "inicio": "2026-12-11T16:42:00",
+      "fin": "2026-12-11T17:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "Adventures Masters of Time • Escape de Pompeya",
+      "descripcion": "Escape de Pompeya | El Hacker sigue adelante con su plan de destruir el tiempo. Tan pronto como los Aventureros llegan a Miseno, se encuentran con un joven, Gaius. Dos centuriones arrestan a los chicos y Gaius para luego llevarlos la arena de los gladiadores en la ciudad de Pompeya.",
+      "inicio": "2026-12-11T17:00:00",
+      "fin": "2026-12-11T17:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "Adventures Masters of Time • La heroica cabalgata de Paul Revere",
+      "descripcion": "La heroica cabalgata de Paul Revere | Los Aventureros se dirigen a la noche de 1775 en Boston, donde tuvo lugar la heroica cabalgata de Paul Revere que impidió que las tropas británicas arrestaran a los líderes revolucionarios Samuel Adams y John Hancock.",
+      "inicio": "2026-12-11T17:30:00",
+      "fin": "2026-12-11T18:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "Mission Odyssey • La Lira encantada",
+      "descripcion": "La Lira encantada | Mientras la tripulación sale a buscar agua potable, Filón encuentra a dos bandidos molestando a una dríada quien se refugia en un magnífico árbol de olivo.",
+      "inicio": "2026-12-11T18:00:00",
+      "fin": "2026-12-11T18:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "Bob's Beach • La cita de Nel",
+      "descripcion": "La cita de Nel | Bob es un perro de ciudad que queda varado en una isla tropical. Mientras busca la forma de volver a la civilización, hace amistad con los animales del lugar. En este episodio, Nel se siente sola y por eso piensa en el matrimonio. La pandilla abre una oficina matrimonial en el bar de Zaza y selecciona tres fechas para su amigo. Sin embargo, cada fecha resulta ser un desastre total.",
+      "inicio": "2026-12-11T18:30:00",
+      "fin": "2026-12-11T18:42:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "Bob's Beach • El dragón slayer",
+      "descripcion": "El dragón slayer | El cazador de dragones, Fungle, aterriza accidentalmente en la isla junto con un dragón feroz que decide secuestrar a Mara-Mei. Fungle queda inconsciente, por lo que depende de la pandilla crear suficientes distracciones, manteniendo la atención del dragón el tiempo suficiente para que Fungle recupere la conciencia y finalmente lo derrote, rescatando a Mara-Mei.",
+      "inicio": "2026-12-11T18:42:00",
+      "fin": "2026-12-11T19:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "Bob's Beach • Moano es elegido",
+      "descripcion": "Moano es elegido | Kaziko tiene que nombrar a un nuevo elegido como su sucesor. Es a Moano a quien elige para que le introduzcan en las antiguas artes mágicas y lo preparen para este alto cargo. Sin embargo, Moano primero debe pasar una prueba difícil mientras Hurakan planea sabotearlo en todo momento.",
+      "inicio": "2026-12-11T19:00:00",
+      "fin": "2026-12-11T19:12:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "Bob's Beach • Otro planeta",
+      "descripcion": "Otro planeta | Como parte del plan de Bob para finalmente liberarse de la isla, decide construir un faro. Sin embargo, no es una nave la que está señalada, sino un OVNI, en busca de su nave nodriza.",
+      "inicio": "2026-12-11T19:12:00",
+      "fin": "2026-12-11T19:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "Fix & Foxi Show • Maestro Lupo",
+      "descripcion": "Maestro Lupo | Lupo quiere ganar una moto en un concurso de arte. Pero cuando cae desde el aire a la ceremonia de presentación, en realidad está rompiendo su cuadro...",
+      "inicio": "2026-12-11T19:30:00",
+      "fin": "2026-12-11T20:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0329_fallback.jpg"
+    },
+    {
+      "titulo": "Wakkaville • Hay algo en el agua",
+      "descripcion": "Hay algo en el agua | Cuando Jaz prueba el agua saborizada del lago de Wakkaville, descubre que tiene un sabor único y placentero, así que decide embotellarla y poner a Wakkaville en el mapa.",
+      "inicio": "2026-12-11T20:00:00",
+      "fin": "2026-12-11T20:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/wakkaville.jpg"
+    },
+    {
+      "titulo": "Wicked • Problema doble",
+      "descripcion": "Problema doble | Dawn se encuentra esculpiendo una escultura de arcilla de tamaño real de Rory para su clase de arte. No le gusta posar, así que le hace pasar un mal rato, pero Dawn logra que se quede quieto, como prometió...",
+      "inicio": "2026-12-11T20:30:00",
+      "fin": "2026-12-11T21:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/wicked.jpg"
     }
   ]
 }
