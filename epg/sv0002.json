@@ -1,165 +1,179 @@
 {
   "actual": {
-    "titulo": "El gordo y la flaca",
-    "descripcion": "Un programa dedicado a los chismes, noticias y entrevistas con estrellas del mundo del show.",
-    "inicio": "2026-12-10T20:00:00",
-    "fin": "2026-12-10T21:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elgordoylaflaca.jpg"
-  },
-  "siguiente": {
     "titulo": "Primer impacto",
     "descripcion": "Bárbara Bermudo y Pamela Silva Conde presentan la cruda realidad, información de primera fuente que contiene un compilado con los sucesos más impactantes, y en algunos casos terribles, del acontecer diario.",
-    "inicio": "2026-12-10T21:00:00",
-    "fin": "2026-12-10T22:30:00",
+    "inicio": "2026-12-11T21:00:00",
+    "fin": "2026-12-11T22:30:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/primerimpacto.jpg"
+  },
+  "siguiente": {
+    "titulo": "La polémica",
+    "descripcion": "Entérate de toda la polémica del deporte nacional e internacional.",
+    "inicio": "2026-12-11T22:30:00",
+    "fin": "2026-12-12T00:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
   },
   "lista": [
     {
-      "titulo": "El gordo y la flaca",
-      "descripcion": "Un programa dedicado a los chismes, noticias y entrevistas con estrellas del mundo del show.",
-      "inicio": "2026-12-10T20:00:00",
-      "fin": "2026-12-10T21:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elgordoylaflaca.jpg"
-    },
-    {
       "titulo": "Primer impacto",
       "descripcion": "Bárbara Bermudo y Pamela Silva Conde presentan la cruda realidad, información de primera fuente que contiene un compilado con los sucesos más impactantes, y en algunos casos terribles, del acontecer diario.",
-      "inicio": "2026-12-10T21:00:00",
-      "fin": "2026-12-10T22:30:00",
+      "inicio": "2026-12-11T21:00:00",
+      "fin": "2026-12-11T22:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/primerimpacto.jpg"
     },
     {
       "titulo": "La polémica",
       "descripcion": "Entérate de toda la polémica del deporte nacional e internacional.",
-      "inicio": "2026-12-10T22:30:00",
-      "fin": "2026-12-11T00:00:00",
+      "inicio": "2026-12-11T22:30:00",
+      "fin": "2026-12-12T00:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     },
     {
       "titulo": "Sorteo de Loto • Juegos",
       "descripcion": "Juegos | Retransmisión de los sorteos oficiales de Lote El Salvador, la única lotería electrónica autorizada en el país. El público en casa podrá informarse acerca de los números que salen y evaluar su victoria.",
-      "inicio": "2026-12-11T00:00:00",
-      "fin": "2026-12-11T00:02:00",
+      "inicio": "2026-12-12T00:00:00",
+      "fin": "2026-12-12T00:02:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     },
     {
       "titulo": "Noticias 4 visión",
       "descripcion": "El informativo número uno de la televisión salvadoreña. Con los casos e historias que nadie quiere contar.",
-      "inicio": "2026-12-11T00:02:00",
-      "fin": "2026-12-11T01:00:00",
+      "inicio": "2026-12-12T00:02:00",
+      "fin": "2026-12-12T01:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     },
     {
       "titulo": "Noticiero Univisión - Edición estelar",
       "descripcion": "Resumen general de las noticias del día con un enfoque hacia los acontecimientos que suceden en América Latina, y a nivel interno, las noticias y los temas más importantes para los estadounidenses hispanos y latinos.",
-      "inicio": "2026-12-11T01:00:00",
-      "fin": "2026-12-11T01:30:00",
+      "inicio": "2026-12-12T01:00:00",
+      "fin": "2026-12-12T01:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     },
     {
       "titulo": "Primer impacto",
       "descripcion": "Bárbara Bermudo y Pamela Silva Conde presentan la cruda realidad, información de primera fuente que contiene un compilado con los sucesos más impactantes, y en algunos casos terribles, del acontecer diario.",
-      "inicio": "2026-12-11T01:30:00",
-      "fin": "2026-12-11T02:30:00",
+      "inicio": "2026-12-12T01:30:00",
+      "fin": "2026-12-12T02:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/primerimpacto.jpg"
     },
     {
       "titulo": "Noticias 4 visión",
       "descripcion": "El informativo número uno de la televisión salvadoreña. Con los casos e historias que nadie quiere contar.",
-      "inicio": "2026-12-11T02:30:00",
-      "fin": "2026-12-11T03:30:00",
+      "inicio": "2026-12-12T02:30:00",
+      "fin": "2026-12-12T03:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     },
     {
       "titulo": "Desiguales",
       "descripcion": "Un talk show donde las presentadoras debaten sobre los temas más relevantes, polémicos y en tendencia del momente, generando nuevas e inteligentes conversaciones. ¡Acompaña a estas cinco mujeres cautivadoras!",
-      "inicio": "2026-12-11T03:30:00",
-      "fin": "2026-12-11T04:30:00",
+      "inicio": "2026-12-12T03:30:00",
+      "fin": "2026-12-12T04:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/desiguales.jpg"
     },
     {
       "titulo": "Cierre de transmisiones",
       "descripcion": "El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.",
-      "inicio": "2026-12-11T04:30:00",
-      "fin": "2026-12-11T08:25:00",
+      "inicio": "2026-12-12T04:30:00",
+      "fin": "2026-12-12T09:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
     },
     {
-      "titulo": "El minuto de María",
-      "descripcion": "Le dedicamos un pequeño momento a la Virgen María, madre de todos los feligreses de Dios. Comparte con nosotros este pequeño espacio de oración y reflexión.",
-      "inicio": "2026-12-11T08:25:00",
-      "fin": "2026-12-11T08:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+      "titulo": "Noticiero Univisión",
+      "descripcion": "Transmite los acontecimientos mundiales que son de interés público para la comunidad hispana desde su sede en la Florida, además de incluir reportajes de política, el clima, los deportes, la educación y la inmigración, entre otros.",
+      "inicio": "2026-12-12T09:00:00",
+      "fin": "2026-12-12T10:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticierounivision.jpg"
     },
     {
-      "titulo": "TCS Noticias",
-      "descripcion": "Espacio informativo que brinda noticias de interés y servicio a la comunidad.",
-      "inicio": "2026-12-11T08:30:00",
-      "fin": "2026-12-11T10:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+      "titulo": "Primer impacto",
+      "descripcion": "Bárbara Bermudo y Pamela Silva Conde presentan la cruda realidad, información de primera fuente que contiene un compilado con los sucesos más impactantes, y en algunos casos terribles, del acontecer diario.",
+      "inicio": "2026-12-12T10:00:00",
+      "fin": "2026-12-12T11:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/primerimpacto.jpg"
     },
     {
-      "titulo": "Frente a Frente",
-      "descripcion": "Tus artistas favoritos se enfrentan en una contienda en la cual tú eliges al ganador.",
-      "inicio": "2026-12-11T10:00:00",
-      "fin": "2026-12-11T11:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/frenteafrente.jpg"
+      "titulo": "El Chavo Animado • D.Animados",
+      "descripcion": "D.Animados | Chavo vive en una vecindad mexicana, junto a sus amigos Popis, Ñoño, Patty y Quico, y vivirá situaciones alocadas en cada episodio.",
+      "inicio": "2026-12-12T11:00:00",
+      "fin": "2026-12-12T12:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elchavoanimado.jpg"
     },
     {
-      "titulo": "Viva la mañana",
-      "descripcion": "Consejos, moda, salud, cocina, estilo de vida, turismo, bienestar, actualidad y un sinfín de temas que mantienen actualizados a todos los guatemaltecos.",
-      "inicio": "2026-12-11T11:00:00",
-      "fin": "2026-12-11T14:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+      "titulo": "Por confirmar",
+      "descripcion": "Programación pendiente de confirmación.",
+      "inicio": "2026-12-12T12:00:00",
+      "fin": "2026-12-12T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/porconfirmar.jpg"
+    },
+    {
+      "titulo": "Cero en conducta",
+      "descripcion": "Jorgito es un estudiante rebelde e insolente que no tiene pelos en la lengua a la hora de burlarse de sus maestros. La maestra Canuta y el director Rigoberto Patiño son el blanco de todos sus chistes y no dudan en propinarle fuertes castigos cuando se dan cuenta de que la filosa lengua de Jorgito los está atacando. Este programa de comedia muestra a un grupo de irreverentes alumnos que por medio de sus chistes se burlan de la actualidad política y social mexicana. Nadie se salva de las burlas y de las ocurrencias de estos chicos detrás de su apariencia inofensiva.",
+      "inicio": "2026-12-12T13:00:00",
+      "fin": "2026-12-12T14:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ceroenconducta.jpg"
     },
     {
       "titulo": "Sorteo de Loto • Juegos",
       "descripcion": "Juegos | Retransmisión de los sorteos oficiales de Lote El Salvador, la única lotería electrónica autorizada en el país. El público en casa podrá informarse acerca de los números que salen y evaluar su victoria.",
-      "inicio": "2026-12-11T14:00:00",
-      "fin": "2026-12-11T14:30:00",
+      "inicio": "2026-12-12T14:00:00",
+      "fin": "2026-12-12T14:02:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     },
     {
-      "titulo": "Noticiero Univisión - Edición digital",
-      "descripcion": "Noticiero de Univisión en su edición digital que transmite los acontecimientos mundiales que son de interés público para la comunidad hispana.",
-      "inicio": "2026-12-11T14:30:00",
-      "fin": "2026-12-11T15:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticierounivisionediciondigital.jpg"
-    },
-    {
-      "titulo": "Noticias 4 visión",
-      "descripcion": "El informativo número uno de la televisión salvadoreña. Con los casos e historias que nadie quiere contar.",
-      "inicio": "2026-12-11T15:00:00",
-      "fin": "2026-12-11T16:00:00",
+      "titulo": "La casa de la risa",
+      "descripcion": "En la casa de la risa encontramos el humor en cada esquina, en cada calle, en cada ciudad, en cada país, en cada rostro, en cada historia personal.",
+      "inicio": "2026-12-12T14:02:00",
+      "fin": "2026-12-12T15:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     },
     {
-      "titulo": "Noticiero DC4",
-      "descripcion": "Los amantes de las distintas disciplinas deportivas podrán informarse al completo sobr eel acontecer en el país y a nivel mundial.",
-      "inicio": "2026-12-11T16:00:00",
-      "fin": "2026-12-11T17:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+      "titulo": "Nosotros los guapos",
+      "descripcion": "Albertano y ‘El Vitor’ llegarán a la vecindad de Doña Cuca en donde buscarán superarse para cumplir sus sueños, pero se encontrarán con los divertidos obstáculos que los alejaran de ellos y descubrirán que juntos pueden llegar lejos. Pero la lucha por el amor de Rosita los hará también ser rivales de amores.",
+      "inicio": "2026-12-12T15:00:00",
+      "fin": "2026-12-12T16:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/nosotroslosguapos.jpg"
     },
     {
-      "titulo": "Desiguales",
-      "descripcion": "Un talk show donde las presentadoras debaten sobre los temas más relevantes, polémicos y en tendencia del momente, generando nuevas e inteligentes conversaciones. ¡Acompaña a estas cinco mujeres cautivadoras!",
-      "inicio": "2026-12-11T17:00:00",
-      "fin": "2026-12-11T19:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/desiguales.jpg"
+      "titulo": "Tal para cual",
+      "descripcion": "Tal Para Cual es un Spin Off de La Hora Pico. Nacaranda y Nacasia regresan para hacernos reír, acompañadas de sus amigas de Nacotitlán, y con estrellas invitadas en cada episodio, quienes vivirán con ellas las más increíbles aventuras.",
+      "inicio": "2026-12-12T16:00:00",
+      "fin": "2026-12-12T16:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/talparacual.jpg"
     },
     {
-      "titulo": "¡Cuéntamelo ya!",
-      "descripcion": "Cuatro presentadoras hablan de los temas que le interesan a la mujer, así como también las historias de la farándula que nos entretienen a todos.",
-      "inicio": "2026-12-11T19:00:00",
-      "fin": "2026-12-11T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+      "titulo": "Bola de locos",
+      "descripcion": "Quienes tienen la mala suerte de llegar a esta vecindad deben lidiar con las extravagantes personalidades de sus inquilinos. Ellos aseguran que no están locos.",
+      "inicio": "2026-12-12T16:30:00",
+      "fin": "2026-12-12T17:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/boladelocos.jpg"
     },
     {
-      "titulo": "El gordo y la flaca",
-      "descripcion": "Un programa dedicado a los chismes, noticias y entrevistas con estrellas del mundo del show.",
-      "inicio": "2026-12-11T20:00:00",
-      "fin": "2026-12-11T21:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elgordoylaflaca.jpg"
+      "titulo": "Una familia de diez",
+      "descripcion": "Una familia de diez (conocida como Una familia de diez + 2 en su segunda temporada) es una serie de televisión de comedia de situación creada y producida por Jorge Ortiz de Pinedo en conjunto con su hijo Pedro Ortiz de Pinedo para Televisa. La serie se centra en la familia López, una familia que vive constantemente situaciones divertidas, la cual habita en un apartamento que apenas tiene espacio para los integrantes. Se estrenó el 22 de marzo de 2007.",
+      "inicio": "2026-12-12T17:00:00",
+      "fin": "2026-12-12T18:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/unafamiliadediez.jpg"
+    },
+    {
+      "titulo": "Por confirmar",
+      "descripcion": "Programación pendiente de confirmación.",
+      "inicio": "2026-12-12T18:00:00",
+      "fin": "2026-12-12T20:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/porconfirmar.jpg"
+    },
+    {
+      "titulo": "La escuelita VIP",
+      "descripcion": "La Escuelita VIP es la continuación y spin-off del programa Cero en conducta. El programa solo conserva poco del elenco original, Jorge Ortiz de Pinedo, Luz Elena González, David Villalpando, Shamila (en la segunda temporada) y Martha Ofelia Galindo, y presenta a algunas de las estrellas más sobresalientes de la comedia mexicana que se convierten en alumnos de la escuela, creando situaciones hilarantes y haciéndonos recordar las travesuras escolares.",
+      "inicio": "2026-12-12T20:30:00",
+      "fin": "2026-12-12T21:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/laescuelitavip.jpg"
+    },
+    {
+      "titulo": "La hora pico",
+      "descripcion": "Disfruta de un divertido segmento de entretenimiento y humorismo realizado especialmente para toda la familia, abordando temas de actualidad e interés general y presentando hilarantes sketches sobre situaciones cotidianas.",
+      "inicio": "2026-12-12T21:00:00",
+      "fin": "2026-12-12T22:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lahorapico.jpg"
     }
   ]
 }

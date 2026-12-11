@@ -1,172 +1,200 @@
 {
   "actual": {
-    "titulo": "🔴 Súper 8 Femenino • Primera - Final",
-    "descripcion": "En vivo ║ Primera - Final | Vive toda la emoción de los partidos de handball femenino del torneo Super 8. Disfruta de los enfrentamientos entre los equipos que participan y conoce a las talentosas deportistas que se presentan en la competición.",
-    "inicio": "2026-12-10T20:00:00",
-    "fin": "2026-12-10T21:45:00",
+    "titulo": "Modo Básquet",
+    "descripcion": "La cobertura completa del básquet con el análisis de los partidos, las últimas noticias, entrevistas y todas las novedades sobre los jugadores nacionales e internacionales.",
+    "inicio": "2026-12-11T21:00:00",
+    "fin": "2026-12-11T22:00:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0434_fallback.jpg"
   },
   "siguiente": {
-    "titulo": "🔴 Súper 8 Masculino • Primera - Final",
-    "descripcion": "En vivo ║ Primera - Final | Vive lo más emocionante de los partidos del torneo Super 8 del handball metropolitano en la categorías masculina. Los amantes del deporte podrán disfrutar de una competencia que reúne a los equipos más destacados.",
-    "inicio": "2026-12-10T21:45:00",
-    "fin": "2026-12-10T23:30:00",
+    "titulo": "DeporTV Textual • Fernando Ferrara",
+    "descripcion": "Fernando Ferrara | Ceci Ruffa se sienta en el estudio a conversar junto a atletas sobre su carrera tanto deportiva como personal.",
+    "inicio": "2026-12-11T22:00:00",
+    "fin": "2026-12-11T23:00:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0434_fallback.jpg"
   },
   "lista": [
     {
-      "titulo": "🔴 Súper 8 Femenino • Primera - Final",
-      "descripcion": "En vivo ║ Primera - Final | Vive toda la emoción de los partidos de handball femenino del torneo Super 8. Disfruta de los enfrentamientos entre los equipos que participan y conoce a las talentosas deportistas que se presentan en la competición.",
-      "inicio": "2026-12-10T20:00:00",
-      "fin": "2026-12-10T21:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0434_fallback.jpg"
-    },
-    {
-      "titulo": "🔴 Súper 8 Masculino • Primera - Final",
-      "descripcion": "En vivo ║ Primera - Final | Vive lo más emocionante de los partidos del torneo Super 8 del handball metropolitano en la categorías masculina. Los amantes del deporte podrán disfrutar de una competencia que reúne a los equipos más destacados.",
-      "inicio": "2026-12-10T21:45:00",
-      "fin": "2026-12-10T23:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0434_fallback.jpg"
-    },
-    {
-      "titulo": "DeporTV Gamer",
-      "descripcion": "Toda la actualidad del gaming en Argentina.",
-      "inicio": "2026-12-10T23:30:00",
-      "fin": "2026-12-11T00:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0434_fallback.jpg"
-    },
-    {
-      "titulo": "Despistados",
-      "descripcion": "Un espacio para los apasionados del automovilismo en donde recibimos a invitados destacados.",
-      "inicio": "2026-12-11T00:00:00",
-      "fin": "2026-12-11T01:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/despistados.jpg"
-    },
-    {
-      "titulo": "Recta principal",
-      "descripcion": "Disfruta de la previa de las carreras más esperadas directamente desde los autódromos donde se realizan. Además, presentan opiniones y entrevistas de los corresponsales realizadas a los pilotos más destacados, haciendo de este espacio una plataforma informativa dedicada exclusivamente al mundo de las competencias del automovilismo.",
-      "inicio": "2026-12-11T01:00:00",
-      "fin": "2026-12-11T02:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0434_fallback.jpg"
-    },
-    {
-      "titulo": "Capitanes",
-      "descripcion": "En las buenas y en las malas, todo grupo necesita un líder, todo equipo necesita un CAPITÁN. El ex capitán de la Selección Argentina de fútbol, Juan Pablo Sorín, va al encuentro de los capitanes más emblemáticos del deporte argentino. En charlas distendidas, los entrevistados comparten sus experiencias y rescatan las historias donde su rol como capitanes fue determinante.",
-      "inicio": "2026-12-11T02:00:00",
-      "fin": "2026-12-11T03:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0434_fallback.jpg"
-    },
-    {
-      "titulo": "Leyendas XV",
-      "descripcion": "El ciclo resalta la historia de las figuras y los hechos que se convirtieron en eslabones de la cadena histórica del rugby argentino junto con la presencia de figuras que se destacan en la actualidad. El ciclo narra las hazañas de un equipo o simplemente aquellas historias con protagonistas anónimos que ayuda a comprender el espíritu y resaltar los valores que caracterizan a este deporte.",
-      "inicio": "2026-12-11T03:00:00",
-      "fin": "2026-12-11T03:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0434_fallback.jpg"
-    },
-    {
-      "titulo": "Tierra de fanáticos",
-      "descripcion": "En el país, en las ciudades más grandes y en los pueblos más pequeños, se desarrollan actividades deportivas que trascienden las competencias. Especialmente en las provincias argentinas existen fiestas del deporte en las que se imprime la identidad del lugar y de sus habitantes. Son eventos con mucha tradición, populares e impregnados de leyenda, en los que surgen y se construyen 'los ídolos' de nuestro deporte. Son lugares donde podemos apreciar el 'afuera' y el 'adentro' de cada disciplina deportiva.",
-      "inicio": "2026-12-11T03:30:00",
-      "fin": "2026-12-11T04:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0434_fallback.jpg"
-    },
-    {
-      "titulo": "Levantamiento de pesas - Campeonato nacional • 77 a Femenino",
-      "descripcion": "Repetición ║ 77 a Femenino | Vive toda la emoción de las jornadas del Campeonato Nacional Argentino de Levantamiento de Pesas en su edición del 2026. Disfruta del despliegue de talento de los deportistas que se presentan en la competición para llevarse el título.",
-      "inicio": "2026-12-11T04:00:00",
-      "fin": "2026-12-11T06:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0434_fallback.jpg"
-    },
-    {
-      "titulo": "Levantamiento de pesas - Campeonato nacional • 77kg Cat A - Femenino",
-      "descripcion": "Diferido ║ 77kg Cat A - Femenino | Vive toda la emoción de las jornadas del Campeonato Nacional Argentino de Levantamiento de Pesas en su edición del 2026. Disfruta del despliegue de talento de los deportistas que se presentan en la competición para llevarse el título.",
-      "inicio": "2026-12-11T06:00:00",
-      "fin": "2026-12-11T08:00:00",
+      "titulo": "Modo Básquet",
+      "descripcion": "La cobertura completa del básquet con el análisis de los partidos, las últimas noticias, entrevistas y todas las novedades sobre los jugadores nacionales e internacionales.",
+      "inicio": "2026-12-11T21:00:00",
+      "fin": "2026-12-11T22:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0434_fallback.jpg"
     },
     {
       "titulo": "DeporTV Textual • Fernando Ferrara",
       "descripcion": "Fernando Ferrara | Ceci Ruffa se sienta en el estudio a conversar junto a atletas sobre su carrera tanto deportiva como personal.",
-      "inicio": "2026-12-11T08:00:00",
-      "fin": "2026-12-11T09:00:00",
+      "inicio": "2026-12-11T22:00:00",
+      "fin": "2026-12-11T23:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0434_fallback.jpg"
     },
     {
-      "titulo": "Abriendo pista • Rally de Marruecos 2026",
-      "descripcion": "Rally de Marruecos 2026 | Lo mejor del rally y el deporte de motor a lo largo y a lo ancho de la República Argentina. Además, perfiles de corredores de varias provincias del país, así como también una extensa cobertura del Campeonato Argentino de Navegación (CaNav).",
-      "inicio": "2026-12-11T09:00:00",
-      "fin": "2026-12-11T09:30:00",
+      "titulo": "Pilotos en primera",
+      "descripcion": "Una propuesta diferente para conocer a fondo la intimidad, historia, presente y futuro de cada uno de los referentes del automovilismo nacional.",
+      "inicio": "2026-12-11T23:00:00",
+      "fin": "2026-12-12T00:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0434_fallback.jpg"
+    },
+    {
+      "titulo": "Despistados",
+      "descripcion": "Un espacio para los apasionados del automovilismo en donde recibimos a invitados destacados.",
+      "inicio": "2026-12-12T00:00:00",
+      "fin": "2026-12-12T01:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/despistados.jpg"
+    },
+    {
+      "titulo": "Recta principal",
+      "descripcion": "Disfruta de la previa de las carreras más esperadas directamente desde los autódromos donde se realizan. Además, presentan opiniones y entrevistas de los corresponsales realizadas a los pilotos más destacados, haciendo de este espacio una plataforma informativa dedicada exclusivamente al mundo de las competencias del automovilismo.",
+      "inicio": "2026-12-12T01:00:00",
+      "fin": "2026-12-12T02:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0434_fallback.jpg"
+    },
+    {
+      "titulo": "Capitanes",
+      "descripcion": "En las buenas y en las malas, todo grupo necesita un líder, todo equipo necesita un CAPITÁN. El ex capitán de la Selección Argentina de fútbol, Juan Pablo Sorín, va al encuentro de los capitanes más emblemáticos del deporte argentino. En charlas distendidas, los entrevistados comparten sus experiencias y rescatan las historias donde su rol como capitanes fue determinante.",
+      "inicio": "2026-12-12T02:00:00",
+      "fin": "2026-12-12T03:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0434_fallback.jpg"
+    },
+    {
+      "titulo": "Leyendas XV",
+      "descripcion": "El ciclo resalta la historia de las figuras y los hechos que se convirtieron en eslabones de la cadena histórica del rugby argentino junto con la presencia de figuras que se destacan en la actualidad. El ciclo narra las hazañas de un equipo o simplemente aquellas historias con protagonistas anónimos que ayuda a comprender el espíritu y resaltar los valores que caracterizan a este deporte.",
+      "inicio": "2026-12-12T03:00:00",
+      "fin": "2026-12-12T03:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0434_fallback.jpg"
+    },
+    {
+      "titulo": "Tierra de fanáticos",
+      "descripcion": "En el país, en las ciudades más grandes y en los pueblos más pequeños, se desarrollan actividades deportivas que trascienden las competencias. Especialmente en las provincias argentinas existen fiestas del deporte en las que se imprime la identidad del lugar y de sus habitantes. Son eventos con mucha tradición, populares e impregnados de leyenda, en los que surgen y se construyen 'los ídolos' de nuestro deporte. Son lugares donde podemos apreciar el 'afuera' y el 'adentro' de cada disciplina deportiva.",
+      "inicio": "2026-12-12T03:30:00",
+      "fin": "2026-12-12T04:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0434_fallback.jpg"
+    },
+    {
+      "titulo": "Hockey sobre patines argentino Senior • Huracan vs Estudiantil Perteño",
+      "descripcion": "Repetición ║ Huracan vs Estudiantil Perteño | Vive lo más emocionante de los partidos de hockey sobre patines del torneo Argentino Senior Masculino. Los amantes del deporte podrán disfrutar de una competencia en la que los mejores equipos del país salen a la pista en busca de la gloria.",
+      "inicio": "2026-12-12T04:00:00",
+      "fin": "2026-12-12T06:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0434_fallback.jpg"
+    },
+    {
+      "titulo": "El observatorio",
+      "descripcion": "Un gimnasio convertido en un laboratorio de pensamiento sobre el deporte. Martín Reich se sirve de dispositivos digitales y redes sociales para poner en crisis los grandes mitos del deporte nacional.",
+      "inicio": "2026-12-12T06:30:00",
+      "fin": "2026-12-12T07:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0434_fallback.jpg"
+    },
+    {
+      "titulo": "Abriendo pista",
+      "descripcion": "Lo mejor del rally y el deporte de motor a lo largo y a lo ancho de la República Argentina. Además, perfiles de corredores de varias provincias del país, así como también una extensa cobertura del Campeonato Argentino de Navegación (CaNav).",
+      "inicio": "2026-12-12T07:00:00",
+      "fin": "2026-12-12T07:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/abriendopista.jpg"
     },
     {
-      "titulo": "Súper 8 Femenino • Primera - Final",
-      "descripcion": "Repetición ║ Primera - Final | Vive toda la emoción de los partidos de handball femenino del torneo Super 8. Disfruta de los enfrentamientos entre los equipos que participan y conoce a las talentosas deportistas que se presentan en la competición.",
-      "inicio": "2026-12-11T09:30:00",
-      "fin": "2026-12-11T11:15:00",
+      "titulo": "Juegos Mundiales de Taekwondo ITF",
+      "descripcion": "Los II Juegos Mundiales de Taekwon-Do ITF se celebran del 26 al 29 de noviembre de 2026 en el Estadio Cubierto del Campus de Maldonado, en Punta del Este, Uruguay, con la participación de competidores de distintos países en formato Open Internacional.",
+      "inicio": "2026-12-12T07:30:00",
+      "fin": "2026-12-12T09:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0434_fallback.jpg"
     },
     {
-      "titulo": "Súper 8 Masculino • Primera - Final",
-      "descripcion": "Repetición ║ Primera - Final | Vive lo más emocionante de los partidos del torneo Super 8 del handball metropolitano en la categorías masculina. Los amantes del deporte podrán disfrutar de una competencia que reúne a los equipos más destacados.",
-      "inicio": "2026-12-11T11:15:00",
-      "fin": "2026-12-11T13:00:00",
+      "titulo": "Abriendo pista",
+      "descripcion": "Lo mejor del rally y el deporte de motor a lo largo y a lo ancho de la República Argentina. Además, perfiles de corredores de varias provincias del país, así como también una extensa cobertura del Campeonato Argentino de Navegación (CaNav).",
+      "inicio": "2026-12-12T09:30:00",
+      "fin": "2026-12-12T10:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/abriendopista.jpg"
+    },
+    {
+      "titulo": "DeporTV Gamer",
+      "descripcion": "Toda la actualidad del gaming en Argentina.",
+      "inicio": "2026-12-12T10:00:00",
+      "fin": "2026-12-12T10:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0434_fallback.jpg"
     },
     {
-      "titulo": "🔴 Recta principal",
-      "descripcion": "En vivo ║ Disfruta de la previa de las carreras más esperadas directamente desde los autódromos donde se realizan. Además, presentan opiniones y entrevistas de los corresponsales realizadas a los pilotos más destacados, haciendo de este espacio una plataforma informativa dedicada exclusivamente al mundo de las competencias del automovilismo.",
-      "inicio": "2026-12-11T13:00:00",
-      "fin": "2026-12-11T14:00:00",
+      "titulo": "Sale X3",
+      "descripcion": "Un programa que aborda lo más destacado del ámbito del paddle junto a Fernando Carlos.",
+      "inicio": "2026-12-12T10:30:00",
+      "fin": "2026-12-12T11:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0434_fallback.jpg"
+    },
+    {
+      "titulo": "División de Honor femenina de balonmano",
+      "descripcion": "Repetición ║ Vive toda la emoción de los partidos de la División de Honor femenina de balonmano de la Liga Guerreras Iberdrola. Disfruta de los enfrentamientos y conoce a los talentos que conforman a los equipos.",
+      "inicio": "2026-12-12T11:30:00",
+      "fin": "2026-12-12T13:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0434_fallback.jpg"
     },
     {
       "titulo": "Paradeportes en DeporTV",
       "descripcion": "Un espacio dedicado a darle visibilidad al deporte adaptado, inclusivo y paralímpico con la conducción de Maximiliano Nóbili y Daniel Contreras.",
-      "inicio": "2026-12-11T14:00:00",
-      "fin": "2026-12-11T14:30:00",
+      "inicio": "2026-12-12T13:30:00",
+      "fin": "2026-12-12T14:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0434_fallback.jpg"
+    },
+    {
+      "titulo": "Abriendo pista",
+      "descripcion": "Lo mejor del rally y el deporte de motor a lo largo y a lo ancho de la República Argentina. Además, perfiles de corredores de varias provincias del país, así como también una extensa cobertura del Campeonato Argentino de Navegación (CaNav).",
+      "inicio": "2026-12-12T14:00:00",
+      "fin": "2026-12-12T14:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/abriendopista.jpg"
+    },
+    {
+      "titulo": "DeporTV Textual",
+      "descripcion": "Ceci Ruffa se sienta en el estudio a conversar junto a atletas sobre su carrera tanto deportiva como personal.",
+      "inicio": "2026-12-12T14:30:00",
+      "fin": "2026-12-12T15:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0434_fallback.jpg"
+    },
+    {
+      "titulo": "Pilotos en primera",
+      "descripcion": "Una propuesta diferente para conocer a fondo la intimidad, historia, presente y futuro de cada uno de los referentes del automovilismo nacional.",
+      "inicio": "2026-12-12T15:30:00",
+      "fin": "2026-12-12T16:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0434_fallback.jpg"
+    },
+    {
+      "titulo": "Paradeportes en DeporTV",
+      "descripcion": "Un espacio dedicado a darle visibilidad al deporte adaptado, inclusivo y paralímpico con la conducción de Maximiliano Nóbili y Daniel Contreras.",
+      "inicio": "2026-12-12T16:30:00",
+      "fin": "2026-12-12T17:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0434_fallback.jpg"
+    },
+    {
+      "titulo": "Tiempo fuera",
+      "descripcion": "Entrevistas con jugadores, entrenadores y referentes del handball. Tips, análisis y debates.",
+      "inicio": "2026-12-12T17:00:00",
+      "fin": "2026-12-12T18:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0434_fallback.jpg"
+    },
+    {
+      "titulo": "De clubes y potreros",
+      "descripcion": "Una serie de microprogramas animados que narra la historia de los clubes del fútbol argentino. Norberto el Ruso Verea guía con su voz por los avatares de la historia de cada equipo, instantes impregnados de emoción, tenacidad y, sobre todo, pasión por el juego.",
+      "inicio": "2026-12-12T18:15:00",
+      "fin": "2026-12-12T18:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0434_fallback.jpg"
+    },
+    {
+      "titulo": "Bestiario",
+      "descripcion": "Ariel Scher abre la bitácora de sus propios viajes a las 'bestias' y fábulas del deporte argentino, donde explora, desde un carácter periodístico-poético, los rasgos que nos hipnotizan de los hitos, anécdotas y criaturas de ese mundo. Cada capítulo es la reconstrucción de 'un caso' excepcional que despierta todavía interrogantes no resueltos, y evoca un contexto histórico y social constitutivo de ese hecho.",
+      "inicio": "2026-12-12T18:30:00",
+      "fin": "2026-12-12T19:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0434_fallback.jpg"
     },
     {
       "titulo": "Modo Básquet",
       "descripcion": "La cobertura completa del básquet con el análisis de los partidos, las últimas noticias, entrevistas y todas las novedades sobre los jugadores nacionales e internacionales.",
-      "inicio": "2026-12-11T14:30:00",
-      "fin": "2026-12-11T15:00:00",
+      "inicio": "2026-12-12T19:00:00",
+      "fin": "2026-12-12T20:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0434_fallback.jpg"
     },
     {
-      "titulo": "🔴 Cenard DeporTV",
-      "descripcion": "En vivo ║ La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-11T15:00:00",
-      "fin": "2026-12-11T18:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0434_fallback.jpg"
-    },
-    {
-      "titulo": "DeporTV Gamer",
-      "descripcion": "Toda la actualidad del gaming en Argentina.",
-      "inicio": "2026-12-11T18:00:00",
-      "fin": "2026-12-11T18:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0434_fallback.jpg"
-    },
-    {
-      "titulo": "DeporTV Central",
-      "descripcion": "El nuevo informativo polideportivo con el equipo de especialistas de la señal, con la información y el análisis de sus respectivos deportes.",
-      "inicio": "2026-12-11T18:30:00",
-      "fin": "2026-12-11T19:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0434_fallback.jpg"
-    },
-    {
-      "titulo": "🔴 Despistados",
-      "descripcion": "En vivo ║ Un espacio para los apasionados del automovilismo en donde recibimos a invitados destacados.",
-      "inicio": "2026-12-11T19:00:00",
-      "fin": "2026-12-11T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/despistados.jpg"
-    },
-    {
-      "titulo": "Modo Básquet",
-      "descripcion": "La cobertura completa del básquet con el análisis de los partidos, las últimas noticias, entrevistas y todas las novedades sobre los jugadores nacionales e internacionales.",
-      "inicio": "2026-12-11T20:00:00",
-      "fin": "2026-12-11T21:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0434_fallback.jpg"
+      "titulo": "Leopoldo Jacinto, vida de campeón",
+      "descripcion": "Cuando tenía veinte años, Leopoldo Jacinto estuvo a punto de largar todo. Pero su empeño, perseverancia y sacrificio no solo lo llevaron a cumplir su anhelo sino que triunfa en el equipo más importante del país y logra ser Campeón del Mundo en representación de su país, la meta máxima de todo futbolista.",
+      "inicio": "2026-12-12T20:00:00",
+      "fin": "2026-12-12T22:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/leopoldojacintovidadecampeon.jpg"
     }
   ]
 }
