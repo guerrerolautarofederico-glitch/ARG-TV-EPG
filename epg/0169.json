@@ -1,82 +1,19 @@
 {
   "actual": {
-    "titulo": "Cablenoticias: Edición Central",
-    "descripcion": "El noticiero central con el resumen más completo de la jornada en San Antonio y sus alrededores.",
-    "inicio": "2026-12-11T21:00:00",
-    "fin": "2026-12-11T22:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cablenoticiasedicioncentral.jpg"
-  },
-  "siguiente": {
-    "titulo": "El retrovisor",
-    "descripcion": "Una propuesta que reúne el deporte y la cultura televisiva, en un archivo que estalla en momentos nostálgicos. Con la voz de Osvaldo Príncipi, el programa invita a revivir grandes momentos del deporte nacional.",
-    "inicio": "2026-12-11T22:00:00",
-    "fin": "2026-12-11T23:00:00",
+    "titulo": "Programación cultural",
+    "descripcion": "Segmento dedicado a la emisión de contenido cultural.",
+    "inicio": "2026-12-12T16:00:00",
+    "fin": "2026-12-12T20:30:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0169_fallback.jpg"
   },
+  "siguiente": {
+    "titulo": "Culturalia",
+    "descripcion": "Proyecto que rescata la música y las artes en distintos rincones de Chile.",
+    "inicio": "2026-12-12T20:30:00",
+    "fin": "2026-12-12T21:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/culturalia.jpg"
+  },
   "lista": [
-    {
-      "titulo": "Cablenoticias: Edición Central",
-      "descripcion": "El noticiero central con el resumen más completo de la jornada en San Antonio y sus alrededores.",
-      "inicio": "2026-12-11T21:00:00",
-      "fin": "2026-12-11T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cablenoticiasedicioncentral.jpg"
-    },
-    {
-      "titulo": "El retrovisor",
-      "descripcion": "Una propuesta que reúne el deporte y la cultura televisiva, en un archivo que estalla en momentos nostálgicos. Con la voz de Osvaldo Príncipi, el programa invita a revivir grandes momentos del deporte nacional.",
-      "inicio": "2026-12-11T22:00:00",
-      "fin": "2026-12-11T23:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0169_fallback.jpg"
-    },
-    {
-      "titulo": "Región oculta",
-      "descripcion": "Programa que explora los misterios, mitos y leyendas de la región.",
-      "inicio": "2026-12-11T23:00:00",
-      "fin": "2026-12-12T00:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/regionoculta.jpg"
-    },
-    {
-      "titulo": "Cablenoticias • Repetición",
-      "descripcion": "Repetición | Repetición de la edición central del noticiero.",
-      "inicio": "2026-12-12T00:00:00",
-      "fin": "2026-12-12T01:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cablenoticias.jpg"
-    },
-    {
-      "titulo": "Fuera de Aire",
-      "descripcion": "Espacio de cierre de transmisiones.",
-      "inicio": "2026-12-12T01:00:00",
-      "fin": "2026-12-12T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0169_fallback.jpg"
-    },
-    {
-      "titulo": "Cablenoticias • Repetición",
-      "descripcion": "Repetición | Repetición de la edición central del noticiero.",
-      "inicio": "2026-12-12T09:00:00",
-      "fin": "2026-12-12T10:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cablenoticias.jpg"
-    },
-    {
-      "titulo": "Clásicos de la TV",
-      "descripcion": "Un viaje al pasado para revivir programas y series icónicas de la televisión.",
-      "inicio": "2026-12-12T10:00:00",
-      "fin": "2026-12-12T14:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/clasicosdelatv.jpg"
-    },
-    {
-      "titulo": "Cablenoticias • Repetición",
-      "descripcion": "Repetición | Repetición de la edición central del noticiero.",
-      "inicio": "2026-12-12T14:00:00",
-      "fin": "2026-12-12T15:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cablenoticias.jpg"
-    },
-    {
-      "titulo": "CNTV infantil",
-      "descripcion": "Bloque de programación variada, entretenida, cultural y educativa, diseñada especialmente para estimular el aprendizaje de niños, niñas y adolescentes",
-      "inicio": "2026-12-12T15:00:00",
-      "fin": "2026-12-12T16:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cntvinfantil.jpg"
-    },
     {
       "titulo": "Programación cultural",
       "descripcion": "Segmento dedicado a la emisión de contenido cultural.",
@@ -97,6 +34,69 @@
       "inicio": "2026-12-12T21:00:00",
       "fin": "2026-12-12T22:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cablenoticias.jpg"
+    },
+    {
+      "titulo": "Fútbol amateur",
+      "descripcion": "Transmisión de partidos del fútbol local de la provincia de San Antonio.",
+      "inicio": "2026-12-12T22:00:00",
+      "fin": "2026-12-13T01:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolamateur.jpg"
+    },
+    {
+      "titulo": "Fuera de Aire",
+      "descripcion": "Espacio de cierre de transmisiones.",
+      "inicio": "2026-12-13T01:00:00",
+      "fin": "2026-12-13T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0169_fallback.jpg"
+    },
+    {
+      "titulo": "Resumen Cablenoticias",
+      "descripcion": "Un compendio con las noticias más importantes y los hechos que marcaron la pauta durante la última semana.",
+      "inicio": "2026-12-13T09:00:00",
+      "fin": "2026-12-13T10:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0169_fallback.jpg"
+    },
+    {
+      "titulo": "Programación cultural",
+      "descripcion": "Segmento dedicado a la emisión de contenido cultural.",
+      "inicio": "2026-12-13T10:00:00",
+      "fin": "2026-12-13T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0169_fallback.jpg"
+    },
+    {
+      "titulo": "Concierto del domingo",
+      "descripcion": "Espacio para disfrutar de conciertos de diversos géneros musicales.",
+      "inicio": "2026-12-13T13:00:00",
+      "fin": "2026-12-13T14:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conciertodeldomingo.jpg"
+    },
+    {
+      "titulo": "Resumen Cablenoticias",
+      "descripcion": "Un compendio con las noticias más importantes y los hechos que marcaron la pauta durante la última semana.",
+      "inicio": "2026-12-13T14:00:00",
+      "fin": "2026-12-13T16:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0169_fallback.jpg"
+    },
+    {
+      "titulo": "Región oculta",
+      "descripcion": "Programa que explora los misterios, mitos y leyendas de la región.",
+      "inicio": "2026-12-13T16:00:00",
+      "fin": "2026-12-13T17:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/regionoculta.jpg"
+    },
+    {
+      "titulo": "Programación cultural",
+      "descripcion": "Segmento dedicado a la emisión de contenido cultural.",
+      "inicio": "2026-12-13T17:00:00",
+      "fin": "2026-12-13T19:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0169_fallback.jpg"
+    },
+    {
+      "titulo": "Fútbol amateur",
+      "descripcion": "Transmisión de partidos del fútbol local de la provincia de San Antonio.",
+      "inicio": "2026-12-13T19:00:00",
+      "fin": "2026-12-13T21:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolamateur.jpg"
     }
   ]
 }
