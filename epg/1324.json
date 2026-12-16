@@ -1,683 +1,648 @@
 {
   "actual": {
-    "titulo": "Hey, Duggee",
-    "descripcion": "El perro Duggee es el líder de un club de niños que viven aventuras increíbles y descubren los secretos del mundo mientras colaboran como un auténtico equipo.",
-    "inicio": "2026-12-14T21:49:00",
-    "fin": "2026-12-14T22:04:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyduggee.jpg"
+    "titulo": "Mundo Bita Imagine-se",
+    "descripcion": "Se presentan aventuras con mucho aprendizaje y música increíble junto a Bita, Lila, Dan, Tito, Flora, Pipa, Pepe y más.",
+    "inicio": "2026-12-16T00:44:00",
+    "fin": "2026-12-16T00:58:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundobitaimaginese.jpg"
   },
   "siguiente": {
-    "titulo": "Bugs y sus amigos a la obra • ¡Buitres!",
-    "descripcion": "¡Buitres! | La madre de Bizzy Buzzard contrata a los Constructores Looney para que construyan un nuevo nido para su familia. Bizzy quiere ayudar, pero no para de meterse en medio creando todo tipo de problemas al equipo.",
-    "inicio": "2026-12-14T22:04:00",
-    "fin": "2026-12-14T22:15:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
+    "titulo": "Grizzy y los Lemmings • Flying Sands",
+    "descripcion": "Flying Sands | Grizzly sueña con beber un poco de leche de coco fría en el sofá, pero paso uno, debe deshacerse de los Lemmings que se divierten volando por la sala de estar, y paso dos, encontrar cocos que no hayan sido vaciados de su néctar.",
+    "inicio": "2026-12-16T00:58:00",
+    "fin": "2026-12-16T01:05:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
   },
   "lista": [
     {
-      "titulo": "Hey, Duggee",
-      "descripcion": "El perro Duggee es el líder de un club de niños que viven aventuras increíbles y descubren los secretos del mundo mientras colaboran como un auténtico equipo.",
-      "inicio": "2026-12-14T21:49:00",
-      "fin": "2026-12-14T22:04:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyduggee.jpg"
-    },
-    {
-      "titulo": "Bugs y sus amigos a la obra • ¡Buitres!",
-      "descripcion": "¡Buitres! | La madre de Bizzy Buzzard contrata a los Constructores Looney para que construyan un nuevo nido para su familia. Bizzy quiere ayudar, pero no para de meterse en medio creando todo tipo de problemas al equipo.",
-      "inicio": "2026-12-14T22:04:00",
-      "fin": "2026-12-14T22:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
-    },
-    {
-      "titulo": "Bugs y sus amigos a la obra • Escuela marina",
-      "descripcion": "Escuela marina | Los Looney Builders enfrentan desafíos acuáticos al construir una escuela marítima para Moxie Manatee.",
-      "inicio": "2026-12-14T22:15:00",
-      "fin": "2026-12-14T22:26:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
-    },
-    {
-      "titulo": "Bugs y sus amigos a la obra",
-      "descripcion": "Wile E. Coyote contrata constructores para que le construyan una casa en el desierto para estar solo.",
-      "inicio": "2026-12-14T22:26:00",
-      "fin": "2026-12-14T22:38:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
-    },
-    {
-      "titulo": "Bugs y sus amigos a la obra • Grandpa Oink",
-      "descripcion": "Grandpa Oink | Petunia y los Looney Builders visitan la granja de maíz del abuelo Oink para hacer actualizaciones. Sus cambios superan las expectativas. El abuelo Oink echa de menos aspectos de su antigua vida de granjero.",
-      "inicio": "2026-12-14T22:38:00",
-      "fin": "2026-12-14T22:50:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
-    },
-    {
-      "titulo": "Bugs y sus amigos a la obra • Tweety da la vuelta",
-      "descripcion": "Tweety da la vuelta | Piolín dirige a los Constructores Looney en la construcción de un nuevo tiovivo en el parque para los niños. Su grúa se estropea y su pequeño tamaño afecta a su capacidad para contribuir a la construcción.",
-      "inicio": "2026-12-14T22:50:00",
-      "fin": "2026-12-14T23:01:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
-    },
-    {
-      "titulo": "Batwheels",
-      "descripcion": "Bam, Redbird, Bibi, Batwing y Buff aprenden lecciones importantes sobre el trabajo en equipo y la amistad mientras ayudan a Batman, Robin y Batichica a defender Ciudad Gótica.",
-      "inicio": "2026-12-14T23:01:00",
-      "fin": "2026-12-14T23:13:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
-    },
-    {
-      "titulo": "Batwheels • Al Batimóvil",
-      "descripcion": "Al Batimóvil | Cuando todos los Batiautos (a excepción de Bam) desaparecen, Bam le pide ayuda a A.D.A.M., el Batimóvil original, para ayudar a salvar a sus amigos.",
-      "inicio": "2026-12-14T23:13:00",
-      "fin": "2026-12-14T23:24:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
-    },
-    {
-      "titulo": "Batwheels",
-      "descripcion": "T3 E6 | Bibi está emocionada de usar su sidecar en una misión con Batman y Batgirl, pero ¿podrá adaptarse al voluminoso accesorio a tiempo para detener a Joker y Harley?",
-      "inicio": "2026-12-14T23:24:00",
-      "fin": "2026-12-14T23:59:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
-    },
-    {
-      "titulo": "Grizzy y los Lemmings • Crab Basket",
-      "descripcion": "Crab Basket | Grizzly zarpa con su equipo de pesca, pero no tiene intención de pescar, es un plan para disfrutar de un frasco de deliciosa crema de chocolate en paz. Los Lemmings perciben el subterfugio y hunden su bote para obtener el premio.",
-      "inicio": "2026-12-14T23:59:00",
-      "fin": "2026-12-15T00:06:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
-    },
-    {
-      "titulo": "Grizzy y los Lemmings • Yummy Indigestion",
-      "descripcion": "Yummy Indigestion | Un contenedor a la deriva en el campo de hielo cambia la vida de Grizzy y los Lemmings.",
-      "inicio": "2026-12-15T00:06:00",
-      "fin": "2026-12-15T00:13:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
-    },
-    {
-      "titulo": "Grizzy y los Lemmings • Termitator",
-      "descripcion": "Termitator | Grizzly elimina a los insectos con insecticida, pero los Lemmings adoptan a un insecto come madera para roer la cabaña.",
-      "inicio": "2026-12-15T00:13:00",
-      "fin": "2026-12-15T00:20:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
-    },
-    {
-      "titulo": "Grizzy y los Lemmings",
-      "descripcion": "Una familia de lemmings llega al parque para alterar y fastidiar la tranquila existencia del oso Grizzy, quien vivía hasta entonces siendo el rey del lugar y ocupando la cabaña del guardabosques cuando este estaba fuera.",
-      "inicio": "2026-12-15T00:20:00",
-      "fin": "2026-12-15T00:27:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
-    },
-    {
-      "titulo": "Creciendo con la Gallina Pintadita • Salvando a la gatita",
-      "descripcion": "Salvando a la gatita | La Gallina Pintadita rescata a una gatita que estaba atrapada en un árbol del que no podía bajar. El pirata Gavilán captura a las tres Gallinas en el mar.",
-      "inicio": "2026-12-15T00:27:00",
-      "fin": "2026-12-15T00:40:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/creciendoconlagallinapintadita.jpg"
-    },
-    {
-      "titulo": "Creciendo con la Gallina Pintadita",
-      "descripcion": "Los niños viven pequeñas aventuras y grandes descubrimientos con la Gallina Pintada, aprendiendo y divirtiéndose con historias extraordinarias, actividades educativas y éxitos musicales.",
-      "inicio": "2026-12-15T00:40:00",
-      "fin": "2026-12-15T00:52:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/creciendoconlagallinapintadita.jpg"
-    },
-    {
       "titulo": "Mundo Bita Imagine-se",
       "descripcion": "Se presentan aventuras con mucho aprendizaje y música increíble junto a Bita, Lila, Dan, Tito, Flora, Pipa, Pepe y más.",
-      "inicio": "2026-12-15T00:52:00",
-      "fin": "2026-12-15T00:59:00",
+      "inicio": "2026-12-16T00:44:00",
+      "fin": "2026-12-16T00:58:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundobitaimaginese.jpg"
-    },
-    {
-      "titulo": "La casa de muñecas de Gabby",
-      "descripcion": "Gabby y sus múltiples amigos felinos se abren camino a través de su espectacular casa de muñecas, con minimundos y sorpresas interminables.",
-      "inicio": "2026-12-15T00:59:00",
-      "fin": "2026-12-15T01:22:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lacasademunecasdegabby.jpg"
-    },
-    {
-      "titulo": "Hey Duggee's Squirrel Club",
-      "descripcion": "Se presenta el Club de las Ardillas. Duggee abre las puertas del club para que todos puedan unirse a sus personajes favoritos para una nueva aventura.",
-      "inicio": "2026-12-15T01:22:00",
-      "fin": "2026-12-15T01:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyduggeessquirrelclub.jpg"
-    },
-    {
-      "titulo": "Pocoyó",
-      "descripcion": "Pocoyó, un niño curioso vestido de azul, se une a Pato, Elly, Loula, Pajaroto y muchos otros para aprender cosas nuevas y divertirse.",
-      "inicio": "2026-12-15T01:30:00",
-      "fin": "2026-12-15T01:59:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pocoyo.jpg"
-    },
-    {
-      "titulo": "La araña Lucas",
-      "descripcion": "Las aventuras de una araña saltarina bondadosa y gentil.",
-      "inicio": "2026-12-15T01:59:00",
-      "fin": "2026-12-15T02:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/laaranalucas.jpg"
-    },
-    {
-      "titulo": "Cuquin",
-      "descripcion": "Cuquín, Cyan y Clementina son tres niños traviesos y llenos de imaginación. Siempre en busca de nuevas aventuras, encontrarán tesoros piratas, volarán a la luna y mucho más.",
-      "inicio": "2026-12-15T02:30:00",
-      "fin": "2026-12-15T02:36:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cuquin.jpg"
-    },
-    {
-      "titulo": "Cuquin • Máscara",
-      "descripcion": "Máscara | Clementina no sabe cómo adornar su máscara de Halloween, por lo que sus amigos la ayudan a probar diferentes combinaciones. Nada le convence hasta que las ve todas juntas, ¡y encuentra la respuesta perfecta!",
-      "inicio": "2026-12-15T02:36:00",
-      "fin": "2026-12-15T02:42:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cuquin.jpg"
-    },
-    {
-      "titulo": "Cuquin • Rodeo",
-      "descripcion": "Rodeo | Cyan quiere tener el sombrero de vaquero, pero alguien más lo consigue primero. Se imagina en un rodeo del viejo oeste, donde le espera otro sombrero de vaquero. Pero para ganarlo, Cyan debe encontrar el valor para montar un dinosaurio salvaje.",
-      "inicio": "2026-12-15T02:42:00",
-      "fin": "2026-12-15T02:49:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cuquin.jpg"
-    },
-    {
-      "titulo": "Cuquin",
-      "descripcion": "T2 E8 | Cyan quiere nadar sin ayuda. Se zambulle imaginando que busca al legendario pez globo, pero no se atreve a soltar la banda de seguridad. Luego, Robi necesita ayuda y Cyan recupera la confianza para nadar por sí mismo.",
-      "inicio": "2026-12-15T02:49:00",
-      "fin": "2026-12-15T03:02:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cuquin.jpg"
-    },
-    {
-      "titulo": "Numberblocks",
-      "descripcion": "Las aventuras de diez amigos en Numberland que siempre pueden contar entre ellos. Cada amigo tiene una habilidad diferente que les ayuda en sus aventuras.",
-      "inicio": "2026-12-15T03:02:00",
-      "fin": "2026-12-15T03:33:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/numberblocks.jpg"
-    },
-    {
-      "titulo": "Booba • The Builder",
-      "descripcion": "The Builder | Booba se propone arreglar y mejorar todo lo que ve, pero los resultados son totalmente inesperados.",
-      "inicio": "2026-12-15T03:33:00",
-      "fin": "2026-12-15T03:40:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/booba.jpg"
-    },
-    {
-      "titulo": "Booba",
-      "descripcion": "El mundo es un misterio para el pequeño Booba, pero se acerca a las curiosidades que lo rodean con asombro y se sumerge en aventuras.",
-      "inicio": "2026-12-15T03:40:00",
-      "fin": "2026-12-15T03:55:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/booba.jpg"
-    },
-    {
-      "titulo": "Booba • The Director",
-      "descripcion": "The Director | Booba descubre la magia del cine y comienza a rodar su propia película.",
-      "inicio": "2026-12-15T03:55:00",
-      "fin": "2026-12-15T04:02:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/booba.jpg"
-    },
-    {
-      "titulo": "Mundo Bita Imagine-se",
-      "descripcion": "T2 E9 | Se presentan aventuras con mucho aprendizaje y música increíble junto a Bita, Lila, Dan, Tito, Flora, Pipa, Pepe y más.",
-      "inicio": "2026-12-15T04:02:00",
-      "fin": "2026-12-15T04:31:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundobitaimaginese.jpg"
-    },
-    {
-      "titulo": "Bugs y sus amigos a la obra • K-9: Cachorro del espacio",
-      "descripcion": "K-9: Cachorro del espacio | Marvin, el marciano, contrata a los Looney Builders para que le construyan una perrera en Marte para su mascota K-9.",
-      "inicio": "2026-12-15T04:31:00",
-      "fin": "2026-12-15T04:42:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
-    },
-    {
-      "titulo": "Bugs y sus amigos a la obra • Espacio exterior",
-      "descripcion": "Espacio exterior | Los Looney Builders construyen una estación espacial para Marvin el Marciano y su tripulación marciana. Marvin pronto se siente abrumado por las travesuras de su tripulación y la falta de espacio personal.",
-      "inicio": "2026-12-15T04:42:00",
-      "fin": "2026-12-15T04:54:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
-    },
-    {
-      "titulo": "Bugs y sus amigos a la obra",
-      "descripcion": "La pandilla utiliza sus increíbles vehículos para enfrentarse a las construcciones más locas mientras aprenden lecciones valiosas. Ellos nunca se darán por vencidos.",
-      "inicio": "2026-12-15T04:54:00",
-      "fin": "2026-12-15T05:06:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
-    },
-    {
-      "titulo": "Batwheels",
-      "descripcion": "Bam, Redbird, Bibi, Batwing y Buff aprenden lecciones importantes sobre el trabajo en equipo y la amistad mientras ayudan a Batman, Robin y Batichica a defender Ciudad Gótica.",
-      "inicio": "2026-12-15T05:06:00",
-      "fin": "2026-12-15T05:29:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
-    },
-    {
-      "titulo": "Batwheels • El Día de Zoom",
-      "descripcion": "El Día de Zoom | La Legión de Zoom está cansada de perder siempre, así que deciden aprender de los Batwheels e intentar usar el trabajo en equipo para llevar a cabo un atraco.",
-      "inicio": "2026-12-15T05:29:00",
-      "fin": "2026-12-15T05:41:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
-    },
-    {
-      "titulo": "Batwheels • Cambio de bati-cuerpo",
-      "descripcion": "Cambio de bati-cuerpo | Después de que Batwheels intercambien placas base y cambien de cuerpo, deben aprender cómo detener a la Legión de Zoom.",
-      "inicio": "2026-12-15T05:41:00",
-      "fin": "2026-12-15T05:52:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
-    },
-    {
-      "titulo": "Batwheels",
-      "descripcion": "Bam, Redbird, Bibi, Batwing y Buff aprenden lecciones importantes sobre el trabajo en equipo y la amistad mientras ayudan a Batman, Robin y Batichica a defender Ciudad Gótica.",
-      "inicio": "2026-12-15T05:52:00",
-      "fin": "2026-12-15T06:04:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
-    },
-    {
-      "titulo": "Grizzy y los Lemmings",
-      "descripcion": "Una familia de lemmings llega al parque para alterar y fastidiar la tranquila existencia del oso Grizzy, quien vivía hasta entonces siendo el rey del lugar y ocupando la cabaña del guardabosques cuando este estaba fuera.",
-      "inicio": "2026-12-15T06:04:00",
-      "fin": "2026-12-15T06:18:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
-    },
-    {
-      "titulo": "Grizzy y los Lemmings • Cabin In The Moon",
-      "descripcion": "Cabin In The Moon | Después de una pelea, los Lemmings aterrizan en un templo maya dedicado a la Luna. Allí juegan con una consola y desatan un fenómeno cósmico que trae y encoge la luna.",
-      "inicio": "2026-12-15T06:18:00",
-      "fin": "2026-12-15T06:25:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
-    },
-    {
-      "titulo": "Grizzy y los Lemmings",
-      "descripcion": "Una familia de lemmings llega al parque para alterar y fastidiar la tranquila existencia del oso Grizzy, quien vivía hasta entonces siendo el rey del lugar y ocupando la cabaña del guardabosques cuando este estaba fuera.",
-      "inicio": "2026-12-15T06:25:00",
-      "fin": "2026-12-15T06:39:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
-    },
-    {
-      "titulo": "Grizzy y los Lemmings • Digital Taming",
-      "descripcion": "Digital Taming | Los Lemmings pasean por la cabaña de madera en busca de animales virtuales para capturar con su juego de tableta. Grizzy expulsa a los Lemmings.",
-      "inicio": "2026-12-15T06:39:00",
-      "fin": "2026-12-15T06:46:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
-    },
-    {
-      "titulo": "Grizzy y los Lemmings",
-      "descripcion": "Una familia de lemmings llega al parque para alterar y fastidiar la tranquila existencia del oso Grizzy, quien vivía hasta entonces siendo el rey del lugar y ocupando la cabaña del guardabosques cuando este estaba fuera.",
-      "inicio": "2026-12-15T06:46:00",
-      "fin": "2026-12-15T06:53:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
-    },
-    {
-      "titulo": "Grizzy y los Lemmings • For Real",
-      "descripcion": "For Real | Los Lemmings encuentran un extraño juego de cartas en el que están representados los elementos.",
-      "inicio": "2026-12-15T06:53:00",
-      "fin": "2026-12-15T07:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
-    },
-    {
-      "titulo": "Grizzy y los Lemmings • Frosty Cup",
-      "descripcion": "Frosty Cup | Los Lemmings se divierten mucho corriendo por la pendiente de hielo en competencia con el peluche Bear-Ranger y logran ganar cada vez. Grizzy no puede soportar ver a su avatar humillado.",
-      "inicio": "2026-12-15T07:00:00",
-      "fin": "2026-12-15T07:07:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
-    },
-    {
-      "titulo": "Lu & the Bally Bunch",
-      "descripcion": "¡Atravesar la vida preescolar puede ser complicado! Lu, la cariñosa mariquita, está acostumbrada a salirse con la suya, pero ahora, junto a sus nuevos compañeros de clase, debe aprender lo que significa ser una buena amiga.",
-      "inicio": "2026-12-15T07:07:00",
-      "fin": "2026-12-15T07:31:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lutheballybunch.jpg"
-    },
-    {
-      "titulo": "Pocoyó • Pico Pato",
-      "descripcion": "Pico Pato | Pato le presta a Pocoyó su pico para jugar a un juego, pero Pocoyó lo pierde y le ofrece a Pato todo tipo de picos de repuesto.",
-      "inicio": "2026-12-15T07:31:00",
-      "fin": "2026-12-15T07:38:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pocoyo.jpg"
-    },
-    {
-      "titulo": "Pocoyó",
-      "descripcion": "Pocoyó, un niño curioso vestido de azul, se une a Pato, Elly, Loula, Pajaroto y muchos otros para aprender cosas nuevas y divertirse.",
-      "inicio": "2026-12-15T07:38:00",
-      "fin": "2026-12-15T08:07:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pocoyo.jpg"
-    },
-    {
-      "titulo": "La casa de muñecas de Gabby • Libro de dibujitos",
-      "descripcion": "Libro de dibujitos | Gaby encuentra un cuaderno con el mismo garabato en cada página. Dentro de la casa de muñecas, los gatitos usan su imaginación para darle un toque propio a los dibujos.",
-      "inicio": "2026-12-15T08:07:00",
-      "fin": "2026-12-15T08:32:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lacasademunecasdegabby.jpg"
-    },
-    {
-      "titulo": "Mundo Bita Imagine-se",
-      "descripcion": "Se presentan aventuras con mucho aprendizaje y música increíble junto a Bita, Lila, Dan, Tito, Flora, Pipa, Pepe y más.",
-      "inicio": "2026-12-15T08:32:00",
-      "fin": "2026-12-15T08:46:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundobitaimaginese.jpg"
-    },
-    {
-      "titulo": "Creciendo con la Gallina Pintadita • Salvando a la gatita",
-      "descripcion": "Salvando a la gatita | La Gallina Pintadita rescata a una gatita que estaba atrapada en un árbol del que no podía bajar. El pirata Gavilán captura a las tres Gallinas en el mar.",
-      "inicio": "2026-12-15T08:46:00",
-      "fin": "2026-12-15T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/creciendoconlagallinapintadita.jpg"
-    },
-    {
-      "titulo": "Hey, Duggee",
-      "descripcion": "El perro Duggee es el líder de un club de niños que viven aventuras increíbles y descubren los secretos del mundo mientras colaboran como un auténtico equipo.",
-      "inicio": "2026-12-15T09:00:00",
-      "fin": "2026-12-15T09:14:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyduggee.jpg"
-    },
-    {
-      "titulo": "Hey, Duggee • El primer día de Feliz",
-      "descripcion": "El primer día de Feliz | En su primer día, su mamá lo deja en casa y él está emocionado. Va a jugar con Norrie y Roly y se divierte muchísimo horneando, jugando con juguetes y saltando charcos, pero Happy no puede.",
-      "inicio": "2026-12-15T09:14:00",
-      "fin": "2026-12-15T09:21:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyduggee.jpg"
-    },
-    {
-      "titulo": "Hey, Duggee",
-      "descripcion": "El perro Duggee es el líder de un club de niños que viven aventuras increíbles y descubren los secretos del mundo mientras colaboran como un auténtico equipo.",
-      "inicio": "2026-12-15T09:21:00",
-      "fin": "2026-12-15T10:06:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyduggee.jpg"
-    },
-    {
-      "titulo": "Bugs y sus amigos a la obra • Día para jugar",
-      "descripcion": "Día para jugar | Los Constructores Looney construyen un parque infantil para su propio uso, pero Lucas se entusiasma tanto diseñando su sección que se queda con todos los materiales.",
-      "inicio": "2026-12-15T10:06:00",
-      "fin": "2026-12-15T10:17:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
-    },
-    {
-      "titulo": "Bugs y sus amigos a la obra",
-      "descripcion": "La pandilla utiliza sus increíbles vehículos para enfrentarse a las construcciones más locas mientras aprenden lecciones valiosas. Ellos nunca se darán por vencidos.",
-      "inicio": "2026-12-15T10:17:00",
-      "fin": "2026-12-15T10:28:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
-    },
-    {
-      "titulo": "Bugs y sus amigos a la obra • Pan con queso",
-      "descripcion": "Pan con queso | Las Hermanas Ratón contratan a los Constructores Looney para construir un puente sobre un vertido de macarrones con queso. Lola convierte el trabajo en un juego que hace que el equipo pierda de vista el objetivo mayor.",
-      "inicio": "2026-12-15T10:28:00",
-      "fin": "2026-12-15T10:40:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
-    },
-    {
-      "titulo": "Bugs y sus amigos a la obra • ¡Sopa!",
-      "descripcion": "¡Sopa! | Los Constructores Looney ayudan a Petunia a construir un invernadero. Petunia no puede esperar a que crezcan las verduras y hace todo lo posible para acelerar el proceso.",
-      "inicio": "2026-12-15T10:40:00",
-      "fin": "2026-12-15T10:52:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
-    },
-    {
-      "titulo": "Bugs y sus amigos a la obra • Mini Golf",
-      "descripcion": "Mini Golf | Los Looney Builders vuelven a diseñar el hoyo final del campo de minigolf de Ciudad ACME, y Porky está decidido a hacerlo bien para los niños.",
-      "inicio": "2026-12-15T10:52:00",
-      "fin": "2026-12-15T11:03:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
-    },
-    {
-      "titulo": "Batwheels • Pánico mecánico",
-      "descripcion": "Pánico mecánico | Bufona se lesiona al prepararse para una competencia de deportes extremos con los otros Zoomers. Bibi la ayuda a superar su miedo de ir al mecánico para que pueda curarse a tiempo y competir.",
-      "inicio": "2026-12-15T11:03:00",
-      "fin": "2026-12-15T11:14:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
-    },
-    {
-      "titulo": "Batwheels • Como jet fuera del agua",
-      "descripcion": "Como jet fuera del agua | Batwing no puede salvar a Batman de la trampa del barco hundido del Pingüino.",
-      "inicio": "2026-12-15T11:14:00",
-      "fin": "2026-12-15T11:26:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
-    },
-    {
-      "titulo": "Batwheels",
-      "descripcion": "Bam, Redbird, Bibi, Batwing y Buff aprenden lecciones importantes sobre el trabajo en equipo y la amistad mientras ayudan a Batman, Robin y Batichica a defender Ciudad Gótica.",
-      "inicio": "2026-12-15T11:26:00",
-      "fin": "2026-12-15T11:38:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
-    },
-    {
-      "titulo": "Batwheels • Cómplice al rescate",
-      "descripcion": "Cómplice al rescate | Bam va a enfrentarse a Prank y Redbird quiere ayudarlo en el combate, pero Bam insiste en que se quede atrás. Redbird lo acompaña en secreto, pero su presencia le perjudica más de lo que le ayuda.",
-      "inicio": "2026-12-15T11:38:00",
-      "fin": "2026-12-15T11:49:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
-    },
-    {
-      "titulo": "Batwheels • La repetición de BIBI",
-      "descripcion": "La repetición de BIBI | Todos están extasiados cuando Bibi, Batgirl y Robin capturan a Toyman y Do-Over a control remoto, excepto Bibi, que tuvo un fallo. Frustrada por el error, Bibi usa el Do-Over para perfeccionar su salto.",
-      "inicio": "2026-12-15T11:49:00",
-      "fin": "2026-12-15T12:01:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
-    },
-    {
-      "titulo": "Grizzy y los Lemmings • Crab Basket",
-      "descripcion": "Crab Basket | Grizzly zarpa con su equipo de pesca, pero no tiene intención de pescar, es un plan para disfrutar de un frasco de deliciosa crema de chocolate en paz. Los Lemmings perciben el subterfugio y hunden su bote para obtener el premio.",
-      "inicio": "2026-12-15T12:01:00",
-      "fin": "2026-12-15T12:08:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
-    },
-    {
-      "titulo": "Grizzy y los Lemmings",
-      "descripcion": "Una familia de lemmings llega al parque para alterar y fastidiar la tranquila existencia del oso Grizzy, quien vivía hasta entonces siendo el rey del lugar y ocupando la cabaña del guardabosques cuando este estaba fuera.",
-      "inicio": "2026-12-15T12:08:00",
-      "fin": "2026-12-15T12:37:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
-    },
-    {
-      "titulo": "Creciendo con la Gallina Pintadita",
-      "descripcion": "Los niños viven pequeñas aventuras y grandes descubrimientos con la Gallina Pintada, aprendiendo y divirtiéndose con historias extraordinarias, actividades educativas y éxitos musicales.",
-      "inicio": "2026-12-15T12:37:00",
-      "fin": "2026-12-15T12:49:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/creciendoconlagallinapintadita.jpg"
-    },
-    {
-      "titulo": "Mundo Bita Imagine-se",
-      "descripcion": "Se presentan aventuras con mucho aprendizaje y música increíble junto a Bita, Lila, Dan, Tito, Flora, Pipa, Pepe y más.",
-      "inicio": "2026-12-15T12:49:00",
-      "fin": "2026-12-15T13:03:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundobitaimaginese.jpg"
-    },
-    {
-      "titulo": "Grizzy y los Lemmings • Sounds and Visions",
-      "descripcion": "Sounds and Visions | Grizzly intenta disfrutar de un DVD sobre salmón, pero los lemmings están de fiesta. Los despide con tanta fuerza que aterrizan en la estación de investigación.",
-      "inicio": "2026-12-15T13:03:00",
-      "fin": "2026-12-15T13:10:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
     },
     {
       "titulo": "Grizzy y los Lemmings • Flying Sands",
       "descripcion": "Flying Sands | Grizzly sueña con beber un poco de leche de coco fría en el sofá, pero paso uno, debe deshacerse de los Lemmings que se divierten volando por la sala de estar, y paso dos, encontrar cocos que no hayan sido vaciados de su néctar.",
-      "inicio": "2026-12-15T13:10:00",
-      "fin": "2026-12-15T13:18:00",
+      "inicio": "2026-12-16T00:58:00",
+      "fin": "2026-12-16T01:05:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
     },
     {
       "titulo": "Grizzy y los Lemmings",
       "descripcion": "Una familia de lemmings llega al parque para alterar y fastidiar la tranquila existencia del oso Grizzy, quien vivía hasta entonces siendo el rey del lugar y ocupando la cabaña del guardabosques cuando este estaba fuera.",
-      "inicio": "2026-12-15T13:18:00",
-      "fin": "2026-12-15T13:25:00",
+      "inicio": "2026-12-16T01:05:00",
+      "fin": "2026-12-16T01:13:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
     },
     {
       "titulo": "Grizzy y los Lemmings • Keyring Cabin",
       "descripcion": "Keyring Cabin | Los Lemmings recuperan un frasco de Yummy de un distribuidor automático, pero antes de que puedan disfrutarlo, Grizzy confisca la golosina. A cambio, les deja el llavero que vino como regalo.",
-      "inicio": "2026-12-15T13:25:00",
-      "fin": "2026-12-15T13:32:00",
+      "inicio": "2026-12-16T01:13:00",
+      "fin": "2026-12-16T01:20:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
+    },
+    {
+      "titulo": "Grizzy y los Lemmings • For Real",
+      "descripcion": "For Real | Los Lemmings encuentran un extraño juego de cartas en el que están representados los elementos.",
+      "inicio": "2026-12-16T01:20:00",
+      "fin": "2026-12-16T01:27:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
     },
     {
       "titulo": "Pocoyó",
       "descripcion": "Pocoyó, un niño curioso vestido de azul, se une a Pato, Elly, Loula, Pajaroto y muchos otros para aprender cosas nuevas y divertirse.",
-      "inicio": "2026-12-15T13:32:00",
-      "fin": "2026-12-15T14:02:00",
+      "inicio": "2026-12-16T01:27:00",
+      "fin": "2026-12-16T01:57:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pocoyo.jpg"
     },
     {
       "titulo": "La araña Lucas",
       "descripcion": "Las aventuras de una araña saltarina bondadosa y gentil.",
-      "inicio": "2026-12-15T14:02:00",
-      "fin": "2026-12-15T14:32:00",
+      "inicio": "2026-12-16T01:57:00",
+      "fin": "2026-12-16T02:27:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/laaranalucas.jpg"
     },
     {
       "titulo": "Cuquin • Tablet",
       "descripcion": "Tablet | Cuquín quiere jugar con la tablet, pero la profesora la mantiene fuera de su alcance. Entonces, se imagina escalando una montaña nevada muy alta para conseguir el dispositivo, pero cuando llega allí, alguien ya está con él tomándole una foto.",
-      "inicio": "2026-12-15T14:32:00",
-      "fin": "2026-12-15T14:38:00",
+      "inicio": "2026-12-16T02:27:00",
+      "fin": "2026-12-16T02:33:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cuquin.jpg"
     },
     {
       "titulo": "Cuquin",
       "descripcion": "T2 E10 | Cuquín, Cyan y Clementina son tres niños traviesos y llenos de imaginación. Siempre en busca de nuevas aventuras, encontrarán tesoros piratas, volarán a la luna y mucho más.",
-      "inicio": "2026-12-15T14:38:00",
-      "fin": "2026-12-15T15:04:00",
+      "inicio": "2026-12-16T02:33:00",
+      "fin": "2026-12-16T02:59:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cuquin.jpg"
     },
     {
       "titulo": "Numberblocks",
       "descripcion": "Las aventuras de diez amigos en Numberland que siempre pueden contar entre ellos. Cada amigo tiene una habilidad diferente que les ayuda en sus aventuras.",
-      "inicio": "2026-12-15T15:04:00",
-      "fin": "2026-12-15T15:31:00",
+      "inicio": "2026-12-16T02:59:00",
+      "fin": "2026-12-16T03:31:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/numberblocks.jpg"
     },
     {
       "titulo": "Booba",
       "descripcion": "El mundo es un misterio para el pequeño Booba, pero se acerca a las curiosidades que lo rodean con asombro y se sumerge en aventuras.",
-      "inicio": "2026-12-15T15:31:00",
-      "fin": "2026-12-15T15:59:00",
+      "inicio": "2026-12-16T03:31:00",
+      "fin": "2026-12-16T03:59:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/booba.jpg"
     },
     {
       "titulo": "Mundo Bita Imagine-se",
       "descripcion": "Se presentan aventuras con mucho aprendizaje y música increíble junto a Bita, Lila, Dan, Tito, Flora, Pipa, Pepe y más.",
-      "inicio": "2026-12-15T15:59:00",
-      "fin": "2026-12-15T16:28:00",
+      "inicio": "2026-12-16T03:59:00",
+      "fin": "2026-12-16T04:28:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundobitaimaginese.jpg"
     },
     {
       "titulo": "Bugs y sus amigos a la obra • ¡Sopa!",
       "descripcion": "¡Sopa! | Los Constructores Looney ayudan a Petunia a construir un invernadero. Petunia no puede esperar a que crezcan las verduras y hace todo lo posible para acelerar el proceso.",
-      "inicio": "2026-12-15T16:28:00",
-      "fin": "2026-12-15T16:40:00",
+      "inicio": "2026-12-16T04:28:00",
+      "fin": "2026-12-16T04:39:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
     },
     {
       "titulo": "Bugs y sus amigos a la obra",
       "descripcion": "Wile E. Coyote contrata constructores para que le construyan una casa en el desierto para estar solo.",
-      "inicio": "2026-12-15T16:40:00",
-      "fin": "2026-12-15T17:03:00",
+      "inicio": "2026-12-16T04:39:00",
+      "fin": "2026-12-16T05:03:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
     },
     {
       "titulo": "Batwheels",
       "descripcion": "T3 E6 | Bam, Redbird, Bibi, Batwing y Buff aprenden lecciones importantes sobre el trabajo en equipo y la amistad mientras ayudan a Batman, Robin y Batichica a defender Ciudad Gótica.",
-      "inicio": "2026-12-15T17:03:00",
-      "fin": "2026-12-15T18:01:00",
+      "inicio": "2026-12-16T05:03:00",
+      "fin": "2026-12-16T06:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
     },
     {
       "titulo": "Grizzy y los Lemmings",
       "descripcion": "Una familia de lemmings llega al parque para alterar y fastidiar la tranquila existencia del oso Grizzy, quien vivía hasta entonces siendo el rey del lugar y ocupando la cabaña del guardabosques cuando este estaba fuera.",
-      "inicio": "2026-12-15T18:01:00",
-      "fin": "2026-12-15T18:29:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
-    },
-    {
-      "titulo": "Grizzy y los Lemmings • Diabolical Labyrinth",
-      "descripcion": "Diabolical Labyrinth | Después de perder su tarro de Yummy en un Templo laberíntico, Grizzy y los Lemmings se pelean, pero acaban perdiéndose. Grizzy decide encontrar algo para hacer agujeros en las paredes y hacer trampa.",
-      "inicio": "2026-12-15T18:29:00",
-      "fin": "2026-12-15T18:36:00",
+      "inicio": "2026-12-16T06:00:00",
+      "fin": "2026-12-16T06:29:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
     },
     {
       "titulo": "Grizzy y los Lemmings • Nutty Family",
       "descripcion": "Nutty Family | Grizzy y los Lemmings están aburridos. Un coco rueda hacia los pies de Grizzy, sacándolo de su estado de letargo.",
-      "inicio": "2026-12-15T18:36:00",
-      "fin": "2026-12-15T18:43:00",
+      "inicio": "2026-12-16T06:29:00",
+      "fin": "2026-12-16T06:36:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
     },
     {
       "titulo": "Grizzy y los Lemmings",
       "descripcion": "Una familia de lemmings llega al parque para alterar y fastidiar la tranquila existencia del oso Grizzy, quien vivía hasta entonces siendo el rey del lugar y ocupando la cabaña del guardabosques cuando este estaba fuera.",
-      "inicio": "2026-12-15T18:43:00",
-      "fin": "2026-12-15T18:50:00",
+      "inicio": "2026-12-16T06:36:00",
+      "fin": "2026-12-16T06:43:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
     },
     {
       "titulo": "Grizzy y los Lemmings • Termitator",
       "descripcion": "Termitator | Grizzly elimina a los insectos con insecticida, pero los Lemmings adoptan a un insecto come madera para roer la cabaña.",
-      "inicio": "2026-12-15T18:50:00",
-      "fin": "2026-12-15T18:57:00",
+      "inicio": "2026-12-16T06:43:00",
+      "fin": "2026-12-16T06:50:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
     },
     {
       "titulo": "Grizzy y los Lemmings • Ready, Set, Bam!",
       "descripcion": "Ready, Set, Bam! | Los Lemmings inventan un juego de raquetas donde el premio aumenta cuando la pelota no toca el suelo.",
-      "inicio": "2026-12-15T18:57:00",
-      "fin": "2026-12-15T19:05:00",
+      "inicio": "2026-12-16T06:50:00",
+      "fin": "2026-12-16T06:57:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
     },
     {
       "titulo": "Lu & the Bally Bunch",
       "descripcion": "¡Atravesar la vida preescolar puede ser complicado! Lu, la cariñosa mariquita, está acostumbrada a salirse con la suya, pero ahora, junto a sus nuevos compañeros de clase, debe aprender lo que significa ser una buena amiga.",
-      "inicio": "2026-12-15T19:05:00",
-      "fin": "2026-12-15T19:30:00",
+      "inicio": "2026-12-16T06:57:00",
+      "fin": "2026-12-16T07:38:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lutheballybunch.jpg"
     },
     {
       "titulo": "Pocoyó",
       "descripcion": "Pocoyó, un niño curioso vestido de azul, se une a Pato, Elly, Loula, Pajaroto y muchos otros para aprender cosas nuevas y divertirse.",
-      "inicio": "2026-12-15T19:30:00",
-      "fin": "2026-12-15T19:59:00",
+      "inicio": "2026-12-16T07:38:00",
+      "fin": "2026-12-16T08:08:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pocoyo.jpg"
     },
     {
       "titulo": "La casa de muñecas de Gabby",
       "descripcion": "Gabby y sus múltiples amigos felinos se abren camino a través de su espectacular casa de muñecas, con minimundos y sorpresas interminables.",
-      "inicio": "2026-12-15T19:59:00",
-      "fin": "2026-12-15T20:23:00",
+      "inicio": "2026-12-16T08:08:00",
+      "fin": "2026-12-16T08:32:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lacasademunecasdegabby.jpg"
     },
     {
       "titulo": "Mundo Bita Imagine-se",
       "descripcion": "Se presentan aventuras con mucho aprendizaje y música increíble junto a Bita, Lila, Dan, Tito, Flora, Pipa, Pepe y más.",
-      "inicio": "2026-12-15T20:23:00",
-      "fin": "2026-12-15T20:38:00",
+      "inicio": "2026-12-16T08:32:00",
+      "fin": "2026-12-16T08:46:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundobitaimaginese.jpg"
     },
     {
       "titulo": "Creciendo con la Gallina Pintadita",
       "descripcion": "Los niños viven pequeñas aventuras y grandes descubrimientos con la Gallina Pintada, aprendiendo y divirtiéndose con historias extraordinarias, actividades educativas y éxitos musicales.",
-      "inicio": "2026-12-15T20:38:00",
-      "fin": "2026-12-15T20:50:00",
+      "inicio": "2026-12-16T08:46:00",
+      "fin": "2026-12-16T09:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/creciendoconlagallinapintadita.jpg"
     },
     {
+      "titulo": "Hey, Duggee • The Same Badge",
+      "descripcion": "The Same Badge | Peggee y los colibríes remontan el río para entregar un paquete, y disfrutan avistando y esquivando la fauna que se encuentran por el camino. Otti intenta evitar jugar con el silbato del barco.",
+      "inicio": "2026-12-16T09:00:00",
+      "fin": "2026-12-16T09:07:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyduggee.jpg"
+    },
+    {
+      "titulo": "Hey, Duggee • La insignia coreográfica",
+      "descripcion": "La insignia coreográfica | Las ardillas están haciendo sus ejercicios cuando Chipo, el guepardo, las critica por no saber bailar al compás, y resulta que Duggee formaba parte de su grupo de baile.",
+      "inicio": "2026-12-16T09:07:00",
+      "fin": "2026-12-16T09:14:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyduggee.jpg"
+    },
+    {
       "titulo": "Hey, Duggee",
       "descripcion": "El perro Duggee es el líder de un club de niños que viven aventuras increíbles y descubren los secretos del mundo mientras colaboran como un auténtico equipo.",
-      "inicio": "2026-12-15T20:50:00",
-      "fin": "2026-12-15T21:05:00",
+      "inicio": "2026-12-16T09:14:00",
+      "fin": "2026-12-16T10:06:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyduggee.jpg"
     },
     {
-      "titulo": "Hey, Duggee • El primer día de Feliz",
-      "descripcion": "El primer día de Feliz | En su primer día, su mamá lo deja en casa y él está emocionado. Va a jugar con Norrie y Roly y se divierte muchísimo horneando, jugando con juguetes y saltando charcos, pero Happy no puede.",
-      "inicio": "2026-12-15T21:05:00",
-      "fin": "2026-12-15T21:12:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyduggee.jpg"
-    },
-    {
-      "titulo": "Hey, Duggee",
-      "descripcion": "El perro Duggee es el líder de un club de niños que viven aventuras increíbles y descubren los secretos del mundo mientras colaboran como un auténtico equipo.",
-      "inicio": "2026-12-15T21:12:00",
-      "fin": "2026-12-15T21:56:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyduggee.jpg"
-    },
-    {
-      "titulo": "Bugs y sus amigos a la obra • Día para jugar",
-      "descripcion": "Día para jugar | Los Constructores Looney construyen un parque infantil para su propio uso, pero Lucas se entusiasma tanto diseñando su sección que se queda con todos los materiales.",
-      "inicio": "2026-12-15T21:56:00",
-      "fin": "2026-12-15T22:07:00",
+      "titulo": "Bugs y sus amigos a la obra • Helado cremoso",
+      "descripcion": "Helado cremoso | Es el cumpleaños de Taz, así que los Constructores Looney le construyen un enorme helado. A Porky le preocupa cometer un error y retrasa la construcción, haciendo que el helado empiece a derretirse.",
+      "inicio": "2026-12-16T10:06:00",
+      "fin": "2026-12-16T10:17:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
+    },
+    {
+      "titulo": "Bugs y sus amigos a la obra • ¡Buitres!",
+      "descripcion": "¡Buitres! | La madre de Bizzy Buzzard contrata a los Constructores Looney para que construyan un nuevo nido para su familia. Bizzy quiere ayudar, pero no para de meterse en medio creando todo tipo de problemas al equipo.",
+      "inicio": "2026-12-16T10:17:00",
+      "fin": "2026-12-16T10:28:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
+    },
+    {
+      "titulo": "Bugs y sus amigos a la obra • El resfriado",
+      "descripcion": "El resfriado | Los Looney Constructores construyen su cuartel general, un lavadero de coches. Lucas no quiere lavar a Dumpy y hace todo lo posible por mantenerlo sucio.",
+      "inicio": "2026-12-16T10:28:00",
+      "fin": "2026-12-16T10:40:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
+    },
+    {
+      "titulo": "Bugs y sus amigos a la obra",
+      "descripcion": "La pandilla utiliza sus increíbles vehículos para enfrentarse a las construcciones más locas mientras aprenden lecciones valiosas. Ellos nunca se darán por vencidos.",
+      "inicio": "2026-12-16T10:40:00",
+      "fin": "2026-12-16T10:52:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
+    },
+    {
+      "titulo": "Bugs y sus amigos a la obra • Días de queso",
+      "descripcion": "Días de queso | Las hermanas Mouse contratan a los Looney Constructores para que construyan un café de queso con un mural de Silvestre, quien está pasando por un mal día.",
+      "inicio": "2026-12-16T10:52:00",
+      "fin": "2026-12-16T11:03:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
+    },
+    {
+      "titulo": "Batwheels",
+      "descripcion": "Bam, Redbird, Bibi, Batwing y Buff aprenden lecciones importantes sobre el trabajo en equipo y la amistad mientras ayudan a Batman, Robin y Batichica a defender Ciudad Gótica.",
+      "inicio": "2026-12-16T11:03:00",
+      "fin": "2026-12-16T11:26:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
+    },
+    {
+      "titulo": "Batwheels • The Dark Night",
+      "descripcion": "The Dark Night | Para sorpresa de todos, Bam le tiene miedo a la oscuridad. Cuando Hiedra Venenosa acaba con toda la energía de Ciudad Gótica, Bam debe superar sus miedos para poder detenerla.",
+      "inicio": "2026-12-16T11:26:00",
+      "fin": "2026-12-16T11:38:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
+    },
+    {
+      "titulo": "Batwheels",
+      "descripcion": "Bam, Redbird, Bibi, Batwing y Buff aprenden lecciones importantes sobre el trabajo en equipo y la amistad mientras ayudan a Batman, Robin y Batichica a defender Ciudad Gótica.",
+      "inicio": "2026-12-16T11:38:00",
+      "fin": "2026-12-16T11:50:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
+    },
+    {
+      "titulo": "Batwheels • Adivina, adivinador",
+      "descripcion": "Adivina, adivinador | Después de sufrir para resolver un acertijo del helicóptero del Acertijo, Redbird debe aprender a abrirse y compartir sus ideas con los batwheels para averiguar el verdadero plan del villano.",
+      "inicio": "2026-12-16T11:50:00",
+      "fin": "2026-12-16T12:01:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
+    },
+    {
+      "titulo": "Grizzy y los Lemmings • Lost Object",
+      "descripcion": "Lost Object | Los Lemmings usan todas las latas que pueden conseguir para construir un tobogán de playa, lo cual molesta a Grizzly.",
+      "inicio": "2026-12-16T12:01:00",
+      "fin": "2026-12-16T12:08:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
+    },
+    {
+      "titulo": "Grizzy y los Lemmings • Nutty Family",
+      "descripcion": "Nutty Family | Grizzy y los Lemmings están aburridos. Un coco rueda hacia los pies de Grizzy, sacándolo de su estado de letargo.",
+      "inicio": "2026-12-16T12:08:00",
+      "fin": "2026-12-16T12:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
+    },
+    {
+      "titulo": "Grizzy y los Lemmings",
+      "descripcion": "Una familia de lemmings llega al parque para alterar y fastidiar la tranquila existencia del oso Grizzy, quien vivía hasta entonces siendo el rey del lugar y ocupando la cabaña del guardabosques cuando este estaba fuera.",
+      "inicio": "2026-12-16T12:15:00",
+      "fin": "2026-12-16T12:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
+    },
+    {
+      "titulo": "Grizzy y los Lemmings • Crab Crush",
+      "descripcion": "Crab Crush | Los Lemmings se encariñan con un cangrejo en peligro de extinción en la playa y deciden darle cobijo. Se lo llevan a casa a un descontento Grizzy, que quiere ver la tele en paz.",
+      "inicio": "2026-12-16T12:30:00",
+      "fin": "2026-12-16T12:37:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
+    },
+    {
+      "titulo": "Creciendo con la Gallina Pintadita • El pollito y el lobo",
+      "descripcion": "El pollito y el lobo | El Pollito Amarillito piensa que es divertido fingir que vio un lobo en el jardín, hasta que aparece uno real. Mariposita realiza accidentalmente un truco de magia que le hace olvidar todas las palabras.",
+      "inicio": "2026-12-16T12:37:00",
+      "fin": "2026-12-16T12:50:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/creciendoconlagallinapintadita.jpg"
+    },
+    {
+      "titulo": "Mundo Bita Imagine-se",
+      "descripcion": "Se presentan aventuras con mucho aprendizaje y música increíble junto a Bita, Lila, Dan, Tito, Flora, Pipa, Pepe y más.",
+      "inicio": "2026-12-16T12:50:00",
+      "fin": "2026-12-16T13:04:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundobitaimaginese.jpg"
+    },
+    {
+      "titulo": "Grizzy y los Lemmings • Every Which Way",
+      "descripcion": "Every Which Way | Mientras se pelean por el último tarro de chocolate para untar, Grizzy y los Lemmings lo lanzan accidentalmente volando a lo más profundo de la selva. Ambos parten en busca del tarro.",
+      "inicio": "2026-12-16T13:04:00",
+      "fin": "2026-12-16T13:11:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
+    },
+    {
+      "titulo": "Grizzy y los Lemmings",
+      "descripcion": "Una familia de lemmings llega al parque para alterar y fastidiar la tranquila existencia del oso Grizzy, quien vivía hasta entonces siendo el rey del lugar y ocupando la cabaña del guardabosques cuando este estaba fuera.",
+      "inicio": "2026-12-16T13:11:00",
+      "fin": "2026-12-16T13:18:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
+    },
+    {
+      "titulo": "Grizzy y los Lemmings • Strong Will",
+      "descripcion": "Strong Will | Un sapo se traga una joya ancestral que le concede el poder de controlar mentes. Grizzy y los Lemmings deciden usar al sapo para hipnotizar animales hostiles.",
+      "inicio": "2026-12-16T13:18:00",
+      "fin": "2026-12-16T13:25:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
+    },
+    {
+      "titulo": "Grizzy y los Lemmings • Crab Basket",
+      "descripcion": "Crab Basket | Grizzly zarpa con su equipo de pesca, pero no tiene intención de pescar, es un plan para disfrutar de un frasco de deliciosa crema de chocolate en paz. Los Lemmings perciben el subterfugio y hunden su bote para obtener el premio.",
+      "inicio": "2026-12-16T13:25:00",
+      "fin": "2026-12-16T13:32:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
+    },
+    {
+      "titulo": "Pocoyó",
+      "descripcion": "Pocoyó, un niño curioso vestido de azul, se une a Pato, Elly, Loula, Pajaroto y muchos otros para aprender cosas nuevas y divertirse.",
+      "inicio": "2026-12-16T13:32:00",
+      "fin": "2026-12-16T14:02:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pocoyo.jpg"
+    },
+    {
+      "titulo": "La araña Lucas",
+      "descripcion": "Las aventuras de una araña saltarina bondadosa y gentil.",
+      "inicio": "2026-12-16T14:02:00",
+      "fin": "2026-12-16T14:32:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/laaranalucas.jpg"
+    },
+    {
+      "titulo": "Cuquin",
+      "descripcion": "T2 E7 | Cuquín, Cyan y Clementina son tres niños traviesos y llenos de imaginación. Siempre en busca de nuevas aventuras, encontrarán tesoros piratas, volarán a la luna y mucho más.",
+      "inicio": "2026-12-16T14:32:00",
+      "fin": "2026-12-16T15:05:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cuquin.jpg"
+    },
+    {
+      "titulo": "Numberblocks",
+      "descripcion": "Las aventuras de diez amigos en Numberland que siempre pueden contar entre ellos. Cada amigo tiene una habilidad diferente que les ayuda en sus aventuras.",
+      "inicio": "2026-12-16T15:05:00",
+      "fin": "2026-12-16T15:31:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/numberblocks.jpg"
+    },
+    {
+      "titulo": "Booba",
+      "descripcion": "El mundo es un misterio para el pequeño Booba, pero se acerca a las curiosidades que lo rodean con asombro y se sumerge en aventuras.",
+      "inicio": "2026-12-16T15:31:00",
+      "fin": "2026-12-16T16:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/booba.jpg"
+    },
+    {
+      "titulo": "Mundo Bita",
+      "descripcion": "Bita vive en una galaxia distante y viaja por el espacio en un cohete, impulsada por la imaginación de un niño. Durante uno de sus viajes, Bita solicita la ayuda de tres niños de la Tierra para llenar el tanque con sus fantásticas historias.",
+      "inicio": "2026-12-16T16:00:00",
+      "fin": "2026-12-16T16:07:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundobita.jpg"
+    },
+    {
+      "titulo": "Mundo Bita Imagine-se • Olhar o Passado, Entender o Presente",
+      "descripcion": "Olhar o Passado, Entender o Presente | Pepe y Pipa aprenden de la Abuela Parcela sobre una parcela ancestral. En el Planeta Tierra, el abuelo Afonso habla a los niños sobre la importancia de la influencia de los antepasados. Los niños visitan el árbol genealógico de Tina y Dan.",
+      "inicio": "2026-12-16T16:07:00",
+      "fin": "2026-12-16T16:14:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundobitaimaginese.jpg"
+    },
+    {
+      "titulo": "Mundo Bita Imagine-se • Pedir Desculpas",
+      "descripcion": "Pedir Desculpas | En el Mundo de Bita, Pepe molesta a Pipa con sus travesuras; en el Planeta Tierra, Lila y Tito se pelean por el muñeco Billy; en el Mundo de la Imaginación, Bita ayuda a Tito a reflexionar y a encontrar una solución a un problema.",
+      "inicio": "2026-12-16T16:14:00",
+      "fin": "2026-12-16T16:21:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundobitaimaginese.jpg"
+    },
+    {
+      "titulo": "Mundo Bita Imagine-se",
+      "descripcion": "Se presentan aventuras con mucho aprendizaje y música increíble junto a Bita, Lila, Dan, Tito, Flora, Pipa, Pepe y más.",
+      "inicio": "2026-12-16T16:21:00",
+      "fin": "2026-12-16T16:28:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundobitaimaginese.jpg"
+    },
+    {
+      "titulo": "Bugs y sus amigos a la obra • Disco sobre ruedas",
+      "descripcion": "Disco sobre ruedas | Pete el puma contrata a los Looney Builders para construir una disco sobre ruedas para Looneyburg. Lola se emociona tanto con el patinaje que opta por la alta velocidad en lugar de un método de aprendizaje.",
+      "inicio": "2026-12-16T16:28:00",
+      "fin": "2026-12-16T16:41:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
+    },
+    {
+      "titulo": "Bugs y sus amigos a la obra",
+      "descripcion": "La pandilla utiliza sus increíbles vehículos para enfrentarse a las construcciones más locas mientras aprenden lecciones valiosas. Ellos nunca se darán por vencidos.",
+      "inicio": "2026-12-16T16:41:00",
+      "fin": "2026-12-16T16:52:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
+    },
+    {
+      "titulo": "Batwheels",
+      "descripcion": "T1 E16 | MOE quiere saber qué se siente al ser miembro de las Batwheels, pero el robot se ve sobrepasado por las emociones cuando Bam le invita a una emocionante misión para detener a Hiedra Venenosa.",
+      "inicio": "2026-12-16T16:52:00",
+      "fin": "2026-12-16T17:59:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
+    },
+    {
+      "titulo": "Grizzy y los Lemmings • Star of the Day",
+      "descripcion": "Star of the Day | Mientras sube de vuelta a la cabaña cargado de deliciosas bayas, Grizzly tropieza y cae de espaldas. Realiza una serie de acrobacias.",
+      "inicio": "2026-12-16T17:59:00",
+      "fin": "2026-12-16T18:06:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
+    },
+    {
+      "titulo": "Grizzy y los Lemmings • Five-Star Bowl",
+      "descripcion": "Five-Star Bowl | Los Lemmings han adoptado un pez exótico, alegre y cariñoso. Se divierten decorando su acuario. Grizzly también está celoso, pero este es inexpresivo e indiferente a todos sus esfuerzos de comunicación.",
+      "inicio": "2026-12-16T18:06:00",
+      "fin": "2026-12-16T18:13:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
+    },
+    {
+      "titulo": "Grizzy y los Lemmings",
+      "descripcion": "Una familia de lemmings llega al parque para alterar y fastidiar la tranquila existencia del oso Grizzy, quien vivía hasta entonces siendo el rey del lugar y ocupando la cabaña del guardabosques cuando este estaba fuera.",
+      "inicio": "2026-12-16T18:13:00",
+      "fin": "2026-12-16T18:27:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
+    },
+    {
+      "titulo": "Grizzy y los Lemmings • Crab Basket",
+      "descripcion": "Crab Basket | Grizzly zarpa con su equipo de pesca, pero no tiene intención de pescar, es un plan para disfrutar de un frasco de deliciosa crema de chocolate en paz. Los Lemmings perciben el subterfugio y hunden su bote para obtener el premio.",
+      "inicio": "2026-12-16T18:27:00",
+      "fin": "2026-12-16T18:35:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
+    },
+    {
+      "titulo": "Grizzy y los Lemmings",
+      "descripcion": "Una familia de lemmings llega al parque para alterar y fastidiar la tranquila existencia del oso Grizzy, quien vivía hasta entonces siendo el rey del lugar y ocupando la cabaña del guardabosques cuando este estaba fuera.",
+      "inicio": "2026-12-16T18:35:00",
+      "fin": "2026-12-16T19:03:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
+    },
+    {
+      "titulo": "Lu & the Bally Bunch",
+      "descripcion": "¡Atravesar la vida preescolar puede ser complicado! Lu, la cariñosa mariquita, está acostumbrada a salirse con la suya, pero ahora, junto a sus nuevos compañeros de clase, debe aprender lo que significa ser una buena amiga.",
+      "inicio": "2026-12-16T19:03:00",
+      "fin": "2026-12-16T19:37:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lutheballybunch.jpg"
+    },
+    {
+      "titulo": "Pocoyó",
+      "descripcion": "Pocoyó, un niño curioso vestido de azul, se une a Pato, Elly, Loula, Pajaroto y muchos otros para aprender cosas nuevas y divertirse.",
+      "inicio": "2026-12-16T19:37:00",
+      "fin": "2026-12-16T19:44:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pocoyo.jpg"
+    },
+    {
+      "titulo": "Pocoyó • El nuevo andar",
+      "descripcion": "El nuevo andar | Pocoyó inventa una nueva forma de caminar, y convence a sus amigos para que le copien hasta que inventan su propia nueva forma de andar, molestando a Pocoyó.",
+      "inicio": "2026-12-16T19:44:00",
+      "fin": "2026-12-16T19:52:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pocoyo.jpg"
+    },
+    {
+      "titulo": "Pocoyó",
+      "descripcion": "Pocoyó, un niño curioso vestido de azul, se une a Pato, Elly, Loula, Pajaroto y muchos otros para aprender cosas nuevas y divertirse.",
+      "inicio": "2026-12-16T19:52:00",
+      "fin": "2026-12-16T19:59:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pocoyo.jpg"
+    },
+    {
+      "titulo": "Pocoyó • ¡Achís!",
+      "descripcion": "¡Achís! | El narrador contrae una enfermedad llamada 'narradoritis' y Pocoyó y sus amigos intentan encontrar una cura.",
+      "inicio": "2026-12-16T19:59:00",
+      "fin": "2026-12-16T20:06:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pocoyo.jpg"
+    },
+    {
+      "titulo": "La casa de muñecas de Gabby",
+      "descripcion": "Gabby y sus múltiples amigos felinos se abren camino a través de su espectacular casa de muñecas, con minimundos y sorpresas interminables.",
+      "inicio": "2026-12-16T20:06:00",
+      "fin": "2026-12-16T20:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lacasademunecasdegabby.jpg"
+    },
+    {
+      "titulo": "Mundo Bita Imagine-se",
+      "descripcion": "Se presentan aventuras con mucho aprendizaje y música increíble junto a Bita, Lila, Dan, Tito, Flora, Pipa, Pepe y más.",
+      "inicio": "2026-12-16T20:30:00",
+      "fin": "2026-12-16T20:44:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundobitaimaginese.jpg"
+    },
+    {
+      "titulo": "Creciendo con la Gallina Pintadita • El pollito y el lobo",
+      "descripcion": "El pollito y el lobo | El Pollito Amarillito piensa que es divertido fingir que vio un lobo en el jardín, hasta que aparece uno real. Mariposita realiza accidentalmente un truco de magia que le hace olvidar todas las palabras.",
+      "inicio": "2026-12-16T20:44:00",
+      "fin": "2026-12-16T20:57:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/creciendoconlagallinapintadita.jpg"
+    },
+    {
+      "titulo": "Hey, Duggee • The Same Badge",
+      "descripcion": "The Same Badge | Peggee y los colibríes remontan el río para entregar un paquete, y disfrutan avistando y esquivando la fauna que se encuentran por el camino. Otti intenta evitar jugar con el silbato del barco.",
+      "inicio": "2026-12-16T20:57:00",
+      "fin": "2026-12-16T21:04:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyduggee.jpg"
+    },
+    {
+      "titulo": "Hey, Duggee • La insignia coreográfica",
+      "descripcion": "La insignia coreográfica | Las ardillas están haciendo sus ejercicios cuando Chipo, el guepardo, las critica por no saber bailar al compás, y resulta que Duggee formaba parte de su grupo de baile.",
+      "inicio": "2026-12-16T21:04:00",
+      "fin": "2026-12-16T21:11:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyduggee.jpg"
+    },
+    {
+      "titulo": "Hey, Duggee",
+      "descripcion": "El perro Duggee es el líder de un club de niños que viven aventuras increíbles y descubren los secretos del mundo mientras colaboran como un auténtico equipo.",
+      "inicio": "2026-12-16T21:11:00",
+      "fin": "2026-12-16T22:03:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyduggee.jpg"
+    },
+    {
+      "titulo": "Bugs y sus amigos a la obra • Helado cremoso",
+      "descripcion": "Helado cremoso | Es el cumpleaños de Taz, así que los Constructores Looney le construyen un enorme helado. A Porky le preocupa cometer un error y retrasa la construcción, haciendo que el helado empiece a derretirse.",
+      "inicio": "2026-12-16T22:03:00",
+      "fin": "2026-12-16T22:14:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
+    },
+    {
+      "titulo": "Bugs y sus amigos a la obra • ¡Buitres!",
+      "descripcion": "¡Buitres! | La madre de Bizzy Buzzard contrata a los Constructores Looney para que construyan un nuevo nido para su familia. Bizzy quiere ayudar, pero no para de meterse en medio creando todo tipo de problemas al equipo.",
+      "inicio": "2026-12-16T22:14:00",
+      "fin": "2026-12-16T22:25:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
+    },
+    {
+      "titulo": "Bugs y sus amigos a la obra",
+      "descripcion": "La pandilla utiliza sus increíbles vehículos para enfrentarse a las construcciones más locas mientras aprenden lecciones valiosas. Ellos nunca se darán por vencidos.",
+      "inicio": "2026-12-16T22:25:00",
+      "fin": "2026-12-16T22:37:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
+    },
+    {
+      "titulo": "Bugs y sus amigos a la obra • Días de queso",
+      "descripcion": "Días de queso | Las hermanas Mouse contratan a los Looney Constructores para que construyan un café de queso con un mural de Silvestre, quien está pasando por un mal día.",
+      "inicio": "2026-12-16T22:37:00",
+      "fin": "2026-12-16T22:49:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
+    },
+    {
+      "titulo": "Bugs y sus amigos a la obra",
+      "descripcion": "La pandilla utiliza sus increíbles vehículos para enfrentarse a las construcciones más locas mientras aprenden lecciones valiosas. Ellos nunca se darán por vencidos.",
+      "inicio": "2026-12-16T22:49:00",
+      "fin": "2026-12-16T23:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
+    },
+    {
+      "titulo": "Batwheels",
+      "descripcion": "Bam, Redbird, Bibi, Batwing y Buff aprenden lecciones importantes sobre el trabajo en equipo y la amistad mientras ayudan a Batman, Robin y Batichica a defender Ciudad Gótica.",
+      "inicio": "2026-12-16T23:00:00",
+      "fin": "2026-12-16T23:11:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
+    },
+    {
+      "titulo": "Batwheels • The Dark Night",
+      "descripcion": "The Dark Night | Para sorpresa de todos, Bam le tiene miedo a la oscuridad. Cuando Hiedra Venenosa acaba con toda la energía de Ciudad Gótica, Bam debe superar sus miedos para poder detenerla.",
+      "inicio": "2026-12-16T23:11:00",
+      "fin": "2026-12-16T23:23:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
+    },
+    {
+      "titulo": "Batwheels",
+      "descripcion": "T2 E23 | Bam, Redbird, Bibi, Batwing y Buff aprenden lecciones importantes sobre el trabajo en equipo y la amistad mientras ayudan a Batman, Robin y Batichica a defender Ciudad Gótica.",
+      "inicio": "2026-12-16T23:23:00",
+      "fin": "2026-12-16T23:46:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
+    },
+    {
+      "titulo": "Batwheels • Adivina, adivinador",
+      "descripcion": "Adivina, adivinador | Después de sufrir para resolver un acertijo del helicóptero del Acertijo, Redbird debe aprender a abrirse y compartir sus ideas con los batwheels para averiguar el verdadero plan del villano.",
+      "inicio": "2026-12-16T23:46:00",
+      "fin": "2026-12-16T23:57:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
+    },
+    {
+      "titulo": "Grizzy y los Lemmings • Lost Object",
+      "descripcion": "Lost Object | Los Lemmings usan todas las latas que pueden conseguir para construir un tobogán de playa, lo cual molesta a Grizzly.",
+      "inicio": "2026-12-16T23:57:00",
+      "fin": "2026-12-17T00:04:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
+    },
+    {
+      "titulo": "Grizzy y los Lemmings • Nutty Family",
+      "descripcion": "Nutty Family | Grizzy y los Lemmings están aburridos. Un coco rueda hacia los pies de Grizzy, sacándolo de su estado de letargo.",
+      "inicio": "2026-12-17T00:04:00",
+      "fin": "2026-12-17T00:11:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
+    },
+    {
+      "titulo": "Grizzy y los Lemmings",
+      "descripcion": "Una familia de lemmings llega al parque para alterar y fastidiar la tranquila existencia del oso Grizzy, quien vivía hasta entonces siendo el rey del lugar y ocupando la cabaña del guardabosques cuando este estaba fuera.",
+      "inicio": "2026-12-17T00:11:00",
+      "fin": "2026-12-17T00:26:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
+    },
+    {
+      "titulo": "Grizzy y los Lemmings • Crab Crush",
+      "descripcion": "Crab Crush | Los Lemmings se encariñan con un cangrejo en peligro de extinción en la playa y deciden darle cobijo. Se lo llevan a casa a un descontento Grizzy, que quiere ver la tele en paz.",
+      "inicio": "2026-12-17T00:26:00",
+      "fin": "2026-12-17T00:34:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
+    },
+    {
+      "titulo": "Creciendo con la Gallina Pintadita • Sano y salvo",
+      "descripcion": "Sano y salvo | La Gallina Pintadita y su familia van en bicicleta al parque y conocen a un canguro; además, aprenden qué hacer para estar siempre seguros. Las Ranitas van a viajar a un lugar muy especial. Mariposita hace un cuadro mágico.",
+      "inicio": "2026-12-17T00:34:00",
+      "fin": "2026-12-17T00:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/creciendoconlagallinapintadita.jpg"
+    },
+    {
+      "titulo": "Mundo Bita Imagine-se",
+      "descripcion": "Se presentan aventuras con mucho aprendizaje y música increíble junto a Bita, Lila, Dan, Tito, Flora, Pipa, Pepe y más.",
+      "inicio": "2026-12-17T00:45:00",
+      "fin": "2026-12-17T00:59:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundobitaimaginese.jpg"
     }
   ]
 }

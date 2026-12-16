@@ -1,66 +1,136 @@
 {
   "actual": {
-    "titulo": "Trece Costa Rica TV (Sinart)",
-    "descripcion": "La información de este programa no se encuentra disponible.",
-    "inicio": "2026-12-14T21:00:00",
-    "fin": "2026-12-15T01:00:00",
+    "titulo": "Arte 13",
+    "descripcion": "Arte 13.",
+    "inicio": "2026-12-16T00:00:00",
+    "fin": "2026-12-16T03:00:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
   },
   "siguiente": {
-    "titulo": "Trece Costa Rica TV (Sinart)",
-    "descripcion": "La información de este programa no se encuentra disponible.",
-    "inicio": "2026-12-15T01:00:00",
-    "fin": "2026-12-15T05:00:00",
+    "titulo": "Trece Noticias - Emisión nocturna",
+    "descripcion": "Trece Noticias - Emisión nocturna.",
+    "inicio": "2026-12-16T03:00:00",
+    "fin": "2026-12-16T03:30:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
   },
   "lista": [
     {
-      "titulo": "Trece Costa Rica TV (Sinart)",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-14T21:00:00",
-      "fin": "2026-12-15T01:00:00",
+      "titulo": "Arte 13",
+      "descripcion": "Arte 13.",
+      "inicio": "2026-12-16T00:00:00",
+      "fin": "2026-12-16T03:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Trece Noticias - Emisión nocturna",
+      "descripcion": "Trece Noticias - Emisión nocturna.",
+      "inicio": "2026-12-16T03:00:00",
+      "fin": "2026-12-16T03:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Cierre de transmisiones",
+      "descripcion": "El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.",
+      "inicio": "2026-12-16T03:30:00",
+      "fin": "2026-12-16T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
+    },
+    {
+      "titulo": "Santo Rosario",
+      "descripcion": "DesiderataSanto Rosario.",
+      "inicio": "2026-12-16T09:00:00",
+      "fin": "2026-12-16T09:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/santorosario.jpg"
+    },
+    {
+      "titulo": "Trece Noticias - Emisión matutina",
+      "descripcion": "Trece Noticias - Emisión matutina.",
+      "inicio": "2026-12-16T09:30:00",
+      "fin": "2026-12-16T10:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "NCC",
+      "descripcion": "Recopilación de noticias de canales internacionales con el ánimo de recoger los mejores hechos y hacer más accesible el conocimiento científico. Noticiero que divulga, fomenta e interpreta las actividades científicas y culturales en el mundo.",
+      "inicio": "2026-12-16T10:30:00",
+      "fin": "2026-12-16T11:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ncc.jpg"
+    },
+    {
+      "titulo": "Consulta en directo",
+      "descripcion": "Consulta en directo.",
+      "inicio": "2026-12-16T11:00:00",
+      "fin": "2026-12-16T12:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Sabroso y saludable",
+      "descripcion": "Sabroso y saludable.",
+      "inicio": "2026-12-16T12:00:00",
+      "fin": "2026-12-16T12:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Su lado positivo",
+      "descripcion": "Su lado positivo.",
+      "inicio": "2026-12-16T12:30:00",
+      "fin": "2026-12-16T14:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Trece Noticias - Emisión meridiana",
+      "descripcion": "Trece Noticias - Emisión meridiana.",
+      "inicio": "2026-12-16T14:30:00",
+      "fin": "2026-12-16T15:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Conferencia de prensa - Consejo de Gobierno",
+      "descripcion": "Conferencia de prensa - Consejo de Gobierno.",
+      "inicio": "2026-12-16T15:30:00",
+      "fin": "2026-12-16T17:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Micros",
+      "descripcion": "Micros.",
+      "inicio": "2026-12-16T17:00:00",
+      "fin": "2026-12-16T17:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Global Es",
+      "descripcion": "8.000 millones de personas poblamos la Tierra. Y nunca hemos estado tan conectadas. ¿Cómo abordarlo? Global 3000 se convierte en Global Es, porque ahora más que nunca es necesaria una coexistencia consciente. ¿Cómo enfrentar los urgentes problemas mundiales?\n\nEl cambio climático y la pérdida de biodiversidad exigen una nueva forma de economía. Algo va a tener que cambiar si queremos vivir, trabajar y alimentarnos de forma digna en el futuro. El progreso y los cambios tecnológicos pueden ayudarnos a conseguirlo. Global Es da ideas sorprendentes, muestra posibles soluciones y ofrece perspectivas para un mundo que cambia a toda velocidad. Y para ello, parte de personas que buscan e impulsan el cambio y, así, inspiran a los demás.",
+      "inicio": "2026-12-16T17:30:00",
+      "fin": "2026-12-16T18:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/globales.jpg"
+    },
+    {
+      "titulo": "Santa misa desde la Catedral",
+      "descripcion": "Santa misa desde la Catedral.",
+      "inicio": "2026-12-16T18:00:00",
+      "fin": "2026-12-16T19:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "360 Revista musical",
+      "descripcion": "360 Revista musical.",
+      "inicio": "2026-12-16T19:00:00",
+      "fin": "2026-12-16T20:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Consulta en directo",
+      "descripcion": "Consulta en directo.",
+      "inicio": "2026-12-16T20:00:00",
+      "fin": "2026-12-16T21:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     },
     {
       "titulo": "Trece Costa Rica TV (Sinart)",
       "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-15T01:00:00",
-      "fin": "2026-12-15T05:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Trece Costa Rica TV (Sinart)",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-15T05:00:00",
-      "fin": "2026-12-15T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Trece Costa Rica TV (Sinart)",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-15T09:00:00",
-      "fin": "2026-12-15T13:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Trece Costa Rica TV (Sinart)",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-15T13:00:00",
-      "fin": "2026-12-15T17:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Trece Costa Rica TV (Sinart)",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-15T17:00:00",
-      "fin": "2026-12-15T21:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Trece Costa Rica TV (Sinart)",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-15T21:00:00",
-      "fin": "2026-12-16T01:00:00",
+      "inicio": "2026-12-16T21:00:00",
+      "fin": "2026-12-17T01:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     }
   ]
