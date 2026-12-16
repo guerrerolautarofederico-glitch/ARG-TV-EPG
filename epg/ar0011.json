@@ -1,61 +1,19 @@
 {
   "actual": {
-    "titulo": "TN de noche",
-    "descripcion": "Repaso de las noticias que hicieron impacto en el día, comentarios para destacar los hechos más importantes.",
-    "inicio": "2026-12-15T23:00:00",
-    "fin": "2026-12-16T01:00:00",
+    "titulo": "Hablemos de esto",
+    "descripcion": "Análisis de los temas de actualidad que más importan.",
+    "inicio": "2026-12-16T15:00:00",
+    "fin": "2026-12-16T17:00:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0011_fallback.jpg"
   },
   "siguiente": {
-    "titulo": "Re despiertos",
-    "descripcion": "Un programa en el que se habla de lo que pasó, lo que está pasando y lo que se viene antes de que amanezca.",
-    "inicio": "2026-12-16T01:00:00",
-    "fin": "2026-12-16T05:00:00",
+    "titulo": "Está pasando",
+    "descripcion": "Un noticiero informativo con todo lo que hay que saber para volver a casa; el tránsito, clima, cortes y mucho más.",
+    "inicio": "2026-12-16T17:00:00",
+    "fin": "2026-12-16T18:00:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0011_fallback.jpg"
   },
   "lista": [
-    {
-      "titulo": "TN de noche",
-      "descripcion": "Repaso de las noticias que hicieron impacto en el día, comentarios para destacar los hechos más importantes.",
-      "inicio": "2026-12-15T23:00:00",
-      "fin": "2026-12-16T01:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0011_fallback.jpg"
-    },
-    {
-      "titulo": "Re despiertos",
-      "descripcion": "Un programa en el que se habla de lo que pasó, lo que está pasando y lo que se viene antes de que amanezca.",
-      "inicio": "2026-12-16T01:00:00",
-      "fin": "2026-12-16T05:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0011_fallback.jpg"
-    },
-    {
-      "titulo": "Ttn",
-      "descripcion": "El clima, el tránsito y las noticias con la alegría de comenzar el día.",
-      "inicio": "2026-12-16T05:00:00",
-      "fin": "2026-12-16T06:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0011_fallback.jpg"
-    },
-    {
-      "titulo": "TN de 6 a 10",
-      "descripcion": "Noticias con información general que incluye segmentos deportivos, el tiempo, el tráfico, política y tecnología.",
-      "inicio": "2026-12-16T06:00:00",
-      "fin": "2026-12-16T10:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0011_fallback.jpg"
-    },
-    {
-      "titulo": "TN de 10 A 13",
-      "descripcion": "Todas las noticias del día con cobertura en vivo; incluye segmentos deportivos, el tiempo, entretenimiento, política y el de Mario Mactas 'The Mactas Touch'.",
-      "inicio": "2026-12-16T10:00:00",
-      "fin": "2026-12-16T13:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0011_fallback.jpg"
-    },
-    {
-      "titulo": "Nuestra tarde",
-      "descripcion": "Toda la información, las opiniones y el humor. Un espacio en el que se analizan los temas del momento.",
-      "inicio": "2026-12-16T13:00:00",
-      "fin": "2026-12-16T15:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0011_fallback.jpg"
-    },
     {
       "titulo": "Hablemos de esto",
       "descripcion": "Análisis de los temas de actualidad que más importan.",
@@ -103,6 +61,48 @@
       "descripcion": "Repaso de las noticias que hicieron impacto en el día, comentarios para destacar los hechos más importantes.",
       "inicio": "2026-12-17T00:00:00",
       "fin": "2026-12-17T01:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0011_fallback.jpg"
+    },
+    {
+      "titulo": "Re despiertos",
+      "descripcion": "Un programa en el que se habla de lo que pasó, lo que está pasando y lo que se viene antes de que amanezca.",
+      "inicio": "2026-12-17T01:00:00",
+      "fin": "2026-12-17T05:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0011_fallback.jpg"
+    },
+    {
+      "titulo": "Ttn",
+      "descripcion": "El clima, el tránsito y las noticias con la alegría de comenzar el día.",
+      "inicio": "2026-12-17T05:00:00",
+      "fin": "2026-12-17T06:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0011_fallback.jpg"
+    },
+    {
+      "titulo": "TN de 6 a 10",
+      "descripcion": "Noticias con información general que incluye segmentos deportivos, el tiempo, el tráfico, política y tecnología.",
+      "inicio": "2026-12-17T06:00:00",
+      "fin": "2026-12-17T10:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0011_fallback.jpg"
+    },
+    {
+      "titulo": "TN de 10 A 13",
+      "descripcion": "Todas las noticias del día con cobertura en vivo; incluye segmentos deportivos, el tiempo, entretenimiento, política y el de Mario Mactas 'The Mactas Touch'.",
+      "inicio": "2026-12-17T10:00:00",
+      "fin": "2026-12-17T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0011_fallback.jpg"
+    },
+    {
+      "titulo": "Nuestra tarde",
+      "descripcion": "Toda la información, las opiniones y el humor. Un espacio en el que se analizan los temas del momento.",
+      "inicio": "2026-12-17T13:00:00",
+      "fin": "2026-12-17T15:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0011_fallback.jpg"
+    },
+    {
+      "titulo": "Hablemos de esto",
+      "descripcion": "Análisis de los temas de actualidad que más importan.",
+      "inicio": "2026-12-17T15:00:00",
+      "fin": "2026-12-17T17:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0011_fallback.jpg"
     }
   ]

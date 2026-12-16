@@ -1,117 +1,19 @@
 {
   "actual": {
-    "titulo": "Cierre de transmisiones",
-    "descripcion": "El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.",
-    "inicio": "2026-12-16T00:00:00",
-    "fin": "2026-12-16T08:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
+    "titulo": "Tras las huellas del Nazareno",
+    "descripcion": "Serie documental que descorre el velo que cubre, en la mayor parte de los medios de comunicación occidentales, la violenta persecución que en muchas partes del mundo sufren las comunidades cristianas.",
+    "inicio": "2026-12-16T15:30:00",
+    "fin": "2026-12-16T16:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/traslashuellasdelnazareno.jpg"
   },
   "siguiente": {
     "titulo": "Mundo infantil",
     "descripcion": "Monitos animados que enseñan y divierten",
-    "inicio": "2026-12-16T08:00:00",
-    "fin": "2026-12-16T08:30:00",
+    "inicio": "2026-12-16T16:00:00",
+    "fin": "2026-12-16T16:30:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundoinfantil.jpg"
   },
   "lista": [
-    {
-      "titulo": "Cierre de transmisiones",
-      "descripcion": "El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.",
-      "inicio": "2026-12-16T00:00:00",
-      "fin": "2026-12-16T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
-    },
-    {
-      "titulo": "Mundo infantil",
-      "descripcion": "Monitos animados que enseñan y divierten",
-      "inicio": "2026-12-16T08:00:00",
-      "fin": "2026-12-16T08:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundoinfantil.jpg"
-    },
-    {
-      "titulo": "En busca de San Pablo",
-      "descripcion": "Teo y el P. Rafael, junto con otros simpáticos amigos, recorrerán las calles de Roma y serán transportados hasta Jerusalén para que el mismo San Pablo los introduzca en su vida.",
-      "inicio": "2026-12-16T08:30:00",
-      "fin": "2026-12-16T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enbuscadesanpablo.jpg"
-    },
-    {
-      "titulo": "Mundo infantil",
-      "descripcion": "Monitos animados que enseñan y divierten",
-      "inicio": "2026-12-16T09:00:00",
-      "fin": "2026-12-16T09:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundoinfantil.jpg"
-    },
-    {
-      "titulo": "Para ti es mi música",
-      "descripcion": "Música católica para escuchar y rezar",
-      "inicio": "2026-12-16T09:30:00",
-      "fin": "2026-12-16T10:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/paratiesmimusica.jpg"
-    },
-    {
-      "titulo": "Los elegidos",
-      "descripcion": "La \"familia\" García García guarda dos secretos. ¿El primero? En realidad, no son una familia. ¿El segundo? Los niños y jóvenes que la integran tienen habilidades extraordinarias, como la telequinesis, la telepatía, la invisibilidad o la capacidad de transformarse en alguien más.",
-      "inicio": "2026-12-16T10:00:00",
-      "fin": "2026-12-16T11:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/loselegidos.jpg"
-    },
-    {
-      "titulo": "Punto de encuentro",
-      "descripcion": "Entrevistas en vivo con expertos sobre temas de interés.",
-      "inicio": "2026-12-16T11:00:00",
-      "fin": "2026-12-16T11:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/puntodeencuentro.jpg"
-    },
-    {
-      "titulo": "Santa misa",
-      "descripcion": "La celebración de la santa misa desde la Capilla San Juan Pablo II desde Chatsworth, California. Los días 12 de cada mes es transmitida desde la Basílica de Nuestra Señora de Guadalupe en México.",
-      "inicio": "2026-12-16T11:30:00",
-      "fin": "2026-12-16T12:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/santamisa.jpg"
-    },
-    {
-      "titulo": "Alimento del alma y Santo Rosario",
-      "descripcion": "Santo del día y rezo del Santo Rosario",
-      "inicio": "2026-12-16T12:00:00",
-      "fin": "2026-12-16T12:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/alimentodelalmaysantorosario.jpg"
-    },
-    {
-      "titulo": "Cuestión de fe",
-      "descripcion": "Toda la diversidad de nuestra fe y sus expresiones en distintos lugares del mundo",
-      "inicio": "2026-12-16T12:30:00",
-      "fin": "2026-12-16T13:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cuestiondefe.jpg"
-    },
-    {
-      "titulo": "Una ventana a la fe",
-      "descripcion": "Historias y testimonios de cristianos en el mundo.",
-      "inicio": "2026-12-16T13:00:00",
-      "fin": "2026-12-16T13:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/unaventanaalafe.jpg"
-    },
-    {
-      "titulo": "ISB Noticias",
-      "descripcion": "Noticias de la Iglesia universal y de la Diócesis de San Bernardo.",
-      "inicio": "2026-12-16T13:30:00",
-      "fin": "2026-12-16T14:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/isbnoticias.jpg"
-    },
-    {
-      "titulo": "Punto de encuentro",
-      "descripcion": "Entrevistas en vivo con expertos sobre temas de interés.",
-      "inicio": "2026-12-16T14:00:00",
-      "fin": "2026-12-16T14:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/puntodeencuentro.jpg"
-    },
-    {
-      "titulo": "Zona docu",
-      "descripcion": "Palpitantes historias, realidades diversas e imágenes fascinantes: media hora o tres cuartos de hora diarios con temas investigados en profundidad, de muy distintos campos: política, economía, ciencia, cultura, naturaleza, historia contemporánea, estilo de vida y deporte.\n\nTodo un abanico de contenidos de Alemania y del mundo, que no dejan impasible.",
-      "inicio": "2026-12-16T14:30:00",
-      "fin": "2026-12-16T15:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/zonadocu.jpg"
-    },
     {
       "titulo": "Tras las huellas del Nazareno",
       "descripcion": "Serie documental que descorre el velo que cubre, en la mayor parte de los medios de comunicación occidentales, la violenta persecución que en muchas partes del mundo sufren las comunidades cristianas.",
@@ -209,6 +111,97 @@
       "inicio": "2026-12-17T00:00:00",
       "fin": "2026-12-17T08:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
+    },
+    {
+      "titulo": "Mundo infantil",
+      "descripcion": "Monitos animados que enseñan y divierten",
+      "inicio": "2026-12-17T08:00:00",
+      "fin": "2026-12-17T08:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundoinfantil.jpg"
+    },
+    {
+      "titulo": "En busca de San Pablo",
+      "descripcion": "Teo y el P. Rafael, junto con otros simpáticos amigos, recorrerán las calles de Roma y serán transportados hasta Jerusalén para que el mismo San Pablo los introduzca en su vida.",
+      "inicio": "2026-12-17T08:30:00",
+      "fin": "2026-12-17T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enbuscadesanpablo.jpg"
+    },
+    {
+      "titulo": "La ruta de los emprendedores",
+      "descripcion": "Emprendedores de la Zona del Maipo nos muestran sus trabajos y nos cuentan sus historias de vida.",
+      "inicio": "2026-12-17T09:00:00",
+      "fin": "2026-12-17T10:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/larutadelosemprendedores.jpg"
+    },
+    {
+      "titulo": "Psiconversando",
+      "descripcion": "Espacio que abordarán diversos temas sobre la salud mental con diversos especialistas en la materia.",
+      "inicio": "2026-12-17T10:00:00",
+      "fin": "2026-12-17T11:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/psiconversando.jpg"
+    },
+    {
+      "titulo": "Punto de encuentro",
+      "descripcion": "Entrevistas en vivo con expertos sobre temas de interés.",
+      "inicio": "2026-12-17T11:00:00",
+      "fin": "2026-12-17T11:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/puntodeencuentro.jpg"
+    },
+    {
+      "titulo": "Santa misa",
+      "descripcion": "La celebración de la santa misa desde la Capilla San Juan Pablo II desde Chatsworth, California. Los días 12 de cada mes es transmitida desde la Basílica de Nuestra Señora de Guadalupe en México.",
+      "inicio": "2026-12-17T11:30:00",
+      "fin": "2026-12-17T12:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/santamisa.jpg"
+    },
+    {
+      "titulo": "Alimento del alma y Santo Rosario",
+      "descripcion": "Santo del día y rezo del Santo Rosario",
+      "inicio": "2026-12-17T12:00:00",
+      "fin": "2026-12-17T12:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/alimentodelalmaysantorosario.jpg"
+    },
+    {
+      "titulo": "Cuestión de fe",
+      "descripcion": "Toda la diversidad de nuestra fe y sus expresiones en distintos lugares del mundo",
+      "inicio": "2026-12-17T12:30:00",
+      "fin": "2026-12-17T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cuestiondefe.jpg"
+    },
+    {
+      "titulo": "Una ventana a la fe",
+      "descripcion": "Historias y testimonios de cristianos en el mundo.",
+      "inicio": "2026-12-17T13:00:00",
+      "fin": "2026-12-17T13:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/unaventanaalafe.jpg"
+    },
+    {
+      "titulo": "ISB Noticias",
+      "descripcion": "Noticias de la Iglesia universal y de la Diócesis de San Bernardo.",
+      "inicio": "2026-12-17T13:30:00",
+      "fin": "2026-12-17T14:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/isbnoticias.jpg"
+    },
+    {
+      "titulo": "Punto de encuentro",
+      "descripcion": "Entrevistas en vivo con expertos sobre temas de interés.",
+      "inicio": "2026-12-17T14:00:00",
+      "fin": "2026-12-17T14:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/puntodeencuentro.jpg"
+    },
+    {
+      "titulo": "Zona docu",
+      "descripcion": "Palpitantes historias, realidades diversas e imágenes fascinantes: media hora o tres cuartos de hora diarios con temas investigados en profundidad, de muy distintos campos: política, economía, ciencia, cultura, naturaleza, historia contemporánea, estilo de vida y deporte.\n\nTodo un abanico de contenidos de Alemania y del mundo, que no dejan impasible.",
+      "inicio": "2026-12-17T14:30:00",
+      "fin": "2026-12-17T15:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/zonadocu.jpg"
+    },
+    {
+      "titulo": "Un ancla en la tormenta",
+      "descripcion": "Serie de programas que pretende asentar las bases de nuestra fe y de nuestra razón a través de la filosofía y la teología con la participación de especialistas en distintas materias: familia, vida, doctrina social, moral, filosofía, etc.",
+      "inicio": "2026-12-17T15:30:00",
+      "fin": "2026-12-17T16:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/unanclaenlatormenta.jpg"
     }
   ]
 }

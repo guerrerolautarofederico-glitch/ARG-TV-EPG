@@ -1,96 +1,19 @@
 {
   "actual": {
-    "titulo": "Claroscuro",
-    "descripcion": "Edición en la que se realiza una reconstrucción de los principales sucesos del día, observando qué han dicho los otros medios y a partir de eso crea una agenda paralela para brindar otras aristas de la información.",
-    "inicio": "2026-12-16T00:00:00",
-    "fin": "2026-12-16T01:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/claroscuro.jpg"
+    "titulo": "Los principales",
+    "descripcion": "El primer informativo especializado en folklore de Bolivia, la agenda de los eventos culturales más importantes del país, cobertura de las entradas más representativas y con mayor trascendencia a nivel nacional e internacional.",
+    "inicio": "2026-12-16T15:30:00",
+    "fin": "2026-12-16T17:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
   },
   "siguiente": {
-    "titulo": "Cierre de transmisiones",
-    "descripcion": "El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.",
-    "inicio": "2026-12-16T01:00:00",
-    "fin": "2026-12-16T06:30:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
+    "titulo": "El gustito boliviano",
+    "descripcion": "Un espacio que trae a la pantalla la sazón del país. Disfrutarás de la cocina de la región y conocerás los platos característicos de la zona.",
+    "inicio": "2026-12-16T17:00:00",
+    "fin": "2026-12-16T18:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
   },
   "lista": [
-    {
-      "titulo": "Claroscuro",
-      "descripcion": "Edición en la que se realiza una reconstrucción de los principales sucesos del día, observando qué han dicho los otros medios y a partir de eso crea una agenda paralela para brindar otras aristas de la información.",
-      "inicio": "2026-12-16T00:00:00",
-      "fin": "2026-12-16T01:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/claroscuro.jpg"
-    },
-    {
-      "titulo": "Cierre de transmisiones",
-      "descripcion": "El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.",
-      "inicio": "2026-12-16T01:00:00",
-      "fin": "2026-12-16T06:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
-    },
-    {
-      "titulo": "Taypi",
-      "descripcion": "Revista informativa cultural para reconstruir la memoria histórica de los pueblos originarios, reflejando la historia desde la cosmovisión andina.",
-      "inicio": "2026-12-16T06:30:00",
-      "fin": "2026-12-16T07:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "RTP informa",
-      "descripcion": "Nuestra premisa es mostrar la realidad de la cotidianidad que rodea a la gente de Bolivia y ser un referente informativo sobre cultura, política, así como también de temas ambientales y de cómo conservar la vida del planeta.",
-      "inicio": "2026-12-16T07:00:00",
-      "fin": "2026-12-16T07:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "RTP informa",
-      "descripcion": "Nuestra premisa es mostrar la realidad de la cotidianidad que rodea a la gente de Bolivia y ser un referente informativo sobre cultura, política, así como también de temas ambientales y de cómo conservar la vida del planeta.",
-      "inicio": "2026-12-16T07:00:00",
-      "fin": "2026-12-16T10:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "La wislla popular",
-      "descripcion": "Las particularidades, modismos y el lenguaje de nuestras regiones se expresan en una revista que propone entretenimiento familiar, con música, entrevistas, concursos y lo mejor de la cocina criolla nacional.",
-      "inicio": "2026-12-16T10:00:00",
-      "fin": "2026-12-16T11:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Unidos por la Navidad",
-      "descripcion": "La magia de la Navidad llega a las pantallas de RTP junto a Karen Canales. Disfruta de entrevistas especiales, grandes invitados, música, regalos y promociones.",
-      "inicio": "2026-12-16T11:30:00",
-      "fin": "2026-12-16T12:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Taypi",
-      "descripcion": "Revista informativa cultural para reconstruir la memoria histórica de los pueblos originarios, reflejando la historia desde la cosmovisión andina.",
-      "inicio": "2026-12-16T12:00:00",
-      "fin": "2026-12-16T12:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Tribuna libre",
-      "descripcion": "Te presentamos un espacio que ha marcado un antes y un después en la forma de hacer comunicación en Bolivia, pues se caracteriza por la solidaridad avocada hacia las problemáticas familiares, sociales, culturales y políticas.",
-      "inicio": "2026-12-16T12:30:00",
-      "fin": "2026-12-16T13:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Noticiero popular meridiano - Compacto",
-      "descripcion": "El análisis de las noticias más destacadas de la jornada.",
-      "inicio": "2026-12-16T13:30:00",
-      "fin": "2026-12-16T14:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Equipo deportivo",
-      "descripcion": "Información y actualidad de los deportes en el país y el mundo.",
-      "inicio": "2026-12-16T14:30:00",
-      "fin": "2026-12-16T15:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
     {
       "titulo": "Los principales",
       "descripcion": "El primer informativo especializado en folklore de Bolivia, la agenda de los eventos culturales más importantes del país, cobertura de las entradas más representativas y con mayor trascendencia a nivel nacional e internacional.",
@@ -153,6 +76,83 @@
       "inicio": "2026-12-17T00:00:00",
       "fin": "2026-12-17T01:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/claroscuro.jpg"
+    },
+    {
+      "titulo": "Cierre de transmisiones",
+      "descripcion": "El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.",
+      "inicio": "2026-12-17T01:00:00",
+      "fin": "2026-12-17T06:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
+    },
+    {
+      "titulo": "Taypi",
+      "descripcion": "Revista informativa cultural para reconstruir la memoria histórica de los pueblos originarios, reflejando la historia desde la cosmovisión andina.",
+      "inicio": "2026-12-17T06:30:00",
+      "fin": "2026-12-17T07:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "RTP informa",
+      "descripcion": "Nuestra premisa es mostrar la realidad de la cotidianidad que rodea a la gente de Bolivia y ser un referente informativo sobre cultura, política, así como también de temas ambientales y de cómo conservar la vida del planeta.",
+      "inicio": "2026-12-17T07:00:00",
+      "fin": "2026-12-17T07:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "RTP informa",
+      "descripcion": "Nuestra premisa es mostrar la realidad de la cotidianidad que rodea a la gente de Bolivia y ser un referente informativo sobre cultura, política, así como también de temas ambientales y de cómo conservar la vida del planeta.",
+      "inicio": "2026-12-17T07:00:00",
+      "fin": "2026-12-17T10:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "La wislla popular",
+      "descripcion": "Las particularidades, modismos y el lenguaje de nuestras regiones se expresan en una revista que propone entretenimiento familiar, con música, entrevistas, concursos y lo mejor de la cocina criolla nacional.",
+      "inicio": "2026-12-17T10:00:00",
+      "fin": "2026-12-17T11:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Unidos por la Navidad",
+      "descripcion": "La magia de la Navidad llega a las pantallas de RTP junto a Karen Canales. Disfruta de entrevistas especiales, grandes invitados, música, regalos y promociones.",
+      "inicio": "2026-12-17T11:30:00",
+      "fin": "2026-12-17T12:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Taypi",
+      "descripcion": "Revista informativa cultural para reconstruir la memoria histórica de los pueblos originarios, reflejando la historia desde la cosmovisión andina.",
+      "inicio": "2026-12-17T12:00:00",
+      "fin": "2026-12-17T12:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Tribuna libre",
+      "descripcion": "Te presentamos un espacio que ha marcado un antes y un después en la forma de hacer comunicación en Bolivia, pues se caracteriza por la solidaridad avocada hacia las problemáticas familiares, sociales, culturales y políticas.",
+      "inicio": "2026-12-17T12:30:00",
+      "fin": "2026-12-17T13:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Noticiero popular meridiano - Compacto",
+      "descripcion": "El análisis de las noticias más destacadas de la jornada.",
+      "inicio": "2026-12-17T13:30:00",
+      "fin": "2026-12-17T14:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Equipo deportivo",
+      "descripcion": "Información y actualidad de los deportes en el país y el mundo.",
+      "inicio": "2026-12-17T14:30:00",
+      "fin": "2026-12-17T15:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Los principales",
+      "descripcion": "El primer informativo especializado en folklore de Bolivia, la agenda de los eventos culturales más importantes del país, cobertura de las entradas más representativas y con mayor trascendencia a nivel nacional e internacional.",
+      "inicio": "2026-12-17T15:30:00",
+      "fin": "2026-12-17T17:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     }
   ]
 }

@@ -1,117 +1,19 @@
 {
   "actual": {
-    "titulo": "Fiestas de nuestra tierra",
-    "descripcion": "Espacio que celebra la diversidad y la riqueza cultural de Chile.",
-    "inicio": "2026-12-16T00:10:00",
-    "fin": "2026-12-16T01:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fiestasdenuestratierra.jpg"
+    "titulo": "Puerto papel",
+    "descripcion": "Matilde, una niña de doce años, llega al puerto costero a pasar vacaciones con su abuelo. Pero, a medida que transcurre el tiempo, algo insólito sucede y cada día despierta con un nuevo poder que no puede controlar. Con su mejor amigo Carlos se meterá en problemas y vivirá aventuras en medio de los desafíos que le trae la adolescencia.",
+    "inicio": "2026-12-16T15:00:00",
+    "fin": "2026-12-16T16:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/puertopapel.jpg"
   },
   "siguiente": {
-    "titulo": "Cierre de transmisiones",
-    "descripcion": "El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.",
-    "inicio": "2026-12-16T01:00:00",
-    "fin": "2026-12-16T06:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
+    "titulo": "Humanos",
+    "descripcion": "¿Una visita inesperada de otro planeta? Algo extraño está ocurriendo. Criaturas misteriosas, ruidos desconocidos y una nave aterrizando. ¿De dónde vienen? ¿Quiénes son? ¿A qué han venido? Ven a descubrir a los entretenidos y misteriosos 'Humanos'.",
+    "inicio": "2026-12-16T16:00:00",
+    "fin": "2026-12-16T16:30:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/humanos.jpg"
   },
   "lista": [
-    {
-      "titulo": "Fiestas de nuestra tierra",
-      "descripcion": "Espacio que celebra la diversidad y la riqueza cultural de Chile.",
-      "inicio": "2026-12-16T00:10:00",
-      "fin": "2026-12-16T01:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fiestasdenuestratierra.jpg"
-    },
-    {
-      "titulo": "Cierre de transmisiones",
-      "descripcion": "El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.",
-      "inicio": "2026-12-16T01:00:00",
-      "fin": "2026-12-16T06:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
-    },
-    {
-      "titulo": "Canciones NTV",
-      "descripcion": "Un espacio que cada mañana presenta una selección con las mejores canciones.",
-      "inicio": "2026-12-16T06:00:00",
-      "fin": "2026-12-16T07:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0301_fallback.jpg"
-    },
-    {
-      "titulo": "El payaso Plim Plim",
-      "descripcion": "La magia y la realidad se funden con un solo objetivo: aprender sonriendo. Un payasito mágico lleva a los niños a un mundo de alegría y colores.",
-      "inicio": "2026-12-16T07:00:00",
-      "fin": "2026-12-16T07:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elpayasoplimplim.jpg"
-    },
-    {
-      "titulo": "Un cuento para soñar",
-      "descripcion": "Colección de fábulas originales donde se exploran valores como la paciencia y la empatía en un formato animado relajante.",
-      "inicio": "2026-12-16T07:30:00",
-      "fin": "2026-12-16T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/uncuentoparasonar.jpg"
-    },
-    {
-      "titulo": "Bluey",
-      "descripcion": "Las aventuras de una cachorra de pastor australiano que se divierte con su familia y amigos en situaciones de la vida cotidiana.",
-      "inicio": "2026-12-16T08:00:00",
-      "fin": "2026-12-16T08:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bluey.jpg"
-    },
-    {
-      "titulo": "Momonsters",
-      "descripcion": "Los Momonsters, Haha, Hehe, Hihi, Hoho y Huhu, quieren ser los mejores amigos de los niños pero... ¿Dónde se aprende a serlo? En la Academia Momonsters, donde cada día un niño o niña diferente mostrará qué es lo que más le gusta del mundo: jugar al escondite, decorar unas cupcakes, jugar al fútbol, bailar el hulahoop, leer un cómic... Después les tocará a los Momonsters demostrar que son capaces de hacerlo ellos mismos.",
-      "inicio": "2026-12-16T08:30:00",
-      "fin": "2026-12-16T10:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/momonsters.jpg"
-    },
-    {
-      "titulo": "Bluey",
-      "descripcion": "Las aventuras de una cachorra de pastor australiano que se divierte con su familia y amigos en situaciones de la vida cotidiana.",
-      "inicio": "2026-12-16T10:00:00",
-      "fin": "2026-12-16T10:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bluey.jpg"
-    },
-    {
-      "titulo": "Ruedas y aventuras",
-      "descripcion": "Las aventuras de cinco niñas y niños que, a través del juego y el deporte, promueven mensajes y hábitos de salud física y mental en la infancia.",
-      "inicio": "2026-12-16T10:30:00",
-      "fin": "2026-12-16T11:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ruedasyaventuras.jpg"
-    },
-    {
-      "titulo": "Numberblocks",
-      "descripcion": "Los niños pequeños aprenden cómo funcionan los números a través de la música y el juego. Cuando amas los números, las matemáticas son fáciles.",
-      "inicio": "2026-12-16T11:00:00",
-      "fin": "2026-12-16T12:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/numberblocks.jpg"
-    },
-    {
-      "titulo": "Petit",
-      "descripcion": "Un niño curioso cuyas preguntas abren mundos posibles y alternativas que nadie había imaginado antes. Sus compañeros de aventuras, Laura, Gregorio, Román y su perro Tadeo, lo acompañan en sus ocurrencias y travesuras, que surgen de compartir juegos y vivencias cotidianas propias de la infancia. En cada capítulo, Petit se enfrentará a un hecho del mundo cotidiano que lo llevará a sacar imaginativas conclusiones y resolverá los conflictos de manera inesperada.",
-      "inicio": "2026-12-16T12:00:00",
-      "fin": "2026-12-16T13:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/petit.jpg"
-    },
-    {
-      "titulo": "Microterrícolas",
-      "descripcion": "Una caracola de patio y un chanchito de tierra resuelven misterios y viven grandes aventuras en la selva valdiviana.",
-      "inicio": "2026-12-16T13:00:00",
-      "fin": "2026-12-16T14:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/microterricolas.jpg"
-    },
-    {
-      "titulo": "Pajareando aprendo",
-      "descripcion": "Espacio con el objetivo de realizar investigaciones sobre ecología urbana con niños y niñas, mediante la observación y reconocimiento de las aves silvestres que conviven en plazas, humedales o en el borde costero.",
-      "inicio": "2026-12-16T14:00:00",
-      "fin": "2026-12-16T14:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pajareandoaprendo.jpg"
-    },
-    {
-      "titulo": "Historias de la casa del árbol",
-      "descripcion": "Después de la escuela, cuatro mejores amigos suben a su casa de árbol escondida que está llena de libros. Cada día, se cuentan historias y viajan a emocionantes mundos de cuento de hadas.",
-      "inicio": "2026-12-16T14:30:00",
-      "fin": "2026-12-16T15:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/historiasdelacasadelarbol.jpg"
-    },
     {
       "titulo": "Puerto papel",
       "descripcion": "Matilde, una niña de doce años, llega al puerto costero a pasar vacaciones con su abuelo. Pero, a medida que transcurre el tiempo, algo insólito sucede y cada día despierta con un nuevo poder que no puede controlar. Con su mejor amigo Carlos se meterá en problemas y vivirá aventuras en medio de los desafíos que le trae la adolescencia.",
@@ -195,6 +97,104 @@
       "inicio": "2026-12-17T00:10:00",
       "fin": "2026-12-17T01:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hora25.jpg"
+    },
+    {
+      "titulo": "Cierre de transmisiones",
+      "descripcion": "El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.",
+      "inicio": "2026-12-17T01:00:00",
+      "fin": "2026-12-17T06:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
+    },
+    {
+      "titulo": "Canciones NTV",
+      "descripcion": "Un espacio que cada mañana presenta una selección con las mejores canciones.",
+      "inicio": "2026-12-17T06:00:00",
+      "fin": "2026-12-17T07:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0301_fallback.jpg"
+    },
+    {
+      "titulo": "El payaso Plim Plim",
+      "descripcion": "La magia y la realidad se funden con un solo objetivo: aprender sonriendo. Un payasito mágico lleva a los niños a un mundo de alegría y colores.",
+      "inicio": "2026-12-17T07:00:00",
+      "fin": "2026-12-17T07:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elpayasoplimplim.jpg"
+    },
+    {
+      "titulo": "Un cuento para soñar",
+      "descripcion": "Colección de fábulas originales donde se exploran valores como la paciencia y la empatía en un formato animado relajante.",
+      "inicio": "2026-12-17T07:30:00",
+      "fin": "2026-12-17T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/uncuentoparasonar.jpg"
+    },
+    {
+      "titulo": "Bluey",
+      "descripcion": "Las aventuras de una cachorra de pastor australiano que se divierte con su familia y amigos en situaciones de la vida cotidiana.",
+      "inicio": "2026-12-17T08:00:00",
+      "fin": "2026-12-17T08:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bluey.jpg"
+    },
+    {
+      "titulo": "Guitarra y Tambor",
+      "descripcion": "Dos grandes y afinados amigos juegan con sus melodías y ritmos para formar una pandilla musical que vive grandes aventuras.",
+      "inicio": "2026-12-17T08:30:00",
+      "fin": "2026-12-17T09:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/guitarraytambor.jpg"
+    },
+    {
+      "titulo": "Momonsters",
+      "descripcion": "Los Momonsters, Haha, Hehe, Hihi, Hoho y Huhu, quieren ser los mejores amigos de los niños pero... ¿Dónde se aprende a serlo? En la Academia Momonsters, donde cada día un niño o niña diferente mostrará qué es lo que más le gusta del mundo: jugar al escondite, decorar unas cupcakes, jugar al fútbol, bailar el hulahoop, leer un cómic... Después les tocará a los Momonsters demostrar que son capaces de hacerlo ellos mismos.",
+      "inicio": "2026-12-17T09:30:00",
+      "fin": "2026-12-17T10:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/momonsters.jpg"
+    },
+    {
+      "titulo": "Bluey",
+      "descripcion": "Las aventuras de una cachorra de pastor australiano que se divierte con su familia y amigos en situaciones de la vida cotidiana.",
+      "inicio": "2026-12-17T10:00:00",
+      "fin": "2026-12-17T11:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bluey.jpg"
+    },
+    {
+      "titulo": "Numberblocks",
+      "descripcion": "Los niños pequeños aprenden cómo funcionan los números a través de la música y el juego. Cuando amas los números, las matemáticas son fáciles.",
+      "inicio": "2026-12-17T11:00:00",
+      "fin": "2026-12-17T12:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/numberblocks.jpg"
+    },
+    {
+      "titulo": "Petit",
+      "descripcion": "Un niño curioso cuyas preguntas abren mundos posibles y alternativas que nadie había imaginado antes. Sus compañeros de aventuras, Laura, Gregorio, Román y su perro Tadeo, lo acompañan en sus ocurrencias y travesuras, que surgen de compartir juegos y vivencias cotidianas propias de la infancia. En cada capítulo, Petit se enfrentará a un hecho del mundo cotidiano que lo llevará a sacar imaginativas conclusiones y resolverá los conflictos de manera inesperada.",
+      "inicio": "2026-12-17T12:00:00",
+      "fin": "2026-12-17T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/petit.jpg"
+    },
+    {
+      "titulo": "Hora NTV sorpresa",
+      "descripcion": "Un sorteo digital decide qué programación se verá en el segmento sorpresa de NTV.",
+      "inicio": "2026-12-17T13:00:00",
+      "fin": "2026-12-17T14:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0301_fallback.jpg"
+    },
+    {
+      "titulo": "Mithy el explorador",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-17T14:00:00",
+      "fin": "2026-12-17T14:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mithyelexplorador.jpg"
+    },
+    {
+      "titulo": "Tripulantes, ¡a jugar!",
+      "descripcion": "Un programa de educación y entretenimiento donde un grupo de niñas y niños resuelven desafíos de forma colaborativa, poniendo en práctica habilidades transversales del aprendizaje.",
+      "inicio": "2026-12-17T14:30:00",
+      "fin": "2026-12-17T15:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tripulantesajugar.jpg"
+    },
+    {
+      "titulo": "Boca sucia",
+      "descripcion": "La historia de Ramón Boca Sucia, un niño de 10 años con problemas de ira, que se comunica con garabatos. Lamentablemente, para él, expresarse con groserías no le sale gratis.",
+      "inicio": "2026-12-17T15:00:00",
+      "fin": "2026-12-17T16:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bocasucia.jpg"
     }
   ]
 }

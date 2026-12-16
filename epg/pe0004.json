@@ -1,96 +1,19 @@
 {
   "actual": {
-    "titulo": "Esta noche",
-    "descripcion": "Leonardo Villalobos conduce un late night show que combina segmentos informativos, humor e historias. A través del espacio, el público no solo se divierte sino que se informa sobre economía, salud y temas de interés.",
-    "inicio": "2026-12-16T00:00:00",
-    "fin": "2026-12-16T01:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    "titulo": "24 horas",
+    "descripcion": "Las noticias más temprano, con la objetividad y veracidad que se busca en el Perú. El noticiero decano de la televisión peruana.",
+    "inicio": "2026-12-16T14:00:00",
+    "fin": "2026-12-16T17:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/24horas.jpg"
   },
   "siguiente": {
-    "titulo": "Vale todo",
-    "descripcion": "Dos hombres desencadenan un vínculo entre ellos que transforma sus vidas. Andre es un deprimido agente deportivo de Los Ángeles que regresa a su tierra natal de Ecuador para reconstruir su vida. Vicente, un jornalero de ese país, se cruza con él una noche cuando le salva la vida durante un robo. Al ser testigo de las habilidades de Vicente como luchador, éste lo entrena con el legendario Royce Gracie en la preparación de artes marciales mixtas para el campeonato definitivo de lucha en Las Vegas.",
-    "inicio": "2026-12-16T01:00:00",
-    "fin": "2026-12-16T01:45:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/valetodo.jpg"
+    "titulo": "La calle no calla",
+    "descripcion": "Programa periodístico y de investigación de interés social y denuncias urbanas emitido por Panamericana Televisión en Perú, el cual expone casos de la vida real, problemáticas ciudadanas, historias impactantes y sucesos ocurridos a diario en el país.",
+    "inicio": "2026-12-16T17:00:00",
+    "fin": "2026-12-16T18:30:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lacallenocalla.jpg"
   },
   "lista": [
-    {
-      "titulo": "Esta noche",
-      "descripcion": "Leonardo Villalobos conduce un late night show que combina segmentos informativos, humor e historias. A través del espacio, el público no solo se divierte sino que se informa sobre economía, salud y temas de interés.",
-      "inicio": "2026-12-16T00:00:00",
-      "fin": "2026-12-16T01:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Vale todo",
-      "descripcion": "Dos hombres desencadenan un vínculo entre ellos que transforma sus vidas. Andre es un deprimido agente deportivo de Los Ángeles que regresa a su tierra natal de Ecuador para reconstruir su vida. Vicente, un jornalero de ese país, se cruza con él una noche cuando le salva la vida durante un robo. Al ser testigo de las habilidades de Vicente como luchador, éste lo entrena con el legendario Royce Gracie en la preparación de artes marciales mixtas para el campeonato definitivo de lucha en Las Vegas.",
-      "inicio": "2026-12-16T01:00:00",
-      "fin": "2026-12-16T01:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/valetodo.jpg"
-    },
-    {
-      "titulo": "MacGyver: El Juicio Final",
-      "descripcion": "El asesinato y un secuestro llevan a MacGyver hacia una plata nuclear secreta.",
-      "inicio": "2026-12-16T01:45:00",
-      "fin": "2026-12-16T02:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "MacGyver",
-      "descripcion": "El veinteañero Angus MacGyver crea una organización clandestina en la que utiliza su habilidad para resolver problemas de forma poco convencional para ayudar a prevenir catástrofes.",
-      "inicio": "2026-12-16T02:00:00",
-      "fin": "2026-12-16T02:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/macgyver.jpg"
-    },
-    {
-      "titulo": "Geoherbal",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-16T02:30:00",
-      "fin": "2026-12-16T07:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Telebrands",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-16T07:00:00",
-      "fin": "2026-12-16T07:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/telebrands.jpg"
-    },
-    {
-      "titulo": "Buenos días, Perú",
-      "descripcion": "Un matutino por excelencia de la televisión peruana con información de la actualidad nacional e internacional.",
-      "inicio": "2026-12-16T07:30:00",
-      "fin": "2026-12-16T11:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/buenosdiasperu.jpg"
-    },
-    {
-      "titulo": "Quality Products",
-      "descripcion": "Espacio contratado Programa en ventas por televisión en el Perú brinda productos innovadores y exclusivos, que se comercializan a nivel mundial.",
-      "inicio": "2026-12-16T11:30:00",
-      "fin": "2026-12-16T12:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Fitosana",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-16T12:00:00",
-      "fin": "2026-12-16T12:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Telebrands",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-16T12:15:00",
-      "fin": "2026-12-16T12:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/telebrands.jpg"
-    },
-    {
-      "titulo": "Detrás de Cámaras",
-      "descripcion": "Programa de investigación que recorre asuntos vinculados al espectáculo, el entretenimiento y las personalidades venezolanas.",
-      "inicio": "2026-12-16T12:45:00",
-      "fin": "2026-12-16T14:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
     {
       "titulo": "24 horas",
       "descripcion": "Las noticias más temprano, con la objetividad y veracidad que se busca en el Perú. El noticiero decano de la televisión peruana.",
@@ -139,6 +62,83 @@
       "inicio": "2026-12-17T00:00:00",
       "fin": "2026-12-17T01:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Vale todo",
+      "descripcion": "Dos hombres desencadenan un vínculo entre ellos que transforma sus vidas. Andre es un deprimido agente deportivo de Los Ángeles que regresa a su tierra natal de Ecuador para reconstruir su vida. Vicente, un jornalero de ese país, se cruza con él una noche cuando le salva la vida durante un robo. Al ser testigo de las habilidades de Vicente como luchador, éste lo entrena con el legendario Royce Gracie en la preparación de artes marciales mixtas para el campeonato definitivo de lucha en Las Vegas.",
+      "inicio": "2026-12-17T01:00:00",
+      "fin": "2026-12-17T01:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/valetodo.jpg"
+    },
+    {
+      "titulo": "MacGyver: El Juicio Final",
+      "descripcion": "El asesinato y un secuestro llevan a MacGyver hacia una plata nuclear secreta.",
+      "inicio": "2026-12-17T01:45:00",
+      "fin": "2026-12-17T02:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "MacGyver",
+      "descripcion": "El veinteañero Angus MacGyver crea una organización clandestina en la que utiliza su habilidad para resolver problemas de forma poco convencional para ayudar a prevenir catástrofes.",
+      "inicio": "2026-12-17T02:00:00",
+      "fin": "2026-12-17T02:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/macgyver.jpg"
+    },
+    {
+      "titulo": "Geoherbal",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-17T02:30:00",
+      "fin": "2026-12-17T07:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Telebrands",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-17T07:00:00",
+      "fin": "2026-12-17T07:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/telebrands.jpg"
+    },
+    {
+      "titulo": "Buenos días, Perú",
+      "descripcion": "Un matutino por excelencia de la televisión peruana con información de la actualidad nacional e internacional.",
+      "inicio": "2026-12-17T07:30:00",
+      "fin": "2026-12-17T11:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/buenosdiasperu.jpg"
+    },
+    {
+      "titulo": "Quality Products",
+      "descripcion": "Espacio contratado Programa en ventas por televisión en el Perú brinda productos innovadores y exclusivos, que se comercializan a nivel mundial.",
+      "inicio": "2026-12-17T11:30:00",
+      "fin": "2026-12-17T12:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Fitosana",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-17T12:00:00",
+      "fin": "2026-12-17T12:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Telebrands",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-17T12:15:00",
+      "fin": "2026-12-17T12:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/telebrands.jpg"
+    },
+    {
+      "titulo": "Detrás de Cámaras",
+      "descripcion": "Programa de investigación que recorre asuntos vinculados al espectáculo, el entretenimiento y las personalidades venezolanas.",
+      "inicio": "2026-12-17T12:45:00",
+      "fin": "2026-12-17T14:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "24 horas",
+      "descripcion": "Las noticias más temprano, con la objetividad y veracidad que se busca en el Perú. El noticiero decano de la televisión peruana.",
+      "inicio": "2026-12-17T14:00:00",
+      "fin": "2026-12-17T17:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/24horas.jpg"
     }
   ]
 }

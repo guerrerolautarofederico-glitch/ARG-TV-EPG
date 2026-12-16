@@ -1,47 +1,19 @@
 {
   "actual": {
-    "titulo": "Música en VTV",
-    "descripcion": "Espacio de videoclips con los artistas del momento.",
-    "inicio": "2026-12-16T00:45:00",
-    "fin": "2026-12-16T06:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0149_fallback.jpg"
-  },
-  "siguiente": {
     "titulo": "CNTV infantil",
     "descripcion": "Bloque de programación variada, entretenida, cultural y educativa, diseñada especialmente para estimular el aprendizaje de niños, niñas y adolescentes",
-    "inicio": "2026-12-16T06:00:00",
-    "fin": "2026-12-16T12:00:00",
+    "inicio": "2026-12-16T14:35:00",
+    "fin": "2026-12-16T17:00:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cntvinfantil.jpg"
   },
+  "siguiente": {
+    "titulo": "Música en VTV",
+    "descripcion": "Espacio de videoclips con los artistas del momento.",
+    "inicio": "2026-12-16T17:00:00",
+    "fin": "2026-12-16T18:30:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0149_fallback.jpg"
+  },
   "lista": [
-    {
-      "titulo": "Música en VTV",
-      "descripcion": "Espacio de videoclips con los artistas del momento.",
-      "inicio": "2026-12-16T00:45:00",
-      "fin": "2026-12-16T06:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0149_fallback.jpg"
-    },
-    {
-      "titulo": "CNTV infantil",
-      "descripcion": "Bloque de programación variada, entretenida, cultural y educativa, diseñada especialmente para estimular el aprendizaje de niños, niñas y adolescentes",
-      "inicio": "2026-12-16T06:00:00",
-      "fin": "2026-12-16T12:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cntvinfantil.jpg"
-    },
-    {
-      "titulo": "CNTV infantil",
-      "descripcion": "Bloque de programación variada, entretenida, cultural y educativa, diseñada especialmente para estimular el aprendizaje de niños, niñas y adolescentes",
-      "inicio": "2026-12-16T12:00:00",
-      "fin": "2026-12-16T14:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cntvinfantil.jpg"
-    },
-    {
-      "titulo": "VTV Noticias mediodía",
-      "descripcion": "Informativo que repasa todo lo acontecido en la región y en nuestro país.",
-      "inicio": "2026-12-16T14:00:00",
-      "fin": "2026-12-16T14:35:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0149_fallback.jpg"
-    },
     {
       "titulo": "CNTV infantil",
       "descripcion": "Bloque de programación variada, entretenida, cultural y educativa, diseñada especialmente para estimular el aprendizaje de niños, niñas y adolescentes",
@@ -118,6 +90,34 @@
       "inicio": "2026-12-17T00:45:00",
       "fin": "2026-12-17T06:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0149_fallback.jpg"
+    },
+    {
+      "titulo": "CNTV infantil",
+      "descripcion": "Bloque de programación variada, entretenida, cultural y educativa, diseñada especialmente para estimular el aprendizaje de niños, niñas y adolescentes",
+      "inicio": "2026-12-17T06:00:00",
+      "fin": "2026-12-17T12:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cntvinfantil.jpg"
+    },
+    {
+      "titulo": "CNTV infantil",
+      "descripcion": "Bloque de programación variada, entretenida, cultural y educativa, diseñada especialmente para estimular el aprendizaje de niños, niñas y adolescentes",
+      "inicio": "2026-12-17T12:00:00",
+      "fin": "2026-12-17T14:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cntvinfantil.jpg"
+    },
+    {
+      "titulo": "VTV Noticias mediodía",
+      "descripcion": "Informativo que repasa todo lo acontecido en la región y en nuestro país.",
+      "inicio": "2026-12-17T14:00:00",
+      "fin": "2026-12-17T14:35:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0149_fallback.jpg"
+    },
+    {
+      "titulo": "CNTV infantil",
+      "descripcion": "Bloque de programación variada, entretenida, cultural y educativa, diseñada especialmente para estimular el aprendizaje de niños, niñas y adolescentes",
+      "inicio": "2026-12-17T14:35:00",
+      "fin": "2026-12-17T17:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cntvinfantil.jpg"
     }
   ]
 }

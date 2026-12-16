@@ -1,47 +1,19 @@
 {
   "actual": {
-    "titulo": "Cierre de transmisiones",
-    "descripcion": "El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.",
-    "inicio": "2026-12-16T00:30:00",
-    "fin": "2026-12-16T06:30:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
+    "titulo": "CDTV",
+    "descripcion": "Sigue muy de cerca la gestión de los legisladores de Chile, a través de este espacio que da una amplia cobertura a las sesiones de la cámara de diputados en las que los parlamentarios debaten y llegan a acuerdos en cuanto a muchos temas de actualidad que aquejan al ciudadano.",
+    "inicio": "2026-12-16T15:00:00",
+    "fin": "2026-12-16T18:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0143_fallback.jpg"
   },
   "siguiente": {
-    "titulo": "CNTV infantil",
-    "descripcion": "Bloque de programación variada, entretenida, cultural y educativa, diseñada especialmente para estimular el aprendizaje de niños, niñas y adolescentes",
-    "inicio": "2026-12-16T06:30:00",
-    "fin": "2026-12-16T08:30:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cntvinfantil.jpg"
+    "titulo": "Comisión de recursos hídricos",
+    "descripcion": "Repetición ║ Reunión de la Comisión de Recursos Hídricos en la que se tratará el problema del servicio de agua potable en algunas localidades, y de esta manera gestionar las posibles soluciones.",
+    "inicio": "2026-12-16T18:00:00",
+    "fin": "2026-12-16T20:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/comisionderecursoshidricos.jpg"
   },
   "lista": [
-    {
-      "titulo": "Cierre de transmisiones",
-      "descripcion": "El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.",
-      "inicio": "2026-12-16T00:30:00",
-      "fin": "2026-12-16T06:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
-    },
-    {
-      "titulo": "CNTV infantil",
-      "descripcion": "Bloque de programación variada, entretenida, cultural y educativa, diseñada especialmente para estimular el aprendizaje de niños, niñas y adolescentes",
-      "inicio": "2026-12-16T06:30:00",
-      "fin": "2026-12-16T08:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cntvinfantil.jpg"
-    },
-    {
-      "titulo": "🔴 Comisión inv. Raciones Junaeb",
-      "descripcion": "En vivo ║ Un espacio que acerca las discusiones de la Comisión Investigadora Raciones Junaeb. El organismo revisa el funcionamiento, la licitación, la ejecución, el pago y la supervisión del Programa de Alimentación Escolar (PAE) de Junaeb entre 2019 y 2024.",
-      "inicio": "2026-12-16T08:30:00",
-      "fin": "2026-12-16T10:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0143_fallback.jpg"
-    },
-    {
-      "titulo": "🔴 Sesión de sala",
-      "descripcion": "En vivo ║ Espacio donde se muestra el debate de los proyectos, diferentes opiniones y posturas de los Diputados. Entrevistas a sus autores y a quienes han participado en la elaboración de la norma.",
-      "inicio": "2026-12-16T10:00:00",
-      "fin": "2026-12-16T15:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesiondesala.jpg"
-    },
     {
       "titulo": "CDTV",
       "descripcion": "Sigue muy de cerca la gestión de los legisladores de Chile, a través de este espacio que da una amplia cobertura a las sesiones de la cámara de diputados en las que los parlamentarios debaten y llegan a acuerdos en cuanto a muchos temas de actualidad que aquejan al ciudadano.",
@@ -76,6 +48,41 @@
       "inicio": "2026-12-17T00:30:00",
       "fin": "2026-12-17T07:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
+    },
+    {
+      "titulo": "CNTV infantil",
+      "descripcion": "Bloque de programación variada, entretenida, cultural y educativa, diseñada especialmente para estimular el aprendizaje de niños, niñas y adolescentes",
+      "inicio": "2026-12-17T07:00:00",
+      "fin": "2026-12-17T09:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cntvinfantil.jpg"
+    },
+    {
+      "titulo": "CDTV",
+      "descripcion": "Sigue muy de cerca la gestión de los legisladores de Chile, a través de este espacio que da una amplia cobertura a las sesiones de la cámara de diputados en las que los parlamentarios debaten y llegan a acuerdos en cuanto a muchos temas de actualidad que aquejan al ciudadano.",
+      "inicio": "2026-12-17T09:30:00",
+      "fin": "2026-12-17T10:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0143_fallback.jpg"
+    },
+    {
+      "titulo": "🔴 Antesala",
+      "descripcion": "En vivo ║ Alfredo descubrirá, de la peor manera, que todas las acciones que realizamos en este mundo tienen consecuencias y que nadie se escapa de la cosecha de lo sembrado.",
+      "inicio": "2026-12-17T10:00:00",
+      "fin": "2026-12-17T10:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/antesala.jpg"
+    },
+    {
+      "titulo": "Sesión de sala",
+      "descripcion": "Repetición ║ Espacio donde se muestra el debate de los proyectos, diferentes opiniones y posturas de los Diputados. Entrevistas a sus autores y a quienes han participado en la elaboración de la norma.",
+      "inicio": "2026-12-17T10:30:00",
+      "fin": "2026-12-17T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesiondesala.jpg"
+    },
+    {
+      "titulo": "CDTV",
+      "descripcion": "Sigue muy de cerca la gestión de los legisladores de Chile, a través de este espacio que da una amplia cobertura a las sesiones de la cámara de diputados en las que los parlamentarios debaten y llegan a acuerdos en cuanto a muchos temas de actualidad que aquejan al ciudadano.",
+      "inicio": "2026-12-17T13:00:00",
+      "fin": "2026-12-17T20:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0143_fallback.jpg"
     }
   ]
 }

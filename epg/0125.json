@@ -1,54 +1,19 @@
 {
   "actual": {
-    "titulo": "MiRadio TV",
-    "descripcion": "Canal local de la región de Coquimbo centrado en noticias locales, actualidad y programas de conversación para la comunidad.",
-    "inicio": "2026-12-15T23:30:00",
-    "fin": "2026-12-16T07:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/miradiotv.jpg"
+    "titulo": "Desafios de mujer",
+    "descripcion": "Datos, emprendimientos, entrevistas y entretención resaltando las dificultados y problemáticas de las mujeres de la zona",
+    "inicio": "2026-12-16T15:00:00",
+    "fin": "2026-12-16T16:30:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/desafiosdemujer.jpg"
   },
   "siguiente": {
-    "titulo": "Buen Día",
-    "descripcion": "Programa informativo con noticias, actualidad regional, entrevistas y opinión.",
-    "inicio": "2026-12-16T07:00:00",
-    "fin": "2026-12-16T10:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/buendia.jpg"
+    "titulo": "Los dueños de la tarde",
+    "descripcion": "Programa donde se revisa y analiza los temas que han marcado la Región de Coquimbo.",
+    "inicio": "2026-12-16T16:30:00",
+    "fin": "2026-12-16T19:30:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/losduenosdelatarde.jpg"
   },
   "lista": [
-    {
-      "titulo": "MiRadio TV",
-      "descripcion": "Canal local de la región de Coquimbo centrado en noticias locales, actualidad y programas de conversación para la comunidad.",
-      "inicio": "2026-12-15T23:30:00",
-      "fin": "2026-12-16T07:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/miradiotv.jpg"
-    },
-    {
-      "titulo": "Buen Día",
-      "descripcion": "Programa informativo con noticias, actualidad regional, entrevistas y opinión.",
-      "inicio": "2026-12-16T07:00:00",
-      "fin": "2026-12-16T10:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/buendia.jpg"
-    },
-    {
-      "titulo": "Mi mañana",
-      "descripcion": "Un entretenido matinal con temas de interés y útiles para la comunidad, con toda la entretención y lo que ocurre en las calles de la Región de Coquimbo",
-      "inicio": "2026-12-16T10:00:00",
-      "fin": "2026-12-16T13:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mimanana.jpg"
-    },
-    {
-      "titulo": "MiRadio informa",
-      "descripcion": "El principal noticiero del mediodía, con un resumen completo de los eventos más importantes a nivel local, nacional e internacional.",
-      "inicio": "2026-12-16T13:00:00",
-      "fin": "2026-12-16T13:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mrinforma.jpg"
-    },
-    {
-      "titulo": "Estadio lleno",
-      "descripcion": "Información deportiva y de los equipos de la Región de Coquimbo con un panel de expertos de primera.",
-      "inicio": "2026-12-16T13:30:00",
-      "fin": "2026-12-16T15:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/estadiolleno.jpg"
-    },
     {
       "titulo": "Desafios de mujer",
       "descripcion": "Datos, emprendimientos, entrevistas y entretención resaltando las dificultados y problemáticas de las mujeres de la zona",
@@ -88,15 +53,43 @@
       "titulo": "MiRadio TV",
       "descripcion": "Canal local de la región de Coquimbo centrado en noticias locales, actualidad y programas de conversación para la comunidad.",
       "inicio": "2026-12-16T23:30:00",
-      "fin": "2026-12-17T00:00:00",
+      "fin": "2026-12-17T07:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/miradiotv.jpg"
     },
     {
-      "titulo": "Programación de trasnoche",
-      "descripcion": "Te acompañamos durante la noche con buena música.",
-      "inicio": "2026-12-17T00:00:00",
-      "fin": "2026-12-17T07:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/programaciondetrasnoche.jpg"
+      "titulo": "Buen Día",
+      "descripcion": "Programa informativo con noticias, actualidad regional, entrevistas y opinión.",
+      "inicio": "2026-12-17T07:00:00",
+      "fin": "2026-12-17T10:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/buendia.jpg"
+    },
+    {
+      "titulo": "Mi mañana",
+      "descripcion": "Un entretenido matinal con temas de interés y útiles para la comunidad, con toda la entretención y lo que ocurre en las calles de la Región de Coquimbo",
+      "inicio": "2026-12-17T10:00:00",
+      "fin": "2026-12-17T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mimanana.jpg"
+    },
+    {
+      "titulo": "MiRadio informa",
+      "descripcion": "El principal noticiero del mediodía, con un resumen completo de los eventos más importantes a nivel local, nacional e internacional.",
+      "inicio": "2026-12-17T13:00:00",
+      "fin": "2026-12-17T13:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mrinforma.jpg"
+    },
+    {
+      "titulo": "Estadio lleno",
+      "descripcion": "Información deportiva y de los equipos de la Región de Coquimbo con un panel de expertos de primera.",
+      "inicio": "2026-12-17T13:30:00",
+      "fin": "2026-12-17T15:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/estadiolleno.jpg"
+    },
+    {
+      "titulo": "Desafios de mujer",
+      "descripcion": "Datos, emprendimientos, entrevistas y entretención resaltando las dificultados y problemáticas de las mujeres de la zona",
+      "inicio": "2026-12-17T15:00:00",
+      "fin": "2026-12-17T16:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/desafiosdemujer.jpg"
     }
   ]
 }

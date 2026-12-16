@@ -1,82 +1,19 @@
 {
   "actual": {
-    "titulo": "Lo mejor del día",
-    "descripcion": "Resumen con los momentos más destacados de la programación y las principales noticias de la jornada.",
-    "inicio": "2026-12-16T00:00:00",
-    "fin": "2026-12-16T06:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lomejordeldia.jpg"
-  },
-  "siguiente": {
     "titulo": "Noticias en Agricultura",
     "descripcion": "Informativo con cobertura de los principales acontecimientos nacionales e internacionales.",
-    "inicio": "2026-12-16T06:00:00",
-    "fin": "2026-12-16T07:00:00",
+    "inicio": "2026-12-16T15:00:00",
+    "fin": "2026-12-16T16:00:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiasenagricultura.jpg"
   },
+  "siguiente": {
+    "titulo": "Al pizarrón",
+    "descripcion": "Programa de análisis y opinión donde expertos explican temas de actualidad de forma clara y didáctica.",
+    "inicio": "2026-12-16T16:00:00",
+    "fin": "2026-12-16T17:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/alpizarron.jpg"
+  },
   "lista": [
-    {
-      "titulo": "Lo mejor del día",
-      "descripcion": "Resumen con los momentos más destacados de la programación y las principales noticias de la jornada.",
-      "inicio": "2026-12-16T00:00:00",
-      "fin": "2026-12-16T06:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lomejordeldia.jpg"
-    },
-    {
-      "titulo": "Noticias en Agricultura",
-      "descripcion": "Informativo con cobertura de los principales acontecimientos nacionales e internacionales.",
-      "inicio": "2026-12-16T06:00:00",
-      "fin": "2026-12-16T07:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiasenagricultura.jpg"
-    },
-    {
-      "titulo": "Deportes En Agricultura",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-16T07:00:00",
-      "fin": "2026-12-16T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/deportesenagricultura.jpg"
-    },
-    {
-      "titulo": "La mañana de Agricultura",
-      "descripcion": "Revista informativa matinal con noticias, entrevistas, análisis y temas de interés nacional e internacional.",
-      "inicio": "2026-12-16T08:00:00",
-      "fin": "2026-12-16T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lamananadeagricultura.jpg"
-    },
-    {
-      "titulo": "Directo al grano",
-      "descripcion": "Programa de opinión que aborda de manera directa los acontecimientos más relevantes de la actualidad nacional.",
-      "inicio": "2026-12-16T09:00:00",
-      "fin": "2026-12-16T10:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/directoalgrano.jpg"
-    },
-    {
-      "titulo": "La voz de la gente",
-      "descripcion": "Programa que da espacio a las opiniones, inquietudes y propuestas de la ciudadanía sobre temas de actualidad.",
-      "inicio": "2026-12-16T10:00:00",
-      "fin": "2026-12-16T11:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lavozdelagente.jpg"
-    },
-    {
-      "titulo": "Conectados",
-      "descripcion": "Análisis y debate del acontecer nacional.",
-      "inicio": "2026-12-16T11:00:00",
-      "fin": "2026-12-16T13:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conectados.jpg"
-    },
-    {
-      "titulo": "Nuevas voces",
-      "descripcion": "Espacio que presenta a nuevos líderes, emprendedores y referentes en distintos ámbitos de la sociedad.",
-      "inicio": "2026-12-16T13:00:00",
-      "fin": "2026-12-16T14:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/nuevasvoces.jpg"
-    },
-    {
-      "titulo": "Deportes En Agricultura",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-16T14:00:00",
-      "fin": "2026-12-16T15:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/deportesenagricultura.jpg"
-    },
     {
       "titulo": "Noticias en Agricultura",
       "descripcion": "Informativo con cobertura de los principales acontecimientos nacionales e internacionales.",
@@ -141,11 +78,74 @@
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chilepublico.jpg"
     },
     {
-      "titulo": "Agricultura TV",
-      "descripcion": "La información de este programa no se encuentra disponible.",
+      "titulo": "Lo mejor del día",
+      "descripcion": "Resumen con los momentos más destacados de la programación y las principales noticias de la jornada.",
       "inicio": "2026-12-17T00:00:00",
-      "fin": "2026-12-17T04:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0183_fallback.jpg"
+      "fin": "2026-12-17T06:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lomejordeldia.jpg"
+    },
+    {
+      "titulo": "Noticias en Agricultura",
+      "descripcion": "Informativo con cobertura de los principales acontecimientos nacionales e internacionales.",
+      "inicio": "2026-12-17T06:00:00",
+      "fin": "2026-12-17T07:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiasenagricultura.jpg"
+    },
+    {
+      "titulo": "Deportes En Agricultura",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-17T07:00:00",
+      "fin": "2026-12-17T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/deportesenagricultura.jpg"
+    },
+    {
+      "titulo": "La mañana de Agricultura",
+      "descripcion": "Revista informativa matinal con noticias, entrevistas, análisis y temas de interés nacional e internacional.",
+      "inicio": "2026-12-17T08:00:00",
+      "fin": "2026-12-17T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lamananadeagricultura.jpg"
+    },
+    {
+      "titulo": "Directo al grano",
+      "descripcion": "Programa de opinión que aborda de manera directa los acontecimientos más relevantes de la actualidad nacional.",
+      "inicio": "2026-12-17T09:00:00",
+      "fin": "2026-12-17T10:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/directoalgrano.jpg"
+    },
+    {
+      "titulo": "La voz de la gente",
+      "descripcion": "Programa que da espacio a las opiniones, inquietudes y propuestas de la ciudadanía sobre temas de actualidad.",
+      "inicio": "2026-12-17T10:00:00",
+      "fin": "2026-12-17T11:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lavozdelagente.jpg"
+    },
+    {
+      "titulo": "Conectados",
+      "descripcion": "Análisis y debate del acontecer nacional.",
+      "inicio": "2026-12-17T11:00:00",
+      "fin": "2026-12-17T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conectados.jpg"
+    },
+    {
+      "titulo": "Nuevas voces",
+      "descripcion": "Espacio que presenta a nuevos líderes, emprendedores y referentes en distintos ámbitos de la sociedad.",
+      "inicio": "2026-12-17T13:00:00",
+      "fin": "2026-12-17T14:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/nuevasvoces.jpg"
+    },
+    {
+      "titulo": "Deportes En Agricultura",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-17T14:00:00",
+      "fin": "2026-12-17T15:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/deportesenagricultura.jpg"
+    },
+    {
+      "titulo": "Noticias en Agricultura",
+      "descripcion": "Informativo con cobertura de los principales acontecimientos nacionales e internacionales.",
+      "inicio": "2026-12-17T15:00:00",
+      "fin": "2026-12-17T16:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiasenagricultura.jpg"
     }
   ]
 }
