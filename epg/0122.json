@@ -1,138 +1,19 @@
 {
   "actual": {
-    "titulo": "CNTV infantil",
-    "descripcion": "Bloque de programación variada, entretenida, cultural y educativa, diseñada especialmente para estimular el aprendizaje de niños, niñas y adolescentes",
-    "inicio": "2026-12-16T15:30:00",
-    "fin": "2026-12-16T16:30:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cntvinfantil.jpg"
-  },
-  "siguiente": {
-    "titulo": "Sala 3",
-    "descripcion": "Espacio de exhibición cinematográfica y audiovisual.",
-    "inicio": "2026-12-16T16:30:00",
-    "fin": "2026-12-16T17:30:00",
+    "titulo": "Turno en Vivo",
+    "descripcion": "Programa informativo matutino con despachos y temas de interés en directo.",
+    "inicio": "2026-12-17T10:00:00",
+    "fin": "2026-12-17T12:00:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0122_fallback.jpg"
   },
+  "siguiente": {
+    "titulo": "CNTV infantil",
+    "descripcion": "Bloque de programación variada, entretenida, cultural y educativa, diseñada especialmente para estimular el aprendizaje de niños, niñas y adolescentes",
+    "inicio": "2026-12-17T12:00:00",
+    "fin": "2026-12-17T13:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cntvinfantil.jpg"
+  },
   "lista": [
-    {
-      "titulo": "CNTV infantil",
-      "descripcion": "Bloque de programación variada, entretenida, cultural y educativa, diseñada especialmente para estimular el aprendizaje de niños, niñas y adolescentes",
-      "inicio": "2026-12-16T15:30:00",
-      "fin": "2026-12-16T16:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cntvinfantil.jpg"
-    },
-    {
-      "titulo": "Sala 3",
-      "descripcion": "Espacio de exhibición cinematográfica y audiovisual.",
-      "inicio": "2026-12-16T16:30:00",
-      "fin": "2026-12-16T17:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0122_fallback.jpg"
-    },
-    {
-      "titulo": "Filme Mexicano de Oro",
-      "descripcion": "Exhibición de una película representativa de la época de oro del cine mexicano.",
-      "inicio": "2026-12-16T17:30:00",
-      "fin": "2026-12-16T18:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0122_fallback.jpg"
-    },
-    {
-      "titulo": "El Inspector Gadget",
-      "descripcion": "Clásica serie animada del despistado detective cibernético. Parte del bloque infantil Zona Brocacochi.",
-      "inicio": "2026-12-16T18:00:00",
-      "fin": "2026-12-16T18:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elinspectorgadget.jpg"
-    },
-    {
-      "titulo": "TV Comunitarias",
-      "descripcion": "Bloque destinado a visibilizar programas de canales y realizadores locales.",
-      "inicio": "2026-12-16T18:45:00",
-      "fin": "2026-12-16T19:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0122_fallback.jpg"
-    },
-    {
-      "titulo": "Fuerza Andina",
-      "descripcion": "Programa de Challa TV centrado en cultura, música y cosmovisión andina.",
-      "inicio": "2026-12-16T19:00:00",
-      "fin": "2026-12-16T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0122_fallback.jpg"
-    },
-    {
-      "titulo": "Telesur",
-      "descripcion": "Emisión de noticias y actualidad internacional de la cadena latinoamericana.",
-      "inicio": "2026-12-16T20:00:00",
-      "fin": "2026-12-16T21:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0122_fallback.jpg"
-    },
-    {
-      "titulo": "RT noticias",
-      "descripcion": "Informativo internacional con el análisis de los principales hechos del mundo.",
-      "inicio": "2026-12-16T21:00:00",
-      "fin": "2026-12-16T21:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0122_fallback.jpg"
-    },
-    {
-      "titulo": "Vistazo",
-      "descripcion": "Programa informativo de reportajes y análisis de la contingencia.",
-      "inicio": "2026-12-16T21:30:00",
-      "fin": "2026-12-16T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0122_fallback.jpg"
-    },
-    {
-      "titulo": "Voces de la Comunidad",
-      "descripcion": "Espacio de diálogo, debate y exposición de temas de interés social.",
-      "inicio": "2026-12-16T22:00:00",
-      "fin": "2026-12-16T22:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0122_fallback.jpg"
-    },
-    {
-      "titulo": "Sorpresa",
-      "descripcion": "Bloque de programación especial.",
-      "inicio": "2026-12-16T22:30:00",
-      "fin": "2026-12-16T23:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sorpresa.jpg"
-    },
-    {
-      "titulo": "Documentales RT",
-      "descripcion": "Trabajos periodísticos de formato largo y documentales producidos por la cadena internacional RT.",
-      "inicio": "2026-12-16T23:45:00",
-      "fin": "2026-12-17T00:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0122_fallback.jpg"
-    },
-    {
-      "titulo": "Series de Medianoche",
-      "descripcion": "Bloque de emisión de series de ficción.",
-      "inicio": "2026-12-17T00:00:00",
-      "fin": "2026-12-17T00:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0122_fallback.jpg"
-    },
-    {
-      "titulo": "Vivir Sin Permiso",
-      "descripcion": "Serie dramática española sobre narcotráfico y conflictos familiares.",
-      "inicio": "2026-12-17T00:30:00",
-      "fin": "2026-12-17T01:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/vivirsinpermiso.jpg"
-    },
-    {
-      "titulo": "Cierre de transmisiones",
-      "descripcion": "El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.",
-      "inicio": "2026-12-17T01:00:00",
-      "fin": "2026-12-17T07:58:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
-    },
-    {
-      "titulo": "Inicio de programación",
-      "descripcion": "Comienzo de emisión diaria del canal.",
-      "inicio": "2026-12-17T07:58:00",
-      "fin": "2026-12-17T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0122_fallback.jpg"
-    },
-    {
-      "titulo": "Turno AM",
-      "descripcion": "Programa matinal con actualidad, servicios y entretenimiento.",
-      "inicio": "2026-12-17T08:00:00",
-      "fin": "2026-12-17T10:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0122_fallback.jpg"
-    },
     {
       "titulo": "Turno en Vivo",
       "descripcion": "Programa informativo matutino con despachos y temas de interés en directo.",
@@ -167,6 +48,111 @@
       "inicio": "2026-12-17T15:30:00",
       "fin": "2026-12-17T16:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cntvinfantil.jpg"
+    },
+    {
+      "titulo": "Sala 3",
+      "descripcion": "Espacio de exhibición cinematográfica y audiovisual.",
+      "inicio": "2026-12-17T16:30:00",
+      "fin": "2026-12-17T17:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0122_fallback.jpg"
+    },
+    {
+      "titulo": "Filme Clásico / Western",
+      "descripcion": "Emisión de una película de vaqueros o un clásico del séptimo arte.",
+      "inicio": "2026-12-17T17:30:00",
+      "fin": "2026-12-17T18:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0122_fallback.jpg"
+    },
+    {
+      "titulo": "La Novicia Rebelde",
+      "descripcion": "Serie animada clásica japonesa basada en la historia de la Familia Trapp. Parte del bloque infantil Zona Brocacochi.",
+      "inicio": "2026-12-17T18:00:00",
+      "fin": "2026-12-17T18:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lanoviciarebelde.jpg"
+    },
+    {
+      "titulo": "TV Comunitarias",
+      "descripcion": "Bloque destinado a visibilizar programas de canales y realizadores locales.",
+      "inicio": "2026-12-17T18:45:00",
+      "fin": "2026-12-17T19:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0122_fallback.jpg"
+    },
+    {
+      "titulo": "Sesiones Artfem",
+      "descripcion": "Espacio de Zona Sur TV dedicado a presentaciones artísticas y musicales con enfoque feminista.",
+      "inicio": "2026-12-17T19:00:00",
+      "fin": "2026-12-17T20:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0122_fallback.jpg"
+    },
+    {
+      "titulo": "Telesur",
+      "descripcion": "Emisión de noticias y actualidad internacional de la cadena latinoamericana.",
+      "inicio": "2026-12-17T20:00:00",
+      "fin": "2026-12-17T21:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0122_fallback.jpg"
+    },
+    {
+      "titulo": "RT noticias",
+      "descripcion": "Informativo internacional con el análisis de los principales hechos del mundo.",
+      "inicio": "2026-12-17T21:00:00",
+      "fin": "2026-12-17T21:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0122_fallback.jpg"
+    },
+    {
+      "titulo": "Vistazo",
+      "descripcion": "Programa informativo de reportajes y análisis de la contingencia.",
+      "inicio": "2026-12-17T21:30:00",
+      "fin": "2026-12-17T22:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0122_fallback.jpg"
+    },
+    {
+      "titulo": "Casi Late",
+      "descripcion": "Programa estelar de conversación y humor al estilo late show.",
+      "inicio": "2026-12-17T22:00:00",
+      "fin": "2026-12-18T00:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0122_fallback.jpg"
+    },
+    {
+      "titulo": "Series de Medianoche",
+      "descripcion": "Bloque de emisión de series de ficción.",
+      "inicio": "2026-12-18T00:00:00",
+      "fin": "2026-12-18T00:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0122_fallback.jpg"
+    },
+    {
+      "titulo": "(Des)encanto",
+      "descripcion": "Serie de animación para adultos de fantasía y comedia.",
+      "inicio": "2026-12-18T00:30:00",
+      "fin": "2026-12-18T01:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/desencanto.jpg"
+    },
+    {
+      "titulo": "Cierre de transmisiones",
+      "descripcion": "El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.",
+      "inicio": "2026-12-18T01:00:00",
+      "fin": "2026-12-18T07:58:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
+    },
+    {
+      "titulo": "Inicio de programación",
+      "descripcion": "Comienzo de emisión diaria del canal.",
+      "inicio": "2026-12-18T07:58:00",
+      "fin": "2026-12-18T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0122_fallback.jpg"
+    },
+    {
+      "titulo": "Turno AM",
+      "descripcion": "Programa matinal con actualidad, servicios y entretenimiento.",
+      "inicio": "2026-12-18T08:00:00",
+      "fin": "2026-12-18T10:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0122_fallback.jpg"
+    },
+    {
+      "titulo": "Turno Político",
+      "descripcion": "Programa de análisis, contingencia y debate político nacional.",
+      "inicio": "2026-12-18T10:00:00",
+      "fin": "2026-12-18T12:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0122_fallback.jpg"
     }
   ]
 }

@@ -1,208 +1,19 @@
 {
   "actual": {
-    "titulo": "Escena Viva",
-    "descripcion": "Serie musical Radio y Tv Usach",
-    "inicio": "2026-12-16T15:00:00",
-    "fin": "2026-12-16T16:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/escenaviva.jpg"
+    "titulo": "All you need is lab",
+    "descripcion": "Te contamos todo lo que tienes que saber sobre ciencia y tecnología de una manera atractiva.",
+    "inicio": "2026-12-17T11:00:00",
+    "fin": "2026-12-17T12:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/allyouneedislab.jpg"
   },
   "siguiente": {
-    "titulo": "Conciertos USACH",
-    "descripcion": "Conciertos Universidad de Santiago de Chile.",
-    "inicio": "2026-12-16T16:00:00",
-    "fin": "2026-12-16T17:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conciertosusach.jpg"
+    "titulo": "Luz, cámara y pasión",
+    "descripcion": "Un espacio, para conversar y reflexionar de cine, con actores y actrices nacionales en torno al trabajo interpretativo y la creación de personajes para la pantalla grande.",
+    "inicio": "2026-12-17T12:00:00",
+    "fin": "2026-12-17T13:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/luzcamaraypasion.jpg"
   },
   "lista": [
-    {
-      "titulo": "Escena Viva",
-      "descripcion": "Serie musical Radio y Tv Usach",
-      "inicio": "2026-12-16T15:00:00",
-      "fin": "2026-12-16T16:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/escenaviva.jpg"
-    },
-    {
-      "titulo": "Conciertos USACH",
-      "descripcion": "Conciertos Universidad de Santiago de Chile.",
-      "inicio": "2026-12-16T16:00:00",
-      "fin": "2026-12-16T17:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conciertosusach.jpg"
-    },
-    {
-      "titulo": "All you need is lab",
-      "descripcion": "Te contamos todo lo que tienes que saber sobre ciencia y tecnología de una manera atractiva.",
-      "inicio": "2026-12-16T17:00:00",
-      "fin": "2026-12-16T18:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/allyouneedislab.jpg"
-    },
-    {
-      "titulo": "Mirada global",
-      "descripcion": "Programa sobre política nacional e internacional",
-      "inicio": "2026-12-16T18:00:00",
-      "fin": "2026-12-16T19:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/miradaglobal.jpg"
-    },
-    {
-      "titulo": "Nuestra Historia",
-      "descripcion": "Archivo patrimonial Universidad de Santiago.",
-      "inicio": "2026-12-16T19:00:00",
-      "fin": "2026-12-16T19:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/nuestrahistoria.jpg"
-    },
-    {
-      "titulo": "Mirada global",
-      "descripcion": "Programa sobre política nacional e internacional",
-      "inicio": "2026-12-16T19:30:00",
-      "fin": "2026-12-16T20:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/miradaglobal.jpg"
-    },
-    {
-      "titulo": "Singulares",
-      "descripcion": "Serie documental que acompaña a estudiantes y protagonistas de proyectos en innovación, ciencia, sociedad y cultura que están marcando pauta a nivel nacional e internacional.",
-      "inicio": "2026-12-16T20:30:00",
-      "fin": "2026-12-16T21:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/singulares.jpg"
-    },
-    {
-      "titulo": "Voces del futuro",
-      "descripcion": "Programa de entrevista con expertos participantes de Congreso Futuro. Neurociencia, oceanografía, democracia digital, y más son los temas propuestos.",
-      "inicio": "2026-12-16T21:00:00",
-      "fin": "2026-12-16T21:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/vocesdelfuturo.jpg"
-    },
-    {
-      "titulo": "Singulares",
-      "descripcion": "Serie documental que acompaña a estudiantes y protagonistas de proyectos en innovación, ciencia, sociedad y cultura que están marcando pauta a nivel nacional e internacional.",
-      "inicio": "2026-12-16T21:30:00",
-      "fin": "2026-12-16T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/singulares.jpg"
-    },
-    {
-      "titulo": "Nuestra Historia",
-      "descripcion": "Archivo patrimonial Universidad de Santiago.",
-      "inicio": "2026-12-16T22:00:00",
-      "fin": "2026-12-16T22:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/nuestrahistoria.jpg"
-    },
-    {
-      "titulo": "Bestiario De Un Ruido",
-      "descripcion": "Serie documental musical",
-      "inicio": "2026-12-16T22:30:00",
-      "fin": "2026-12-16T22:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bestiariodeunruido.jpg"
-    },
-    {
-      "titulo": "Habitar",
-      "descripcion": "Se muestra cómo viven los chilenos en sus casas y plantea preguntas acerca del cómo se quiere vivir, poniendo énfasis en la relación entre habitante y vivienda.",
-      "inicio": "2026-12-16T22:45:00",
-      "fin": "2026-12-16T23:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/habitar.jpg"
-    },
-    {
-      "titulo": "Conciertos USACH",
-      "descripcion": "Conciertos Universidad de Santiago de Chile.",
-      "inicio": "2026-12-16T23:00:00",
-      "fin": "2026-12-17T00:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conciertosusach.jpg"
-    },
-    {
-      "titulo": "Frecuencia Literaria",
-      "descripcion": "Programa de conversación literaria con Daniela Figueroa",
-      "inicio": "2026-12-17T00:00:00",
-      "fin": "2026-12-17T01:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/frecuencialiteraria.jpg"
-    },
-    {
-      "titulo": "Miniseries",
-      "descripcion": "Espacio con producciones variadas.",
-      "inicio": "2026-12-17T01:00:00",
-      "fin": "2026-12-17T01:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/miniseries.jpg"
-    },
-    {
-      "titulo": "Desafío país",
-      "descripcion": "Programa de reportajes conducido por el periodista Pablo Véliz.",
-      "inicio": "2026-12-17T01:30:00",
-      "fin": "2026-12-17T02:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/desafiopais.jpg"
-    },
-    {
-      "titulo": "Día D",
-      "descripcion": "Con un relato en primera persona, los espectadores conocen la vida y obra de personajes que resaltan por sus significativos aportes al país en diversos ámbitos.",
-      "inicio": "2026-12-17T02:00:00",
-      "fin": "2026-12-17T02:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/diad.jpg"
-    },
-    {
-      "titulo": "Singulares",
-      "descripcion": "Serie documental que acompaña a estudiantes y protagonistas de proyectos en innovación, ciencia, sociedad y cultura que están marcando pauta a nivel nacional e internacional.",
-      "inicio": "2026-12-17T02:30:00",
-      "fin": "2026-12-17T03:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/singulares.jpg"
-    },
-    {
-      "titulo": "Magazine Express",
-      "descripcion": "Serie de reportajes",
-      "inicio": "2026-12-17T03:00:00",
-      "fin": "2026-12-17T03:10:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/magazineexpress.jpg"
-    },
-    {
-      "titulo": "Artes Mediales",
-      "descripcion": "Serie sobre artistas contemporáneos",
-      "inicio": "2026-12-17T03:10:00",
-      "fin": "2026-12-17T03:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/artesmediales.jpg"
-    },
-    {
-      "titulo": "Conciertos USACH",
-      "descripcion": "Conciertos Universidad de Santiago de Chile.",
-      "inicio": "2026-12-17T03:30:00",
-      "fin": "2026-12-17T04:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conciertosusach.jpg"
-    },
-    {
-      "titulo": "Enlaces",
-      "descripcion": "Un magacín sobre tecnología digital donde se analizan los temas del momento, se habla con expertos y se proporcionan los principales datos y hechos en la materia.",
-      "inicio": "2026-12-17T04:30:00",
-      "fin": "2026-12-17T05:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enlaces.jpg"
-    },
-    {
-      "titulo": "Cuestión de género",
-      "descripcion": "Una serie que entrevista en primera persona a mujeres de diversas disciplinas de la cultura. Una reflexión sobre el rol de la mujer que aporta una mirada inclusiva y cultural al país.",
-      "inicio": "2026-12-17T05:00:00",
-      "fin": "2026-12-17T05:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cuestiondegenero.jpg"
-    },
-    {
-      "titulo": "Mirada global",
-      "descripcion": "Programa sobre política nacional e internacional",
-      "inicio": "2026-12-17T05:30:00",
-      "fin": "2026-12-17T06:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/miradaglobal.jpg"
-    },
-    {
-      "titulo": "Frecuencia Literaria",
-      "descripcion": "Programa de conversación literaria con Daniela Figueroa",
-      "inicio": "2026-12-17T06:30:00",
-      "fin": "2026-12-17T07:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/frecuencialiteraria.jpg"
-    },
-    {
-      "titulo": "Línea uno",
-      "descripcion": "“Línea Uno” te acompañará todas las mañanas con la contingencia e información de Chile y el mundo, con una mirada distinta, con opinión, comentarios y entrevistas.",
-      "inicio": "2026-12-17T07:30:00",
-      "fin": "2026-12-17T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lineauno.jpg"
-    },
-    {
-      "titulo": "Enlace Usach",
-      "descripcion": "Programa de conversación, análisis y debate con Rodrigo Alcaíno",
-      "inicio": "2026-12-17T09:00:00",
-      "fin": "2026-12-17T11:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enlaceusach.jpg"
-    },
     {
       "titulo": "All you need is lab",
       "descripcion": "Te contamos todo lo que tienes que saber sobre ciencia y tecnología de una manera atractiva.",
@@ -212,7 +23,7 @@
     },
     {
       "titulo": "Luz, cámara y pasión",
-      "descripcion": "Programa de conversación sobre, series, teatro y cine chileno",
+      "descripcion": "Un espacio, para conversar y reflexionar de cine, con actores y actrices nacionales en torno al trabajo interpretativo y la creación de personajes para la pantalla grande.",
       "inicio": "2026-12-17T12:00:00",
       "fin": "2026-12-17T13:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/luzcamaraypasion.jpg"
@@ -258,6 +69,181 @@
       "inicio": "2026-12-17T15:30:00",
       "fin": "2026-12-17T16:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/diad.jpg"
+    },
+    {
+      "titulo": "Conciertos USACH",
+      "descripcion": "Conciertos Universidad de Santiago de Chile.",
+      "inicio": "2026-12-17T16:00:00",
+      "fin": "2026-12-17T17:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conciertosusach.jpg"
+    },
+    {
+      "titulo": "All you need is lab",
+      "descripcion": "Te contamos todo lo que tienes que saber sobre ciencia y tecnología de una manera atractiva.",
+      "inicio": "2026-12-17T17:00:00",
+      "fin": "2026-12-17T18:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/allyouneedislab.jpg"
+    },
+    {
+      "titulo": "Frecuencia Literaria",
+      "descripcion": "Programa de conversación literaria con Daniela Figueroa",
+      "inicio": "2026-12-17T18:00:00",
+      "fin": "2026-12-17T19:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/frecuencialiteraria.jpg"
+    },
+    {
+      "titulo": "Miniseries",
+      "descripcion": "Espacio con producciones variadas.",
+      "inicio": "2026-12-17T19:00:00",
+      "fin": "2026-12-17T19:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/miniseries.jpg"
+    },
+    {
+      "titulo": "Singulares",
+      "descripcion": "Serie documental que acompaña a estudiantes y protagonistas de proyectos en innovación, ciencia, sociedad y cultura que están marcando pauta a nivel nacional e internacional.",
+      "inicio": "2026-12-17T19:30:00",
+      "fin": "2026-12-17T20:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/singulares.jpg"
+    },
+    {
+      "titulo": "Magazine Express",
+      "descripcion": "Serie de reportajes",
+      "inicio": "2026-12-17T20:00:00",
+      "fin": "2026-12-17T20:14:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/magazineexpress.jpg"
+    },
+    {
+      "titulo": "Artes Mediales",
+      "descripcion": "Serie sobre artistas contemporáneos",
+      "inicio": "2026-12-17T20:14:00",
+      "fin": "2026-12-17T20:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/artesmediales.jpg"
+    },
+    {
+      "titulo": "Miniseries",
+      "descripcion": "Espacio con producciones variadas.",
+      "inicio": "2026-12-17T20:30:00",
+      "fin": "2026-12-17T21:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/miniseries.jpg"
+    },
+    {
+      "titulo": "Luz, cámara y pasión",
+      "descripcion": "Un espacio, para conversar y reflexionar de cine, con actores y actrices nacionales en torno al trabajo interpretativo y la creación de personajes para la pantalla grande.",
+      "inicio": "2026-12-17T21:00:00",
+      "fin": "2026-12-17T22:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/luzcamaraypasion.jpg"
+    },
+    {
+      "titulo": "Mirada global",
+      "descripcion": "Analizamos junto a expertos y expertas la actualidad internacional.",
+      "inicio": "2026-12-17T22:00:00",
+      "fin": "2026-12-17T23:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/miradaglobal.jpg"
+    },
+    {
+      "titulo": "Frecuencia Literaria",
+      "descripcion": "Programa de conversación literaria con Daniela Figueroa",
+      "inicio": "2026-12-17T23:00:00",
+      "fin": "2026-12-18T00:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/frecuencialiteraria.jpg"
+    },
+    {
+      "titulo": "Mirada global",
+      "descripcion": "Analizamos junto a expertos y expertas la actualidad internacional.",
+      "inicio": "2026-12-18T00:00:00",
+      "fin": "2026-12-18T01:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/miradaglobal.jpg"
+    },
+    {
+      "titulo": "Cuestión de género",
+      "descripcion": "Una serie que entrevista en primera persona a mujeres de diversas disciplinas de la cultura. Una reflexión sobre el rol de la mujer que aporta una mirada inclusiva y cultural al país.",
+      "inicio": "2026-12-18T01:00:00",
+      "fin": "2026-12-18T01:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cuestiondegenero.jpg"
+    },
+    {
+      "titulo": "Escena Viva",
+      "descripcion": "Serie musical Radio y Tv Usach",
+      "inicio": "2026-12-18T01:30:00",
+      "fin": "2026-12-18T02:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/escenaviva.jpg"
+    },
+    {
+      "titulo": "Nuestra Historia",
+      "descripcion": "Archivo patrimonial Universidad de Santiago.",
+      "inicio": "2026-12-18T02:30:00",
+      "fin": "2026-12-18T03:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/nuestrahistoria.jpg"
+    },
+    {
+      "titulo": "All you need is lab: En la calle",
+      "descripcion": "Te contamos todo lo que tienes que saber sobre ciencia y tecnología de una manera atractiva.",
+      "inicio": "2026-12-18T03:00:00",
+      "fin": "2026-12-18T03:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/allyouneedislabenlacalle.jpg"
+    },
+    {
+      "titulo": "Conciertos USACH",
+      "descripcion": "Conciertos Universidad de Santiago de Chile.",
+      "inicio": "2026-12-18T03:30:00",
+      "fin": "2026-12-18T04:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conciertosusach.jpg"
+    },
+    {
+      "titulo": "Educadores",
+      "descripcion": "Una serie documental que cuenta historias de docentes que desde el corazón del sistema son capaces de generar cambios en la vida de sus estudiantes.",
+      "inicio": "2026-12-18T04:30:00",
+      "fin": "2026-12-18T04:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/educadores.jpg"
+    },
+    {
+      "titulo": "Artes Mediales",
+      "descripcion": "Serie sobre artistas contemporáneos",
+      "inicio": "2026-12-18T04:45:00",
+      "fin": "2026-12-18T05:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/artesmediales.jpg"
+    },
+    {
+      "titulo": "Luz, cámara y pasión",
+      "descripcion": "Un espacio, para conversar y reflexionar de cine, con actores y actrices nacionales en torno al trabajo interpretativo y la creación de personajes para la pantalla grande.",
+      "inicio": "2026-12-18T05:00:00",
+      "fin": "2026-12-18T06:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/luzcamaraypasion.jpg"
+    },
+    {
+      "titulo": "Enlaces",
+      "descripcion": "Un magacín sobre tecnología digital donde se analizan los temas del momento, se habla con expertos y se proporcionan los principales datos y hechos en la materia.",
+      "inicio": "2026-12-18T06:00:00",
+      "fin": "2026-12-18T06:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enlaces.jpg"
+    },
+    {
+      "titulo": "Ciclo De Cine Clásico",
+      "descripcion": "Ciclo de cine nacional",
+      "inicio": "2026-12-18T06:30:00",
+      "fin": "2026-12-18T07:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ciclodecineclasico.jpg"
+    },
+    {
+      "titulo": "Línea uno",
+      "descripcion": "“Línea Uno” te acompañará todas las mañanas con la contingencia e información de Chile y el mundo, con una mirada distinta, con opinión, comentarios y entrevistas.",
+      "inicio": "2026-12-18T07:30:00",
+      "fin": "2026-12-18T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lineauno.jpg"
+    },
+    {
+      "titulo": "Enlace Usach",
+      "descripcion": "Programa de conversación, análisis y debate con Rodrigo Alcaíno",
+      "inicio": "2026-12-18T09:00:00",
+      "fin": "2026-12-18T11:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enlaceusach.jpg"
+    },
+    {
+      "titulo": "All you need is lab",
+      "descripcion": "Te contamos todo lo que tienes que saber sobre ciencia y tecnología de una manera atractiva.",
+      "inicio": "2026-12-18T11:00:00",
+      "fin": "2026-12-18T12:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/allyouneedislab.jpg"
     }
   ]
 }

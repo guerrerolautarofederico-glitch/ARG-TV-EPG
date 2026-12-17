@@ -1,191 +1,37 @@
 {
   "actual": {
-    "titulo": "Solo contra el mundo: Amazonas • Descenso mortal",
-    "descripcion": "Descenso mortal | Hazen Audel desciende de los altos bosques nubosos de Laos para unirse al caudaloso río Mekong y comienza la aventura de supervivencia más importante de su vida.",
-    "inicio": "2026-12-16T14:57:00",
-    "fin": "2026-12-16T15:57:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0702_fallback.jpg"
-  },
-  "siguiente": {
-    "titulo": "Mayday: catástrofes aéreas • Catástrofe en control",
-    "descripcion": "Catástrofe en control | Una tripulación kazaja consigue aterrizar un avión fuera de control. Los investigadores deberán determinar cómo le permitieron despegar a un avión que había sido recién revisado y que tenía un desperfecto fatal.",
-    "inicio": "2026-12-16T15:57:00",
-    "fin": "2026-12-16T16:58:00",
+    "titulo": "Mayday: catástrofes aéreas • Aterrizaje explosivo",
+    "descripcion": "Aterrizaje explosivo | Una explosión sacude a un avión de pasajeros y destruye el fuselaje, pero a pesar de que los investigadores no encuentran evidencia de una bomba a bordo, se descubren otros poderosos ingredientes para una catástrofe.",
+    "inicio": "2026-12-17T10:49:00",
+    "fin": "2026-12-17T11:49:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/maydaycatastrofesaereas.jpg"
   },
+  "siguiente": {
+    "titulo": "Alerta aeropuerto • No hay dos sin tres",
+    "descripcion": "No hay dos sin tres | Los traficantes siguen encontrando nuevas formas de tráfico de drogas y la policía de El Dorado deberá estar atenta a todos los detalles, en la revisión de pasajeros, sus equipajes y el correo.",
+    "inicio": "2026-12-17T11:49:00",
+    "fin": "2026-12-17T12:49:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/alertaaeropuerto.jpg"
+  },
   "lista": [
-    {
-      "titulo": "Solo contra el mundo: Amazonas • Descenso mortal",
-      "descripcion": "Descenso mortal | Hazen Audel desciende de los altos bosques nubosos de Laos para unirse al caudaloso río Mekong y comienza la aventura de supervivencia más importante de su vida.",
-      "inicio": "2026-12-16T14:57:00",
-      "fin": "2026-12-16T15:57:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0702_fallback.jpg"
-    },
-    {
-      "titulo": "Mayday: catástrofes aéreas • Catástrofe en control",
-      "descripcion": "Catástrofe en control | Una tripulación kazaja consigue aterrizar un avión fuera de control. Los investigadores deberán determinar cómo le permitieron despegar a un avión que había sido recién revisado y que tenía un desperfecto fatal.",
-      "inicio": "2026-12-16T15:57:00",
-      "fin": "2026-12-16T16:58:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/maydaycatastrofesaereas.jpg"
-    },
-    {
-      "titulo": "Secreto en los océanos • Resurrección de los Antiguos Mayas",
-      "descripcion": "Resurrección de los Antiguos Mayas | Tanto los nuevos descubrimientos en una ciudad perdida como un sacrificio humano en las profundidades de una cueva submarina revelan secretos sobre el surgimiento y desaparición de los antiguos mayas.",
-      "inicio": "2026-12-16T16:58:00",
-      "fin": "2026-12-16T17:57:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0702_fallback.jpg"
-    },
-    {
-      "titulo": "Ciudades perdidas con Albert Lin • Nan Madol: la isla perdida del Pacífico",
-      "descripcion": "Nan Madol: la isla perdida del Pacífico | Albert Lin viaja a Micronesia en el corazón del Océano Pacífico para descubrir la antigua ciudad de Nan Madol. Explorará tumbas, templos y sitios sagrados; todo edificado sobre islas creadas por el hombre ahora cubiertas por siglos de jungla. Albert no solo descubrió una ciudad, sino una masa continental que se expande sobre miles de kilómetros.",
-      "inicio": "2026-12-16T17:57:00",
-      "fin": "2026-12-16T18:59:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ciudadesperdidasconalbertlin.jpg"
-    },
-    {
-      "titulo": "Tesoros perdidos de Egipto • El perfume de Cleopatra",
-      "descripcion": "El perfume de Cleopatra | Los arqueólogos buscan tesoros de la época de Cleopatra, la reina más famosa del antiguo Egipto. Un equipo halla una enigmática lengua de oro en una tumba subterránea repleta de momias; otro encuentra pruebas de una fábrica de fragancias nunca antes documentada. En un recorrido por los templos de Egipto, revelamos el uso de perfume por Cleopatra como una herramienta para intensificar su poder.",
-      "inicio": "2026-12-16T18:59:00",
-      "fin": "2026-12-16T19:59:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tesorosperdidosdeegipto.jpg"
-    },
-    {
-      "titulo": "Alerta aeropuerto • Falsa inocencia",
-      "descripcion": "Falsa inocencia | El Comando Antinarcóticos del Aeropuerto El Dorado captura a una pasajera que intenta llevar casi nueve kilos de cocaína hacia París, fraccionada en dieciséis paquetes enmascarados como supuestos libros y cuadernos. Por otra parte, advierten que el envío de una supuesta cama de Cali a Bogotá en realidad esconde un gran cargamento de marihuana; y en un caso con un sorprendente desenlace, sospechan que un pasajero podría transportar droga de una forma extrema: inyectada en sus prótesis de glúteos. Además, en Migraciones se vive una situación desgarradora en la que una madre y su hija son separadas, ya que la progenitora intentaba sacar ilegalmente del país a la menor.",
-      "inicio": "2026-12-16T19:59:00",
-      "fin": "2026-12-16T20:59:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/alertaaeropuerto.jpg"
-    },
-    {
-      "titulo": "Alerta aeropuerto • High Heels",
-      "descripcion": "High Heels | Los traficantes siguen encontrando nuevas formas de tráfico de drogas y la policía de El Dorado deberá estar atenta a todos los detalles, en la revisión de pasajeros, sus equipajes y el correo.",
-      "inicio": "2026-12-16T20:59:00",
-      "fin": "2026-12-16T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/alertaaeropuerto.jpg"
-    },
-    {
-      "titulo": "Traficantes • Pargos con cocaína",
-      "descripcion": "Pargos con cocaína | La Oficina de Investigaciones de Seguridad Nacional de Miami encuentra un cargamento de peces rellenos de cocaína, y expertos en agricultura revisan a pasajeros.",
-      "inicio": "2026-12-16T22:00:00",
-      "fin": "2026-12-16T23:01:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0702_fallback.jpg"
-    },
-    {
-      "titulo": "Bombardeo en Oklahoma: la revelación • Justicia",
-      "descripcion": "Justicia | En los días siguientes al atentado, los ciudadanos se reúnen para recordar a sus fallecidos. La nación enfrenta el hecho de que el terrorista sea un veterano estadounidense, sin muestras de arrepentimiento. Cuando el juicio comienza, el gobierno busca la pena de muerte por el peor ataque terrorista de la historia de los Estados Unidos.",
-      "inicio": "2026-12-16T23:01:00",
-      "fin": "2026-12-17T00:02:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0702_fallback.jpg"
-    },
-    {
-      "titulo": "Gordon Ramsay: sabores extremos • Grandes montañas humeantes",
-      "descripcion": "Grandes montañas humeantes | El chef Ramsay se ve empujado al límite, en las Montañas Humeantes, mientras desciende en rappel por una cascada traicionera; recorre en kayak rápidos furiosos y se adentra en el bosque para obtener los ingredientes más deliciosos que se pueden encontrar en esta magnífica cordillera.",
-      "inicio": "2026-12-17T00:02:00",
-      "fin": "2026-12-17T01:03:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/gordonramsaysaboresextremos.jpg"
-    },
-    {
-      "titulo": "Salvajemente famosos • Bobby Bones en los fiordos nórdicos",
-      "descripcion": "Bobby Bones en los fiordos nórdicos | Bobby Bones se une a Bear Grylls en un enorme fiordo noruego. Su viaje comienza con un helicóptero, a partir de ahí, el peligro acecha a cada paso, con rocas gigantes y pantanos mortales hasta ríos furiosos con corrientes que pueden arrastrar autos.",
-      "inicio": "2026-12-17T01:03:00",
-      "fin": "2026-12-17T02:06:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/salvajementefamosos.jpg"
-    },
-    {
-      "titulo": "Mayday: catástrofes aéreas • Cambio de opinión",
-      "descripcion": "Cambio de opinión | Un turbohélice comercial desciende sobre una espesa niebla en Luxemburgo cuando se desata una tragedia. El vuelo 50 de Luxair se estrella a pocos kilómetros de la pista. Los investigadores quedan desconcertados al no encontrar fallas en ningún motor. Pero, tras analizar los misteriosos sonidos registrados por la grabadora de vuelo, descubren un sistema para nada infalible.",
-      "inicio": "2026-12-17T02:06:00",
-      "fin": "2026-12-17T02:50:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/maydaycatastrofesaereas.jpg"
-    },
-    {
-      "titulo": "Secreto en los océanos • Incendio en la Casa Blanca",
-      "descripcion": "Incendio en la Casa Blanca | Aparecen los restos de un naufragio que podrían haber pertenecido a un buque insignia que se perdió en la guerra anglo-estadounidense de 1812. Una artista descubre el vínculo de su familia con el incendio de la Casa Blanca.",
-      "inicio": "2026-12-17T02:50:00",
-      "fin": "2026-12-17T03:34:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0702_fallback.jpg"
-    },
-    {
-      "titulo": "Solo contra el mundo: Safari en África • Serengueti",
-      "descripcion": "Serengueti | Como broche de oro a su aventura épica, Hazen Audel se adentra en el desierto del Serengueti para intentar alcanzar su objetivo final, la gran migración de ñus.",
-      "inicio": "2026-12-17T03:34:00",
-      "fin": "2026-12-17T04:18:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0702_fallback.jpg"
-    },
-    {
-      "titulo": "Alerta aeropuerto • Adicto al engaño",
-      "descripcion": "Adicto al engaño | En este episodio, los rayos X que controlan los equipajes alertan a la Policía sobre tres maletas que pronto viajarán a España con contenidos sospechosos. Mientras tanto, los agentes antidrogas revisan a dos pasajeros que se muestran nerviosos en las filas de check in, listos para compartir con los agentes las más increíbles historias.",
-      "inicio": "2026-12-17T04:18:00",
-      "fin": "2026-12-17T05:02:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/alertaaeropuerto.jpg"
-    },
-    {
-      "titulo": "Alerta aeropuerto • Oculto en la piel",
-      "descripcion": "Oculto en la piel | Los agentes antidrogas intervienen a dos pasajeras sospechosas en la zona de check-in, mientras que el equipo de inteligencia se encarga de interceptar un supuesto envio de droga que tiene a Hong Kong como destino. Mientras tanto, Los oficiales migratorios interceptan a dos pasajeros indios que dicen viajar a Ecuador por turismo y, como su actitud les resulta sospechosa, los ponen a prueba para detectar si están mintiendo. Más tarde interceptan a una pareja musulmana que lleva 240 kilos de equipaje, mientras los agentes antidrogas investigan una maleta que ha sido marcada por la unidad canina en la zona de bodega.",
-      "inicio": "2026-12-17T05:02:00",
-      "fin": "2026-12-17T05:46:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/alertaaeropuerto.jpg"
-    },
-    {
-      "titulo": "Traficantes • Droga a bordo",
-      "descripcion": "Droga a bordo | AMO descubre maletas llenas de cocaína a bordo de un ferry en Puerto Rico. La CBP detiene a varios viajeros con opioides en la frontera sur.",
-      "inicio": "2026-12-17T05:46:00",
-      "fin": "2026-12-17T06:31:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0702_fallback.jpg"
-    },
-    {
-      "titulo": "Hacia lo desconocido • Luchar o morir",
-      "descripcion": "Luchar o morir | Gerd Serrasolses reflexiona sobre una misión de kayak en la que casi se ahoga, compartiendo cómo logra equilibrar los riesgos al mismo tiempo que se convierte en padre.",
-      "inicio": "2026-12-17T06:31:00",
-      "fin": "2026-12-17T07:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hacialodesconocido.jpg"
-    },
-    {
-      "titulo": "Ciudades encontradas con Albert Lin • Los guerreros de las nubes",
-      "descripcion": "Los guerreros de las nubes | Albert Lin explora las montañas de Perú en busca de la ciudad perdida de los Chachapoya, o guerreros de las nubes, cuyo legado fue prácticamente eliminado de la historia por los Incas.",
-      "inicio": "2026-12-17T07:00:00",
-      "fin": "2026-12-17T07:51:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0702_fallback.jpg"
-    },
-    {
-      "titulo": "Tesoros perdidos de Egipto • Misterio en la tumba de Tutankamón",
-      "descripcion": "Misterio en la tumba de Tutankamón | Los arqueólogos investigan el misterio de una de las tumbas, más pequeña y mal decorada del rey Tutankamón. ¿Por qué el Niño Rey fue desterrado a una tumba difícilmente apta para un faraón?",
-      "inicio": "2026-12-17T07:51:00",
-      "fin": "2026-12-17T08:46:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tesorosperdidosdeegipto.jpg"
-    },
-    {
-      "titulo": "Secreto en los océanos • El día D",
-      "descripcion": "El día D | Con la última tecnología de sonar, una expedición única se dirige a las costas de Normandía para cartografiar barcos aliados hundidos debajo de las olas, donde hay más de un centenar de naufragios de la flota de invasión anfibia más grande jamás reunida. A medida que el agua se drena, se revela una extraordinaria tecnología secreta desplegada tanto por los Aliados como por los Nazis en la batalla por Europa occidental, un conflicto que cambió el mundo para siempre.",
-      "inicio": "2026-12-17T08:46:00",
-      "fin": "2026-12-17T09:49:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0702_fallback.jpg"
-    },
-    {
-      "titulo": "Ciudades perdidas con Albert Lin • El Dorado: la ciudad de oro",
-      "descripcion": "El Dorado: la ciudad de oro | El explorador y científico Albert Lin viaja a Colombia, en América del Sur, para descubrir la verdad detrás de las leyendas de El Dorado.",
-      "inicio": "2026-12-17T09:49:00",
-      "fin": "2026-12-17T10:49:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ciudadesperdidasconalbertlin.jpg"
-    },
     {
       "titulo": "Mayday: catástrofes aéreas • Aterrizaje explosivo",
       "descripcion": "Aterrizaje explosivo | Una explosión sacude a un avión de pasajeros y destruye el fuselaje, pero a pesar de que los investigadores no encuentran evidencia de una bomba a bordo, se descubren otros poderosos ingredientes para una catástrofe.",
       "inicio": "2026-12-17T10:49:00",
-      "fin": "2026-12-17T11:50:00",
+      "fin": "2026-12-17T11:49:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/maydaycatastrofesaereas.jpg"
     },
     {
       "titulo": "Alerta aeropuerto • No hay dos sin tres",
       "descripcion": "No hay dos sin tres | Los traficantes siguen encontrando nuevas formas de tráfico de drogas y la policía de El Dorado deberá estar atenta a todos los detalles, en la revisión de pasajeros, sus equipajes y el correo.",
-      "inicio": "2026-12-17T11:50:00",
-      "fin": "2026-12-17T12:50:00",
+      "inicio": "2026-12-17T11:49:00",
+      "fin": "2026-12-17T12:49:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/alertaaeropuerto.jpg"
     },
     {
       "titulo": "Gordon Ramsay: sabores extremos • México",
       "descripcion": "México | Gordon explora Oaxaca, una ciudad mexicana llena de historia y tradición, para descubrir los secretos de la famosa cocina regional. Primero, escala acantilados en busca de insectos comestibles, corta agave en el calor sofocante y aprende a hacer mole con un maestro. Y después de una semana de aventuras, se enfrenta cara a cara con Gabriela Cámara, una de las chefs mejor calificadas de México.",
-      "inicio": "2026-12-17T12:50:00",
+      "inicio": "2026-12-17T12:49:00",
       "fin": "2026-12-17T13:50:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/gordonramsaysaboresextremos.jpg"
     },
@@ -202,6 +48,160 @@
       "inicio": "2026-12-17T14:54:00",
       "fin": "2026-12-17T15:55:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0702_fallback.jpg"
+    },
+    {
+      "titulo": "Mayday: catástrofes aéreas • Catástrofe de cabina",
+      "descripcion": "Catástrofe de cabina | Una explosión en el aire sacude el Southwest Airlines 1380. Mientras los pilotos luchan por recuperar el control, los asistentes de vuelo hacen un horrible descubrimiento.",
+      "inicio": "2026-12-17T15:55:00",
+      "fin": "2026-12-17T16:56:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/maydaycatastrofesaereas.jpg"
+    },
+    {
+      "titulo": "Secreto en los océanos • Narcos",
+      "descripcion": "Narcos | Un misterioso accidente de avión en el Caribe y túneles secretos a lo largo de la frontera de Estados Unidos con México revelan la escala de una guerra inexorable.",
+      "inicio": "2026-12-17T16:56:00",
+      "fin": "2026-12-17T17:56:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0702_fallback.jpg"
+    },
+    {
+      "titulo": "Ciudades perdidas con Albert Lin • Los secretos de Petra",
+      "descripcion": "Los secretos de Petra | Albert Lin viaja a Petra, Jordania, para descubrir los orígenes de la antigua ciudad, donde descubre que fue construida en realidad por nabateos, y rastrea la evidencia de sus ciudades y templos.",
+      "inicio": "2026-12-17T17:56:00",
+      "fin": "2026-12-17T18:56:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ciudadesperdidasconalbertlin.jpg"
+    },
+    {
+      "titulo": "Tesoros perdidos de Egipto • Los últimos faraones",
+      "descripcion": "Los últimos faraones | Los arqueólogos investigan el surgimiento de la última dinastía egipcia de entre las cenizas del imperio de Alejandro Magno. Sus excavaciones revelan de qué manera esta familia consolidó su poder en tierras extranjeras, fusionando las tradiciones faraónicas con sus propias ideas para gobernar más tiempo que cualquier otra dinastía. Al desenterrar templos perdidos, el equipo descubre disputas internas que marcaron el fin de esta gran civilización.",
+      "inicio": "2026-12-17T18:56:00",
+      "fin": "2026-12-17T19:56:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tesorosperdidosdeegipto.jpg"
+    },
+    {
+      "titulo": "Alerta aeropuerto • Parejas sospechosas",
+      "descripcion": "Parejas sospechosas | El Comando Antinarcóticos detiene a dos mujeres que van hacia China en posesión de tres notebooks, que no son lo que parecen, un pasajero que dice haber viajado a Bogotá a conocer a su hija recién nacida levanta las sospechas de los agentes, y dos parejas son descubiertas cuando intentan dejar el país con cápsulas de cocaína líquida ingeridas.",
+      "inicio": "2026-12-17T19:56:00",
+      "fin": "2026-12-17T20:58:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/alertaaeropuerto.jpg"
+    },
+    {
+      "titulo": "Tucci en Italia • Lombardía",
+      "descripcion": "Lombardía | Stanley expone el espíritu pionero del corazón industrial de Italia, donde la cocina y sus ingredientes desafían el pensamiento progresista. Prueba un menú futurista gracias a una granja de la era espacial, saborea nuevos platos en las famosas estaciones de servicio de la región y descubre uno de los ingredientes más caros del mundo que crece a la sombra de una fábrica de acero.",
+      "inicio": "2026-12-17T20:58:00",
+      "fin": "2026-12-17T22:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tuccienitalia.jpg"
+    },
+    {
+      "titulo": "Gordon Ramsay: sabores extremos • Guyana",
+      "descripcion": "Guyana | El chef Ramsay llega a los bosques tropicales de Sudamérica para explorar las raíces culinarias de Guyana. Luego de hacer rappel para bajar de un helicóptero a la jungla, intentará cazar un caimán con sus propias manos, hará pesca de pirañas con una caña de bambú y hará pesca con arco de peces Arowana. Con este arsenal de provisiones de la jungla, se enfrentará a la estrella culinaria local en ascenso Delvin Adams para preparar un banquete para una tribu amerindia del lugar.",
+      "inicio": "2026-12-17T22:00:00",
+      "fin": "2026-12-17T23:01:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/gordonramsaysaboresextremos.jpg"
+    },
+    {
+      "titulo": "Los mejores trenes de la historia • El Bergen de Noruega",
+      "descripcion": "El Bergen de Noruega | La línea ferroviaria de Bergen es un triunfo de la ingeniería contra obstáculos naturales extraordinarios: fiordos, temperaturas gélidas y fauna salvaje.",
+      "inicio": "2026-12-17T23:01:00",
+      "fin": "2026-12-18T00:01:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0702_fallback.jpg"
+    },
+    {
+      "titulo": "Gordon Ramsay: sabores extremos • Salir de Texas",
+      "descripcion": "Salir de Texas | En una exploración de la naturaleza del centro sur de Texas, el chef Ramsay se encuentra con personajes duros y valientes que le enseñan lo que significa pertenecer a ese lugar. Allí, Gordon pastorea ganado con la ayuda de un helicóptero, caza serpientes de cascabel venenosas y, a la noche, va a cazar cerdos salvajes. Finalmente, tendrá que endurecerse para mostrarle a un grupo de lugareños que tiene lo necesario para cocinar en su estado.",
+      "inicio": "2026-12-18T00:01:00",
+      "fin": "2026-12-18T01:05:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/gordonramsaysaboresextremos.jpg"
+    },
+    {
+      "titulo": "Salvajemente famosos • Zachary Quinto en la selva del Panamá",
+      "descripcion": "Zachary Quinto en la selva del Panamá | Bear Grylls y el actor Zachary Quinto deben atravesar una densa jungla panameña antes de que una tormenta toque tierra. Entonces, su aventura comienza con un paseo en helicóptero, para llegar a pie al punto de extracción.",
+      "inicio": "2026-12-18T01:05:00",
+      "fin": "2026-12-18T02:08:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/salvajementefamosos.jpg"
+    },
+    {
+      "titulo": "Mayday: catástrofes aéreas • Caída fatal",
+      "descripcion": "Caída fatal | Momentos después del despegue, un vuelo de carga de Loganair proveniente de Edimburgo, pierde ambos motores y se estrella directamente contra el helado Mar del Norte. Ambos pilotos mueren y los investigadores quedan perplejos. La grabadora de vuelo aporta la primera pista real, ya que los investigadores descubren la conexión misteriosa entre el sistema de deshielo del turbohélice, una tormenta nocturna y una falla catastrófica de los dos motores.",
+      "inicio": "2026-12-18T02:08:00",
+      "fin": "2026-12-18T02:52:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/maydaycatastrofesaereas.jpg"
+    },
+    {
+      "titulo": "Secreto en los océanos • Peligro a bordo",
+      "descripcion": "Peligro a bordo | La despiadada historia de un caballero de la alta sociedad austríaca que colocó una bomba a bordo de un barco para cobrar un seguro multimillonario.",
+      "inicio": "2026-12-18T02:52:00",
+      "fin": "2026-12-18T03:36:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0702_fallback.jpg"
+    },
+    {
+      "titulo": "Solo contra el mundo: Hazen Audel • Leyenda caníbal",
+      "descripcion": "Leyenda caníbal | Hazen Audel se embarca en una misión de interés personal: llegar a una aldea de ex cazadores de cabezas que lo fascina desde su niñez, atravesando pantanos, lagos infestados de cocodrilos y antiguas fronteras tribales para llegar a una zona en donde el canibalismo es ahora solo un recuerdo del pasado. Será un épico viaje de cinco días en el que primero tendrá que sortear un laberinto acuático lleno de criaturas venenosas. Es una zona de malaria y uno de los depredadores más temidos del mundo acecha bajo el agua: el cocodrilo marino. Trata de pescar pacúes, parientes de la piraña, robar huevos de cocodrilo de un nido, y cazar cocodrilos durante la noche. Si sobrevive, tendrá que encontrar el camino a la aldea de ex cazadores de cabezas, que tiene una historia de hostilidad con los extraños.",
+      "inicio": "2026-12-18T03:36:00",
+      "fin": "2026-12-18T04:20:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/solocontraelmundohazenaudel.jpg"
+    },
+    {
+      "titulo": "Alerta aeropuerto • Papá en tres meses",
+      "descripcion": "Papá en tres meses | La policia antidrogas debe descubrir qué es lo que llevan oculto dos mujeres que intentan salir del país con objetos sospechosos adosados a su cuerpo, mientras que los agentes migratorios deben desemascarar las insólitas excusas y verdaderos motivos de viaje de tres extranjeros que intentan ingresar al país.",
+      "inicio": "2026-12-18T04:20:00",
+      "fin": "2026-12-18T05:04:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/alertaaeropuerto.jpg"
+    },
+    {
+      "titulo": "Alerta aeropuerto • Mamá al rescate",
+      "descripcion": "Mamá al rescate | La policía deberá develar los verdaderos motivos de dos pasajeros, en su embarque a Europa. Luego, deben atender el insistente pedido de una turista de que examinen su equipaje. Más tarde, una empleada tendrá que pedir ayuda ante un exótico pasajero.",
+      "inicio": "2026-12-18T05:04:00",
+      "fin": "2026-12-18T05:49:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/alertaaeropuerto.jpg"
+    },
+    {
+      "titulo": "Traficantes • Autopista de alto calibre",
+      "descripcion": "Autopista de alto calibre | Agentes de la Oficina de Investigaciones de Seguridad Nacional se ven envueltos en una persecución a alta velocidad luego de que unos traficantes de armas huyeran del lugar donde se había producido una operación encubierta fallida en St. Louis. La Oficina de Aduanas y Protección Fronteriza de los Estados Unidos detiene un plan de manipulación monetaria luego de que unos hermanos intentaran ocultar dinero para no declararlo. En las instalaciones de correo internacional del aeropuerto JFK, la CBP descubre varios paquetes que contienen narcóticos ilícitos.",
+      "inicio": "2026-12-18T05:49:00",
+      "fin": "2026-12-18T06:33:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0702_fallback.jpg"
+    },
+    {
+      "titulo": "Hacia lo desconocido • El renacer",
+      "descripcion": "El renacer | Al intentar un primer ascenso en el pico más alto del Himalaya aún sin escalar, el legendario escalador Conrad Anker sufre un ataque al corazón a 6000 metros de altura.",
+      "inicio": "2026-12-18T06:33:00",
+      "fin": "2026-12-18T07:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hacialodesconocido.jpg"
+    },
+    {
+      "titulo": "Hacia lo desconocido • Vivir otro día",
+      "descripcion": "Vivir otro día | Mientras filma en las montañas Grand Teton, Wyoming, el alpinista Jimmy Chin se ve atrapado en una avalancha colosal de la cual se supone que nadie debe salir con vida.",
+      "inicio": "2026-12-18T07:00:00",
+      "fin": "2026-12-18T07:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hacialodesconocido.jpg"
+    },
+    {
+      "titulo": "Tesoros perdidos de Egipto • Leyenda de los reyes de las pirámides",
+      "descripcion": "Leyenda de los reyes de las pirámides | Los arqueólogos buscan pistas sobre los misteriosos reyes de la Era de las Pirámides de Egipto. Luego, encuentran los túneles de la Gran Pirámide. Tras desenterrar una nueva tumba de las pirámides, encuentran el antiguo templo del faraón, que quedó perdida durante más de cuatro mil años. Estos acontecimientos, arrojan una nueva mirada sobre el legado de los gobernantes, que fueron los más poderosos de la historia del Antiguo Egipto.",
+      "inicio": "2026-12-18T07:45:00",
+      "fin": "2026-12-18T08:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tesorosperdidosdeegipto.jpg"
+    },
+    {
+      "titulo": "Secreto en los océanos • Las profundidades de Nueva York",
+      "descripcion": "Las profundidades de Nueva York | La última tecnología de sonar revela naufragios nunca vistos. A medida que el agua y la tierra se desvanecen descubrimos un secreto bajo Manhattan, una hazaña de ingeniería.",
+      "inicio": "2026-12-18T08:45:00",
+      "fin": "2026-12-18T09:49:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0702_fallback.jpg"
+    },
+    {
+      "titulo": "Ciudades perdidas con Albert Lin • Nan Madol: la isla perdida del Pacífico",
+      "descripcion": "Nan Madol: la isla perdida del Pacífico | Albert Lin viaja a Micronesia en el corazón del Océano Pacífico para descubrir la antigua ciudad de Nan Madol. Explorará tumbas, templos y sitios sagrados; todo edificado sobre islas creadas por el hombre ahora cubiertas por siglos de jungla. Albert no solo descubrió una ciudad, sino una masa continental que se expande sobre miles de kilómetros.",
+      "inicio": "2026-12-18T09:49:00",
+      "fin": "2026-12-18T10:49:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ciudadesperdidasconalbertlin.jpg"
+    },
+    {
+      "titulo": "Mayday: catástrofes aéreas • Confusión en la pista",
+      "descripcion": "Confusión en la pista | Un DC-9 termina en el extremo erróneo de una pista en Detroit mientras un 727 se aproxima, la horrible colisión mata a ocho personas. Cuando los investigadores profundizan en los antecedentes, se preguntan si los eventos que condujeron al accidente dependen de las personalidades de los pilotos a bordo.",
+      "inicio": "2026-12-18T10:49:00",
+      "fin": "2026-12-18T11:49:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/maydaycatastrofesaereas.jpg"
     }
   ]
 }
