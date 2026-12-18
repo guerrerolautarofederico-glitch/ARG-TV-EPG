@@ -1,292 +1,19 @@
 {
   "actual": {
-    "titulo": "Mi familia católica",
-    "descripcion": "Tomás y Elena enseñan a sus hijos Alex y Sara las vidas de los grandes Santos de la Iglesia católica. Una familia de estos tiempos y la familia católica que cada persona tiene a través de realidad familiar de la Comunión de los Santos.",
-    "inicio": "2026-12-17T11:00:00",
-    "fin": "2026-12-17T11:30:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
+    "titulo": "Misa diaria",
+    "descripcion": "Estreno ║ El santo sacrificio de la misa con los cantos gregorianos de los hermanos franciscanos y la visita de prelados de diversas diócesis que celebran el memorial de la pasión, muerte y resurrección de Cristo.",
+    "inicio": "2026-12-18T10:00:00",
+    "fin": "2026-12-18T11:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/misadiaria.jpg"
   },
   "siguiente": {
-    "titulo": "El rosario de los niños • Misterios luminosos",
-    "descripcion": "Misterios luminosos | Los niños aprenden sobre los misterios luminosos del rosario.",
-    "inicio": "2026-12-17T11:30:00",
-    "fin": "2026-12-17T12:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elrosariodelosninos.jpg"
+    "titulo": "El Vía Crucis de los niños",
+    "descripcion": "Kristin, Eva, Joseph y Enrique recorren las 14 Estaciones de la Pasión y Muerte del Señor Jesús.",
+    "inicio": "2026-12-18T11:00:00",
+    "fin": "2026-12-18T11:30:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
   },
   "lista": [
-    {
-      "titulo": "Mi familia católica",
-      "descripcion": "Tomás y Elena enseñan a sus hijos Alex y Sara las vidas de los grandes Santos de la Iglesia católica. Una familia de estos tiempos y la familia católica que cada persona tiene a través de realidad familiar de la Comunión de los Santos.",
-      "inicio": "2026-12-17T11:00:00",
-      "fin": "2026-12-17T11:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
-    },
-    {
-      "titulo": "El rosario de los niños • Misterios luminosos",
-      "descripcion": "Misterios luminosos | Los niños aprenden sobre los misterios luminosos del rosario.",
-      "inicio": "2026-12-17T11:30:00",
-      "fin": "2026-12-17T12:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elrosariodelosninos.jpg"
-    },
-    {
-      "titulo": "Conozca primero su fe católica • ¿Fue Jesucristo cristiano?",
-      "descripcion": "¿Fue Jesucristo cristiano? | Basada en el famoso libro homónimo del Padre Pedro Núñez, esta serie ofrece respuestas concretas a interrogantes sobre la fe católica que plantean los fieles.",
-      "inicio": "2026-12-17T12:00:00",
-      "fin": "2026-12-17T13:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
-    },
-    {
-      "titulo": "El reino en el interior: El camino de los Padres del Desierto",
-      "descripcion": "Docudrama que presenta la espiritualidad de los Padres del Desierto, los eremitas de la Iglesia católica de los siglos III y IV, cuya vida ascética en el desierto de Egipto sentó las bases del monacato cristiano.",
-      "inicio": "2026-12-17T13:00:00",
-      "fin": "2026-12-17T14:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
-    },
-    {
-      "titulo": "EWTN Noticias",
-      "descripcion": "Noticias católicas del mundo, las actividades del papa y reportajes sobre destacados católicos de Sudamérica y Centroamérica.",
-      "inicio": "2026-12-17T14:00:00",
-      "fin": "2026-12-17T14:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
-    },
-    {
-      "titulo": "Mujeres en la Biblia",
-      "descripcion": "El papel de las mujeres en la historia de la salvación. A través de figuras como Eva, María, Ester y muchas más, se revelan sus luchas, virtudes y fe inquebrantable. Descubre cómo fueron protagonistas del plan de Dios desde su humanidad y compromiso.",
-      "inicio": "2026-12-17T14:30:00",
-      "fin": "2026-12-17T15:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mujeresenlabiblia.jpg"
-    },
-    {
-      "titulo": "La coronilla de la Divina Misericordia cantada",
-      "descripcion": "Una versión contemporánea de La coronilla de la Divina Misericordia, que pide la misericordia de Dios para todo el mundo.",
-      "inicio": "2026-12-17T15:00:00",
-      "fin": "2026-12-17T15:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lacoronilladeladivinamisericordiacantada.jpg"
-    },
-    {
-      "titulo": "Misa diaria",
-      "descripcion": "El santo sacrificio de la misa con los cantos gregorianos de los hermanos franciscanos y la visita de prelados de diversas diócesis que celebran el memorial de la pasión, muerte y resurrección de Cristo.",
-      "inicio": "2026-12-17T15:30:00",
-      "fin": "2026-12-17T16:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/misadiaria.jpg"
-    },
-    {
-      "titulo": "Letanía al santísimo sacramento",
-      "descripcion": "Una mirada a la Letanía al santísimo sacramento y otros acontecimientos religiosos.",
-      "inicio": "2026-12-17T16:30:00",
-      "fin": "2026-12-17T16:50:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/letaniaalsantisimosacramento.jpg"
-    },
-    {
-      "titulo": "Adoración eucarística desde la capilla de EWTN",
-      "descripcion": "Estreno ║ Un momento de oración eucarística.",
-      "inicio": "2026-12-17T16:50:00",
-      "fin": "2026-12-17T17:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
-    },
-    {
-      "titulo": "El Santo Rosario desde Lourdes - Francia",
-      "descripcion": "Oración a la Virgen María con los fieles reunidos en la Gruta de Lourdes, Francia, peregrinación religiosa.",
-      "inicio": "2026-12-17T17:00:00",
-      "fin": "2026-12-17T17:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elsantorosariodesdelourdesfrancia.jpg"
-    },
-    {
-      "titulo": "Podrían ser santos • Alfonso Gallegos",
-      "descripcion": "Alfonso Gallegos | Esta serie presenta la vida de hombres y mujeres de fe en camino a la santidad y en búsqueda de milagros para su canonización. Estas personas de ejemplar virtud heroica hacen pensar si algún día podrían ser santos.",
-      "inicio": "2026-12-17T17:30:00",
-      "fin": "2026-12-17T18:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
-    },
-    {
-      "titulo": "En concierto • Canta Noel, un Concierto de Navidad",
-      "descripcion": "Canta Noel, un Concierto de Navidad | Desde Ottawa, Canadá, la orquesta de las 13 Cuerdas y el Coro las Diecisiete Voces presentan Fantasía con villancicos de Navidad y el oratorio navideño. Villancicos franceses, coro de Niños de la Escuela Secundaria de La Salle.",
-      "inicio": "2026-12-17T18:00:00",
-      "fin": "2026-12-17T19:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enconcierto.jpg"
-    },
-    {
-      "titulo": "Sacerdote, regalo de Dios para el mundo",
-      "descripcion": "Celebración del sacerdocio y su misión pastoral.",
-      "inicio": "2026-12-17T19:15:00",
-      "fin": "2026-12-17T19:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
-    },
-    {
-      "titulo": "Imitar a María",
-      "descripcion": "El fundador de la Asociación Franciscana de María en España explica en la vocación de imitar a María, una de las devociones de mayor arraigo e identificación cultural espiritual iberoamericana.",
-      "inicio": "2026-12-17T19:30:00",
-      "fin": "2026-12-17T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/imitaramaria.jpg"
-    },
-    {
-      "titulo": "Donde Dios llora • La labor social de la iglesia en la República Centro Africana",
-      "descripcion": "La labor social de la iglesia en la República Centro Africana | El sufrimiento actual de los cristianos en lugares donde no pueden vivir plenamente su fe, debido a restricciones políticas, sociales y económicas.",
-      "inicio": "2026-12-17T20:00:00",
-      "fin": "2026-12-17T20:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/dondediosllora.jpg"
-    },
-    {
-      "titulo": "Creados para amar",
-      "descripcion": "Abordando diferencias entre hombre y mujer, comunicación de la pareja, fidelidad, la familia extendida, el sexo en el matrimonio, el perdón, las finanzas, los hijos y muchos aspectos más de la relación conyugal que indican fueron creados para amar.",
-      "inicio": "2026-12-17T20:30:00",
-      "fin": "2026-12-17T21:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
-    },
-    {
-      "titulo": "EWTN Noticias",
-      "descripcion": "Noticias católicas del mundo, las actividades del papa y reportajes sobre destacados católicos de Sudamérica y Centroamérica.",
-      "inicio": "2026-12-17T21:00:00",
-      "fin": "2026-12-17T21:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
-    },
-    {
-      "titulo": "Podrían ser santos • Alfonso Gallegos",
-      "descripcion": "Alfonso Gallegos | Esta serie presenta la vida de hombres y mujeres de fe en camino a la santidad y en búsqueda de milagros para su canonización. Estas personas de ejemplar virtud heroica hacen pensar si algún día podrían ser santos.",
-      "inicio": "2026-12-17T21:30:00",
-      "fin": "2026-12-17T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
-    },
-    {
-      "titulo": "Perspectiva católica • Maternidad espiritual sacerdotal",
-      "descripcion": "Maternidad espiritual sacerdotal | Un programa que aborda la actualidad del mundo y de la iglesia desde una perspectiva católica.",
-      "inicio": "2026-12-17T22:00:00",
-      "fin": "2026-12-17T23:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/perspectivacatolica.jpg"
-    },
-    {
-      "titulo": "El reino en el interior: El camino de los Padres del Desierto",
-      "descripcion": "Docudrama que presenta la espiritualidad de los Padres del Desierto, los eremitas de la Iglesia católica de los siglos III y IV, cuya vida ascética en el desierto de Egipto sentó las bases del monacato cristiano.",
-      "inicio": "2026-12-17T23:00:00",
-      "fin": "2026-12-18T00:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
-    },
-    {
-      "titulo": "Creados para amar",
-      "descripcion": "Abordando diferencias entre hombre y mujer, comunicación de la pareja, fidelidad, la familia extendida, el sexo en el matrimonio, el perdón, las finanzas, los hijos y muchos aspectos más de la relación conyugal que indican fueron creados para amar.",
-      "inicio": "2026-12-18T00:00:00",
-      "fin": "2026-12-18T00:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
-    },
-    {
-      "titulo": "Imitar a María",
-      "descripcion": "El fundador de la Asociación Franciscana de María en España explica en la vocación de imitar a María, una de las devociones de mayor arraigo e identificación cultural espiritual iberoamericana.",
-      "inicio": "2026-12-18T00:30:00",
-      "fin": "2026-12-18T01:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/imitaramaria.jpg"
-    },
-    {
-      "titulo": "EWTN Noticias",
-      "descripcion": "Noticias católicas del mundo, las actividades del papa y reportajes sobre destacados católicos de Sudamérica y Centroamérica.",
-      "inicio": "2026-12-18T01:00:00",
-      "fin": "2026-12-18T01:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
-    },
-    {
-      "titulo": "Podrían ser santos • Alfonso Gallegos",
-      "descripcion": "Alfonso Gallegos | Esta serie presenta la vida de hombres y mujeres de fe en camino a la santidad y en búsqueda de milagros para su canonización. Estas personas de ejemplar virtud heroica hacen pensar si algún día podrían ser santos.",
-      "inicio": "2026-12-18T01:30:00",
-      "fin": "2026-12-18T02:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
-    },
-    {
-      "titulo": "Vía Crucis",
-      "descripcion": "La pasión y muerte de Cristo acompañan e ilustran el rezo de esta oración cristiana.",
-      "inicio": "2026-12-18T02:00:00",
-      "fin": "2026-12-18T02:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/viacrucis.jpg"
-    },
-    {
-      "titulo": "Santo Rosario • Misterios Dolorosos",
-      "descripcion": "Misterios Dolorosos | En los Misterios Dolorosos se medita sobre la vida de Jesús desde la Oración de Jesús en el Huerto de Getsemaní hasta su Muerte y Crucifixión.",
-      "inicio": "2026-12-18T02:30:00",
-      "fin": "2026-12-18T03:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/santorosario.jpg"
-    },
-    {
-      "titulo": "Perspectiva católica • Maternidad espiritual sacerdotal",
-      "descripcion": "Maternidad espiritual sacerdotal | Un programa que aborda la actualidad del mundo y de la iglesia desde una perspectiva católica.",
-      "inicio": "2026-12-18T03:00:00",
-      "fin": "2026-12-18T04:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/perspectivacatolica.jpg"
-    },
-    {
-      "titulo": "En la herida está la misión",
-      "descripcion": "Tres mujeres conversan sobre las heridas que afectan la vida y sobre cómo poderlas sanar a través de la fe y la psicología.",
-      "inicio": "2026-12-18T04:00:00",
-      "fin": "2026-12-18T04:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
-    },
-    {
-      "titulo": "Imitar a María",
-      "descripcion": "El fundador de la Asociación Franciscana de María en España explica en la vocación de imitar a María, una de las devociones de mayor arraigo e identificación cultural espiritual iberoamericana.",
-      "inicio": "2026-12-18T04:30:00",
-      "fin": "2026-12-18T05:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/imitaramaria.jpg"
-    },
-    {
-      "titulo": "EWTN Noticias",
-      "descripcion": "Noticias católicas del mundo, las actividades del papa y reportajes sobre destacados católicos de Sudamérica y Centroamérica.",
-      "inicio": "2026-12-18T05:00:00",
-      "fin": "2026-12-18T05:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
-    },
-    {
-      "titulo": "Podrían ser santos • Montse Grases",
-      "descripcion": "Montse Grases | Esta serie presenta la vida de hombres y mujeres de fe en camino a la santidad y en búsqueda de milagros para su canonización. Estas personas de ejemplar virtud heroica hacen pensar si algún día podrían ser santos.",
-      "inicio": "2026-12-18T05:30:00",
-      "fin": "2026-12-18T06:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
-    },
-    {
-      "titulo": "Lo mejor de la Madre Angélica • Br. Owen Sadlier",
-      "descripcion": "Br. Owen Sadlier | La madre Angélica da consejos útiles utilizando un lenguaje sencillo impregnado de buen humor.",
-      "inicio": "2026-12-18T06:00:00",
-      "fin": "2026-12-18T07:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lamadreangelica.jpg"
-    },
-    {
-      "titulo": "Perspectiva católica • Maternidad espiritual sacerdotal",
-      "descripcion": "Maternidad espiritual sacerdotal | Un programa que aborda la actualidad del mundo y de la iglesia desde una perspectiva católica.",
-      "inicio": "2026-12-18T07:00:00",
-      "fin": "2026-12-18T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/perspectivacatolica.jpg"
-    },
-    {
-      "titulo": "En la herida está la misión",
-      "descripcion": "Tres mujeres conversan sobre las heridas que afectan la vida y sobre cómo poderlas sanar a través de la fe y la psicología.",
-      "inicio": "2026-12-18T08:00:00",
-      "fin": "2026-12-18T08:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
-    },
-    {
-      "titulo": "Vía Crucis",
-      "descripcion": "La pasión y muerte de Cristo acompañan e ilustran el rezo de esta oración cristiana.",
-      "inicio": "2026-12-18T08:30:00",
-      "fin": "2026-12-18T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/viacrucis.jpg"
-    },
-    {
-      "titulo": "Santo Rosario • Misterios Dolorosos",
-      "descripcion": "Misterios Dolorosos | En los Misterios Dolorosos se medita sobre la vida de Jesús desde la Oración de Jesús en el Huerto de Getsemaní hasta su Muerte y Crucifixión.",
-      "inicio": "2026-12-18T09:00:00",
-      "fin": "2026-12-18T09:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/santorosario.jpg"
-    },
-    {
-      "titulo": "Coronilla de la Divina Misericordia - Latinoamérica",
-      "descripcion": "El Padre Luis Eduardo Rodríguez Rodríguez, nos lleva por un viaje alrededor de toda Latinoamérica, rezando la Divina Misericordia.",
-      "inicio": "2026-12-18T09:30:00",
-      "fin": "2026-12-18T09:50:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/coronilladeladivinamisericordialatinoamerica.jpg"
-    },
-    {
-      "titulo": "Letanía al Sagrado Corazón de Jesús",
-      "descripcion": "Una mirada a la Letanía al Sagrado Corazón de Jesús y otros acontecimientos religiosos.",
-      "inicio": "2026-12-18T09:50:00",
-      "fin": "2026-12-18T10:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/letaniaalsagradocorazondejesus.jpg"
-    },
     {
       "titulo": "Misa diaria",
       "descripcion": "Estreno ║ El santo sacrificio de la misa con los cantos gregorianos de los hermanos franciscanos y la visita de prelados de diversas diócesis que celebran el memorial de la pasión, muerte y resurrección de Cristo.",
@@ -300,6 +27,300 @@
       "inicio": "2026-12-18T11:00:00",
       "fin": "2026-12-18T11:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
+    },
+    {
+      "titulo": "El rosario de los niños • Misterios dolorosos",
+      "descripcion": "Misterios dolorosos | Un vistazo a los acontecimientos de la pasión de Jesús de una manera que los niños puedan entender e inspirarse.",
+      "inicio": "2026-12-18T11:30:00",
+      "fin": "2026-12-18T12:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elrosariodelosninos.jpg"
+    },
+    {
+      "titulo": "Perspectiva católica • Maternidad espiritual sacerdotal",
+      "descripcion": "Maternidad espiritual sacerdotal | Un programa que aborda la actualidad del mundo y de la iglesia desde una perspectiva católica.",
+      "inicio": "2026-12-18T12:00:00",
+      "fin": "2026-12-18T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/perspectivacatolica.jpg"
+    },
+    {
+      "titulo": "La misericordia y el perdón • Mi misión en la vida",
+      "descripcion": "Mi misión en la vida | Un espacio para hablar sobre las enseñanzas de Dios.",
+      "inicio": "2026-12-18T13:00:00",
+      "fin": "2026-12-18T13:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
+    },
+    {
+      "titulo": "Un camino de esperanza",
+      "descripcion": "La serie, producida en la Diócesis de San Isidro, Argentina, con el equipo del Tribunal Diocesano, trata sobre el proceso de nulidad matrimonial y el enfoque pastoral que se ha convertido en un referente para las diócesis de todo el mundo.",
+      "inicio": "2026-12-18T13:30:00",
+      "fin": "2026-12-18T14:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
+    },
+    {
+      "titulo": "EWTN Noticias",
+      "descripcion": "Noticias católicas del mundo, las actividades del papa y reportajes sobre destacados católicos de Sudamérica y Centroamérica.",
+      "inicio": "2026-12-18T14:00:00",
+      "fin": "2026-12-18T14:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
+    },
+    {
+      "titulo": "Vía Crucis",
+      "descripcion": "La pasión y muerte de Cristo acompañan e ilustran el rezo de esta oración cristiana.",
+      "inicio": "2026-12-18T14:30:00",
+      "fin": "2026-12-18T15:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/viacrucis.jpg"
+    },
+    {
+      "titulo": "Coronilla de la Divina Misericordia",
+      "descripcion": "El rezo de la oración inspirada por Nuestro Señor a Santa Faustina, para implorar a su Corazón Misericordioso.",
+      "inicio": "2026-12-18T15:00:00",
+      "fin": "2026-12-18T15:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/coronilladeladivinamisericordia.jpg"
+    },
+    {
+      "titulo": "Misa diaria",
+      "descripcion": "El santo sacrificio de la misa con los cantos gregorianos de los hermanos franciscanos y la visita de prelados de diversas diócesis que celebran el memorial de la pasión, muerte y resurrección de Cristo.",
+      "inicio": "2026-12-18T15:30:00",
+      "fin": "2026-12-18T16:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/misadiaria.jpg"
+    },
+    {
+      "titulo": "Letanía al Sagrado Corazón de Jesús",
+      "descripcion": "Una mirada a la Letanía al Sagrado Corazón de Jesús y otros acontecimientos religiosos.",
+      "inicio": "2026-12-18T16:30:00",
+      "fin": "2026-12-18T16:50:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/letaniaalsagradocorazondejesus.jpg"
+    },
+    {
+      "titulo": "Adoración eucarística desde la capilla de EWTN",
+      "descripcion": "Estreno ║ Un momento de oración eucarística.",
+      "inicio": "2026-12-18T16:50:00",
+      "fin": "2026-12-18T17:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
+    },
+    {
+      "titulo": "El Santo Rosario desde Lourdes - Francia",
+      "descripcion": "Oración a la Virgen María con los fieles reunidos en la Gruta de Lourdes, Francia, peregrinación religiosa.",
+      "inicio": "2026-12-18T17:00:00",
+      "fin": "2026-12-18T17:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elsantorosariodesdelourdesfrancia.jpg"
+    },
+    {
+      "titulo": "Podrían ser santos • Montse Grases",
+      "descripcion": "Montse Grases | Esta serie presenta la vida de hombres y mujeres de fe en camino a la santidad y en búsqueda de milagros para su canonización. Estas personas de ejemplar virtud heroica hacen pensar si algún día podrían ser santos.",
+      "inicio": "2026-12-18T17:30:00",
+      "fin": "2026-12-18T18:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
+    },
+    {
+      "titulo": "Lo mejor de la Madre Angélica • Br. Owen Sadlier",
+      "descripcion": "Br. Owen Sadlier | La madre Angélica da consejos útiles utilizando un lenguaje sencillo impregnado de buen humor.",
+      "inicio": "2026-12-18T18:00:00",
+      "fin": "2026-12-18T19:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lamadreangelica.jpg"
+    },
+    {
+      "titulo": "En la herida está la misión",
+      "descripcion": "Tres mujeres conversan sobre las heridas que afectan la vida y sobre cómo poderlas sanar a través de la fe y la psicología.",
+      "inicio": "2026-12-18T19:00:00",
+      "fin": "2026-12-18T19:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
+    },
+    {
+      "titulo": "Imitar a María",
+      "descripcion": "El fundador de la Asociación Franciscana de María en España explica en la vocación de imitar a María, una de las devociones de mayor arraigo e identificación cultural espiritual iberoamericana.",
+      "inicio": "2026-12-18T19:30:00",
+      "fin": "2026-12-18T20:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/imitaramaria.jpg"
+    },
+    {
+      "titulo": "La misericordia y el perdón • Mi misión en la vida",
+      "descripcion": "Mi misión en la vida | Un espacio para hablar sobre las enseñanzas de Dios.",
+      "inicio": "2026-12-18T20:00:00",
+      "fin": "2026-12-18T20:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
+    },
+    {
+      "titulo": "Un camino de esperanza",
+      "descripcion": "La serie, producida en la Diócesis de San Isidro, Argentina, con el equipo del Tribunal Diocesano, trata sobre el proceso de nulidad matrimonial y el enfoque pastoral que se ha convertido en un referente para las diócesis de todo el mundo.",
+      "inicio": "2026-12-18T20:30:00",
+      "fin": "2026-12-18T21:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
+    },
+    {
+      "titulo": "EWTN Noticias",
+      "descripcion": "Noticias católicas del mundo, las actividades del papa y reportajes sobre destacados católicos de Sudamérica y Centroamérica.",
+      "inicio": "2026-12-18T21:00:00",
+      "fin": "2026-12-18T21:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
+    },
+    {
+      "titulo": "Podrían ser santos • Montse Grases",
+      "descripcion": "Montse Grases | Esta serie presenta la vida de hombres y mujeres de fe en camino a la santidad y en búsqueda de milagros para su canonización. Estas personas de ejemplar virtud heroica hacen pensar si algún día podrían ser santos.",
+      "inicio": "2026-12-18T21:30:00",
+      "fin": "2026-12-18T22:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
+    },
+    {
+      "titulo": "Informe provida • Frutos de la sanación postaborto",
+      "descripcion": "Frutos de la sanación postaborto | Se aborda el impacto emocional que deja el aborto en la vida de quienes lo han vivido, ofreciendo una mirada de fe y esperanza sobre la importancia de reconocer las heridas, buscar acompañamiento y abrirse al camino de sanación.",
+      "inicio": "2026-12-18T22:00:00",
+      "fin": "2026-12-18T22:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
+    },
+    {
+      "titulo": "De dos en dos • Reglas 5 y 6 de los ejercicios espirituales",
+      "descripcion": "Reglas 5 y 6 de los ejercicios espirituales | Si todo parece desmoronarse, ¿cómo puedes mantenerte firme? Descubre las reglas 5 y 6 de San Ignacio de Loyola, que te guían para no hacer cambios impulsivos y fortalecer tu espíritu en los momentos difíciles.",
+      "inicio": "2026-12-18T22:30:00",
+      "fin": "2026-12-18T23:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
+    },
+    {
+      "titulo": "Lo mejor de la Madre Angélica • Br. Owen Sadlier",
+      "descripcion": "Br. Owen Sadlier | La madre Angélica da consejos útiles utilizando un lenguaje sencillo impregnado de buen humor.",
+      "inicio": "2026-12-18T23:00:00",
+      "fin": "2026-12-19T00:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lamadreangelica.jpg"
+    },
+    {
+      "titulo": "En la herida está la misión",
+      "descripcion": "Tres mujeres conversan sobre las heridas que afectan la vida y sobre cómo poderlas sanar a través de la fe y la psicología.",
+      "inicio": "2026-12-19T00:00:00",
+      "fin": "2026-12-19T00:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
+    },
+    {
+      "titulo": "Imitar a María",
+      "descripcion": "El fundador de la Asociación Franciscana de María en España explica en la vocación de imitar a María, una de las devociones de mayor arraigo e identificación cultural espiritual iberoamericana.",
+      "inicio": "2026-12-19T00:30:00",
+      "fin": "2026-12-19T01:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/imitaramaria.jpg"
+    },
+    {
+      "titulo": "EWTN Noticias",
+      "descripcion": "Noticias católicas del mundo, las actividades del papa y reportajes sobre destacados católicos de Sudamérica y Centroamérica.",
+      "inicio": "2026-12-19T01:00:00",
+      "fin": "2026-12-19T01:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
+    },
+    {
+      "titulo": "Podrían ser santos • Montse Grases",
+      "descripcion": "Montse Grases | Esta serie presenta la vida de hombres y mujeres de fe en camino a la santidad y en búsqueda de milagros para su canonización. Estas personas de ejemplar virtud heroica hacen pensar si algún día podrían ser santos.",
+      "inicio": "2026-12-19T01:30:00",
+      "fin": "2026-12-19T02:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
+    },
+    {
+      "titulo": "Kerigma de amor • El Espíritu Santo en nosotros",
+      "descripcion": "El Espíritu Santo en nosotros | Programa religioso que trata temas de orientación espiritual, dirigido a la comunidad católica.",
+      "inicio": "2026-12-19T02:00:00",
+      "fin": "2026-12-19T02:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
+    },
+    {
+      "titulo": "Santo Rosario • Misterios Gozosos",
+      "descripcion": "Misterios Gozosos | En los Misterios Gozosos, se medita sobre la vida de Jesús desde la anunciación-encarnación hasta la alegría del encuentro del Niño Jesús que se había perdido en el templo.",
+      "inicio": "2026-12-19T02:30:00",
+      "fin": "2026-12-19T03:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/santorosario.jpg"
+    },
+    {
+      "titulo": "Canta y no llores • Grillex - Ali",
+      "descripcion": "Grillex - Ali | Un encuentro en profundidad con la música y la espiritualidad, con la participación de lo más destacado de México, Panamá, Guatemala y Costa Rica.",
+      "inicio": "2026-12-19T03:00:00",
+      "fin": "2026-12-19T04:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cantaynollores.jpg"
+    },
+    {
+      "titulo": "Cenáculos en familia • Dadnos hoy nuestro pan de cada día",
+      "descripcion": "Dadnos hoy nuestro pan de cada día | La familia Vega Henao muestra cómo la oración y el Santo Rosario transformaron su hogar, a través del perdón, la unidad y la esperanza, y fortaleciendo los lazos familiares frente a las dificultades.",
+      "inicio": "2026-12-19T04:00:00",
+      "fin": "2026-12-19T04:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
+    },
+    {
+      "titulo": "Ni AM, ni FM, ni Mp3 • Padres presentes, pero ausentes",
+      "descripcion": "Padres presentes, pero ausentes | Boris Nájera y Silvia Quinteros no fueron siempre los óptimos padres para sus hijos. Con su testimonio recuerdan la importancia de la presencia completa de los padres en la vida de los hijos.",
+      "inicio": "2026-12-19T04:30:00",
+      "fin": "2026-12-19T05:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
+    },
+    {
+      "titulo": "Un camino de esperanza",
+      "descripcion": "La serie, producida en la Diócesis de San Isidro, Argentina, con el equipo del Tribunal Diocesano, trata sobre el proceso de nulidad matrimonial y el enfoque pastoral que se ha convertido en un referente para las diócesis de todo el mundo.",
+      "inicio": "2026-12-19T05:00:00",
+      "fin": "2026-12-19T05:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
+    },
+    {
+      "titulo": "Cocina franciscana • Crema de alcachofas",
+      "descripcion": "Crema de alcachofas | Fray Ángel lleva más de una década dedicándose a la cocina en el Monasterio del Santo Espíritu de Gilet, en Valencia, y desde allí prepara recetas tradicionales de la gastronomía española.",
+      "inicio": "2026-12-19T05:30:00",
+      "fin": "2026-12-19T06:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
+    },
+    {
+      "titulo": "Clásicos católicos: Madre Angélica presenta • It Takes a Saint",
+      "descripcion": "It Takes a Saint | Una explicación de cómo le cuesta a un santo vivir con un santo.",
+      "inicio": "2026-12-19T06:00:00",
+      "fin": "2026-12-19T06:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/clasicoscatolicosmadreangelicapresenta.jpg"
+    },
+    {
+      "titulo": "Clásicos católicos: viviendo las Escrituras • Living the Scriptures: Mark 9",
+      "descripcion": "Living the Scriptures: Mark 9 | Jesucristo sana cuando el creyente es sincero y demuestra humildad.",
+      "inicio": "2026-12-19T06:30:00",
+      "fin": "2026-12-19T07:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/clasicoscatolicosviviendolasescrituras.jpg"
+    },
+    {
+      "titulo": "En concierto • Canta Noel, un Concierto de Navidad",
+      "descripcion": "Canta Noel, un Concierto de Navidad | Desde Ottawa, Canadá, la orquesta de las 13 Cuerdas y el Coro las Diecisiete Voces presentan Fantasía con villancicos de Navidad y el oratorio navideño. Villancicos franceses, coro de Niños de la Escuela Secundaria de La Salle.",
+      "inicio": "2026-12-19T07:00:00",
+      "fin": "2026-12-19T08:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enconcierto.jpg"
+    },
+    {
+      "titulo": "Sacerdote, regalo de Dios para el mundo",
+      "descripcion": "Celebración del sacerdocio y su misión pastoral.",
+      "inicio": "2026-12-19T08:15:00",
+      "fin": "2026-12-19T08:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0625_fallback.jpg"
+    },
+    {
+      "titulo": "Explora con El cazador de milagros • Paris",
+      "descripcion": "Paris | Michael O'Neill viaja a París, donde la Virgen María se apareció frente a Santa Catalina Labouré en 1830, dando lugar a la medalla católica más famosa, la Medalla Milagrosa.",
+      "inicio": "2026-12-19T08:30:00",
+      "fin": "2026-12-19T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/exploraconelcazadordemilagros.jpg"
+    },
+    {
+      "titulo": "Santo Rosario • Misterios Gozosos",
+      "descripcion": "Misterios Gozosos | En los Misterios Gozosos, se medita sobre la vida de Jesús desde la anunciación-encarnación hasta la alegría del encuentro del Niño Jesús que se había perdido en el templo.",
+      "inicio": "2026-12-19T09:00:00",
+      "fin": "2026-12-19T09:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/santorosario.jpg"
+    },
+    {
+      "titulo": "Coronilla de la Divina Misericordia - Latinoamérica",
+      "descripcion": "El Padre Luis Eduardo Rodríguez Rodríguez, nos lleva por un viaje alrededor de toda Latinoamérica, rezando la Divina Misericordia.",
+      "inicio": "2026-12-19T09:30:00",
+      "fin": "2026-12-19T09:50:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/coronilladeladivinamisericordialatinoamerica.jpg"
+    },
+    {
+      "titulo": "Letanía a la bendita Virgen María",
+      "descripcion": "Una mirada a la Letanía a la bendita Virgen María y otros acontecimientos religiosos.",
+      "inicio": "2026-12-19T09:50:00",
+      "fin": "2026-12-19T10:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/letaniaalabenditavirgenmaria.jpg"
+    },
+    {
+      "titulo": "Misa diaria",
+      "descripcion": "Estreno ║ El santo sacrificio de la misa con los cantos gregorianos de los hermanos franciscanos y la visita de prelados de diversas diócesis que celebran el memorial de la pasión, muerte y resurrección de Cristo.",
+      "inicio": "2026-12-19T10:00:00",
+      "fin": "2026-12-19T11:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/misadiaria.jpg"
     }
   ]
 }
