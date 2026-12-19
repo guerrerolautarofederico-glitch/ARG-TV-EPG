@@ -1,215 +1,19 @@
 {
   "actual": {
-    "titulo": "¡Despierta América!",
-    "descripcion": "Estreno ║ Revista matutina con noticias, temas de actualidad, reportajes de farándula, música e información práctica.",
-    "inicio": "2026-12-18T09:00:00",
-    "fin": "2026-12-18T13:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/despiertaamerica.jpg"
+    "titulo": "Atención, atención • Animales diferentes",
+    "descripcion": "Animales diferentes | Se presentan los diferentes animales domésticos, salvajes y de granja que existen.",
+    "inicio": "2026-12-19T10:00:00",
+    "fin": "2026-12-19T10:30:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/atencionatencion.jpg"
   },
   "siguiente": {
-    "titulo": "Como dice el dicho • Bueno es lo bueno, pero no demasiado",
-    "descripcion": "Bueno es lo bueno, pero no demasiado | Laura, obsesionada con su físico y en su lucha por bajar de peso, comienza a tomar bebidas deportivas para llegar a su peso ideal, sin pensar en las consecuencias que esto puede causarle a su cuerpo.",
-    "inicio": "2026-12-18T13:00:00",
-    "fin": "2026-12-18T14:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/comodiceeldicho.jpg"
+    "titulo": "Atención, atención • Buen viaje",
+    "descripcion": "Buen viaje | En este episodio, los niños aprenden sobre las partes del cuerpo.",
+    "inicio": "2026-12-19T10:30:00",
+    "fin": "2026-12-19T11:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/atencionatencion.jpg"
   },
   "lista": [
-    {
-      "titulo": "¡Despierta América!",
-      "descripcion": "Estreno ║ Revista matutina con noticias, temas de actualidad, reportajes de farándula, música e información práctica.",
-      "inicio": "2026-12-18T09:00:00",
-      "fin": "2026-12-18T13:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/despiertaamerica.jpg"
-    },
-    {
-      "titulo": "Como dice el dicho • Bueno es lo bueno, pero no demasiado",
-      "descripcion": "Bueno es lo bueno, pero no demasiado | Laura, obsesionada con su físico y en su lucha por bajar de peso, comienza a tomar bebidas deportivas para llegar a su peso ideal, sin pensar en las consecuencias que esto puede causarle a su cuerpo.",
-      "inicio": "2026-12-18T13:00:00",
-      "fin": "2026-12-18T14:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/comodiceeldicho.jpg"
-    },
-    {
-      "titulo": "Noticiero N+ Univision: Edición digital",
-      "descripcion": "Estreno ║ Noticiero que transmite los hechos mundiales relevantes para la comunidad hispana. Presentado por jóvenes periodistas en un ambiente informal.",
-      "inicio": "2026-12-18T14:00:00",
-      "fin": "2026-12-18T14:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0616_fallback.jpg"
-    },
-    {
-      "titulo": "Vecinos • Prueba de embarazo",
-      "descripcion": "Prueba de embarazo | Alejandra descubre que está embarazada, no saben cómo lo tomará la familia. Chris y su pareja han decidido adoptar a un bebé.",
-      "inicio": "2026-12-18T14:30:00",
-      "fin": "2026-12-18T15:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/vecinos.jpg"
-    },
-    {
-      "titulo": "¡Siéntese quien pueda!",
-      "descripcion": "Estreno ║ T4 E250 | Una serie de panelistas destacados del mundo de la prensa de espectáculos participan en un reality entre ellos mientras se desarrolla el programa.",
-      "inicio": "2026-12-18T15:00:00",
-      "fin": "2026-12-18T17:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sientesequienpueda.jpg"
-    },
-    {
-      "titulo": "Desiguales",
-      "descripcion": "Estreno ║ T3 E247 | Cinco mujeres de diferentes generaciones, estilos, nacionalidades y culturas entrelazan sus experiencias de vida ofreciendo una perspectiva única y multifacética sobre temas femeninos y de actualidad.",
-      "inicio": "2026-12-18T17:00:00",
-      "fin": "2026-12-18T18:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/desiguales.jpg"
-    },
-    {
-      "titulo": "El gordo y la flaca",
-      "descripcion": "Estreno ║ Un programa dedicado a los chismes, noticias y entrevistas con estrellas del mundo del show.",
-      "inicio": "2026-12-18T18:00:00",
-      "fin": "2026-12-18T19:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elgordoylaflaca.jpg"
-    },
-    {
-      "titulo": "Primer impacto",
-      "descripcion": "Estreno ║ Una revista que cubre las noticias de última hora y las más impactantes. Un gran equipo de periodistas ofrece completos informes del país y del mundo. El programa también cuenta con dos segmentos de salud semanales.",
-      "inicio": "2026-12-18T19:00:00",
-      "fin": "2026-12-18T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/primerimpacto.jpg"
-    },
-    {
-      "titulo": "Noticiero N+ Univision: Edición digital",
-      "descripcion": "Noticiero que transmite los hechos mundiales relevantes para la comunidad hispana. Presentado por jóvenes periodistas en un ambiente informal.",
-      "inicio": "2026-12-18T20:00:00",
-      "fin": "2026-12-18T20:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0616_fallback.jpg"
-    },
-    {
-      "titulo": "Noticiero N+ Univision",
-      "descripcion": "Estreno ║ El noticiero transmite los acontecimientos mundiales que son de interés público para la comunidad hispana desde su sede en Florida e incluye reportajes de la política, el clima, los deportes, la educación, la inmigración, entre otros.",
-      "inicio": "2026-12-18T20:30:00",
-      "fin": "2026-12-18T21:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0616_fallback.jpg"
-    },
-    {
-      "titulo": "La rosa de Guadalupe • Comentarios para el bien",
-      "descripcion": "Estreno ║ Comentarios para el bien | Rocío consigue su primer papel antagónico y está dispuesta a despegar su carrera como actriz. Sin embargo, Cristal, su compañera de cuarto, le quita el papel, y los comentarios en redes sociales la orillan a atentar contra su vida. ¿Qué tan lejos llegará Rocío por ganar fama?",
-      "inicio": "2026-12-18T21:00:00",
-      "fin": "2026-12-18T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/larosadeguadalupe.jpg"
-    },
-    {
-      "titulo": "Sabor a ti, entre historias y secretos • El robo perfecto",
-      "descripcion": "Estreno ║ El robo perfecto | Tomás sigue presionando a Javier. Max distrae a Vicente y Tomás a Moncho mientras Javier se lleva el vino. El Padre Pedro llega con Mabel a Querétaro para buscar a Conchita. Tamara necesita un trasplante. Salvador salva a Conchita de Shacky.",
-      "inicio": "2026-12-18T22:00:00",
-      "fin": "2026-12-18T23:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/saboratientrehistoriasysecretos.jpg"
-    },
-    {
-      "titulo": "Tierra de amor y coraje",
-      "descripcion": "Estreno ║ T1 E67 | Estrella piensa que la forma en la que puede lastimar a Rogelio es perjudicando a Clara. Por su parte, Lalo y Rita al fin se dan una oportunidad para estar juntos y sus hermanos lo celebran.",
-      "inicio": "2026-12-18T23:00:00",
-      "fin": "2026-12-19T00:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tierradeamorycoraje.jpg"
-    },
-    {
-      "titulo": "Infinito amor • Mi debilidad",
-      "descripcion": "Estreno ║ Mi debilidad | El plan de Amanda no funciona, por lo que decide encontrar una debilidad de Ariel. Además, Cristina recoge los resultados de la prueba de ADN.",
-      "inicio": "2026-12-19T00:00:00",
-      "fin": "2026-12-19T01:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/infinitoamor.jpg"
-    },
-    {
-      "titulo": "Noticiero N+ Univision",
-      "descripcion": "El noticiero transmite los acontecimientos mundiales que son de interés público para la comunidad hispana desde su sede en Florida e incluye reportajes de la política, el clima, los deportes, la educación, la inmigración, entre otros.",
-      "inicio": "2026-12-19T01:00:00",
-      "fin": "2026-12-19T01:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0616_fallback.jpg"
-    },
-    {
-      "titulo": "Sabor de mañana",
-      "descripcion": "Estreno ║ Un adelanto de lo que va a pasar en Despierta América, El Gordo y La Flaca y Primer Impacto.",
-      "inicio": "2026-12-19T01:30:00",
-      "fin": "2026-12-19T01:35:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sabordemanana.jpg"
-    },
-    {
-      "titulo": "Noticiero N+ Univision: Edición nocturna",
-      "descripcion": "Estreno ║ Un repaso de las noticias ocurridas hasta el final el día. Tiene la información completa de las noticias de último minuto y registra con las cámaras desde el lugar de los hechos para que la audiencia quede bien informada antes de terminar el día.",
-      "inicio": "2026-12-19T01:35:00",
-      "fin": "2026-12-19T02:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0616_fallback.jpg"
-    },
-    {
-      "titulo": "Contacto deportivo",
-      "descripcion": "Estreno ║ El destino obligado de los amantes del deporte para estar al día con las noticias más importantes y los partidos más destacados de todos los principales deportes.",
-      "inicio": "2026-12-19T02:00:00",
-      "fin": "2026-12-19T03:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/contactodeportivo.jpg"
-    },
-    {
-      "titulo": "Triunfo del amor • Irresponsabilidad",
-      "descripcion": "Irresponsabilidad | Pedro logra cubrir a Osvaldo diciéndole a Victoria que está grabando fuera de la ciudad. Max y María dan un paseo romántico por la playa y tienen una noche llena de pasión. Fer y Fede beben demasiado y tienen un terrible accidente automovilístico.",
-      "inicio": "2026-12-19T03:00:00",
-      "fin": "2026-12-19T04:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/triunfodelamor.jpg"
-    },
-    {
-      "titulo": "Como dice el dicho • Bueno es lo bueno, pero no demasiado",
-      "descripcion": "Bueno es lo bueno, pero no demasiado | Laura, obsesionada con su físico y en su lucha por bajar de peso, comienza a tomar bebidas deportivas para llegar a su peso ideal, sin pensar en las consecuencias que esto puede causarle a su cuerpo.",
-      "inicio": "2026-12-19T04:00:00",
-      "fin": "2026-12-19T05:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/comodiceeldicho.jpg"
-    },
-    {
-      "titulo": "La rosa de Guadalupe • El valor de la dignidad",
-      "descripcion": "El valor de la dignidad | Tania envidia la vida de lujos de Perla y está dispuesta a todo para tenerla, por eso deja a un lado su dignidad para conseguir dinero, pero pronto descubre las consecuencias de su error.",
-      "inicio": "2026-12-19T05:00:00",
-      "fin": "2026-12-19T06:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/larosadeguadalupe.jpg"
-    },
-    {
-      "titulo": "Vecinos • Viaje a Canadá",
-      "descripcion": "Viaje a Canadá | Frankie consigue por error un maletín con secretos íntimos de Eugenio Derbez y Alessandra Rosaldo y decide chantajearlo para obligarlo a que le compre sus guiones.",
-      "inicio": "2026-12-19T06:00:00",
-      "fin": "2026-12-19T06:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/vecinos.jpg"
-    },
-    {
-      "titulo": "La familia P. Luche • El loco corte de pelo",
-      "descripcion": "El loco corte de pelo | Con la reunión de exalumnos de Federica a la vuelta de la esquina, ella se siente algo insegura por su apariencia. Entonces decide hacerse un arriesgado cambio de look.",
-      "inicio": "2026-12-19T06:30:00",
-      "fin": "2026-12-19T07:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lafamiliapluche.jpg"
-    },
-    {
-      "titulo": "Vecinos • Prueba de embarazo",
-      "descripcion": "Prueba de embarazo | Alejandra descubre que está embarazada, no saben cómo lo tomará la familia. Chris y su pareja han decidido adoptar a un bebé.",
-      "inicio": "2026-12-19T07:00:00",
-      "fin": "2026-12-19T07:35:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/vecinos.jpg"
-    },
-    {
-      "titulo": "Noticiero N+ Univision: Edición nocturna",
-      "descripcion": "Un repaso de las noticias ocurridas hasta el final el día. Tiene la información completa de las noticias de último minuto y registra con las cámaras desde el lugar de los hechos para que la audiencia quede bien informada antes de terminar el día.",
-      "inicio": "2026-12-19T07:35:00",
-      "fin": "2026-12-19T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0616_fallback.jpg"
-    },
-    {
-      "titulo": "Los González • El chantaje",
-      "descripcion": "El chantaje | Leo es multado por la policía después de haberse disfrazado de pollo. María amenaza a Leo con entregarle la multa a Maribel si no hace todo lo que ella le pide.",
-      "inicio": "2026-12-19T08:00:00",
-      "fin": "2026-12-19T08:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0616_fallback.jpg"
-    },
-    {
-      "titulo": "Los González • El novio",
-      "descripcion": "El novio | Un vídeo bien editado puede ser de gran ayuda para ser alguien en Internet, la edición de un vídeo se convertirá en una travesía.",
-      "inicio": "2026-12-19T08:30:00",
-      "fin": "2026-12-19T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0616_fallback.jpg"
-    },
-    {
-      "titulo": "Programa pagado",
-      "descripcion": "Programa que muestra diversos productos para la venta.",
-      "inicio": "2026-12-19T09:00:00",
-      "fin": "2026-12-19T10:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/programapagado.jpg"
-    },
     {
       "titulo": "Atención, atención • Animales diferentes",
       "descripcion": "Animales diferentes | Se presentan los diferentes animales domésticos, salvajes y de granja que existen.",
@@ -223,6 +27,216 @@
       "inicio": "2026-12-19T10:30:00",
       "fin": "2026-12-19T11:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/atencionatencion.jpg"
+    },
+    {
+      "titulo": "Babar y las aventuras de Badou • El imitador",
+      "descripcion": "El imitador | Zawadi está harto de ser una cebra como las demás. Debido a ello, comienza a actuar como un león con la esperanza de sobresalir de su manada.",
+      "inicio": "2026-12-19T11:00:00",
+      "fin": "2026-12-19T11:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/babarylasaventurasdebadou.jpg"
+    },
+    {
+      "titulo": "Babar y las aventuras de Badou • Exploradores",
+      "descripcion": "Exploradores | Badou planea un vuelo en globo para su abuelo, pero olvida anclar la soga. Ambos son arrastrados por el viento y se estrellan en el territorio de Sleek en la selva. Badou y Babar convierten el globo roto en una balsa y navegan a casa.",
+      "inicio": "2026-12-19T11:30:00",
+      "fin": "2026-12-19T12:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/babarylasaventurasdebadou.jpg"
+    },
+    {
+      "titulo": "Franklin and Friends • Franklin y el pequeño caso de los súper detectives; Franklin y el misterio desastroso",
+      "descripcion": "Franklin y el pequeño caso de los súper detectives; Franklin y el misterio desastroso | Los Súper Detectives deben resolver un vibrante gran caso, pero se detienen para ayudar a Harriet a encontrar a su Gatita Lilly perdida, lo cual resulta ser también después de todo un enorme y emocionante caso.",
+      "inicio": "2026-12-19T12:00:00",
+      "fin": "2026-12-19T12:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/franklinandfriends.jpg"
+    },
+    {
+      "titulo": "Franklin and Friends",
+      "descripcion": "T1 E25 | Franklin quiere cantar villancicos con sus amigos en Nochebuena, pero sus amigos tienen otros compromisos. Franklin está decepcionado después de que Bear no puede acampar en el patio con él.",
+      "inicio": "2026-12-19T12:30:00",
+      "fin": "2026-12-19T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/franklinandfriends.jpg"
+    },
+    {
+      "titulo": "Programa pagado",
+      "descripcion": "Programa que muestra diversos productos para la venta.",
+      "inicio": "2026-12-19T13:00:00",
+      "fin": "2026-12-19T15:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/programapagado.jpg"
+    },
+    {
+      "titulo": "Operation Smile",
+      "descripcion": "Operation Smile: transformando vidas y regalando sonrisas a los niños alrededor del mundo.",
+      "inicio": "2026-12-19T15:00:00",
+      "fin": "2026-12-19T15:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0616_fallback.jpg"
+    },
+    {
+      "titulo": "Programa pagado",
+      "descripcion": "Programa que muestra diversos productos para la venta.",
+      "inicio": "2026-12-19T15:30:00",
+      "fin": "2026-12-19T16:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/programapagado.jpg"
+    },
+    {
+      "titulo": "El Chavo del 8 • Por jugar con el agua",
+      "descripcion": "Por jugar con el agua | Peterete y Chompiras entran a robar a una casa, pero una viejecita los espanta con una pistola. Los niños juegan con una tina de agua y barquitos, pero se pelean por envidiosos y provocan un conflicto entre don Ramón y doña Florinda.",
+      "inicio": "2026-12-19T16:00:00",
+      "fin": "2026-12-19T16:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elchavodel8.jpg"
+    },
+    {
+      "titulo": "El Chavo del 8 • El mareo; Los sustos",
+      "descripcion": "El mareo; Los sustos | La Chilindrina es fanática de los programas de terror e intentará a toda costa que el Chavo y Quico la acompañen, aunque no tengan permiso para ver televisión.",
+      "inicio": "2026-12-19T16:30:00",
+      "fin": "2026-12-19T17:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elchavodel8.jpg"
+    },
+    {
+      "titulo": "Tu conexión",
+      "descripcion": "Estreno ║ T1 E15 | Comentarios y repaso de los contenidos de Univisión, Unimás, TUDN y VIX.",
+      "inicio": "2026-12-19T17:00:00",
+      "fin": "2026-12-19T18:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0616_fallback.jpg"
+    },
+    {
+      "titulo": "El chal con Pao Sasso",
+      "descripcion": "Estreno ║ T1 E29 | Toma asiento, sírvete algo de tomar y es hora de entrar en materia. Espacio de estilo de vida que redefine el concepto del chisme.",
+      "inicio": "2026-12-19T18:00:00",
+      "fin": "2026-12-19T19:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0616_fallback.jpg"
+    },
+    {
+      "titulo": "Lo tomas o lo dejas • Intuición y corazón",
+      "descripcion": "Estreno ║ Intuición y corazón | Luz, mujer llena de experiencia, intuición y corazón, enfrenta decisiones inesperadas llenas de emoción y tensión, donde cada paso revela sorpresas y momentos que transforman su vida en la búsqueda de poder tener una vida mejor junto a sus hermanas.",
+      "inicio": "2026-12-19T19:00:00",
+      "fin": "2026-12-19T20:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0616_fallback.jpg"
+    },
+    {
+      "titulo": "Nosotros los guapos • Lujosa fiesta",
+      "descripcion": "Lujosa fiesta | Albertano y ‘El Vitor’ llegarán a la vecindad de Doña Cuca en donde buscarán superarse para cumplir sus sueños, pero se encontrarán con los divertidos obstáculos que los alejaran de ellos y descubrirán que juntos pueden llegar lejos. Pero la lucha por el amor de Rosita los hará también ser rivales de amores.",
+      "inicio": "2026-12-19T20:00:00",
+      "fin": "2026-12-19T20:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/nosotroslosguapos.jpg"
+    },
+    {
+      "titulo": "Noticiero N+ Univision: Fin de semana",
+      "descripcion": "Estreno ║ La información más importante y actualizada de lo que ha sucedido en el mundo durante el fin de semana, realizado por un equipo de periodistas apasionados por su trabajo, objetivos y veraces que dan las últimas noticias y el resumen de la semana.",
+      "inicio": "2026-12-19T20:30:00",
+      "fin": "2026-12-19T21:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0616_fallback.jpg"
+    },
+    {
+      "titulo": "Regreso a casa",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-19T21:00:00",
+      "fin": "2026-12-19T22:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0616_fallback.jpg"
+    },
+    {
+      "titulo": "The Golden Compass",
+      "descripcion": "Estreno ║ Lyra Belacqua (Dakota Blue Richards) vive en un mundo paralelo en el que las almas humanas adoptan las formas de unos animales de compañía llamados daemons. Las fuerzas oscuras trabajan en el mundo de Lyra, y muchos niños han sido secuestrados por seres malditos conocidos como Gobblers. Cuando Roger, el mejor amigo de Lyra, desaparece, ella promete salvarlo. Acompañado por su daemon, una tribu de navegantes, una bruja, un oso polar, un piloto de Texas, Lyra realiza una búsqueda épica.",
+      "inicio": "2026-12-19T22:00:00",
+      "fin": "2026-12-20T00:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/thegoldencompass.jpg"
+    },
+    {
+      "titulo": "Orillese a la orilla • Un payaso para Catita",
+      "descripcion": "Estreno ║ Un payaso para Catita | Mari Chelo, la Dra. Susy, Toña y Brayan se encargan de organizar la fiesta de cumpleaños para Catita, llevan pastel y contratan a unos payasos. El día de la celebración todo está saliendo muy bien, pero el equipo se llevará una gran sorpresa.",
+      "inicio": "2026-12-20T00:30:00",
+      "fin": "2026-12-20T01:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/orillesealaorilla.jpg"
+    },
+    {
+      "titulo": "Una familia de diez • El ultimátum",
+      "descripcion": "El ultimátum | Los López deben tres meses de alquiler y la Chivis los amenaza con el desalojo si no le entregan el dinero en 24 horas. Por otra parte, Carlos, el padre de la Nena, ha regresado con la intención de quedarse.",
+      "inicio": "2026-12-20T01:00:00",
+      "fin": "2026-12-20T01:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/unafamiliadediez.jpg"
+    },
+    {
+      "titulo": "Noticiero N+ Univision: Fin de semana • Edición nocturna",
+      "descripcion": "Estreno ║ Edición nocturna | La información más importante y actualizada de lo que ha sucedido en el mundo durante el fin de semana, realizado por un equipo de periodistas apasionados por su trabajo, objetivos y veraces que dan las últimas noticias y el resumen de la semana.",
+      "inicio": "2026-12-20T01:30:00",
+      "fin": "2026-12-20T02:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0616_fallback.jpg"
+    },
+    {
+      "titulo": "Contacto deportivo",
+      "descripcion": "Estreno ║ El destino obligado de los amantes del deporte para estar al día con las noticias más importantes y los partidos más destacados de todos los principales deportes.",
+      "inicio": "2026-12-20T02:00:00",
+      "fin": "2026-12-20T03:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/contactodeportivo.jpg"
+    },
+    {
+      "titulo": "Tu conexión",
+      "descripcion": "T1 E15 | Comentarios y repaso de los contenidos de Univisión, Unimás, TUDN y VIX.",
+      "inicio": "2026-12-20T03:00:00",
+      "fin": "2026-12-20T04:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0616_fallback.jpg"
+    },
+    {
+      "titulo": "Piensa rápido VIP",
+      "descripcion": "T1 E9 | Los Pop Stars toman la delantera, pero los Guapachosos remontan gracias a una ronda perfecta de Claudio. Madai canta, emociona al público y se lleva 2000 dólares para su equipo musical. Un episodio lleno de ritmo, emoción y sueños que se cumplen.",
+      "inicio": "2026-12-20T04:00:00",
+      "fin": "2026-12-20T05:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0616_fallback.jpg"
+    },
+    {
+      "titulo": "La rosa de Guadalupe • Mamita suegra",
+      "descripcion": "Mamita suegra | Carolina e Ignacio son recién casados, pero ella no soporta la dependencia de él hacia su mamá, por eso decide ayudar a su suegra para que inicie un noviazgo y los deje en paz.",
+      "inicio": "2026-12-20T05:00:00",
+      "fin": "2026-12-20T06:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/larosadeguadalupe.jpg"
+    },
+    {
+      "titulo": "La rosa de Guadalupe • La impostora",
+      "descripcion": "La impostora | Valentina descubre que tiene una hermana gemela llamada Marina y que fueron separadas al nacer. Cuando deciden conocerse, una de ellas aprovecha la situación para dañar a la otra.",
+      "inicio": "2026-12-20T06:00:00",
+      "fin": "2026-12-20T07:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/larosadeguadalupe.jpg"
+    },
+    {
+      "titulo": "Nosotros los guapos • Lujosa fiesta",
+      "descripcion": "Lujosa fiesta | Albertano y ‘El Vitor’ llegarán a la vecindad de Doña Cuca en donde buscarán superarse para cumplir sus sueños, pero se encontrarán con los divertidos obstáculos que los alejaran de ellos y descubrirán que juntos pueden llegar lejos. Pero la lucha por el amor de Rosita los hará también ser rivales de amores.",
+      "inicio": "2026-12-20T07:00:00",
+      "fin": "2026-12-20T07:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/nosotroslosguapos.jpg"
+    },
+    {
+      "titulo": "Noticiero N+ Univision: Fin de semana • Edición nocturna",
+      "descripcion": "Edición nocturna | La información más importante y actualizada de lo que ha sucedido en el mundo durante el fin de semana, realizado por un equipo de periodistas apasionados por su trabajo, objetivos y veraces que dan las últimas noticias y el resumen de la semana.",
+      "inicio": "2026-12-20T07:30:00",
+      "fin": "2026-12-20T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0616_fallback.jpg"
+    },
+    {
+      "titulo": "Los González • Bromas rompehuesos",
+      "descripcion": "Bromas rompehuesos | Los González deben salir adelante sin importar las consecuencias de los actos de Leo, todos deben progresar.",
+      "inicio": "2026-12-20T08:00:00",
+      "fin": "2026-12-20T08:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0616_fallback.jpg"
+    },
+    {
+      "titulo": "Los González • Pasteles locos",
+      "descripcion": "Pasteles locos | Los González comenzarán un nuevo negocio tras haber conseguido pasteles como parte de pago. Serán descubiertos en una nueva faceta.",
+      "inicio": "2026-12-20T08:30:00",
+      "fin": "2026-12-20T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0616_fallback.jpg"
+    },
+    {
+      "titulo": "Programa pagado",
+      "descripcion": "Programa que muestra diversos productos para la venta.",
+      "inicio": "2026-12-20T09:00:00",
+      "fin": "2026-12-20T10:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/programapagado.jpg"
+    },
+    {
+      "titulo": "Mercy Ships",
+      "descripcion": "Este equipo de médicos voluntarios de calidad mundial recorren el mundo para realizar cirugías que salvan vidas cuando no hay a quién acudir.",
+      "inicio": "2026-12-20T10:00:00",
+      "fin": "2026-12-20T10:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0616_fallback.jpg"
     }
   ]
 }

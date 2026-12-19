@@ -2,123 +2,18 @@
   "actual": {
     "titulo": "SportsCenter",
     "descripcion": "Las últimas noticias, momentos destacados e información de todos los rincones del mundo del deporte se presenta cada día en \"SportsCenter\", el primer programa de ESPN cuando la red se estrenó en septiembre de 1979. La serie se transmite en tres ediciones nocturnas, luego se re-transmite la última edición cuatro veces cada mañana de lunes a viernes antes de despejar el escenario para un bloque de seis horas de \"SportsCenter\" en vivo, que pone más énfasis en la interactividad de los fanáticos, noticias, análisis, comentarios y la cobertura de las conferencias de prensa.",
-    "inicio": "2026-12-18T09:00:00",
-    "fin": "2026-12-18T11:00:00",
+    "inicio": "2026-12-19T09:00:00",
+    "fin": "2026-12-19T10:50:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
   },
   "siguiente": {
-    "titulo": "Fútbol picante",
-    "descripcion": "La mesa más picante discute las últimas novedades del fútbol mexicano y analiza la actuación de los futbolistas mexicanos en el exterior.",
-    "inicio": "2026-12-18T11:00:00",
-    "fin": "2026-12-18T12:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolpicante.jpg"
+    "titulo": "Fútbol Serie A • Sassuolo vs Parma",
+    "descripcion": "Estreno ║ Sassuolo vs Parma | Acción de la jornada 16 de la ⚽ [Serie A] Serie A 2026-27. Sassuolo busca alejarse del descenso y Parma salir de él.",
+    "inicio": "2026-12-19T10:50:00",
+    "fin": "2026-12-19T13:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
   },
   "lista": [
-    {
-      "titulo": "SportsCenter",
-      "descripcion": "Las últimas noticias, momentos destacados e información de todos los rincones del mundo del deporte se presenta cada día en \"SportsCenter\", el primer programa de ESPN cuando la red se estrenó en septiembre de 1979. La serie se transmite en tres ediciones nocturnas, luego se re-transmite la última edición cuatro veces cada mañana de lunes a viernes antes de despejar el escenario para un bloque de seis horas de \"SportsCenter\" en vivo, que pone más énfasis en la interactividad de los fanáticos, noticias, análisis, comentarios y la cobertura de las conferencias de prensa.",
-      "inicio": "2026-12-18T09:00:00",
-      "fin": "2026-12-18T11:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
-    },
-    {
-      "titulo": "Fútbol picante",
-      "descripcion": "La mesa más picante discute las últimas novedades del fútbol mexicano y analiza la actuación de los futbolistas mexicanos en el exterior.",
-      "inicio": "2026-12-18T11:00:00",
-      "fin": "2026-12-18T12:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolpicante.jpg"
-    },
-    {
-      "titulo": "Fútbol UEFA Conference League • Monaco FC vs Lincoln Red Imps FC",
-      "descripcion": "Monaco FC vs Lincoln Red Imps FC | Jornada 6 de la fase de liga de la UEFA Conference League 2026-27. AS ⚽ [Ligue 1] Monaco recibe a Lincoln Red Imps. Desde el estadio Luis II, en Fontvieille, Bretaña.",
-      "inicio": "2026-12-18T12:00:00",
-      "fin": "2026-12-18T13:50:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
-    },
-    {
-      "titulo": "Inside Serie A",
-      "descripcion": "Un repaso a las mejores previas y a todo el contenido de la ⚽ [Serie A] Serie A de Italia.",
-      "inicio": "2026-12-18T13:50:00",
-      "fin": "2026-12-18T14:20:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/insideseriea.jpg"
-    },
-    {
-      "titulo": "Fútbol Serie A • Frosinone vs Lazio",
-      "descripcion": "Estreno ║ Frosinone vs Lazio | Acción de la jornada 16 de la ⚽ [Serie A] Serie A 2026-27. Frosinone busca su segunda victoria al hilo y ⚽ [Serie A] Lazio alejarse en el liderato.",
-      "inicio": "2026-12-18T14:20:00",
-      "fin": "2026-12-18T16:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
-    },
-    {
-      "titulo": "Fútbol Serie A • Lecce vs Inter de Milán",
-      "descripcion": "Estreno ║ Lecce vs Inter de Milán | Acción de la jornada 16 de la ⚽ [Serie A] Serie A 2026-27. Lecce busca ganar tras perder e Inter acercarse al liderato.",
-      "inicio": "2026-12-18T16:30:00",
-      "fin": "2026-12-18T18:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
-    },
-    {
-      "titulo": "Voleibol Universitario Femenino • NCAA Tournament: Penn State vs Louisville",
-      "descripcion": "NCAA Tournament: Penn State vs Louisville | Cobertura de la primera semifinal del Campeonato de la NCAA 2026 de voleibol universitario. Desde el Alamodome, en San Antonio, Texas.",
-      "inicio": "2026-12-18T18:45:00",
-      "fin": "2026-12-18T20:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/voleiboluniversitariofemenino.jpg"
-    },
-    {
-      "titulo": "Voleibol Universitario Femenino • NCAA Tournament, Second Semifinal: Wisconsin vs Pittsburgh",
-      "descripcion": "NCAA Tournament, Second Semifinal: Wisconsin vs Pittsburgh | Cobertura de la segunda semifinal del Campeonato de la NCAA 2026 de voleibol universitario. Desde el Alamodome, en San Antonio, Texas.",
-      "inicio": "2026-12-18T20:30:00",
-      "fin": "2026-12-18T22:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/voleiboluniversitariofemenino.jpg"
-    },
-    {
-      "titulo": "The Spirit of Yachting • SailGP 2026",
-      "descripcion": "SailGP 2026 | Recopilación de los momentos más destacados de la temporada 2026 del SailGP. Disputado del 17 de enero al 29 de noviembre de 2026.",
-      "inicio": "2026-12-18T22:30:00",
-      "fin": "2026-12-18T23:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/thespiritofyachting.jpg"
-    },
-    {
-      "titulo": "ESPN KnockOut",
-      "descripcion": "Estreno ║ Ciclo de boxeo con los mejores combates en directo y en español para toda Latinoamérica en ESPN.",
-      "inicio": "2026-12-18T23:00:00",
-      "fin": "2026-12-19T02:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/espnknockout.jpg"
-    },
-    {
-      "titulo": "UEFA Europa League Highlights",
-      "descripcion": "Un análisis completo con los momentos destacados de los últimos partidos de la UEFA Europa League, la segunda competición internacional de fútbol europeo más importante.",
-      "inicio": "2026-12-19T02:00:00",
-      "fin": "2026-12-19T03:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/uefaeuropaleaguehighlights.jpg"
-    },
-    {
-      "titulo": "Fútbol picante • Selección mexicana: Aguirre, Mundial y el futuro con Rafa",
-      "descripcion": "Selección mexicana: Aguirre, Mundial y el futuro con Rafa | La mesa más picante discute las últimas novedades del fútbol mexicano y analiza la actuación de los futbolistas mexicanos en el exterior.",
-      "inicio": "2026-12-19T03:00:00",
-      "fin": "2026-12-19T05:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolpicante.jpg"
-    },
-    {
-      "titulo": "SportsCenter",
-      "descripcion": "Las últimas noticias, momentos destacados e información de todos los rincones del mundo del deporte se presenta cada día en \"SportsCenter\", el primer programa de ESPN cuando la red se estrenó en septiembre de 1979. La serie se transmite en tres ediciones nocturnas, luego se re-transmite la última edición cuatro veces cada mañana de lunes a viernes antes de despejar el escenario para un bloque de seis horas de \"SportsCenter\" en vivo, que pone más énfasis en la interactividad de los fanáticos, noticias, análisis, comentarios y la cobertura de las conferencias de prensa.",
-      "inicio": "2026-12-19T05:00:00",
-      "fin": "2026-12-19T06:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
-    },
-    {
-      "titulo": "Fútbol picante • Selección mexicana: Aguirre, Mundial y el futuro con Rafa",
-      "descripcion": "Selección mexicana: Aguirre, Mundial y el futuro con Rafa | La mesa más picante discute las últimas novedades del fútbol mexicano y analiza la actuación de los futbolistas mexicanos en el exterior.",
-      "inicio": "2026-12-19T06:00:00",
-      "fin": "2026-12-19T07:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolpicante.jpg"
-    },
-    {
-      "titulo": "Fútbol Americano Universitario • Indiana vs BYU",
-      "descripcion": "Indiana vs BYU | Primera ronda del CFP 2026. Indiana (11-2) se enfrenta a BYU (10-2). Desde el LaVell Edwards Stadium, en Provo, Utah. Indiana consiguió su segundo título de la Big Ten con Curt Cignetti al mando. El ganador del partido se enfrenta a Georgia.",
-      "inicio": "2026-12-19T07:00:00",
-      "fin": "2026-12-19T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
-    },
     {
       "titulo": "SportsCenter",
       "descripcion": "Las últimas noticias, momentos destacados e información de todos los rincones del mundo del deporte se presenta cada día en \"SportsCenter\", el primer programa de ESPN cuando la red se estrenó en septiembre de 1979. La serie se transmite en tres ediciones nocturnas, luego se re-transmite la última edición cuatro veces cada mañana de lunes a viernes antes de despejar el escenario para un bloque de seis horas de \"SportsCenter\" en vivo, que pone más énfasis en la interactividad de los fanáticos, noticias, análisis, comentarios y la cobertura de las conferencias de prensa.",
@@ -132,6 +27,125 @@
       "inicio": "2026-12-19T10:50:00",
       "fin": "2026-12-19T13:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
+    },
+    {
+      "titulo": "Fútbol picante • Selección mexicana: Aguirre, Mundial y el futuro con Rafa",
+      "descripcion": "Selección mexicana: Aguirre, Mundial y el futuro con Rafa | La mesa más picante discute las últimas novedades del fútbol mexicano y analiza la actuación de los futbolistas mexicanos en el exterior.",
+      "inicio": "2026-12-19T13:00:00",
+      "fin": "2026-12-19T13:50:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolpicante.jpg"
+    },
+    {
+      "titulo": "Fútbol Serie A • AC Milan vs Como",
+      "descripcion": "Estreno ║ AC Milan vs Como | Acción de la jornada 16 de la ⚽ [Serie A] Serie A 2026-27. Milan busca el segundo lugar y Como puestos directos de UEFA ⚽🏆 [UCL] Champions League.",
+      "inicio": "2026-12-19T13:50:00",
+      "fin": "2026-12-19T16:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
+    },
+    {
+      "titulo": "SportsCenter",
+      "descripcion": "Estreno ║ Las últimas noticias, momentos destacados e información de todos los rincones del mundo del deporte se presenta cada día en \"SportsCenter\", el primer programa de ESPN cuando la red se estrenó en septiembre de 1979. La serie se transmite en tres ediciones nocturnas, luego se re-transmite la última edición cuatro veces cada mañana de lunes a viernes antes de despejar el escenario para un bloque de seis horas de \"SportsCenter\" en vivo, que pone más énfasis en la interactividad de los fanáticos, noticias, análisis, comentarios y la cobertura de las conferencias de prensa.",
+      "inicio": "2026-12-19T16:00:00",
+      "fin": "2026-12-19T16:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
+    },
+    {
+      "titulo": "Fútbol Serie A • Roma vs Juventus",
+      "descripcion": "Estreno ║ Roma vs Juventus | Acción de la jornada 16 de la ⚽ [Serie A] Serie A 2026-27. ⚽ [Serie A] Roma busca romper su racha de dos derrotas y ⚽ [Serie A] Juventus puestos europeos.",
+      "inicio": "2026-12-19T16:30:00",
+      "fin": "2026-12-19T18:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
+    },
+    {
+      "titulo": "Carabao Cup Highlights",
+      "descripcion": "Lo mejor de la Copa Carabao.",
+      "inicio": "2026-12-19T18:45:00",
+      "fin": "2026-12-19T19:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/carabaocuphighlights.jpg"
+    },
+    {
+      "titulo": "Fútbol Argentino Primera División • Belgrano vs River Plate",
+      "descripcion": "Estreno ║ Belgrano vs River Plate | Fecha 13, Grupo B del Torneo Clausura 2026 de la LPF. La B ganó sus últimos tres juegos, en tanto que el Millonario acumula una derrota, un empate y una victoria. Desde el Estadio Julio César Villagra, en Córdoba.",
+      "inicio": "2026-12-19T19:15:00",
+      "fin": "2026-12-19T21:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
+    },
+    {
+      "titulo": "El día que Diego regresó al Azteca",
+      "descripcion": "\"La mano de Dios\" regresa al icónico Estadio Azteca, 14 años después de convertirse en campeón mundial.",
+      "inicio": "2026-12-19T21:45:00",
+      "fin": "2026-12-19T22:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
+    },
+    {
+      "titulo": "Acción de la NBA",
+      "descripcion": "Programa semanal con reportajes, entrevistas y toda la información de la liga de baloncesto más espectacular: la NBA. Incluye resúmenes de los partidos de la jornada y entrevistas a los personajes más destacados.",
+      "inicio": "2026-12-19T22:45:00",
+      "fin": "2026-12-19T23:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/acciondelanba.jpg"
+    },
+    {
+      "titulo": "Baloncesto NBA • Los Angeles Lakers vs Denver Nuggets",
+      "descripcion": "Estreno ║ Los Angeles Lakers vs Denver Nuggets | Semana 9 de la temporada 2026-27 de la NBA. Los Angeles 🏀 [NBA] Lakers dominó la serie de la temporada 2025-26 por 2-1. Tras 20 duelos, los 🏀 [NBA] Nuggets registraron una marca de 7-6 contra equipos de la Conferencia Oeste.",
+      "inicio": "2026-12-19T23:00:00",
+      "fin": "2026-12-20T01:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/baloncestonba.jpg"
+    },
+    {
+      "titulo": "SportsCenter",
+      "descripcion": "Estreno ║ Las últimas noticias, momentos destacados e información de todos los rincones del mundo del deporte se presenta cada día en \"SportsCenter\", el primer programa de ESPN cuando la red se estrenó en septiembre de 1979. La serie se transmite en tres ediciones nocturnas, luego se re-transmite la última edición cuatro veces cada mañana de lunes a viernes antes de despejar el escenario para un bloque de seis horas de \"SportsCenter\" en vivo, que pone más énfasis en la interactividad de los fanáticos, noticias, análisis, comentarios y la cobertura de las conferencias de prensa.",
+      "inicio": "2026-12-20T01:30:00",
+      "fin": "2026-12-20T02:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
+    },
+    {
+      "titulo": "Copa de la Reina • CD Argual vs Real Madrid",
+      "descripcion": "CD Argual vs Real Madrid | Acción de los octavos de final de la Copa de la Reina 2026-27. Desde el Estadio Municipal Aceró in Los Llanos de Aridane.",
+      "inicio": "2026-12-20T02:00:00",
+      "fin": "2026-12-20T04:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
+    },
+    {
+      "titulo": "Fútbol picante • La Máquina: Huiqui ¿el camino hacia una dinastía?",
+      "descripcion": "La Máquina: Huiqui ¿el camino hacia una dinastía? | Se analiza si Joel Huiqui es el director técnico para construir un proyecto ganador en la Noria.",
+      "inicio": "2026-12-20T04:00:00",
+      "fin": "2026-12-20T05:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolpicante.jpg"
+    },
+    {
+      "titulo": "SportsCenter",
+      "descripcion": "Las últimas noticias, momentos destacados e información de todos los rincones del mundo del deporte se presenta cada día en \"SportsCenter\", el primer programa de ESPN cuando la red se estrenó en septiembre de 1979. La serie se transmite en tres ediciones nocturnas, luego se re-transmite la última edición cuatro veces cada mañana de lunes a viernes antes de despejar el escenario para un bloque de seis horas de \"SportsCenter\" en vivo, que pone más énfasis en la interactividad de los fanáticos, noticias, análisis, comentarios y la cobertura de las conferencias de prensa.",
+      "inicio": "2026-12-20T05:00:00",
+      "fin": "2026-12-20T06:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
+    },
+    {
+      "titulo": "Fútbol picante • La Máquina: Huiqui ¿el camino hacia una dinastía?",
+      "descripcion": "La Máquina: Huiqui ¿el camino hacia una dinastía? | Se analiza si Joel Huiqui es el director técnico para construir un proyecto ganador en la Noria.",
+      "inicio": "2026-12-20T06:00:00",
+      "fin": "2026-12-20T07:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolpicante.jpg"
+    },
+    {
+      "titulo": "Fútbol Eredivisie • Excelsior vs AZ",
+      "descripcion": "Excelsior vs AZ | Desde el Van Donge & De Roo Stadion, en Róterdam, Holanda del Sur.",
+      "inicio": "2026-12-20T07:00:00",
+      "fin": "2026-12-20T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
+    },
+    {
+      "titulo": "SportsCenter",
+      "descripcion": "Las últimas noticias, momentos destacados e información de todos los rincones del mundo del deporte se presenta cada día en \"SportsCenter\", el primer programa de ESPN cuando la red se estrenó en septiembre de 1979. La serie se transmite en tres ediciones nocturnas, luego se re-transmite la última edición cuatro veces cada mañana de lunes a viernes antes de despejar el escenario para un bloque de seis horas de \"SportsCenter\" en vivo, que pone más énfasis en la interactividad de los fanáticos, noticias, análisis, comentarios y la cobertura de las conferencias de prensa.",
+      "inicio": "2026-12-20T09:00:00",
+      "fin": "2026-12-20T10:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
+    },
+    {
+      "titulo": "Fútbol picante • La Máquina: Huiqui ¿el camino hacia una dinastía?",
+      "descripcion": "La Máquina: Huiqui ¿el camino hacia una dinastía? | Se analiza si Joel Huiqui es el director técnico para construir un proyecto ganador en la Noria.",
+      "inicio": "2026-12-20T10:00:00",
+      "fin": "2026-12-20T11:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolpicante.jpg"
     }
   ]
 }

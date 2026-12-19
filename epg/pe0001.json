@@ -1,213 +1,143 @@
 {
   "actual": {
-    "titulo": "América Deportes",
-    "descripcion": "La mejor información deportiva con noticias actuales, las principales ligas, torneos y más.",
-    "inicio": "2026-12-18T10:50:00",
-    "fin": "2026-12-18T11:10:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/americadeportes.jpg"
+    "titulo": "América Noticias: Edición sabatina",
+    "descripcion": "El resumen semanal con las noticias más destacadas.",
+    "inicio": "2026-12-19T09:00:00",
+    "fin": "2026-12-19T11:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
   },
   "siguiente": {
-    "titulo": "América espectáculos",
-    "descripcion": "Lo último en información del mundo del espectáculo nacional e internacional, con entrevistas y música en vivo.",
-    "inicio": "2026-12-18T11:10:00",
-    "fin": "2026-12-18T11:30:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/americaespectaculos.jpg"
+    "titulo": "¡Estás en todas!",
+    "descripcion": "Programa de entretenimiento con un contenido de pura diversión.",
+    "inicio": "2026-12-19T11:00:00",
+    "fin": "2026-12-19T13:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
   },
   "lista": [
-    {
-      "titulo": "América Deportes",
-      "descripcion": "La mejor información deportiva con noticias actuales, las principales ligas, torneos y más.",
-      "inicio": "2026-12-18T10:50:00",
-      "fin": "2026-12-18T11:10:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/americadeportes.jpg"
-    },
-    {
-      "titulo": "América espectáculos",
-      "descripcion": "Lo último en información del mundo del espectáculo nacional e internacional, con entrevistas y música en vivo.",
-      "inicio": "2026-12-18T11:10:00",
-      "fin": "2026-12-18T11:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/americaespectaculos.jpg"
-    },
-    {
-      "titulo": "América hoy",
-      "descripcion": "Un vistazo a lo último del espectáculo, las mejores recetas, entrevistas, consultorios, juegos y más.",
-      "inicio": "2026-12-18T11:30:00",
-      "fin": "2026-12-18T13:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/americahoy.jpg"
-    },
-    {
-      "titulo": "América espectáculos",
-      "descripcion": "Lo último en información del mundo del espectáculo nacional e internacional, con entrevistas y música en vivo.",
-      "inicio": "2026-12-18T13:00:00",
-      "fin": "2026-12-18T14:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/americaespectaculos.jpg"
-    },
-    {
-      "titulo": "América Noticias: Edición mediodía",
-      "descripcion": "El resumen diario más ágil del acontecer nacional e internacional.",
-      "inicio": "2026-12-18T14:00:00",
-      "fin": "2026-12-18T14:35:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/americanoticiasedicionmediodia.jpg"
-    },
-    {
-      "titulo": "América Deportes",
-      "descripcion": "La mejor información deportiva con noticias actuales, las principales ligas, torneos y más.",
-      "inicio": "2026-12-18T14:35:00",
-      "fin": "2026-12-18T14:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/americadeportes.jpg"
-    },
-    {
-      "titulo": "América espectáculos",
-      "descripcion": "Lo último en información del mundo del espectáculo nacional e internacional, con entrevistas y música en vivo.",
-      "inicio": "2026-12-18T14:45:00",
-      "fin": "2026-12-18T15:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/americaespectaculos.jpg"
-    },
-    {
-      "titulo": "Destilando amor",
-      "descripcion": "Nace el amor entre una joven campesina y el nieto del fallecido dueño de una empresa tequilera. El joven promete volver a casarse con su novia en cuanto termine sus estudios en el extranjero, sin saber que ella ha quedado embarazada.",
-      "inicio": "2026-12-18T15:00:00",
-      "fin": "2026-12-18T15:40:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/destilandoamor.jpg"
-    },
-    {
-      "titulo": "Mande quien mande",
-      "descripcion": "Un programa innovador que brinda información, entretenimiento e invitados de lujo. Se abordan temas de moda, salud, cocina, talentos y más.",
-      "inicio": "2026-12-18T15:40:00",
-      "fin": "2026-12-18T17:10:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Al fondo hay sitio",
-      "descripcion": "Los González son una familia muy peculiar. Descomplicados, alegres y muy orgullosos de sus costumbres campesinas, tienen orgullo de lo que son. Por azares del destino, heredarán una casa en uno de los barrios más exclusivos de la capital y lejos de adaptarse a su nuevo entorno, continuarán con sus hábitos que molestarán a más de una familia.",
-      "inicio": "2026-12-18T17:10:00",
-      "fin": "2026-12-18T18:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/alfondohaysitio.jpg"
-    },
-    {
-      "titulo": "Los hilos del pasado",
-      "descripcion": "Carolina, una reconocida diseñadora de moda, se obsesiona con arruinarle la vida a Cristina, una joven modelo, por enamorarse de su hijastro. Sin saberlo, Cristina es la hija perdida que lleva 20 años buscando.",
-      "inicio": "2026-12-18T18:00:00",
-      "fin": "2026-12-18T19:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/loshilosdelpasado.jpg"
-    },
-    {
-      "titulo": "El Chavo del ocho",
-      "descripcion": "Las vivencias de un grupo de personas que habitan en una vecindad mexicana, donde el Chavo junto con sus amigos, llevan a cabo travesuras que ocasionan malentendidos y discusiones entre los mismos vecinos.",
-      "inicio": "2026-12-18T19:00:00",
-      "fin": "2026-12-18T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elchavodelocho.jpg"
-    },
-    {
-      "titulo": "Los milagros de la rosa, Perú",
-      "descripcion": "Historias de personas víctimas de bullying, violencia, drogas, entre otros casos, que experimentan milagros en sus vidas.",
-      "inicio": "2026-12-18T20:00:00",
-      "fin": "2026-12-18T21:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "¡Esto es guerra!",
-      "descripcion": "Los agentes de la CIA, FDR Foster y Tuck son inseparables mejores amigos y compañeros. En conjunto, su buena apariencia, habilidades secretas y de combate los clasifican en la élite de la CIA, pero su relación personal y profesional es puesta a prueba cuando conocen a Lauren. FDR y Tuck se enamoran de la hermosa rubia, transformando sus habilidades mortales y artefactos de alta tecnología en contra de ellos en una gran batalla por el amor de la mujer.",
-      "inicio": "2026-12-18T21:30:00",
-      "fin": "2026-12-18T23:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/estoesguerra.jpg"
-    },
-    {
-      "titulo": "Al fondo hay sitio",
-      "descripcion": "Los González son una familia muy peculiar. Descomplicados, alegres y muy orgullosos de sus costumbres campesinas, tienen orgullo de lo que son. Por azares del destino, heredarán una casa en uno de los barrios más exclusivos de la capital y lejos de adaptarse a su nuevo entorno, continuarán con sus hábitos que molestarán a más de una familia.",
-      "inicio": "2026-12-18T23:00:00",
-      "fin": "2026-12-19T00:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/alfondohaysitio.jpg"
-    },
-    {
-      "titulo": "La vida que me robaste",
-      "descripcion": "Tras diez años en prisión, Mariana recupera su libertad y busca reencontrarse con sus hijas y probar su inocencia.",
-      "inicio": "2026-12-19T00:00:00",
-      "fin": "2026-12-19T01:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "América noticias: Edición central",
-      "descripcion": "Los acontecimientos más destacados de Perú y el mundo, con la información más veraz y actualizada del momento. Los reportajes presentados objetivamente cubren diferentes áreas como la política, la economía, la salud y el deporte.",
-      "inicio": "2026-12-19T01:00:00",
-      "fin": "2026-12-19T01:17:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/americanoticiasedicioncentral.jpg"
-    },
-    {
-      "titulo": "América Deportes",
-      "descripcion": "La mejor información deportiva con noticias actuales, las principales ligas, torneos y más.",
-      "inicio": "2026-12-19T01:17:00",
-      "fin": "2026-12-19T01:24:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/americadeportes.jpg"
-    },
-    {
-      "titulo": "América noticias: Edición central",
-      "descripcion": "Los acontecimientos más destacados de Perú y el mundo, con la información más veraz y actualizada del momento. Los reportajes presentados objetivamente cubren diferentes áreas como la política, la economía, la salud y el deporte.",
-      "inicio": "2026-12-19T01:24:00",
-      "fin": "2026-12-19T01:27:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/americanoticiasedicioncentral.jpg"
-    },
-    {
-      "titulo": "América espectáculos",
-      "descripcion": "Lo último en información del mundo del espectáculo nacional e internacional, con entrevistas y música en vivo.",
-      "inicio": "2026-12-19T01:27:00",
-      "fin": "2026-12-19T01:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/americaespectaculos.jpg"
-    },
-    {
-      "titulo": "Desvelados",
-      "descripcion": "Programa de actualidad y entretenimiento con entrevistas a invitados especiales.",
-      "inicio": "2026-12-19T01:45:00",
-      "fin": "2026-12-19T02:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/desvelados.jpg"
-    },
-    {
-      "titulo": "Los hilos del pasado",
-      "descripcion": "Carolina, una reconocida diseñadora de moda, se obsesiona con arruinarle la vida a Cristina, una joven modelo, por enamorarse de su hijastro. Sin saberlo, Cristina es la hija perdida que lleva 20 años buscando.",
-      "inicio": "2026-12-19T02:30:00",
-      "fin": "2026-12-19T03:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/loshilosdelpasado.jpg"
-    },
-    {
-      "titulo": "Destilando amor",
-      "descripcion": "Nace el amor entre una joven campesina y el nieto del fallecido dueño de una empresa tequilera. El joven promete volver a casarse con su novia en cuanto termine sus estudios en el extranjero, sin saber que ella ha quedado embarazada.",
-      "inicio": "2026-12-19T03:30:00",
-      "fin": "2026-12-19T04:10:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/destilandoamor.jpg"
-    },
-    {
-      "titulo": "América espectáculos",
-      "descripcion": "Lo último en información del mundo del espectáculo nacional e internacional, con entrevistas y música en vivo.",
-      "inicio": "2026-12-19T04:10:00",
-      "fin": "2026-12-19T05:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/americaespectaculos.jpg"
-    },
-    {
-      "titulo": "América noticias: Edición central",
-      "descripcion": "Los acontecimientos más destacados de Perú y el mundo, con la información más veraz y actualizada del momento. Los reportajes presentados objetivamente cubren diferentes áreas como la política, la economía, la salud y el deporte.",
-      "inicio": "2026-12-19T05:30:00",
-      "fin": "2026-12-19T06:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/americanoticiasedicioncentral.jpg"
-    },
-    {
-      "titulo": "Mande quien mande",
-      "descripcion": "Un programa innovador que brinda información, entretenimiento e invitados de lujo. Se abordan temas de moda, salud, cocina, talentos y más.",
-      "inicio": "2026-12-19T06:30:00",
-      "fin": "2026-12-19T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "América Noticias: Edición sabatina matutino",
-      "descripcion": "Las noticias más destacadas del acontecer del Perú y el mundo.",
-      "inicio": "2026-12-19T08:00:00",
-      "fin": "2026-12-19T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
     {
       "titulo": "América Noticias: Edición sabatina",
       "descripcion": "El resumen semanal con las noticias más destacadas.",
       "inicio": "2026-12-19T09:00:00",
       "fin": "2026-12-19T11:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "¡Estás en todas!",
+      "descripcion": "Programa de entretenimiento con un contenido de pura diversión.",
+      "inicio": "2026-12-19T11:00:00",
+      "fin": "2026-12-19T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Tec",
+      "descripcion": "Programa de tecnología con lo último que acontece en la actualidad y toda la información necesaria.",
+      "inicio": "2026-12-19T13:00:00",
+      "fin": "2026-12-19T14:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Como dice el dicho",
+      "descripcion": "Espacio en el que se darán a conocer historias conmovedoras y divertidas con una fórmula muy peculiar: llevan los dichos más populares de nuestro país a la televisión.",
+      "inicio": "2026-12-19T14:00:00",
+      "fin": "2026-12-19T15:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/comodiceeldicho.jpg"
+    },
+    {
+      "titulo": "Solamente milagros",
+      "descripcion": "Historias inspiradas en hechos reales y cotidianos de la sociedad peruana, acontecimientos que han marcado y siguen marcando al pueblo peruano, todos ellos tocados por un evento extraordinario: un milagro.",
+      "inicio": "2026-12-19T15:00:00",
+      "fin": "2026-12-19T16:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/solamentemilagros.jpg"
+    },
+    {
+      "titulo": "El Chavo del ocho",
+      "descripcion": "Las vivencias de un grupo de personas que habitan en una vecindad mexicana, donde el Chavo junto con sus amigos, llevan a cabo travesuras que ocasionan malentendidos y discusiones entre los mismos vecinos.",
+      "inicio": "2026-12-19T16:00:00",
+      "fin": "2026-12-19T17:20:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elchavodelocho.jpg"
+    },
+    {
+      "titulo": "Lluvia de hamburguesas",
+      "descripcion": "Flint Lockwood se cree un genio, pero ninguna de las cosas que ha inventado tienen sentido o son verdaderamente útiles. Cuando su comunidad pasa por una crisis económica debido al cierre de la principal empresa, Flint decide probar su última invención, una máquina que convierte el agua en comida. Pero algo sale mal y el aparato termina en la atmósfera, y, como resultado, empieza a llover comida.",
+      "inicio": "2026-12-19T17:20:00",
+      "fin": "2026-12-19T18:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lluviadehamburguesas.jpg"
+    },
+    {
+      "titulo": "Los Croods 2: Una nueva aventura",
+      "descripcion": "La familia prehistórica de los Crood enfrenta el desafío de una familia rival, los Betterman, quienes afirman estar más evolucionados.",
+      "inicio": "2026-12-19T18:45:00",
+      "fin": "2026-12-19T20:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Los milagros de la rosa, Perú",
+      "descripcion": "Historias de personas víctimas de bullying, violencia, drogas, entre otros casos, que experimentan milagros en sus vidas.",
+      "inicio": "2026-12-19T20:15:00",
+      "fin": "2026-12-19T22:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "El reventonazo de la Chola",
+      "descripcion": "Uno de los personajes más queridos de Perú entrevista a las estrellas más relevantes de la nación y el extranjero en un programa en el que la música tiene, además, un papel primordial.",
+      "inicio": "2026-12-19T22:00:00",
+      "fin": "2026-12-20T00:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "El paradero de la risa",
+      "descripcion": "Se recopilan los mejores sketches, chistes y secuencias de humor de antaño y del momento.",
+      "inicio": "2026-12-20T00:00:00",
+      "fin": "2026-12-20T00:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "El heredero del crimen",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-20T00:30:00",
+      "fin": "2026-12-20T02:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "BKFC 60: Campeonato de Lucha a Puño Limpio",
+      "descripcion": "Acción de las tres peleas de campeonato. Lilley contra Tenaglia. Christie contra Round. Fox contra Ellis. Celebradas en Milton Keynes, Reino Unido.",
+      "inicio": "2026-12-20T02:00:00",
+      "fin": "2026-12-20T03:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "La búsqueda del tesoro",
+      "descripcion": "Jack hereda el perro de su abuelo, Skipper, y con la ayuda del atrevido canino, se entera de que su abuelo dejó un tesoro escondido en algún lugar del pueblo.",
+      "inicio": "2026-12-20T03:00:00",
+      "fin": "2026-12-20T04:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "La Casa de Caracol",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-20T04:30:00",
+      "fin": "2026-12-20T06:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "¡Estás en todas!",
+      "descripcion": "Programa de entretenimiento con un contenido de pura diversión.",
+      "inicio": "2026-12-20T06:30:00",
+      "fin": "2026-12-20T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "América Noticias: Edición dominical matutino",
+      "descripcion": "Las noticias más destacadas del acontecer del Perú y el mundo.",
+      "inicio": "2026-12-20T08:00:00",
+      "fin": "2026-12-20T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "América Noticias: Edición dominical",
+      "descripcion": "Un noticiero que se centra en los hechos más importantes del ámbito local, nacional e internacional con objetividad y credibilidad.",
+      "inicio": "2026-12-20T09:00:00",
+      "fin": "2026-12-20T10:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     }
   ]
