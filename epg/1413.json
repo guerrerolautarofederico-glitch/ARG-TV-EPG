@@ -1,116 +1,102 @@
 {
   "actual": {
-    "titulo": "SportsCenter",
-    "descripcion": "Estreno ║ Las últimas noticias, momentos destacados e información de todos los rincones del mundo del deporte se presenta cada día en \"SportsCenter\", el primer programa de ESPN cuando la red se estrenó en septiembre de 1979. La serie se transmite en tres ediciones nocturnas, luego se re-transmite la última edición cuatro veces cada mañana de lunes a viernes antes de despejar el escenario para un bloque de seis horas de \"SportsCenter\" en vivo, que pone más énfasis en la interactividad de los fanáticos, noticias, análisis, comentarios y la cobertura de las conferencias de prensa.",
-    "inicio": "2026-12-19T09:00:00",
-    "fin": "2026-12-19T11:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
+    "titulo": "Fútbol Eredivisie • Feyenoord vs FC Twente",
+    "descripcion": "Estreno ║ Feyenoord vs FC Twente | Desde el Estadio Feijenoord en Rotterdam, Holanda.",
+    "inicio": "2026-12-20T10:20:00",
+    "fin": "2026-12-20T12:30:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
   },
   "siguiente": {
-    "titulo": "College GameDay",
-    "descripcion": "Estreno ║ Chris Fowler y el equipo de la Universidad GameDay ofrecen ángulos del juego, adelantos y el análisis del fútbol americano universitario.",
-    "inicio": "2026-12-19T11:00:00",
-    "fin": "2026-12-19T12:20:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/collegegameday.jpg"
+    "titulo": "Fútbol Eredivisie • Go Ahead Eagles vs Ajax",
+    "descripcion": "Estreno ║ Go Ahead Eagles vs Ajax | Desde Sportpark De Adelaarshortst en Deventer, Overijssel, Holanda.",
+    "inicio": "2026-12-20T12:30:00",
+    "fin": "2026-12-20T14:45:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
   },
   "lista": [
-    {
-      "titulo": "SportsCenter",
-      "descripcion": "Estreno ║ Las últimas noticias, momentos destacados e información de todos los rincones del mundo del deporte se presenta cada día en \"SportsCenter\", el primer programa de ESPN cuando la red se estrenó en septiembre de 1979. La serie se transmite en tres ediciones nocturnas, luego se re-transmite la última edición cuatro veces cada mañana de lunes a viernes antes de despejar el escenario para un bloque de seis horas de \"SportsCenter\" en vivo, que pone más énfasis en la interactividad de los fanáticos, noticias, análisis, comentarios y la cobertura de las conferencias de prensa.",
-      "inicio": "2026-12-19T09:00:00",
-      "fin": "2026-12-19T11:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
-    },
-    {
-      "titulo": "College GameDay",
-      "descripcion": "Estreno ║ Chris Fowler y el equipo de la Universidad GameDay ofrecen ángulos del juego, adelantos y el análisis del fútbol americano universitario.",
-      "inicio": "2026-12-19T11:00:00",
-      "fin": "2026-12-19T12:20:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/collegegameday.jpg"
-    },
-    {
-      "titulo": "Fútbol Eredivisie • Excelsior vs AZ",
-      "descripcion": "Estreno ║ Excelsior vs AZ | Desde el Van Donge & De Roo Stadion, en Róterdam, Holanda del Sur.",
-      "inicio": "2026-12-19T12:20:00",
-      "fin": "2026-12-19T14:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
-    },
-    {
-      "titulo": "Tenis • Road to Australia: Semifinales",
-      "descripcion": "Estreno ║ Road to Australia: Semifinales | Cobertura de las semifinales en las ramas masculina y femenina del Road to Australia 2026. Desde el Buenos Aires Lawn 🎾 [Tennis] Tennis Club, en Argentina.",
-      "inicio": "2026-12-19T14:30:00",
-      "fin": "2026-12-19T16:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
-    },
-    {
-      "titulo": "One Last Backhand",
-      "descripcion": "Estreno ║ Stan Wawrinka se retira del tenis con duelos de exhibición que incluyen a Roger Federer, Gaël Monfils y Andy Murray. Desde el Palexpo, en Ginebra, Suiza.",
-      "inicio": "2026-12-19T16:00:00",
-      "fin": "2026-12-19T19:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
-    },
-    {
-      "titulo": "Tenis • Road to Australia: Semifinales",
-      "descripcion": "Estreno ║ Road to Australia: Semifinales | Cobertura de las semifinales en las ramas masculina y femenina del Road to Australia 2026. Desde el Buenos Aires Lawn 🎾 [Tennis] Tennis Club, en Argentina.",
-      "inicio": "2026-12-19T19:30:00",
-      "fin": "2026-12-19T21:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
-    },
-    {
-      "titulo": "Carabao Cup Highlights",
-      "descripcion": "Lo mejor de la Copa Carabao.",
-      "inicio": "2026-12-19T21:30:00",
-      "fin": "2026-12-19T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/carabaocuphighlights.jpg"
-    },
-    {
-      "titulo": "ESPN KnockOut",
-      "descripcion": "Ciclo de boxeo con los mejores combates en directo y en español para toda Latinoamérica en ESPN.",
-      "inicio": "2026-12-19T22:00:00",
-      "fin": "2026-12-19T23:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/espnknockout.jpg"
-    },
-    {
-      "titulo": "Boxeo • Adrián Curiel vs Pedro Guevara",
-      "descripcion": "Estreno ║ Adrián Curiel vs Pedro Guevara | Acción del combate pactado a 10 rounds en peso supermosca. Desde el Gimnasio Multidisciplinario de la Universidad Autónoma de Tamaulipas.",
-      "inicio": "2026-12-19T23:00:00",
-      "fin": "2026-12-20T02:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
-    },
-    {
-      "titulo": "Fútbol EFL Championship • Birmingham City vs West Ham United",
-      "descripcion": "Birmingham City vs West Ham United | Acción de la jornada 22 de la EFL 2026-27. Birmingham City y ⚽ [EPL] West Ham United buscan seguir la racha tras ganar la jornada anterior.",
-      "inicio": "2026-12-20T02:30:00",
-      "fin": "2026-12-20T04:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
-    },
-    {
-      "titulo": "Copa de la Reina • CD Argual vs Real Madrid",
-      "descripcion": "CD Argual vs Real Madrid | Acción de los octavos de final de la Copa de la Reina 2026-27. Desde el Estadio Municipal Aceró in Los Llanos de Aridane.",
-      "inicio": "2026-12-20T04:30:00",
-      "fin": "2026-12-20T06:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
-    },
-    {
-      "titulo": "ESPN KnockOut • Anthony Cacace vs Nick Ball",
-      "descripcion": "Anthony Cacace vs Nick Ball | Anthony \"The Apache\" Cacace (25-1, 9 KOs) se enfrenta a Nick \"The Wrecking\" Ball (23-1-1, 13 KOs) por el título mundial superpluma de la AMB. Desde el SSE Arena, en Belfast, Irlanda del Norte.",
-      "inicio": "2026-12-20T06:30:00",
-      "fin": "2026-12-20T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/espnknockout.jpg"
-    },
-    {
-      "titulo": "SportsCenter",
-      "descripcion": "Estreno ║ Las últimas noticias, momentos destacados e información de todos los rincones del mundo del deporte se presenta cada día en \"SportsCenter\", el primer programa de ESPN cuando la red se estrenó en septiembre de 1979. La serie se transmite en tres ediciones nocturnas, luego se re-transmite la última edición cuatro veces cada mañana de lunes a viernes antes de despejar el escenario para un bloque de seis horas de \"SportsCenter\" en vivo, que pone más énfasis en la interactividad de los fanáticos, noticias, análisis, comentarios y la cobertura de las conferencias de prensa.",
-      "inicio": "2026-12-20T09:00:00",
-      "fin": "2026-12-20T10:20:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
-    },
     {
       "titulo": "Fútbol Eredivisie • Feyenoord vs FC Twente",
       "descripcion": "Estreno ║ Feyenoord vs FC Twente | Desde el Estadio Feijenoord en Rotterdam, Holanda.",
       "inicio": "2026-12-20T10:20:00",
       "fin": "2026-12-20T12:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
+    },
+    {
+      "titulo": "Fútbol Eredivisie • Go Ahead Eagles vs Ajax",
+      "descripcion": "Estreno ║ Go Ahead Eagles vs Ajax | Desde Sportpark De Adelaarshortst en Deventer, Overijssel, Holanda.",
+      "inicio": "2026-12-20T12:30:00",
+      "fin": "2026-12-20T14:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
+    },
+    {
+      "titulo": "Fútbol picante • La Máquina: Huiqui ¿el camino hacia una dinastía?",
+      "descripcion": "La Máquina: Huiqui ¿el camino hacia una dinastía? | Se analiza si Joel Huiqui es el director técnico para construir un proyecto ganador en la Noria.",
+      "inicio": "2026-12-20T14:45:00",
+      "fin": "2026-12-20T15:50:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolpicante.jpg"
+    },
+    {
+      "titulo": "Fútbol Eredivisie • PSV vs PEC Zwolle",
+      "descripcion": "Estreno ║ PSV vs PEC Zwolle | Desde el Philips Stadium, en Eindhoven, Países Bajos.",
+      "inicio": "2026-12-20T15:50:00",
+      "fin": "2026-12-20T17:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
+    },
+    {
+      "titulo": "Voleibol Universitario Femenino • Final: Louisville vs Pittsburgh",
+      "descripcion": "Estreno ║ Final: Louisville vs Pittsburgh | Acción de voleibol universitario del Campeonato de la NCAA.",
+      "inicio": "2026-12-20T17:30:00",
+      "fin": "2026-12-20T20:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/voleiboluniversitariofemenino.jpg"
+    },
+    {
+      "titulo": "Baloncesto NBA G League",
+      "descripcion": "Estreno ║ Actividad de la NBA G League, la Liga de desarrollo de baloncesto estadounidense.",
+      "inicio": "2026-12-20T20:00:00",
+      "fin": "2026-12-21T00:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
+    },
+    {
+      "titulo": "Baloncesto Universitario Femenino • Players Era Showcase: Duke vs USC",
+      "descripcion": "Estreno ║ Players Era Showcase: Duke vs USC | Desde el Michelob ULTRA Arena, en Las Vegas, Nevada.",
+      "inicio": "2026-12-21T00:30:00",
+      "fin": "2026-12-21T02:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
+    },
+    {
+      "titulo": "Fútbol Serie A • Genoa vs Udinese",
+      "descripcion": "Genoa vs Udinese | Acción de la jornada 16 de la ⚽ [Serie A] Serie A 2026-27. Genoa busca el top 10 y Udinese salir del fondo de la tabla.",
+      "inicio": "2026-12-21T02:00:00",
+      "fin": "2026-12-21T04:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
+    },
+    {
+      "titulo": "NFL Football • Detroit Lions at Minnesota Vikings",
+      "descripcion": "Detroit Lions at Minnesota Vikings | Semana 15 de la temporada regular 2026 de la NFL. En la semana 8, 🏈🦁 [NFL] Detroit Lions derrotó a Minnesota 🏈 [NFL] Vikings con un marcador de 19-15. Los 🏈 [NFL] Vikings registran una marca de 3-1 contra equipos de la NFC Norte.",
+      "inicio": "2026-12-21T04:00:00",
+      "fin": "2026-12-21T07:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
+    },
+    {
+      "titulo": "Fútbol Copa de la Reina • Logroño United vs Barcelona",
+      "descripcion": "Logroño United vs Barcelona | Acción de los octavos de final de la Copa de la Reina 2026-27. Desde el Estadio Las Gaunas, en Logroño.",
+      "inicio": "2026-12-21T07:00:00",
+      "fin": "2026-12-21T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
+    },
+    {
+      "titulo": "SportsCenter",
+      "descripcion": "Estreno ║ Las últimas noticias, momentos destacados e información de todos los rincones del mundo del deporte se presenta cada día en \"SportsCenter\", el primer programa de ESPN cuando la red se estrenó en septiembre de 1979. La serie se transmite en tres ediciones nocturnas, luego se re-transmite la última edición cuatro veces cada mañana de lunes a viernes antes de despejar el escenario para un bloque de seis horas de \"SportsCenter\" en vivo, que pone más énfasis en la interactividad de los fanáticos, noticias, análisis, comentarios y la cobertura de las conferencias de prensa.",
+      "inicio": "2026-12-21T09:00:00",
+      "fin": "2026-12-21T10:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
+    },
+    {
+      "titulo": "Get Up",
+      "descripcion": "Estreno ║ Las últimas noticias del mundo de los deportes en un programa original.",
+      "inicio": "2026-12-21T10:00:00",
+      "fin": "2026-12-21T12:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/getup.jpg"
     }
   ]
 }

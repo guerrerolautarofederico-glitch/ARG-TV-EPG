@@ -1,207 +1,186 @@
 {
   "actual": {
-    "titulo": "Mi humano y yo",
-    "descripcion": "Un programa para conocer historias de perros, gatos y otros animales que encontraron una nueva oportunidad junto a personas que decidieron cuidarlos y convertirlos en parte de sus familias.",
-    "inicio": "2026-12-19T09:30:00",
-    "fin": "2026-12-19T11:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mihumanoyyo.jpg"
+    "titulo": "Lo personal es político",
+    "descripcion": "Una conversación profunda y entretenida, junto a grandes invitados del más amplio espectro de la sociedad.",
+    "inicio": "2026-12-20T10:00:00",
+    "fin": "2026-12-20T11:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lopersonalespolitico.jpg"
   },
   "siguiente": {
-    "titulo": "De paseo",
-    "descripcion": "Un divertido recorrido por lugares emblemáticos de Chile.",
-    "inicio": "2026-12-19T11:00:00",
-    "fin": "2026-12-19T12:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/depaseo.jpg"
+    "titulo": "Comerse el Mundo",
+    "descripcion": "Programa de viajes y gastronomía internacional.",
+    "inicio": "2026-12-20T11:00:00",
+    "fin": "2026-12-20T12:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/comerseelmundo.jpg"
   },
   "lista": [
     {
-      "titulo": "Mi humano y yo",
-      "descripcion": "Un programa para conocer historias de perros, gatos y otros animales que encontraron una nueva oportunidad junto a personas que decidieron cuidarlos y convertirlos en parte de sus familias.",
-      "inicio": "2026-12-19T09:30:00",
-      "fin": "2026-12-19T11:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mihumanoyyo.jpg"
-    },
-    {
-      "titulo": "De paseo",
-      "descripcion": "Un divertido recorrido por lugares emblemáticos de Chile.",
-      "inicio": "2026-12-19T11:00:00",
-      "fin": "2026-12-19T12:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/depaseo.jpg"
-    },
-    {
-      "titulo": "Vuelta a la manzana",
-      "descripcion": "Una invitacón a recorrer barrios patrimoniales más emblemáticos de Chile y a compartir con las personas que viven en ellos.",
-      "inicio": "2026-12-19T12:00:00",
-      "fin": "2026-12-19T13:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/vueltaalamanzana.jpg"
-    },
-    {
-      "titulo": "La ruta del agua",
-      "descripcion": "Programa que te lleva a recorrer todos los rincones desde donde nace, fluye y vive el agua, junto a Tita Ureta.",
-      "inicio": "2026-12-19T13:00:00",
-      "fin": "2026-12-19T14:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/larutadelagua.jpg"
-    },
-    {
-      "titulo": "Selección internacional",
-      "descripcion": "Un viaje por diferentes ciudades de Latinoamérica descubriendo los sabores a través de la gastronomía.",
-      "inicio": "2026-12-19T14:00:00",
-      "fin": "2026-12-19T15:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/seleccioninternacional.jpg"
-    },
-    {
-      "titulo": "Bajo el mismo techo",
-      "descripcion": "El periodista Rodrigo Sepúlveda realiza un viaje emocionante al corazón de las familias de Chile. En cada capítulo, el público podrá observar cómo el periodista forma parte de la cotidianidad en diversos hogares. Al mismo tiempo Sepúlveda podrá ser testigo de las historias de vida más emocionantes y que constituyen el núcleo de la sociedad chilena.",
-      "inicio": "2026-12-19T15:00:00",
-      "fin": "2026-12-19T16:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bajoelmismotecho.jpg"
-    },
-    {
-      "titulo": "Disfruta la ruta",
-      "descripcion": "Un programa para romper con la rutina y conectarse con las tradiciones, sabores y secretos de todos los rincones de Chile.",
-      "inicio": "2026-12-19T16:00:00",
-      "fin": "2026-12-19T17:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/disfrutalaruta.jpg"
-    },
-    {
-      "titulo": "Genios de la carne",
-      "descripcion": "Junto a Daniel Greve y Nicolás Klocker, recorremos Chile buscando a los 'Genios de la Carne', siempre en entornos preciosos que sin dudas te cautivarán.",
-      "inicio": "2026-12-19T17:00:00",
-      "fin": "2026-12-19T18:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/geniosdelacarne.jpg"
-    },
-    {
-      "titulo": "Viajando ando",
-      "descripcion": "Recorridos por alucinantes destinos con una mirada distinta.",
-      "inicio": "2026-12-19T18:00:00",
-      "fin": "2026-12-19T19:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/viajandoando.jpg"
-    },
-    {
-      "titulo": "Acceso a lo nuestro",
-      "descripcion": "Un espacio que recorre lugares históricos, oficios tradicionales y secretos del patrimonio de Chile. A través de diversas historias y personajes, el público reconocecta con el legado cultural de la nación.",
-      "inicio": "2026-12-19T19:00:00",
-      "fin": "2026-12-19T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/accesoalonuestro.jpg"
-    },
-    {
-      "titulo": "Las sorprendentes picadas de Koke",
-      "descripcion": "Koke explora picadas y visita restaurantes chilenos para celebrar la diversidad cultural y la gastronomía local.",
-      "inicio": "2026-12-19T20:00:00",
-      "fin": "2026-12-19T20:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lassorprendentespicadasdekoke.jpg"
-    },
-    {
-      "titulo": "TravelApp",
-      "descripcion": "La aventura de viajar desde una perspectiva distinta, saliendo de la zona de confort y llegando a lugares desconocidos.",
-      "inicio": "2026-12-19T20:30:00",
-      "fin": "2026-12-19T21:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/travelapp.jpg"
-    },
-    {
-      "titulo": "Del mar al paladar",
-      "descripcion": "Un recorrido por distintos lugares de la costa del pacífico con un apasionado conductor amante del océano que va descubriendo, cocinando y degustando platos del mar, compartiendo con cocineros de diversos restaurantes a lo largo de Chile. Sin embargo, no se trata solo de degustar, el desafío es aventurarse a experimentar aprendiendo a extraer, pescar, bucear o recolectar la materia prima que entrega el océano para cocinar y degustar esas recetas.",
-      "inicio": "2026-12-19T21:00:00",
-      "fin": "2026-12-19T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0109_fallback.jpg"
-    },
-    {
-      "titulo": "¿Volverías con tu ex? 2 - Lo mejor",
-      "descripcion": "Reality donde los participantes se verán enfrentados a la posibilidad de ir por una segunda oportunidad con su ex pareja, o elegir el camino de la venganza.",
-      "inicio": "2026-12-19T22:00:00",
-      "fin": "2026-12-19T23:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/volveriascontuex2.jpg"
-    },
-    {
-      "titulo": "Atrevidas, lo que hablamos de aquí no sale",
-      "descripcion": "Un espacio de conversación entre amigas, sin filtros, espontáneo y auténtico, donde se comparten experiencias, opiniones y risas. Vanesa Borghi y Paulina Monet conectan con las mujeres a través de conversaciones reales y cercanas.",
-      "inicio": "2026-12-19T23:30:00",
-      "fin": "2026-12-20T00:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/atrevidasloquehablamosdeaquinosale.jpg"
-    },
-    {
-      "titulo": "La cabaña",
-      "descripcion": "Dos parejas de amigos famosos tendrán que que convivir por 48 horas frente a las cámaras que estarán grabando en todo momento. Vivirán una experiencia única alejados de la ciudad. Los invitados compartirán momentos inolvidables, tendrán conversaciones íntimas, reveladoras, sorprendentes y por supuesto, momentos muy entretenidos. Todo en un lugar muy acogedor y mágico de nuestra pre cordillera.",
-      "inicio": "2026-12-20T00:30:00",
-      "fin": "2026-12-20T03:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lacabana.jpg"
-    },
-    {
-      "titulo": "Familia por el mundo",
-      "descripcion": "Un espacio familiar que muestra cómo vivir aventuras y descubrir el mundo con niños. Vanesa Borghi, Carlos Garcés y su hijo Teo viajan por distintos destinos, compartiendo momentos reales, divertidos y llenos de emoción. Panoramas kids-friendly, cultura, naturaleza y la vida cotidiana de una familia que disfruta explorar juntos. Una experiencia auténtica que inspira a otras familias a conectarse y atreverse a viajar.",
-      "inicio": "2026-12-20T03:00:00",
-      "fin": "2026-12-20T03:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/familiaporelmundo.jpg"
-    },
-    {
-      "titulo": "TravelApp",
-      "descripcion": "La aventura de viajar desde una perspectiva distinta, saliendo de la zona de confort y llegando a lugares desconocidos.",
-      "inicio": "2026-12-20T03:30:00",
-      "fin": "2026-12-20T04:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/travelapp.jpg"
-    },
-    {
-      "titulo": "Recorri2 GO",
-      "descripcion": "Una forma distinta de conocer Valparaíso. A través del trote, recorre lugares icónicos del puerto, Patrimonio de la Humanidad, y los conecta con su historia, su cultura y sus personajes más representativos.",
-      "inicio": "2026-12-20T04:00:00",
-      "fin": "2026-12-20T04:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/recorri2go.jpg"
-    },
-    {
-      "titulo": "Casa de sorpresas",
-      "descripcion": "La maestra culinaria Virgina Demaría abrirá las puertas de su casa para enseñarte tips que te sirvan para pasar la cuarentena obligatoria de la mejor manera posible, exprimiendo tu creatividad, haciendo manualidades y exquisitas recetas de cocina.",
-      "inicio": "2026-12-20T04:30:00",
-      "fin": "2026-12-20T05:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0109_fallback.jpg"
-    },
-    {
-      "titulo": "Rápidos y sabrosos",
-      "descripcion": "Un espacio donde los reconocidos chefs Max Cabezón y Tomás Olivera mostrarán los más innovadores y deliciosos foodtrucks de Chile para conocer sus historias, sus penurias, alegrías y desafíos. Además, cada conductor apadrinará uno, y al final de cada capítulo competirán entre sí para ver cuál de los dos deja más contentos a decenas de comensales en un desafío extremo.",
-      "inicio": "2026-12-20T05:00:00",
-      "fin": "2026-12-20T06:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/rapidosysabrosos.jpg"
-    },
-    {
-      "titulo": "Plan V",
-      "descripcion": "Virginia Demaria nos comparte los mejores datos de belleza e ideas para realizar tanto manualidades como recetas deliciosas y sencillas.",
-      "inicio": "2026-12-20T06:00:00",
-      "fin": "2026-12-20T07:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/planv.jpg"
-    },
-    {
-      "titulo": "Genios de la carne",
-      "descripcion": "Junto a Daniel Greve y Nicolás Klocker, recorremos Chile buscando a los 'Genios de la Carne', siempre en entornos preciosos que sin dudas te cautivarán.",
-      "inicio": "2026-12-20T07:00:00",
-      "fin": "2026-12-20T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/geniosdelacarne.jpg"
-    },
-    {
-      "titulo": "Azul profundo",
-      "descripcion": "Un recorrido que te llevará a disfrutar de los increíbles parajes de la larga costa chilena, permitiéndote conocer más de las bellezas naturales y que integran el país.",
-      "inicio": "2026-12-20T08:00:00",
-      "fin": "2026-12-20T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/azulprofundo.jpg"
-    },
-    {
-      "titulo": "Viajar por menos",
-      "descripcion": "Programa de consejos para ahorrar viajando y disfrutar durante las vacaciones.",
-      "inicio": "2026-12-20T09:00:00",
-      "fin": "2026-12-20T09:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/viajarpormenos.jpg"
-    },
-    {
-      "titulo": "Tesoros de mi barrio",
-      "descripcion": "Nuevo segmento que promete entretener las tardes resaltando lo más característico de lugares emblemáticos con la conducción de Joaquín Méndez y María José Quintanilla. Paseos, comercios y los pecualiares personajes que exhibe cada barrio.",
-      "inicio": "2026-12-20T09:30:00",
-      "fin": "2026-12-20T10:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tesorosdemibarrio.jpg"
-    },
-    {
-      "titulo": "Las sorprendentes picadas de Koke",
-      "descripcion": "Koke explora picadas y visita restaurantes chilenos para celebrar la diversidad cultural y la gastronomía local.",
+      "titulo": "Lo personal es político",
+      "descripcion": "Una conversación profunda y entretenida, junto a grandes invitados del más amplio espectro de la sociedad.",
       "inicio": "2026-12-20T10:00:00",
-      "fin": "2026-12-20T10:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lassorprendentespicadasdekoke.jpg"
+      "fin": "2026-12-20T11:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lopersonalespolitico.jpg"
+    },
+    {
+      "titulo": "Comerse el Mundo",
+      "descripcion": "Programa de viajes y gastronomía internacional.",
+      "inicio": "2026-12-20T11:00:00",
+      "fin": "2026-12-20T12:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/comerseelmundo.jpg"
+    },
+    {
+      "titulo": "La Verdadera Historia",
+      "descripcion": "Documentales biográficos sobre personajes históricos y contemporáneos.",
+      "inicio": "2026-12-20T12:00:00",
+      "fin": "2026-12-20T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/laverdaderahistoria.jpg"
+    },
+    {
+      "titulo": "Como el perro y el gato",
+      "descripcion": "El teniente James Dempsey (Michael Brandon) es un policía norteamericano procedente de Nueva York, que es enviado a Gran Bretaña después de matar a su compañero durante una investigación de corrupción policial. Al llegar a Londres es emparejado con la sargento Harriet Makepeace (Glynnis Barber), una bella detective procedente de la aristocracia. Los métodos rudos de Dempsey contrastan con la sofisticación de Makepeace, algo que provoca continuos enfrentamientos durante sus misiones, pero irremediablemente los polos opuestos comienzan a atraerse.",
+      "inicio": "2026-12-20T13:00:00",
+      "fin": "2026-12-20T14:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/comoelperroyelgato.jpg"
+    },
+    {
+      "titulo": "Así son las cosas",
+      "descripcion": "Una conversación amena entre dos amigos, con divertidas anécdotas que han marcado sus prestigiosas carreras en la comunicación deportiva y el fútbol.",
+      "inicio": "2026-12-20T14:00:00",
+      "fin": "2026-12-20T15:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/asisonlascosas.jpg"
+    },
+    {
+      "titulo": "Documentales",
+      "descripcion": "Espacio que abordan temas de naturaleza, ecología, cultura, sociedad, historia, ciencia y tecnología, viajes y geografía y arte.",
+      "inicio": "2026-12-20T15:00:00",
+      "fin": "2026-12-20T16:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/documentales.jpg"
+    },
+    {
+      "titulo": "Financieramente late",
+      "descripcion": "Un programa que ampliará tu mirada sobre finanzas y negocios desde un formato de entretención.",
+      "inicio": "2026-12-20T16:00:00",
+      "fin": "2026-12-20T18:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/financieramentelate.jpg"
+    },
+    {
+      "titulo": "Ahorra o nunca",
+      "descripcion": "Descubre estrategias prácticas para ahorrar, invertir y alcanzar tus metas financieras.",
+      "inicio": "2026-12-20T18:00:00",
+      "fin": "2026-12-20T19:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ahorraonunca.jpg"
+    },
+    {
+      "titulo": "¿Cómo estamos hoy?",
+      "descripcion": "Conversación y diversión en este entretenido programa que trata diversos temas de interés, pasando por vida sana, alimentación, psicología, espectáculo internacional, además de otras secciones sorpresa.",
+      "inicio": "2026-12-20T19:00:00",
+      "fin": "2026-12-20T21:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/comoestamoshoy.jpg"
+    },
+    {
+      "titulo": "Se tenía que decir",
+      "descripcion": "Toda la actualidad nacional e internacional de una manera distinta y perspicaz. Conocerás en detalles las noticias que impactan a Chile y al mundo.",
+      "inicio": "2026-12-20T21:00:00",
+      "fin": "2026-12-20T22:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/seteniaquedecir.jpg"
+    },
+    {
+      "titulo": "Tras un emprendedor se teje una historia",
+      "descripcion": "Relatos profundos sobre el camino del emprendimiento.",
+      "inicio": "2026-12-20T22:00:00",
+      "fin": "2026-12-20T23:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/trasunemprendedorsetejeunahistoria.jpg"
+    },
+    {
+      "titulo": "¿Dónde están los emprendedores?",
+      "descripcion": "Un espacio de entrevistas, experiencias e historias de emprendedores exitosos.",
+      "inicio": "2026-12-20T23:00:00",
+      "fin": "2026-12-21T00:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/dondeestanlosemprendedores.jpg"
+    },
+    {
+      "titulo": "La Verdadera Historia",
+      "descripcion": "Documentales biográficos sobre personajes históricos y contemporáneos.",
+      "inicio": "2026-12-21T00:00:00",
+      "fin": "2026-12-21T01:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/laverdaderahistoria.jpg"
+    },
+    {
+      "titulo": "Aprendamos Juntos",
+      "descripcion": "Espacio educativo y de conversación.",
+      "inicio": "2026-12-21T01:00:00",
+      "fin": "2026-12-21T02:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/aprendamosjuntos.jpg"
+    },
+    {
+      "titulo": "Comerse el Mundo",
+      "descripcion": "Programa de viajes y gastronomía internacional.",
+      "inicio": "2026-12-21T02:00:00",
+      "fin": "2026-12-21T03:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/comerseelmundo.jpg"
+    },
+    {
+      "titulo": "Financieramente late",
+      "descripcion": "Un programa que ampliará tu mirada sobre finanzas y negocios desde un formato de entretención.",
+      "inicio": "2026-12-21T03:00:00",
+      "fin": "2026-12-21T04:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/financieramentelate.jpg"
+    },
+    {
+      "titulo": "Así son las cosas",
+      "descripcion": "Una conversación amena entre dos amigos, con divertidas anécdotas que han marcado sus prestigiosas carreras en la comunicación deportiva y el fútbol.",
+      "inicio": "2026-12-21T04:00:00",
+      "fin": "2026-12-21T05:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/asisonlascosas.jpg"
+    },
+    {
+      "titulo": "No es lo mismo",
+      "descripcion": "Espacio de entretenimiento e información relevante, donde hay interacción con las redes sociales, juegos, invitados, y emprendedores que muestran alternativas para toda la gente.",
+      "inicio": "2026-12-21T05:00:00",
+      "fin": "2026-12-21T07:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noeslomismo.jpg"
+    },
+    {
+      "titulo": "Reflexiones Matinales",
+      "descripcion": "Espacio para comenzar el día con mensajes positivos.",
+      "inicio": "2026-12-21T07:00:00",
+      "fin": "2026-12-21T07:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/reflexionesmatinales.jpg"
+    },
+    {
+      "titulo": "Documentales DW",
+      "descripcion": "Ciclo de documentales de la cadena de televisión alemana Deutsche Welle, en los que podrás conocer sobre los más diversos temas, incluyendo históricos y de interés actual.",
+      "inicio": "2026-12-21T07:15:00",
+      "fin": "2026-12-21T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/documentalesdw.jpg"
+    },
+    {
+      "titulo": "Historias que inspiran",
+      "descripcion": "Documentamos historias reales de emprendedores, empresarios y empresarias de América Latina para inspirarte a ti que vivas de tu pasión.",
+      "inicio": "2026-12-21T08:00:00",
+      "fin": "2026-12-21T08:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/historiasqueinspiran.jpg"
+    },
+    {
+      "titulo": "Documentales DW",
+      "descripcion": "Ciclo de documentales de la cadena de televisión alemana Deutsche Welle, en los que podrás conocer sobre los más diversos temas, incluyendo históricos y de interés actual.",
+      "inicio": "2026-12-21T08:30:00",
+      "fin": "2026-12-21T09:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/documentalesdw.jpg"
+    },
+    {
+      "titulo": "Economía creativa",
+      "descripcion": "Un acercamiento a sectores en auge en América Latina. Proyectos y emprendimientos sustentables y sostenibles, desde la educación hasta el turismo y la agroecología.",
+      "inicio": "2026-12-21T09:30:00",
+      "fin": "2026-12-21T10:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/economiacreativa.jpg"
+    },
+    {
+      "titulo": "¿Cómo estamos hoy?",
+      "descripcion": "Conversación y diversión en este entretenido programa que trata diversos temas de interés, pasando por vida sana, alimentación, psicología, espectáculo internacional, además de otras secciones sorpresa.",
+      "inicio": "2026-12-21T10:00:00",
+      "fin": "2026-12-21T12:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/comoestamoshoy.jpg"
     }
   ]
 }
