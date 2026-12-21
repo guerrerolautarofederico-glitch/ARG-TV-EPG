@@ -1,136 +1,122 @@
 {
   "actual": {
-    "titulo": "Fútbol: Previa",
-    "descripcion": "Reportajes, análisis y comentarios previo al gran evento deportivo.",
-    "inicio": "2026-12-20T10:30:00",
-    "fin": "2026-12-20T11:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolprevia.jpg"
+    "titulo": "Primer toque",
+    "descripcion": "Las noticias deportivas más relevantes del día y mucho más. Fútbol, actualidad, variedades, política, cultura, economía y otros deportes.",
+    "inicio": "2026-12-21T10:00:00",
+    "fin": "2026-12-21T13:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/primertoque.jpg"
   },
   "siguiente": {
-    "titulo": "🔴 Fútbol Copa de Francia • US Castanéenne vs Olympique de Marsella",
-    "descripcion": "En vivo ║ US Castanéenne vs Olympique de Marsella | Ronda de 64 de la Copa de Francia 2026-27. US Castanéenne enfrenta a Olympique de Marseille. Desde el Estadio de Toulouse, en Toulouse.",
-    "inicio": "2026-12-20T11:00:00",
-    "fin": "2026-12-20T13:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0429_fallback.jpg"
+    "titulo": "Win Noticias Emisión Central",
+    "descripcion": "Completo recorrido informativo por los hechos más relevantes del deporte nacional e internacional con interacción en las ciudades principales del país y las noticias más destacadas del mundo.",
+    "inicio": "2026-12-21T13:00:00",
+    "fin": "2026-12-21T14:30:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/winnoticiasemisioncentral.jpg"
   },
   "lista": [
-    {
-      "titulo": "Fútbol: Previa",
-      "descripcion": "Reportajes, análisis y comentarios previo al gran evento deportivo.",
-      "inicio": "2026-12-20T10:30:00",
-      "fin": "2026-12-20T11:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolprevia.jpg"
-    },
-    {
-      "titulo": "🔴 Fútbol Copa de Francia • US Castanéenne vs Olympique de Marsella",
-      "descripcion": "En vivo ║ US Castanéenne vs Olympique de Marsella | Ronda de 64 de la Copa de Francia 2026-27. US Castanéenne enfrenta a Olympique de Marseille. Desde el Estadio de Toulouse, en Toulouse.",
-      "inicio": "2026-12-20T11:00:00",
-      "fin": "2026-12-20T13:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0429_fallback.jpg"
-    },
-    {
-      "titulo": "Despierta Win",
-      "descripcion": "El deporte cobra vida desde el inicio del día con un viaje más allá de los titulares hasta el corazón de las historias en una fusión de entretenimiento y deporte.",
-      "inicio": "2026-12-20T13:00:00",
-      "fin": "2026-12-20T15:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/despiertawin.jpg"
-    },
-    {
-      "titulo": "WIN Noticias",
-      "descripcion": "La más completa información y todas las novedades del mundo deportivo nacional e internacional. Además, se tiene la más amplia cobertura de los deportistas colombianos en todo el mundo.",
-      "inicio": "2026-12-20T15:00:00",
-      "fin": "2026-12-20T16:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/winnoticias.jpg"
-    },
-    {
-      "titulo": "Medio tiempo",
-      "descripcion": "Todo el análisis e información de la primera mitad del partido y lo que se espera en el segundo tiempo.",
-      "inicio": "2026-12-20T16:00:00",
-      "fin": "2026-12-20T18:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mediotiempo.jpg"
-    },
-    {
-      "titulo": "Saque largo",
-      "descripcion": "Una forma diferente de ver y vivir el fútbol, con debate y análisis sobre lo que pasa a nivel nacional e internacional.",
-      "inicio": "2026-12-20T18:00:00",
-      "fin": "2026-12-20T21:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/saquelargo.jpg"
-    },
-    {
-      "titulo": "El vestuario",
-      "descripcion": "Historias que van más allá de las canchas. Los invitados hablan sin filtros sobre su experiencia en el deporte.",
-      "inicio": "2026-12-20T21:00:00",
-      "fin": "2026-12-20T21:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0429_fallback.jpg"
-    },
-    {
-      "titulo": "Fútbol Copa Colombia • Once Caldas vs América de Cali",
-      "descripcion": "Once Caldas vs América de Cali | Acción de la final de vuelta de la Copa Colombia 2026. Once Caldas se enfrenta a América de Cali. Desde el estadio Palogrande de Manizales.",
-      "inicio": "2026-12-20T21:30:00",
-      "fin": "2026-12-20T23:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolcopacolombia.jpg"
-    },
-    {
-      "titulo": "WIN Noticias",
-      "descripcion": "La más completa información y todas las novedades del mundo deportivo nacional e internacional. Además, se tiene la más amplia cobertura de los deportistas colombianos en todo el mundo.",
-      "inicio": "2026-12-20T23:30:00",
-      "fin": "2026-12-21T00:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/winnoticias.jpg"
-    },
-    {
-      "titulo": "El Chiringuito",
-      "descripcion": "Programación deportiva que abarca toda la información reciente acerca de los equipos de fútbol español.",
-      "inicio": "2026-12-21T00:30:00",
-      "fin": "2026-12-21T02:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elchiringuito.jpg"
-    },
-    {
-      "titulo": "Fútbol Copa de Francia • Riviera FC vs Monaco FC",
-      "descripcion": "Riviera FC vs Monaco FC | Ronda de 64 de la Copa de Francia 2026-27. Riviera FC recibe a AS Monaco. Desde el Stade Intercommunal Beaulieu, en Saint-Jean-Cap-Ferrat.",
-      "inicio": "2026-12-21T02:30:00",
-      "fin": "2026-12-21T04:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0429_fallback.jpg"
-    },
-    {
-      "titulo": "Campañas • Millonarios 2012",
-      "descripcion": "Millonarios 2012 | Repaso de la campaña de los embajadores en el año 2012.",
-      "inicio": "2026-12-21T04:30:00",
-      "fin": "2026-12-21T05:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/campanas.jpg"
-    },
-    {
-      "titulo": "Fútbol Copa de Francia • Reipertswiller vs RC Lens",
-      "descripcion": "Reipertswiller vs RC Lens | Ronda de 64 de la Copa de Francia 2026-27. Reipertswiller se enfrenta a RC Lens. Desde el estadio Bollaert-Delelis, en Lens, Bretaña.",
-      "inicio": "2026-12-21T05:00:00",
-      "fin": "2026-12-21T05:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0429_fallback.jpg"
-    },
-    {
-      "titulo": "Lo mejor de la fecha",
-      "descripcion": "Al término de la fecha llega el resumen más detallado de los partidos de la Liga. Análisis, relato, reacciones y estadísticas con estilo dinámico y diferente.",
-      "inicio": "2026-12-21T05:30:00",
-      "fin": "2026-12-21T07:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lafecha.jpg"
-    },
-    {
-      "titulo": "Fútbol Colombiano Primera División",
-      "descripcion": "La mejor cobertura de los encuentros correspondientes a la Liga Colombiana de fútbol.",
-      "inicio": "2026-12-21T07:00:00",
-      "fin": "2026-12-21T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolcolombianoprimeradivision.jpg"
-    },
-    {
-      "titulo": "Score Mundial",
-      "descripcion": "Programa especializado en fútbol internacional con resúmenes de las principales ligas europeas, como la Liga Española, francesa, alemana, italiana e inglesa. Con especial atención al desempeño de los jugadores colombianos.",
-      "inicio": "2026-12-21T09:00:00",
-      "fin": "2026-12-21T10:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/scoremundial.jpg"
-    },
     {
       "titulo": "Primer toque",
       "descripcion": "Las noticias deportivas más relevantes del día y mucho más. Fútbol, actualidad, variedades, política, cultura, economía y otros deportes.",
       "inicio": "2026-12-21T10:00:00",
       "fin": "2026-12-21T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/primertoque.jpg"
+    },
+    {
+      "titulo": "Win Noticias Emisión Central",
+      "descripcion": "Completo recorrido informativo por los hechos más relevantes del deporte nacional e internacional con interacción en las ciudades principales del país y las noticias más destacadas del mundo.",
+      "inicio": "2026-12-21T13:00:00",
+      "fin": "2026-12-21T14:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/winnoticiasemisioncentral.jpg"
+    },
+    {
+      "titulo": "Fútbol Colombiano Primera División",
+      "descripcion": "La mejor cobertura de los encuentros correspondientes a la Liga Colombiana de fútbol.",
+      "inicio": "2026-12-21T14:30:00",
+      "fin": "2026-12-21T16:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolcolombianoprimeradivision.jpg"
+    },
+    {
+      "titulo": "Win Noticias Emisión Central",
+      "descripcion": "Completo recorrido informativo por los hechos más relevantes del deporte nacional e internacional con interacción en las ciudades principales del país y las noticias más destacadas del mundo.",
+      "inicio": "2026-12-21T16:30:00",
+      "fin": "2026-12-21T18:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/winnoticiasemisioncentral.jpg"
+    },
+    {
+      "titulo": "Saque largo",
+      "descripcion": "Una forma diferente de ver y vivir el fútbol, con debate y análisis sobre lo que pasa a nivel nacional e internacional.",
+      "inicio": "2026-12-21T18:00:00",
+      "fin": "2026-12-21T20:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/saquelargo.jpg"
+    },
+    {
+      "titulo": "Fútbol Colombiano Segunda División",
+      "descripcion": "La mejor cobertura del torneo de Segunda División en Colombia.",
+      "inicio": "2026-12-21T20:00:00",
+      "fin": "2026-12-21T22:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolcolombianosegundadivision.jpg"
+    },
+    {
+      "titulo": "Conexión deportes",
+      "descripcion": "Programa de opinión y debate sobre los hechos más destacados en el deporte colombiano e internacional.",
+      "inicio": "2026-12-21T22:00:00",
+      "fin": "2026-12-21T23:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conexiondeportes.jpg"
+    },
+    {
+      "titulo": "Última jugada",
+      "descripcion": "En el mundo del billar, Johnny (Mars Callahan) podría ser uno de los mejores, pero vive sometido a Joe (Chazz Palminteri), un oscuro personaje que decide cómo y con quién debe jugar. Finalmente Johnny rompe sus relaciones con Joe y, presionado por su novia (Alison Eastwood), empieza a trabajar. Joe, resentido, intenta vengarse y encuentra un nuevo protegido, Brad (Rick Schroder), tan bueno o mejor que Johnny. (FILMAFFINITY)",
+      "inicio": "2026-12-21T23:00:00",
+      "fin": "2026-12-22T00:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ultimajugada.jpg"
+    },
+    {
+      "titulo": "El Chiringuito",
+      "descripcion": "Programación deportiva que abarca toda la información reciente acerca de los equipos de fútbol español.",
+      "inicio": "2026-12-22T00:00:00",
+      "fin": "2026-12-22T02:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elchiringuito.jpg"
+    },
+    {
+      "titulo": "Conexión deportes",
+      "descripcion": "Programa de opinión y debate sobre los hechos más destacados en el deporte colombiano e internacional.",
+      "inicio": "2026-12-22T02:00:00",
+      "fin": "2026-12-22T03:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conexiondeportes.jpg"
+    },
+    {
+      "titulo": "Saque largo",
+      "descripcion": "Una forma diferente de ver y vivir el fútbol, con debate y análisis sobre lo que pasa a nivel nacional e internacional.",
+      "inicio": "2026-12-22T03:00:00",
+      "fin": "2026-12-22T05:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/saquelargo.jpg"
+    },
+    {
+      "titulo": "Fútbol Colombiano Segunda División",
+      "descripcion": "La mejor cobertura del torneo de Segunda División en Colombia.",
+      "inicio": "2026-12-22T05:00:00",
+      "fin": "2026-12-22T07:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolcolombianosegundadivision.jpg"
+    },
+    {
+      "titulo": "Fútbol Colombiano Segunda División",
+      "descripcion": "La mejor cobertura del torneo de Segunda División en Colombia.",
+      "inicio": "2026-12-22T07:00:00",
+      "fin": "2026-12-22T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolcolombianosegundadivision.jpg"
+    },
+    {
+      "titulo": "Última jugada",
+      "descripcion": "En el mundo del billar, Johnny (Mars Callahan) podría ser uno de los mejores, pero vive sometido a Joe (Chazz Palminteri), un oscuro personaje que decide cómo y con quién debe jugar. Finalmente Johnny rompe sus relaciones con Joe y, presionado por su novia (Alison Eastwood), empieza a trabajar. Joe, resentido, intenta vengarse y encuentra un nuevo protegido, Brad (Rick Schroder), tan bueno o mejor que Johnny. (FILMAFFINITY)",
+      "inicio": "2026-12-22T09:00:00",
+      "fin": "2026-12-22T10:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ultimajugada.jpg"
+    },
+    {
+      "titulo": "Primer toque",
+      "descripcion": "Las noticias deportivas más relevantes del día y mucho más. Fútbol, actualidad, variedades, política, cultura, economía y otros deportes.",
+      "inicio": "2026-12-22T10:00:00",
+      "fin": "2026-12-22T13:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/primertoque.jpg"
     }
   ]
