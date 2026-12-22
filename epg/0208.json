@@ -1,214 +1,158 @@
 {
   "actual": {
-    "titulo": "Meganoticias alerta",
-    "descripcion": "Noticiero con la información más relevante de Chile y el mundo.",
-    "inicio": "2026-12-21T12:00:00",
-    "fin": "2026-12-21T15:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasalerta.jpg"
+    "titulo": "Meganoticias ahora - AM",
+    "descripcion": "Un noticiero que brinda información nacional e internacional de las últimas horas. Contingencia política, policial, económica, de salud y educación, entre otras, con especial foco en los breaking news. Cuenta con panelistas permanentes en noticias de deportes y noticias internacionales.",
+    "inicio": "2026-12-22T08:00:00",
+    "fin": "2026-12-22T12:30:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasahoraam.jpg"
   },
   "siguiente": {
-    "titulo": "Megainvestiga",
-    "descripcion": "Todas las noticias en videos, artículos, fotos y virales, con los últimos acontecimientos en Chile y el mundo.",
-    "inicio": "2026-12-21T15:00:00",
-    "fin": "2026-12-21T15:30:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megainvestiga.jpg"
+    "titulo": "Megatiempo al día AM",
+    "descripcion": "Espacio de noticias.",
+    "inicio": "2026-12-22T12:30:00",
+    "fin": "2026-12-22T13:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoaldiaam.jpg"
   },
   "lista": [
     {
-      "titulo": "Meganoticias alerta",
-      "descripcion": "Noticiero con la información más relevante de Chile y el mundo.",
-      "inicio": "2026-12-21T12:00:00",
-      "fin": "2026-12-21T15:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasalerta.jpg"
-    },
-    {
-      "titulo": "Megainvestiga",
-      "descripcion": "Todas las noticias en videos, artículos, fotos y virales, con los últimos acontecimientos en Chile y el mundo.",
-      "inicio": "2026-12-21T15:00:00",
-      "fin": "2026-12-21T15:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megainvestiga.jpg"
-    },
-    {
-      "titulo": "La tarde en vivo",
-      "descripcion": "Las noticias más relevantes para mantenerse al día.",
-      "inicio": "2026-12-21T15:30:00",
-      "fin": "2026-12-21T17:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/latardeenvivo.jpg"
-    },
-    {
-      "titulo": "Meganoticias ahora PM",
-      "descripcion": "Las principales noticias de Chile.",
-      "inicio": "2026-12-21T17:00:00",
-      "fin": "2026-12-21T18:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasahorapm.jpg"
-    },
-    {
-      "titulo": "Meganoticias mundo",
-      "descripcion": "Una mirada a los acontecimientos mundiales más relevantes.",
-      "inicio": "2026-12-21T18:30:00",
-      "fin": "2026-12-21T19:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasmundo.jpg"
-    },
-    {
-      "titulo": "MegaDeportes",
-      "descripcion": "Cobertura de los eventos deportivos internacionales más recientes, además de un enfoque en el fútbol chileno.",
-      "inicio": "2026-12-21T19:15:00",
-      "fin": "2026-12-21T20:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megadeportes.jpg"
-    },
-    {
-      "titulo": "Megainvestiga",
-      "descripcion": "Todas las noticias en videos, artículos, fotos y virales, con los últimos acontecimientos en Chile y el mundo.",
-      "inicio": "2026-12-21T20:15:00",
-      "fin": "2026-12-21T20:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megainvestiga.jpg"
-    },
-    {
-      "titulo": "Megatiempo",
-      "descripcion": "Espacio dedicado al cambio climático, meteorología y fenómenos naturales.",
-      "inicio": "2026-12-21T20:30:00",
-      "fin": "2026-12-21T21:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempo.jpg"
-    },
-    {
-      "titulo": "Megainvestiga",
-      "descripcion": "Todas las noticias en videos, artículos, fotos y virales, con los últimos acontecimientos en Chile y el mundo.",
-      "inicio": "2026-12-21T21:00:00",
-      "fin": "2026-12-21T21:20:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megainvestiga.jpg"
-    },
-    {
-      "titulo": "Meganoticias prime",
-      "descripcion": "Un noticiero que brinda las últimas noticias sobre Chile y el mundo.",
-      "inicio": "2026-12-21T21:20:00",
-      "fin": "2026-12-21T22:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasprime.jpg"
-    },
-    {
-      "titulo": "La entrevista prime",
-      "descripcion": "Un espacio de entrevistas para combatir la desinformación.",
-      "inicio": "2026-12-21T22:45:00",
-      "fin": "2026-12-21T23:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/laentrevistaprime.jpg"
-    },
-    {
-      "titulo": "Megainvestiga",
-      "descripcion": "Todas las noticias en videos, artículos, fotos y virales, con los últimos acontecimientos en Chile y el mundo.",
-      "inicio": "2026-12-21T23:15:00",
-      "fin": "2026-12-21T23:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megainvestiga.jpg"
-    },
-    {
-      "titulo": "Meganoticias hora cero",
-      "descripcion": "Los noticias más relevantes del día.",
-      "inicio": "2026-12-21T23:30:00",
-      "fin": "2026-12-22T00:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiashoracero.jpg"
-    },
-    {
-      "titulo": "Megatiempo",
-      "descripcion": "Espacio dedicado al cambio climático, meteorología y fenómenos naturales.",
-      "inicio": "2026-12-22T00:30:00",
-      "fin": "2026-12-22T01:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempo.jpg"
-    },
-    {
-      "titulo": "Meganoticias ahora noche",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-22T01:00:00",
-      "fin": "2026-12-22T01:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasahoranoche.jpg"
-    },
-    {
-      "titulo": "Megainvestiga",
-      "descripcion": "Todas las noticias en videos, artículos, fotos y virales, con los últimos acontecimientos en Chile y el mundo.",
-      "inicio": "2026-12-22T01:15:00",
-      "fin": "2026-12-22T02:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megainvestiga.jpg"
-    },
-    {
-      "titulo": "Meganoticias ahora noche",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-22T02:15:00",
-      "fin": "2026-12-22T02:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasahoranoche.jpg"
-    },
-    {
-      "titulo": "Meganoticias mundo",
-      "descripcion": "Una mirada a los acontecimientos mundiales más relevantes.",
-      "inicio": "2026-12-22T02:45:00",
-      "fin": "2026-12-22T03:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasmundo.jpg"
-    },
-    {
-      "titulo": "Meganoticias ahora noche",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-22T03:30:00",
-      "fin": "2026-12-22T04:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasahoranoche.jpg"
-    },
-    {
-      "titulo": "Megainvestiga",
-      "descripcion": "Todas las noticias en videos, artículos, fotos y virales, con los últimos acontecimientos en Chile y el mundo.",
-      "inicio": "2026-12-22T04:00:00",
-      "fin": "2026-12-22T04:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megainvestiga.jpg"
-    },
-    {
-      "titulo": "Megatiempo",
-      "descripcion": "Espacio dedicado al cambio climático, meteorología y fenómenos naturales.",
-      "inicio": "2026-12-22T04:30:00",
-      "fin": "2026-12-22T05:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempo.jpg"
-    },
-    {
-      "titulo": "Meganoticias ahora noche",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-22T05:00:00",
-      "fin": "2026-12-22T05:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasahoranoche.jpg"
-    },
-    {
-      "titulo": "Megainvestiga",
-      "descripcion": "Todas las noticias en videos, artículos, fotos y virales, con los últimos acontecimientos en Chile y el mundo.",
-      "inicio": "2026-12-22T05:15:00",
-      "fin": "2026-12-22T06:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megainvestiga.jpg"
-    },
-    {
-      "titulo": "Meganoticias amanece",
-      "descripcion": "Noticiero matutino.",
-      "inicio": "2026-12-22T06:00:00",
-      "fin": "2026-12-22T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasamanece.jpg"
-    },
-    {
-      "titulo": "Meganoticias update",
-      "descripcion": "Un programa de noticias sobre la actualidad internacional.",
+      "titulo": "Meganoticias ahora - AM",
+      "descripcion": "Un noticiero que brinda información nacional e internacional de las últimas horas. Contingencia política, policial, económica, de salud y educación, entre otras, con especial foco en los breaking news. Cuenta con panelistas permanentes en noticias de deportes y noticias internacionales.",
       "inicio": "2026-12-22T08:00:00",
-      "fin": "2026-12-22T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0208_fallback.jpg"
-    },
-    {
-      "titulo": "Meganoticias ahora AM",
-      "descripcion": "Las principales noticias de Chile.",
-      "inicio": "2026-12-22T09:00:00",
-      "fin": "2026-12-22T11:40:00",
+      "fin": "2026-12-22T12:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasahoraam.jpg"
     },
     {
-      "titulo": "Megainvestiga",
-      "descripcion": "Todas las noticias en videos, artículos, fotos y virales, con los últimos acontecimientos en Chile y el mundo.",
-      "inicio": "2026-12-22T11:40:00",
-      "fin": "2026-12-22T12:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megainvestiga.jpg"
+      "titulo": "Megatiempo al día AM",
+      "descripcion": "Espacio de noticias.",
+      "inicio": "2026-12-22T12:30:00",
+      "fin": "2026-12-22T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoaldiaam.jpg"
     },
     {
       "titulo": "Meganoticias alerta",
-      "descripcion": "Noticiero con la información más relevante de Chile y el mundo.",
-      "inicio": "2026-12-22T12:00:00",
+      "descripcion": "Noticiero con las informaciones más relevantes de Chile y el mundo.",
+      "inicio": "2026-12-22T13:00:00",
       "fin": "2026-12-22T15:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasalerta.jpg"
+    },
+    {
+      "titulo": "MegaDeportes",
+      "descripcion": "Entérate de las informaciones más importantes a nivel deportivo en la ciudad de Guasave, a través de este espacio que en cada emisión te hará un amplio resumen de cada acontecimiento ocurrido en las disciplinas más practicadas de la región. Además, te daremos un repaso por los principales eventos realizados a nivel nacional e internacional.",
+      "inicio": "2026-12-22T15:00:00",
+      "fin": "2026-12-22T16:10:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megadeportes.jpg"
+    },
+    {
+      "titulo": "Meganoticias ahora - PM",
+      "descripcion": "Noticiero con información nacional e internacional de las últimas horas. Contingencia política, policial, económica, de salud y educación, entre otras, con especial foco en los breaking news. Cuenta con panelistas permanentes en Deportes e Internacional.",
+      "inicio": "2026-12-22T16:10:00",
+      "fin": "2026-12-22T18:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasahorapm.jpg"
+    },
+    {
+      "titulo": "Meganoticias - Mundo",
+      "descripcion": "Programa informativo que comparte las noticias más relevantes que acontecen en el resto del mundo. Un vistazo de la actualidad internacional de la mano de un equipo de periodistas chilenos que recorren el planeta de punta a punta.",
+      "inicio": "2026-12-22T18:30:00",
+      "fin": "2026-12-22T19:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasmundo.jpg"
+    },
+    {
+      "titulo": "Megainvestiga",
+      "descripcion": "Investigaciones periodísticas en profundidad y comprometidas con entrevistas a testigos y profesioanles, información, análisis y debates sobre los hechos actuales y archivados que acontecen en Chile con el trabajo de periodistas destacados.",
+      "inicio": "2026-12-22T19:00:00",
+      "fin": "2026-12-22T19:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megainvestiga.jpg"
+    },
+    {
+      "titulo": "Megatiempo",
+      "descripcion": "Programa de noticias con videos, imágenes, el pronóstico del tiempo y condiciones meteorológicas para las principales regiones, ciudades y comunas de Chile. Un resumen con los hechos más improtantes del día para mantenerse informado.",
+      "inicio": "2026-12-22T19:30:00",
+      "fin": "2026-12-22T20:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempo.jpg"
+    },
+    {
+      "titulo": "Meganoticias Prime",
+      "descripcion": "Noticiero con las informaciones más relevantes de Chile y el mundo.",
+      "inicio": "2026-12-22T20:00:00",
+      "fin": "2026-12-22T21:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasprime.jpg"
+    },
+    {
+      "titulo": "Post Prime",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-22T21:30:00",
+      "fin": "2026-12-22T22:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/postprime.jpg"
+    },
+    {
+      "titulo": "Megainvestiga",
+      "descripcion": "Investigaciones periodísticas en profundidad y comprometidas con entrevistas a testigos y profesioanles, información, análisis y debates sobre los hechos actuales y archivados que acontecen en Chile con el trabajo de periodistas destacados.",
+      "inicio": "2026-12-22T22:00:00",
+      "fin": "2026-12-22T23:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megainvestiga.jpg"
+    },
+    {
+      "titulo": "Meganoticias - Hora cero",
+      "descripcion": "Programa informativo que aborda las noticias más importantes de la jornada y anticipa la pauta del día que comienza. La conducción está a cargo del periodista Carlos Jara, quien también complementará la información con los periodistas Lucas Quinn en estudio digital y Fernando Fabres tomando el pulso en vivo desde las calles. De este modo, Hora 0 proyecta el día informativo, en un espacio que está ampliamente conectado con la actualidad y la audiencia a través de las redes sociales.",
+      "inicio": "2026-12-22T23:30:00",
+      "fin": "2026-12-23T00:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiashoracero.jpg"
+    },
+    {
+      "titulo": "Megatiempo al día",
+      "descripcion": "Programa de meteorología, crisis climática y emergencias causadas por desastres naturales. Asimismo, el equipo de profesionales entrega el pronóstico extendido de cómo estará el tiempo en Chile todos los días y en las regiones aledañas.",
+      "inicio": "2026-12-23T00:00:00",
+      "fin": "2026-12-23T00:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoaldia.jpg"
+    },
+    {
+      "titulo": "Megainvestiga",
+      "descripcion": "Investigaciones periodísticas en profundidad y comprometidas con entrevistas a testigos y profesioanles, información, análisis y debates sobre los hechos actuales y archivados que acontecen en Chile con el trabajo de periodistas destacados.",
+      "inicio": "2026-12-23T00:30:00",
+      "fin": "2026-12-23T03:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megainvestiga.jpg"
+    },
+    {
+      "titulo": "Meganoticias - Mundo",
+      "descripcion": "Programa informativo que comparte las noticias más relevantes que acontecen en el resto del mundo. Un vistazo de la actualidad internacional de la mano de un equipo de periodistas chilenos que recorren el planeta de punta a punta.",
+      "inicio": "2026-12-23T03:00:00",
+      "fin": "2026-12-23T03:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasmundo.jpg"
+    },
+    {
+      "titulo": "Con peras y manzanas",
+      "descripcion": "De manera accesible, se presentan, analizan y explican los sucesos más relevantes en Chile y en el mundo.",
+      "inicio": "2026-12-23T03:30:00",
+      "fin": "2026-12-23T04:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conperasymanzanas.jpg"
+    },
+    {
+      "titulo": "Megainvestiga",
+      "descripcion": "Investigaciones periodísticas en profundidad y comprometidas con entrevistas a testigos y profesioanles, información, análisis y debates sobre los hechos actuales y archivados que acontecen en Chile con el trabajo de periodistas destacados.",
+      "inicio": "2026-12-23T04:00:00",
+      "fin": "2026-12-23T05:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megainvestiga.jpg"
+    },
+    {
+      "titulo": "Megatiempo",
+      "descripcion": "Programa de noticias con videos, imágenes, el pronóstico del tiempo y condiciones meteorológicas para las principales regiones, ciudades y comunas de Chile. Un resumen con los hechos más improtantes del día para mantenerse informado.",
+      "inicio": "2026-12-23T05:15:00",
+      "fin": "2026-12-23T05:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempo.jpg"
+    },
+    {
+      "titulo": "Meganoticias amanece",
+      "descripcion": "Noticiero con las informaciones más relevantes de Chile y el mundo.",
+      "inicio": "2026-12-23T05:45:00",
+      "fin": "2026-12-23T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasamanece.jpg"
+    },
+    {
+      "titulo": "Meganoticias ahora - AM",
+      "descripcion": "Un noticiero que brinda información nacional e internacional de las últimas horas. Contingencia política, policial, económica, de salud y educación, entre otras, con especial foco en los breaking news. Cuenta con panelistas permanentes en noticias de deportes y noticias internacionales.",
+      "inicio": "2026-12-23T08:00:00",
+      "fin": "2026-12-23T12:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasahoraam.jpg"
     }
   ]
 }

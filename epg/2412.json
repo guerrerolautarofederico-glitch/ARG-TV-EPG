@@ -1,101 +1,164 @@
 {
   "actual": {
-    "titulo": "ESPN F12",
-    "descripcion": "Espacio informativo para analizar todo lo que sucede en el ámbito local e internacional, con periodistas en vivo desde los entrenamientos de los más destacados equipos del fútbol argentino.",
-    "inicio": "2026-12-21T11:00:00",
-    "fin": "2026-12-21T13:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
+    "titulo": "SportsCenter",
+    "descripcion": "Los hechos principales, las imágenes que marcaron el día, temas fundamentales y controvertidos. Información veraz y opinión transparente del mundo del deporte, sin renunciar al buen humor.",
+    "inicio": "2026-12-22T12:00:00",
+    "fin": "2026-12-22T13:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
   },
   "siguiente": {
-    "titulo": "ESPN F90 - Primera edición",
-    "descripcion": "Un espacio que cuenta con toda la información y destacados sobre el fútbol argentino e internacional. El debate más picante, las mejores entrevistas y el más profundo análisis.",
-    "inicio": "2026-12-21T13:00:00",
-    "fin": "2026-12-21T15:00:00",
+    "titulo": "Los 8vos. de final • El show de la Copa Libertadores",
+    "descripcion": "El show de la Copa Libertadores | El mejor resumen de los partidos de la Copa Conmebol Libertadores: goles, jugadas, polémicas, los mejores jugadores son parte de este imperdible show con lo mejor del fútbol de nuestro continente.",
+    "inicio": "2026-12-22T13:00:00",
+    "fin": "2026-12-22T14:00:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
   },
   "lista": [
-    {
-      "titulo": "ESPN F12",
-      "descripcion": "Espacio informativo para analizar todo lo que sucede en el ámbito local e internacional, con periodistas en vivo desde los entrenamientos de los más destacados equipos del fútbol argentino.",
-      "inicio": "2026-12-21T11:00:00",
-      "fin": "2026-12-21T13:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
-    },
-    {
-      "titulo": "ESPN F90 - Primera edición",
-      "descripcion": "Un espacio que cuenta con toda la información y destacados sobre el fútbol argentino e internacional. El debate más picante, las mejores entrevistas y el más profundo análisis.",
-      "inicio": "2026-12-21T13:00:00",
-      "fin": "2026-12-21T15:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
-    },
-    {
-      "titulo": "ESPN F3",
-      "descripcion": "Un espacio que aborda la agenda futbolística de forma descontracturada y junto a diversos expertos invitados. Los panelistas deberán elegir sus podios de mejores futbolistas, equipos, jugadas, goles y mucho más.",
-      "inicio": "2026-12-21T15:00:00",
-      "fin": "2026-12-21T16:50:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
-    },
-    {
-      "titulo": "Fecha 16, Stamford Bridge • Chelsea vs Aston Villa",
-      "descripcion": "Chelsea vs Aston Villa | Vive los partidos de la 35º edición de la Premier League, la máxima competición de fútbol en Inglaterra con un total de veinte equipos participan en la competición, con diecisiete equipos de la temporada anterior y tres ascendidos.",
-      "inicio": "2026-12-21T16:50:00",
-      "fin": "2026-12-21T18:55:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
-    },
-    {
-      "titulo": "Equipo F",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-21T18:55:00",
-      "fin": "2026-12-21T20:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/equipof.jpg"
-    },
-    {
-      "titulo": "SportsCenter Night",
-      "descripcion": "Un nuevo SportsCenter en versión nocturna con todo el análisis y la información de la actualidad deportiva.",
-      "inicio": "2026-12-21T20:30:00",
-      "fin": "2026-12-21T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
-    },
-    {
-      "titulo": "SportsCenter",
-      "descripcion": "Los hechos principales, las imágenes que marcaron el día, temas fundamentales y controvertidos. Información veraz y opinión transparente del mundo del deporte, sin renunciar al buen humor.",
-      "inicio": "2026-12-21T22:00:00",
-      "fin": "2026-12-22T04:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
-    },
-    {
-      "titulo": "SportsCenter",
-      "descripcion": "Los hechos principales, las imágenes que marcaron el día, temas fundamentales y controvertidos. Información veraz y opinión transparente del mundo del deporte, sin renunciar al buen humor.",
-      "inicio": "2026-12-22T04:00:00",
-      "fin": "2026-12-22T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
-    },
-    {
-      "titulo": "Adiós, Apache - Amistoso de despedida de Carlos Tevez",
-      "descripcion": "Un partido homenaje de despedida de Carlos Tevez en la Bombonera.",
-      "inicio": "2026-12-22T08:00:00",
-      "fin": "2026-12-22T10:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
-    },
-    {
-      "titulo": "Fase de grupos: A, B, C y D • El show de la Copa Libertadores",
-      "descripcion": "El show de la Copa Libertadores | El mejor resumen de los partidos de la Copa Conmebol Libertadores: goles, jugadas, polémicas, los mejores jugadores son parte de este imperdible show con lo mejor del fútbol de nuestro continente.",
-      "inicio": "2026-12-22T10:00:00",
-      "fin": "2026-12-22T11:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
-    },
-    {
-      "titulo": "Fase de grupos: E, F, G y H • El show de la Copa Libertadores",
-      "descripcion": "El show de la Copa Libertadores | El mejor resumen de los partidos de la Copa Conmebol Libertadores: goles, jugadas, polémicas, los mejores jugadores son parte de este imperdible show con lo mejor del fútbol de nuestro continente.",
-      "inicio": "2026-12-22T11:00:00",
-      "fin": "2026-12-22T12:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
-    },
     {
       "titulo": "SportsCenter",
       "descripcion": "Los hechos principales, las imágenes que marcaron el día, temas fundamentales y controvertidos. Información veraz y opinión transparente del mundo del deporte, sin renunciar al buen humor.",
       "inicio": "2026-12-22T12:00:00",
       "fin": "2026-12-22T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
+    },
+    {
+      "titulo": "Los 8vos. de final • El show de la Copa Libertadores",
+      "descripcion": "El show de la Copa Libertadores | El mejor resumen de los partidos de la Copa Conmebol Libertadores: goles, jugadas, polémicas, los mejores jugadores son parte de este imperdible show con lo mejor del fútbol de nuestro continente.",
+      "inicio": "2026-12-22T13:00:00",
+      "fin": "2026-12-22T14:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
+    },
+    {
+      "titulo": "Los 4tos de final • El show de la Copa Libertadores",
+      "descripcion": "El show de la Copa Libertadores | El mejor resumen de los partidos de la Copa Conmebol Libertadores: goles, jugadas, polémicas, los mejores jugadores son parte de este imperdible show con lo mejor del fútbol de nuestro continente.",
+      "inicio": "2026-12-22T14:00:00",
+      "fin": "2026-12-22T15:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
+    },
+    {
+      "titulo": "Las semifinales y la Final • El show de la Copa Libertadores",
+      "descripcion": "El show de la Copa Libertadores | El mejor resumen de los partidos de la Copa Conmebol Libertadores: goles, jugadas, polémicas, los mejores jugadores son parte de este imperdible show con lo mejor del fútbol de nuestro continente.",
+      "inicio": "2026-12-22T15:00:00",
+      "fin": "2026-12-22T16:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
+    },
+    {
+      "titulo": "SportsCenter",
+      "descripcion": "Los hechos principales, las imágenes que marcaron el día, temas fundamentales y controvertidos. Información veraz y opinión transparente del mundo del deporte, sin renunciar al buen humor.",
+      "inicio": "2026-12-22T16:00:00",
+      "fin": "2026-12-22T17:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
+    },
+    {
+      "titulo": "PSG Bicampeón de la UCL • F Táctico",
+      "descripcion": "F Táctico | Show que analizará el fútbol hasta el más mínimo detalle en cuanto a las estructuras tácticas que rodean al juego. Los dibujos, los planteos, las estrategias, el procedimiento, las jugadas y los métodos que usan los equipos.",
+      "inicio": "2026-12-22T17:00:00",
+      "fin": "2026-12-22T17:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
+    },
+    {
+      "titulo": "El camino de Boca en la Sudamericana • F Táctico",
+      "descripcion": "F Táctico | Show que analizará el fútbol hasta el más mínimo detalle en cuanto a las estructuras tácticas que rodean al juego. Los dibujos, los planteos, las estrategias, el procedimiento, las jugadas y los métodos que usan los equipos.",
+      "inicio": "2026-12-22T17:30:00",
+      "fin": "2026-12-22T18:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
+    },
+    {
+      "titulo": "Fase de grupos: A, B, C y D • ESPN Mundial",
+      "descripcion": "ESPN Mundial | En ESPN Mundial están los mejores periodistas y especialistas para ponerle voz a tu pasión.",
+      "inicio": "2026-12-22T18:00:00",
+      "fin": "2026-12-22T19:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
+    },
+    {
+      "titulo": "SportsCenter",
+      "descripcion": "Los hechos principales, las imágenes que marcaron el día, temas fundamentales y controvertidos. Información veraz y opinión transparente del mundo del deporte, sin renunciar al buen humor.",
+      "inicio": "2026-12-22T19:00:00",
+      "fin": "2026-12-22T21:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
+    },
+    {
+      "titulo": "Fase de grupos: E, F, G y H • ESPN Mundial",
+      "descripcion": "ESPN Mundial | En ESPN Mundial están los mejores periodistas y especialistas para ponerle voz a tu pasión.",
+      "inicio": "2026-12-22T21:00:00",
+      "fin": "2026-12-22T22:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
+    },
+    {
+      "titulo": "Los 16vos. de final • ESPN Mundial",
+      "descripcion": "ESPN Mundial | En ESPN Mundial están los mejores periodistas y especialistas para ponerle voz a tu pasión.",
+      "inicio": "2026-12-22T22:00:00",
+      "fin": "2026-12-22T23:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
+    },
+    {
+      "titulo": "Los 8vos. y los 4tos. de final • ESPN Mundial",
+      "descripcion": "ESPN Mundial | En ESPN Mundial están los mejores periodistas y especialistas para ponerle voz a tu pasión.",
+      "inicio": "2026-12-22T23:00:00",
+      "fin": "2026-12-23T00:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
+    },
+    {
+      "titulo": "Las semifinales y la final • ESPN Mundial",
+      "descripcion": "ESPN Mundial | En ESPN Mundial están los mejores periodistas y especialistas para ponerle voz a tu pasión.",
+      "inicio": "2026-12-23T00:00:00",
+      "fin": "2026-12-23T01:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
+    },
+    {
+      "titulo": "SportsCenter",
+      "descripcion": "Los hechos principales, las imágenes que marcaron el día, temas fundamentales y controvertidos. Información veraz y opinión transparente del mundo del deporte, sin renunciar al buen humor.",
+      "inicio": "2026-12-23T01:00:00",
+      "fin": "2026-12-23T07:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
+    },
+    {
+      "titulo": "SportsCenter",
+      "descripcion": "Los hechos principales, las imágenes que marcaron el día, temas fundamentales y controvertidos. Información veraz y opinión transparente del mundo del deporte, sin renunciar al buen humor.",
+      "inicio": "2026-12-23T07:00:00",
+      "fin": "2026-12-23T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
+    },
+    {
+      "titulo": "Especial - Fórmula 1 • SportsCenter",
+      "descripcion": "SportsCenter | SportsCenter es todo el deporte nacional e internacional. Todos los días, todo el día, en las pantallas de ESPN.",
+      "inicio": "2026-12-23T08:00:00",
+      "fin": "2026-12-23T08:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
+    },
+    {
+      "titulo": "A 10 años de Argentina campeón de la Copa Davis • SportsCenter",
+      "descripcion": "SportsCenter | SportsCenter es todo el deporte nacional e internacional. Todos los días, todo el día, en las pantallas de ESPN.",
+      "inicio": "2026-12-23T08:30:00",
+      "fin": "2026-12-23T09:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
+    },
+    {
+      "titulo": "Non Top Ten • SportsCenter",
+      "descripcion": "SportsCenter | SportsCenter es todo el deporte nacional e internacional. Todos los días, todo el día, en las pantallas de ESPN.",
+      "inicio": "2026-12-23T09:30:00",
+      "fin": "2026-12-23T10:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
+    },
+    {
+      "titulo": "Fase de grupos: A, B, C y D • El show de la CONMEBOL Sudamericana",
+      "descripcion": "El show de la CONMEBOL Sudamericana | Los goles, las mejores jugadas, el mejor resumen y la mejor afición de este torneo histórico se presentan en el show de la Copa CONMEBOL Sudamericana.",
+      "inicio": "2026-12-23T10:00:00",
+      "fin": "2026-12-23T11:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
+    },
+    {
+      "titulo": "Fase de grupos: E, F, G y H • El show de la CONMEBOL Sudamericana",
+      "descripcion": "El show de la CONMEBOL Sudamericana | Los goles, las mejores jugadas, el mejor resumen y la mejor afición de este torneo histórico se presentan en el show de la Copa CONMEBOL Sudamericana.",
+      "inicio": "2026-12-23T11:00:00",
+      "fin": "2026-12-23T12:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0412_fallback.jpg"
+    },
+    {
+      "titulo": "SportsCenter",
+      "descripcion": "Los hechos principales, las imágenes que marcaron el día, temas fundamentales y controvertidos. Información veraz y opinión transparente del mundo del deporte, sin renunciar al buen humor.",
+      "inicio": "2026-12-23T12:00:00",
+      "fin": "2026-12-23T13:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
     }
   ]
