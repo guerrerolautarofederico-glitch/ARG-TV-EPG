@@ -1,521 +1,444 @@
 {
   "actual": {
-    "titulo": "MATSURI: The Heartbeat of Japan",
-    "descripcion": "Repetición ║ Los festivales tradicionales llamados Matsuri se encuentran en todo Japón.",
-    "inicio": "2026-12-22T12:15:00",
-    "fin": "2026-12-22T12:25:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/matsuritheheartbeatofjapan.jpg"
+    "titulo": "Trails to Oishii Tokyo",
+    "descripcion": "Eche un vistazo en profundidad a la comida japonesa disponible en el emblemático mercado de Tokio, donde se recolecta todo tipo de alimentos frescos, desde mariscos hasta productos, de todo el país.",
+    "inicio": "2026-12-23T11:30:00",
+    "fin": "2026-12-23T12:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/trailstooishiitokyo.jpg"
   },
   "siguiente": {
-    "titulo": "One in Every Japanese • 1 de 10 japoneses se casó mediante una aplicacion de citas",
-    "descripcion": "Repetición ║ 1 de 10 japoneses se casó mediante una aplicacion de citas | Uno de cada diez japoneses se casó a través de servicios de búsqueda de pareja en línea en 2020. Entrevistamos a mujeres que usan aplicaciones de búsqueda de pareja, incluida Manami, que usa varias aplicaciones para encontrar a su pareja ideal.",
-    "inicio": "2026-12-22T12:25:00",
-    "fin": "2026-12-22T12:30:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/oneineveryjapanese.jpg"
+    "titulo": "NHK Newsline",
+    "descripcion": "Todos los días, la actualidad detallada con foco en Japón y otros países de Asia. También el pronóstico global del tiempo y una cobertura especial del mundo de los negocios.",
+    "inicio": "2026-12-23T12:00:00",
+    "fin": "2026-12-23T12:15:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
   },
   "lista": [
     {
-      "titulo": "MATSURI: The Heartbeat of Japan",
-      "descripcion": "Repetición ║ Los festivales tradicionales llamados Matsuri se encuentran en todo Japón.",
-      "inicio": "2026-12-22T12:15:00",
-      "fin": "2026-12-22T12:25:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/matsuritheheartbeatofjapan.jpg"
-    },
-    {
-      "titulo": "One in Every Japanese • 1 de 10 japoneses se casó mediante una aplicacion de citas",
-      "descripcion": "Repetición ║ 1 de 10 japoneses se casó mediante una aplicacion de citas | Uno de cada diez japoneses se casó a través de servicios de búsqueda de pareja en línea en 2020. Entrevistamos a mujeres que usan aplicaciones de búsqueda de pareja, incluida Manami, que usa varias aplicaciones para encontrar a su pareja ideal.",
-      "inicio": "2026-12-22T12:25:00",
-      "fin": "2026-12-22T12:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/oneineveryjapanese.jpg"
-    },
-    {
-      "titulo": "Journeys in Japan",
-      "descripcion": "En cada edición, diversos visitantes angloparlantes visitan la maravillosa isla que conforma Japón para recorrer sus confines, explorando la cultura local, mostrando sus paisajes y conociendo a nuevas personas, además de ofrecer consejos que raramente encontrarás en guías turísticas.",
-      "inicio": "2026-12-22T12:30:00",
-      "fin": "2026-12-22T13:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/journeysinjapan.jpg"
+      "titulo": "Trails to Oishii Tokyo",
+      "descripcion": "Eche un vistazo en profundidad a la comida japonesa disponible en el emblemático mercado de Tokio, donde se recolecta todo tipo de alimentos frescos, desde mariscos hasta productos, de todo el país.",
+      "inicio": "2026-12-23T11:30:00",
+      "fin": "2026-12-23T12:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/trailstooishiitokyo.jpg"
     },
     {
       "titulo": "NHK Newsline",
       "descripcion": "Todos los días, la actualidad detallada con foco en Japón y otros países de Asia. También el pronóstico global del tiempo y una cobertura especial del mundo de los negocios.",
-      "inicio": "2026-12-22T13:00:00",
-      "fin": "2026-12-22T13:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
-    },
-    {
-      "titulo": "Cinematic Journey",
-      "descripcion": "Repetición ║ Documental en el que diversos exploradores invitan a la audiencia en su búsqueda de la belleza cinematográfica de Japón. Kyle Card recorre el largo sendero recientemente designado alrededor del majestuoso Monte Fuji y comparte sus secretos.",
-      "inicio": "2026-12-22T13:15:00",
-      "fin": "2026-12-22T13:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
-    },
-    {
-      "titulo": "Activate Your Japanese",
-      "descripcion": "Repetición ║ Aprende a aprovechar al máximo tus habilidades japonesas. Mira nuestros dramas que presentan útiles estrategias de comunicación, nuestros videos rápidos sobre onomatopeyas y nuestros documentales sobre 'senpai' en Japón.",
-      "inicio": "2026-12-22T13:30:00",
-      "fin": "2026-12-22T13:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
-    },
-    {
-      "titulo": "Dig More Japan",
-      "descripcion": "Repetición ║ Adéntrate en las profundidades de la cultura japonesa: sus costumbres, tradiciones, modas y gastronomía.",
-      "inicio": "2026-12-22T13:45:00",
-      "fin": "2026-12-22T13:55:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/digmorejapan.jpg"
-    },
-    {
-      "titulo": "Dining with the Chef - Mini",
-      "descripcion": "Programa que presenta la mirada del mundo y la atracción de la comida japonesa que se preocupa por la harmonía general y la variedad de ingredientes.",
-      "inicio": "2026-12-22T13:55:00",
-      "fin": "2026-12-22T14:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
-    },
-    {
-      "titulo": "NHK Newsline",
-      "descripcion": "Todos los días, la actualidad detallada con foco en Japón y otros países de Asia. También el pronóstico global del tiempo y una cobertura especial del mundo de los negocios.",
-      "inicio": "2026-12-22T14:00:00",
-      "fin": "2026-12-22T14:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
-    },
-    {
-      "titulo": "Brown Gold",
-      "descripcion": "Repetición ║ Utilizando barriles de madera tradicionales, un fabricante de salsa de soja desarrolló su propio sabor original, dando nueva vida al mundo de la salsa de soja japonesa.",
-      "inicio": "2026-12-22T14:15:00",
-      "fin": "2026-12-22T14:25:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
-    },
-    {
-      "titulo": "Japan from Above: Up Close",
-      "descripcion": "Un viaje aéreo por el Japón del siglo XXI. Disfruta de la vista panorámica de paisajes únicos, así como de retratos íntimos de las personas que habitan el archipiélago.",
-      "inicio": "2026-12-22T14:25:00",
-      "fin": "2026-12-22T14:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
-    },
-    {
-      "titulo": "Dining with the Chef",
-      "descripcion": "Programa que presenta la mirada del mundo y la atracción de la comida japonesa que se preocupa por la harmonía general y la variedad de ingredientes.",
-      "inicio": "2026-12-22T14:30:00",
-      "fin": "2026-12-22T15:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
-    },
-    {
-      "titulo": "NHK Newsline",
-      "descripcion": "Todos los días, la actualidad detallada con foco en Japón y otros países de Asia. También el pronóstico global del tiempo y una cobertura especial del mundo de los negocios.",
-      "inicio": "2026-12-22T15:00:00",
-      "fin": "2026-12-22T15:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
-    },
-    {
-      "titulo": "Biz Stream - Special Edition",
-      "descripcion": "Repetición ║ Un acercamiento a todas las nuevas novedades económicas y los desarrollos financieros provenientes de Japón con una perspectiva global. Además, se presentan las últimas tendencias comerciales del país asiático, sus estrategias corporativas y los avances tecnológicos con el análisis de invitados expertos.",
-      "inicio": "2026-12-22T15:15:00",
-      "fin": "2026-12-22T15:28:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
-    },
-    {
-      "titulo": "Direct Talk",
-      "descripcion": "Repetición ║ Espacio de entrevistas a profundidad con personas influyentes y líderes de negocios que comparten sus conocimientos, información y análisis.",
-      "inicio": "2026-12-22T15:28:00",
-      "fin": "2026-12-22T15:43:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
-    },
-    {
-      "titulo": "On the Wings",
-      "descripcion": "Los viajes aéreos desde Tokio a los aeropuertos regionales de todo Japón brindan vistas espectaculares desde la ventana del avión y muestran la habilidad de los pilotos experimentados.",
-      "inicio": "2026-12-22T15:43:00",
-      "fin": "2026-12-22T15:48:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/onthewings.jpg"
-    },
-    {
-      "titulo": "National Parks of Japan • Akan-Mashu",
-      "descripcion": "Repetición ║ Akan-Mashu | El Parque Nacional Akan-Mashu alberga el lago Akan, el lago Kussharo y el lago Mashu. Ofrece vistas invernales únicas y la oportunidad de experimentar la cultura indígena ainu.",
-      "inicio": "2026-12-22T15:48:00",
-      "fin": "2026-12-22T15:55:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/nationalparksofjapan.jpg"
-    },
-    {
-      "titulo": "Ukiyoe Edo-Life • On a Snowy Night",
-      "descripcion": "On a Snowy Night | Encontramos un paisaje urbano de Edo, que es bastante pacifico y está cubierto de nieve. Pero hay algo más en el aire, el aroma de los alimentos dulces y salados, que ayudan a los habitantes de la ciudad a mantenerse calientes durante el invierno.",
-      "inicio": "2026-12-22T15:55:00",
-      "fin": "2026-12-22T16:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ukiyoeedolife.jpg"
-    },
-    {
-      "titulo": "Today's Close-Up",
-      "descripcion": "Espacio periodístico que indaga en profundidad no sólo la polémica y amplia agenda en Japón sino también muchas cuestiones mundiales.",
-      "inicio": "2026-12-22T16:00:00",
-      "fin": "2026-12-22T16:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/todayscloseup.jpg"
-    },
-    {
-      "titulo": "Document 72 Hours",
-      "descripcion": "Repetición ║ Exploring human dramas through chance encounters with ordinary people at selected locations.",
-      "inicio": "2026-12-22T16:30:00",
-      "fin": "2026-12-22T17:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/document72hours.jpg"
-    },
-    {
-      "titulo": "NHK Newsline",
-      "descripcion": "Todos los días, la actualidad detallada con foco en Japón y otros países de Asia. También el pronóstico global del tiempo y una cobertura especial del mundo de los negocios.",
-      "inicio": "2026-12-22T17:00:00",
-      "fin": "2026-12-22T17:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
-    },
-    {
-      "titulo": "MATSURI: The Heartbeat of Japan",
-      "descripcion": "Repetición ║ Los festivales tradicionales llamados Matsuri se encuentran en todo Japón.",
-      "inicio": "2026-12-22T17:15:00",
-      "fin": "2026-12-22T17:25:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/matsuritheheartbeatofjapan.jpg"
-    },
-    {
-      "titulo": "One in Every Japanese • 1 de 10 japoneses se casó mediante una aplicacion de citas",
-      "descripcion": "Repetición ║ 1 de 10 japoneses se casó mediante una aplicacion de citas | Uno de cada diez japoneses se casó a través de servicios de búsqueda de pareja en línea en 2020. Entrevistamos a mujeres que usan aplicaciones de búsqueda de pareja, incluida Manami, que usa varias aplicaciones para encontrar a su pareja ideal.",
-      "inicio": "2026-12-22T17:25:00",
-      "fin": "2026-12-22T17:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/oneineveryjapanese.jpg"
-    },
-    {
-      "titulo": "Science View",
-      "descripcion": "Repetición ║ Edición en la cual inminentes catedráticos japoneses ahondan en los fascinantes mundos de la tecnología de vanguardia y las ciencias naturales, dando a conocer sus principales descubrimientos y proyectos en el área.",
-      "inicio": "2026-12-22T17:30:00",
-      "fin": "2026-12-22T18:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
-    },
-    {
-      "titulo": "NHK Newsline",
-      "descripcion": "Todos los días, la actualidad detallada con foco en Japón y otros países de Asia. También el pronóstico global del tiempo y una cobertura especial del mundo de los negocios.",
-      "inicio": "2026-12-22T18:00:00",
-      "fin": "2026-12-22T18:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
-    },
-    {
-      "titulo": "Cinematic Journey",
-      "descripcion": "Repetición ║ Documental en el que diversos exploradores invitan a la audiencia en su búsqueda de la belleza cinematográfica de Japón. Kyle Card recorre el largo sendero recientemente designado alrededor del majestuoso Monte Fuji y comparte sus secretos.",
-      "inicio": "2026-12-22T18:15:00",
-      "fin": "2026-12-22T18:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
-    },
-    {
-      "titulo": "Journeys in Japan",
-      "descripcion": "En cada edición, diversos visitantes angloparlantes visitan la maravillosa isla que conforma Japón para recorrer sus confines, explorando la cultura local, mostrando sus paisajes y conociendo a nuevas personas, además de ofrecer consejos que raramente encontrarás en guías turísticas.",
-      "inicio": "2026-12-22T18:30:00",
-      "fin": "2026-12-22T19:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/journeysinjapan.jpg"
-    },
-    {
-      "titulo": "NHK Newsline",
-      "descripcion": "Todos los días, la actualidad detallada con foco en Japón y otros países de Asia. También el pronóstico global del tiempo y una cobertura especial del mundo de los negocios.",
-      "inicio": "2026-12-22T19:00:00",
-      "fin": "2026-12-22T19:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
-    },
-    {
-      "titulo": "Biz Stream - Special Edition",
-      "descripcion": "Repetición ║ Un acercamiento a todas las nuevas novedades económicas y los desarrollos financieros provenientes de Japón con una perspectiva global. Además, se presentan las últimas tendencias comerciales del país asiático, sus estrategias corporativas y los avances tecnológicos con el análisis de invitados expertos.",
-      "inicio": "2026-12-22T19:15:00",
-      "fin": "2026-12-22T19:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
-    },
-    {
-      "titulo": "Dining with the Chef",
-      "descripcion": "Programa que presenta la mirada del mundo y la atracción de la comida japonesa que se preocupa por la harmonía general y la variedad de ingredientes.",
-      "inicio": "2026-12-22T19:30:00",
-      "fin": "2026-12-22T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
-    },
-    {
-      "titulo": "NHK Newsline",
-      "descripcion": "Todos los días, la actualidad detallada con foco en Japón y otros países de Asia. También el pronóstico global del tiempo y una cobertura especial del mundo de los negocios.",
-      "inicio": "2026-12-22T20:00:00",
-      "fin": "2026-12-22T20:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
-    },
-    {
-      "titulo": "Somewhere Street: A Short Stroll",
-      "descripcion": "Repetición ║ Un breve paseo, un spin-off de 15 minutos de la serie Somewhere Street, explora ciudades de todo el mundo. En esta ocasión visitamos Faro, la ciudad más meridional de Portugal.",
-      "inicio": "2026-12-22T20:15:00",
-      "fin": "2026-12-22T20:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
-    },
-    {
-      "titulo": "Activate Your Japanese",
-      "descripcion": "Repetición ║ Aprende a aprovechar al máximo tus habilidades japonesas. Mira nuestros dramas que presentan útiles estrategias de comunicación, nuestros videos rápidos sobre onomatopeyas y nuestros documentales sobre 'senpai' en Japón.",
-      "inicio": "2026-12-22T20:30:00",
-      "fin": "2026-12-22T20:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
-    },
-    {
-      "titulo": "Dig More Japan",
-      "descripcion": "Repetición ║ Adéntrate en las profundidades de la cultura japonesa: sus costumbres, tradiciones, modas y gastronomía.",
-      "inicio": "2026-12-22T20:45:00",
-      "fin": "2026-12-22T20:55:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/digmorejapan.jpg"
-    },
-    {
-      "titulo": "Dining with the Chef - Mini",
-      "descripcion": "Programa que presenta la mirada del mundo y la atracción de la comida japonesa que se preocupa por la harmonía general y la variedad de ingredientes.",
-      "inicio": "2026-12-22T20:55:00",
-      "fin": "2026-12-22T21:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
-    },
-    {
-      "titulo": "NHK Newsline",
-      "descripcion": "Todos los días, la actualidad detallada con foco en Japón y otros países de Asia. También el pronóstico global del tiempo y una cobertura especial del mundo de los negocios.",
-      "inicio": "2026-12-22T21:00:00",
-      "fin": "2026-12-22T21:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
-    },
-    {
-      "titulo": "Biz Stream - Special Edition",
-      "descripcion": "Repetición ║ Un acercamiento a todas las nuevas novedades económicas y los desarrollos financieros provenientes de Japón con una perspectiva global. Además, se presentan las últimas tendencias comerciales del país asiático, sus estrategias corporativas y los avances tecnológicos con el análisis de invitados expertos.",
-      "inicio": "2026-12-22T21:15:00",
-      "fin": "2026-12-22T21:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
-    },
-    {
-      "titulo": "Dive in Sapporo",
-      "descripcion": "Viajamos a Sapporo, la ciudad que sirvió de base para el desarrollo de Hokkaido. Conozcamos la historia de su río central y observemos cómo los lugareños trabajan ahora para restaurar las rutas del salmón salvaje.",
-      "inicio": "2026-12-22T21:30:00",
-      "fin": "2026-12-22T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
-    },
-    {
-      "titulo": "NHK Newsline",
-      "descripcion": "Todos los días, la actualidad detallada con foco en Japón y otros países de Asia. También el pronóstico global del tiempo y una cobertura especial del mundo de los negocios.",
-      "inicio": "2026-12-22T22:00:00",
-      "fin": "2026-12-22T22:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
-    },
-    {
-      "titulo": "Cycle Around Japan",
-      "descripcion": "En cada entrega te presentamos lo mejor de Japón desde todos sus extremos en un viaje en bicicleta, la mejor manera de recorrer sus hermosas tierras permitiendo una excelente movilización y libertad para explorar.",
-      "inicio": "2026-12-22T22:15:00",
-      "fin": "2026-12-22T22:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cyclearoundjapan.jpg"
-    },
-    {
-      "titulo": "Direct Talk",
-      "descripcion": "Espacio de entrevistas a profundidad con personas influyentes y líderes de negocios que comparten sus conocimientos, información y análisis.",
-      "inicio": "2026-12-22T22:30:00",
-      "fin": "2026-12-22T22:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
-    },
-    {
-      "titulo": "Japan's Top Inventions",
-      "descripcion": "¡Hecho en Japón! Las fascinantes historias y secretos ocultos detrás de la creación de los inventos más amados e intrigantes de Japón.",
-      "inicio": "2026-12-22T22:45:00",
-      "fin": "2026-12-22T23:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/japanstopinventions.jpg"
-    },
-    {
-      "titulo": "NHK Newsline",
-      "descripcion": "Todos los días, la actualidad detallada con foco en Japón y otros países de Asia. También el pronóstico global del tiempo y una cobertura especial del mundo de los negocios.",
-      "inicio": "2026-12-22T23:00:00",
-      "fin": "2026-12-22T23:15:00",
+      "inicio": "2026-12-23T12:00:00",
+      "fin": "2026-12-23T12:15:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
     },
     {
       "titulo": "MATSURI: The Heartbeat of Japan",
       "descripcion": "Los festivales tradicionales llamados Matsuri se encuentran en todo Japón.",
-      "inicio": "2026-12-22T23:15:00",
-      "fin": "2026-12-22T23:25:00",
+      "inicio": "2026-12-23T12:15:00",
+      "fin": "2026-12-23T12:25:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/matsuritheheartbeatofjapan.jpg"
     },
     {
       "titulo": "One in Every Japanese",
-      "descripcion": "E1 | Uno de cada mil japoneses, tiene experiencia como juez en casos judiciales. Decidimos asistir a un evento de networking de ex-jueces de derecho, donde comparten experiencias únicas. ¿Qué se siente al juzgar a otros?",
-      "inicio": "2026-12-22T23:25:00",
-      "fin": "2026-12-22T23:30:00",
+      "descripcion": "Uno de cada mil japoneses, tiene experiencia como juez en casos judiciales. Decidimos asistir a un evento de networking de ex-jueces de derecho, donde comparten experiencias únicas. ¿Qué se siente al juzgar a otros?",
+      "inicio": "2026-12-23T12:25:00",
+      "fin": "2026-12-23T12:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/oneineveryjapanese.jpg"
+    },
+    {
+      "titulo": "Dive in Sapporo",
+      "descripcion": "Viajamos a Sapporo, la ciudad que sirvió de base para el desarrollo de Hokkaido. Conozcamos la historia de su río central y observemos cómo los lugareños trabajan ahora para restaurar las rutas del salmón salvaje.",
+      "inicio": "2026-12-23T12:30:00",
+      "fin": "2026-12-23T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
+    },
+    {
+      "titulo": "NHK Newsline",
+      "descripcion": "Todos los días, la actualidad detallada con foco en Japón y otros países de Asia. También el pronóstico global del tiempo y una cobertura especial del mundo de los negocios.",
+      "inicio": "2026-12-23T13:00:00",
+      "fin": "2026-12-23T13:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
+    },
+    {
+      "titulo": "Cinematic Journey",
+      "descripcion": "Documental en el que diversos exploradores invitan a la audiencia en su búsqueda de la belleza cinematográfica de Japón. Kyle Card recorre el largo sendero recientemente designado alrededor del majestuoso Monte Fuji y comparte sus secretos.",
+      "inicio": "2026-12-23T13:15:00",
+      "fin": "2026-12-23T13:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
+    },
+    {
+      "titulo": "Japan Delish",
+      "descripcion": "Un banquete de platos de ultramar adoptados por los japoneses. Desde platos con una gran tradición hasta sus numerosas variantes modernas. Esta producción comparte deliciosas historias que se esconden en el corazón de cada receta.",
+      "inicio": "2026-12-23T13:30:00",
+      "fin": "2026-12-23T14:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/japandelish.jpg"
+    },
+    {
+      "titulo": "NHK Newsline",
+      "descripcion": "Todos los días, la actualidad detallada con foco en Japón y otros países de Asia. También el pronóstico global del tiempo y una cobertura especial del mundo de los negocios.",
+      "inicio": "2026-12-23T14:00:00",
+      "fin": "2026-12-23T14:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
+    },
+    {
+      "titulo": "Tokyo Bay Tsukudani",
+      "descripcion": "El nori tsukudani es un ingrediente popular en Japón, un país amante del arroz. Elaborado con nori local de la bahía de Tokio, es un sabor y una tradición que se conservan desde hace más de 100 años.",
+      "inicio": "2026-12-23T14:15:00",
+      "fin": "2026-12-23T14:25:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
+    },
+    {
+      "titulo": "Japan from Above: Up Close",
+      "descripcion": "Un viaje aéreo por el Japón del siglo XXI. Disfruta de la vista panorámica de paisajes únicos, así como de retratos íntimos de las personas que habitan el archipiélago.",
+      "inicio": "2026-12-23T14:25:00",
+      "fin": "2026-12-23T14:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
+    },
+    {
+      "titulo": "Direct Talk",
+      "descripcion": "Espacio de entrevistas a profundidad con personas influyentes y líderes de negocios que comparten sus conocimientos, información y análisis.",
+      "inicio": "2026-12-23T14:30:00",
+      "fin": "2026-12-23T14:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
+    },
+    {
+      "titulo": "Japan's Top Inventions",
+      "descripcion": "¡Hecho en Japón! Las fascinantes historias y secretos ocultos detrás de la creación de los inventos más amados e intrigantes de Japón.",
+      "inicio": "2026-12-23T14:45:00",
+      "fin": "2026-12-23T15:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/japanstopinventions.jpg"
+    },
+    {
+      "titulo": "NHK Newsline",
+      "descripcion": "Todos los días, la actualidad detallada con foco en Japón y otros países de Asia. También el pronóstico global del tiempo y una cobertura especial del mundo de los negocios.",
+      "inicio": "2026-12-23T15:00:00",
+      "fin": "2026-12-23T15:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
+    },
+    {
+      "titulo": "Biz Stream",
+      "descripcion": "Un acercamiento a todas las nuevas novedades económicas y los desarrollos financieros provenientes de Japón con una perspectiva global. Además, se presentan las últimas tendencias comerciales del país asiático, sus estrategias corporativas y los avances tecnológicos con el análisis de invitados expertos.",
+      "inicio": "2026-12-23T15:15:00",
+      "fin": "2026-12-23T15:28:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
+    },
+    {
+      "titulo": "Direct Talk",
+      "descripcion": "Espacio de entrevistas a profundidad con personas influyentes y líderes de negocios que comparten sus conocimientos, información y análisis.",
+      "inicio": "2026-12-23T15:28:00",
+      "fin": "2026-12-23T15:43:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
+    },
+    {
+      "titulo": "On the Wings",
+      "descripcion": "Los viajes aéreos desde Tokio a los aeropuertos regionales de todo Japón brindan vistas espectaculares desde la ventana del avión y muestran la habilidad de los pilotos experimentados.",
+      "inicio": "2026-12-23T15:43:00",
+      "fin": "2026-12-23T15:48:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/onthewings.jpg"
+    },
+    {
+      "titulo": "National Parks of Japan • Towada",
+      "descripcion": "Towada | El Parque Nacional Towada-Hachimantai comprende el rico ecosistema natural de Oirase-Keiryu, el cristalino lago Towada y las exuberantes marismas del monte Hachimantai. Este presenta la naturaleza en todas sus múltiples formas.",
+      "inicio": "2026-12-23T15:48:00",
+      "fin": "2026-12-23T15:55:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/nationalparksofjapan.jpg"
+    },
+    {
+      "titulo": "Ukiyoe Edo-Life • Sudden Shower",
+      "descripcion": "Sudden Shower | Retrasados por una lluvia nocturna, los habitantes de Edo cruzan un puente en busca de refugio. En el río, una figura solitaria dirige su barco, imperturbable por la lluvia. ¿Cuál es su destino?",
+      "inicio": "2026-12-23T15:55:00",
+      "fin": "2026-12-23T16:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ukiyoeedolife.jpg"
+    },
+    {
+      "titulo": "Biz Stream",
+      "descripcion": "Un acercamiento a todas las nuevas novedades económicas y los desarrollos financieros provenientes de Japón con una perspectiva global. Además, se presentan las últimas tendencias comerciales del país asiático, sus estrategias corporativas y los avances tecnológicos con el análisis de invitados expertos.",
+      "inicio": "2026-12-23T16:00:00",
+      "fin": "2026-12-23T16:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
     },
     {
       "titulo": "Frontrunners",
       "descripcion": "Se destaca a los profesionales a la vanguardia de su campo. Mostramos su increíble trabajo, descubrimos sus motivaciones y aprendemos sobre los desafíos que enfrentarán en el futuro.",
-      "inicio": "2026-12-22T23:30:00",
-      "fin": "2026-12-23T00:00:00",
+      "inicio": "2026-12-23T16:30:00",
+      "fin": "2026-12-23T17:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/frontrunners.jpg"
     },
     {
       "titulo": "NHK Newsline",
       "descripcion": "Todos los días, la actualidad detallada con foco en Japón y otros países de Asia. También el pronóstico global del tiempo y una cobertura especial del mundo de los negocios.",
-      "inicio": "2026-12-23T00:00:00",
-      "fin": "2026-12-23T00:15:00",
+      "inicio": "2026-12-23T17:00:00",
+      "fin": "2026-12-23T17:15:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
     },
     {
-      "titulo": "Biz Stream - Special Edition",
-      "descripcion": "Repetición ║ Un acercamiento a todas las nuevas novedades económicas y los desarrollos financieros provenientes de Japón con una perspectiva global. Además, se presentan las últimas tendencias comerciales del país asiático, sus estrategias corporativas y los avances tecnológicos con el análisis de invitados expertos.",
-      "inicio": "2026-12-23T00:15:00",
-      "fin": "2026-12-23T00:30:00",
+      "titulo": "MATSURI: The Heartbeat of Japan",
+      "descripcion": "Los festivales tradicionales llamados Matsuri se encuentran en todo Japón.",
+      "inicio": "2026-12-23T17:15:00",
+      "fin": "2026-12-23T17:25:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/matsuritheheartbeatofjapan.jpg"
+    },
+    {
+      "titulo": "One in Every Japanese",
+      "descripcion": "Uno de cada mil japoneses, tiene experiencia como juez en casos judiciales. Decidimos asistir a un evento de networking de ex-jueces de derecho, donde comparten experiencias únicas. ¿Qué se siente al juzgar a otros?",
+      "inicio": "2026-12-23T17:25:00",
+      "fin": "2026-12-23T17:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/oneineveryjapanese.jpg"
+    },
+    {
+      "titulo": "Trails to Oishii Tokyo",
+      "descripcion": "Eche un vistazo en profundidad a la comida japonesa disponible en el emblemático mercado de Tokio, donde se recolecta todo tipo de alimentos frescos, desde mariscos hasta productos, de todo el país.",
+      "inicio": "2026-12-23T17:30:00",
+      "fin": "2026-12-23T18:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/trailstooishiitokyo.jpg"
+    },
+    {
+      "titulo": "NHK Newsline",
+      "descripcion": "Todos los días, la actualidad detallada con foco en Japón y otros países de Asia. También el pronóstico global del tiempo y una cobertura especial del mundo de los negocios.",
+      "inicio": "2026-12-23T18:00:00",
+      "fin": "2026-12-23T18:15:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
     },
     {
-      "titulo": "Science View",
-      "descripcion": "Repetición ║ Edición en la cual inminentes catedráticos japoneses ahondan en los fascinantes mundos de la tecnología de vanguardia y las ciencias naturales, dando a conocer sus principales descubrimientos y proyectos en el área.",
-      "inicio": "2026-12-23T00:30:00",
-      "fin": "2026-12-23T01:00:00",
+      "titulo": "Cinematic Journey",
+      "descripcion": "Documental en el que diversos exploradores invitan a la audiencia en su búsqueda de la belleza cinematográfica de Japón. Kyle Card recorre el largo sendero recientemente designado alrededor del majestuoso Monte Fuji y comparte sus secretos.",
+      "inicio": "2026-12-23T18:15:00",
+      "fin": "2026-12-23T18:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
+    },
+    {
+      "titulo": "Dive in Sapporo",
+      "descripcion": "Viajamos a Sapporo, la ciudad que sirvió de base para el desarrollo de Hokkaido. Conozcamos la historia de su río central y observemos cómo los lugareños trabajan ahora para restaurar las rutas del salmón salvaje.",
+      "inicio": "2026-12-23T18:30:00",
+      "fin": "2026-12-23T19:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
     },
     {
       "titulo": "NHK Newsline",
       "descripcion": "Todos los días, la actualidad detallada con foco en Japón y otros países de Asia. También el pronóstico global del tiempo y una cobertura especial del mundo de los negocios.",
-      "inicio": "2026-12-23T01:00:00",
-      "fin": "2026-12-23T01:15:00",
+      "inicio": "2026-12-23T19:00:00",
+      "fin": "2026-12-23T19:15:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
     },
     {
-      "titulo": "Biz Stream - Special Edition",
-      "descripcion": "Repetición ║ Un acercamiento a todas las nuevas novedades económicas y los desarrollos financieros provenientes de Japón con una perspectiva global. Además, se presentan las últimas tendencias comerciales del país asiático, sus estrategias corporativas y los avances tecnológicos con el análisis de invitados expertos.",
-      "inicio": "2026-12-23T01:15:00",
-      "fin": "2026-12-23T01:30:00",
+      "titulo": "Biz Stream",
+      "descripcion": "Un acercamiento a todas las nuevas novedades económicas y los desarrollos financieros provenientes de Japón con una perspectiva global. Además, se presentan las últimas tendencias comerciales del país asiático, sus estrategias corporativas y los avances tecnológicos con el análisis de invitados expertos.",
+      "inicio": "2026-12-23T19:15:00",
+      "fin": "2026-12-23T19:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
+    },
+    {
+      "titulo": "Direct Talk",
+      "descripcion": "Espacio de entrevistas a profundidad con personas influyentes y líderes de negocios que comparten sus conocimientos, información y análisis.",
+      "inicio": "2026-12-23T19:30:00",
+      "fin": "2026-12-23T19:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
+    },
+    {
+      "titulo": "Japan's Top Inventions",
+      "descripcion": "¡Hecho en Japón! Las fascinantes historias y secretos ocultos detrás de la creación de los inventos más amados e intrigantes de Japón.",
+      "inicio": "2026-12-23T19:45:00",
+      "fin": "2026-12-23T20:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/japanstopinventions.jpg"
+    },
+    {
+      "titulo": "NHK Newsline",
+      "descripcion": "Todos los días, la actualidad detallada con foco en Japón y otros países de Asia. También el pronóstico global del tiempo y una cobertura especial del mundo de los negocios.",
+      "inicio": "2026-12-23T20:00:00",
+      "fin": "2026-12-23T20:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
+    },
+    {
+      "titulo": "Somewhere Street: A Short Stroll",
+      "descripcion": "Un breve paseo, un spin-off de 15 minutos de la serie Somewhere Street, explora ciudades de todo el mundo. En esta ocasión visitamos Faro, la ciudad más meridional de Portugal.",
+      "inicio": "2026-12-23T20:15:00",
+      "fin": "2026-12-23T20:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
     },
     {
       "titulo": "Japan Delish",
       "descripcion": "Un banquete de platos de ultramar adoptados por los japoneses. Desde platos con una gran tradición hasta sus numerosas variantes modernas. Esta producción comparte deliciosas historias que se esconden en el corazón de cada receta.",
-      "inicio": "2026-12-23T01:30:00",
-      "fin": "2026-12-23T02:00:00",
+      "inicio": "2026-12-23T20:30:00",
+      "fin": "2026-12-23T21:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/japandelish.jpg"
     },
     {
       "titulo": "NHK Newsline",
       "descripcion": "Todos los días, la actualidad detallada con foco en Japón y otros países de Asia. También el pronóstico global del tiempo y una cobertura especial del mundo de los negocios.",
-      "inicio": "2026-12-23T02:00:00",
-      "fin": "2026-12-23T02:15:00",
+      "inicio": "2026-12-23T21:00:00",
+      "fin": "2026-12-23T21:15:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
     },
     {
-      "titulo": "Biz Stream - Special Edition",
-      "descripcion": "Repetición ║ Un acercamiento a todas las nuevas novedades económicas y los desarrollos financieros provenientes de Japón con una perspectiva global. Además, se presentan las últimas tendencias comerciales del país asiático, sus estrategias corporativas y los avances tecnológicos con el análisis de invitados expertos.",
-      "inicio": "2026-12-23T02:15:00",
-      "fin": "2026-12-23T02:30:00",
+      "titulo": "Biz Stream",
+      "descripcion": "Un acercamiento a todas las nuevas novedades económicas y los desarrollos financieros provenientes de Japón con una perspectiva global. Además, se presentan las últimas tendencias comerciales del país asiático, sus estrategias corporativas y los avances tecnológicos con el análisis de invitados expertos.",
+      "inicio": "2026-12-23T21:15:00",
+      "fin": "2026-12-23T21:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
     },
     {
-      "titulo": "Science View",
-      "descripcion": "Repetición ║ Edición en la cual inminentes catedráticos japoneses ahondan en los fascinantes mundos de la tecnología de vanguardia y las ciencias naturales, dando a conocer sus principales descubrimientos y proyectos en el área.",
-      "inicio": "2026-12-23T02:30:00",
-      "fin": "2026-12-23T03:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
-    },
-    {
-      "titulo": "NHK Newsline",
-      "descripcion": "Todos los días, la actualidad detallada con foco en Japón y otros países de Asia. También el pronóstico global del tiempo y una cobertura especial del mundo de los negocios.",
-      "inicio": "2026-12-23T03:00:00",
-      "fin": "2026-12-23T03:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
-    },
-    {
-      "titulo": "Biz Stream - Special Edition",
-      "descripcion": "Repetición ║ Un acercamiento a todas las nuevas novedades económicas y los desarrollos financieros provenientes de Japón con una perspectiva global. Además, se presentan las últimas tendencias comerciales del país asiático, sus estrategias corporativas y los avances tecnológicos con el análisis de invitados expertos.",
-      "inicio": "2026-12-23T03:15:00",
-      "fin": "2026-12-23T03:30:00",
+      "titulo": "The Business Keyhole",
+      "descripcion": "Este programa utiliza temas familiares de Japón y de todo el mundo como punto de partida para profundizar en el funcionamiento interno de diversas industrias. Conoce ideas y perspectivas que pueden iluminar el camino hacia el futuro.",
+      "inicio": "2026-12-23T21:30:00",
+      "fin": "2026-12-23T21:55:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
     },
     {
       "titulo": "Japan Delish",
       "descripcion": "Un banquete de platos de ultramar adoptados por los japoneses. Desde platos con una gran tradición hasta sus numerosas variantes modernas. Esta producción comparte deliciosas historias que se esconden en el corazón de cada receta.",
-      "inicio": "2026-12-23T03:30:00",
-      "fin": "2026-12-23T04:00:00",
+      "inicio": "2026-12-23T21:55:00",
+      "fin": "2026-12-23T22:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/japandelish.jpg"
     },
     {
       "titulo": "NHK Newsline",
       "descripcion": "Todos los días, la actualidad detallada con foco en Japón y otros países de Asia. También el pronóstico global del tiempo y una cobertura especial del mundo de los negocios.",
-      "inicio": "2026-12-23T04:00:00",
-      "fin": "2026-12-23T04:15:00",
+      "inicio": "2026-12-23T22:00:00",
+      "fin": "2026-12-23T22:15:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
     },
     {
-      "titulo": "Biz Stream - Special Edition",
-      "descripcion": "Repetición ║ Un acercamiento a todas las nuevas novedades económicas y los desarrollos financieros provenientes de Japón con una perspectiva global. Además, se presentan las últimas tendencias comerciales del país asiático, sus estrategias corporativas y los avances tecnológicos con el análisis de invitados expertos.",
-      "inicio": "2026-12-23T04:15:00",
-      "fin": "2026-12-23T04:30:00",
+      "titulo": "Cycle Around Japan",
+      "descripcion": "En cada entrega te presentamos lo mejor de Japón desde todos sus extremos en un viaje en bicicleta, la mejor manera de recorrer sus hermosas tierras permitiendo una excelente movilización y libertad para explorar.",
+      "inicio": "2026-12-23T22:15:00",
+      "fin": "2026-12-23T22:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cyclearoundjapan.jpg"
+    },
+    {
+      "titulo": "Core Kyoto",
+      "descripcion": "La antigua capital, Kioto, sigue siendo innovadora después de más de mil doscientos años. En este espacio nos sumergimos profundamente en su núcleo.",
+      "inicio": "2026-12-23T22:30:00",
+      "fin": "2026-12-23T23:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/corekyoto.jpg"
+    },
+    {
+      "titulo": "NHK Newsline",
+      "descripcion": "Todos los días, la actualidad detallada con foco en Japón y otros países de Asia. También el pronóstico global del tiempo y una cobertura especial del mundo de los negocios.",
+      "inicio": "2026-12-23T23:00:00",
+      "fin": "2026-12-23T23:15:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
     },
     {
-      "titulo": "Science View",
-      "descripcion": "Repetición ║ Edición en la cual inminentes catedráticos japoneses ahondan en los fascinantes mundos de la tecnología de vanguardia y las ciencias naturales, dando a conocer sus principales descubrimientos y proyectos en el área.",
-      "inicio": "2026-12-23T04:30:00",
-      "fin": "2026-12-23T05:00:00",
+      "titulo": "MATSURI: The Heartbeat of Japan",
+      "descripcion": "Los festivales tradicionales llamados Matsuri se encuentran en todo Japón.",
+      "inicio": "2026-12-23T23:15:00",
+      "fin": "2026-12-23T23:25:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/matsuritheheartbeatofjapan.jpg"
+    },
+    {
+      "titulo": "One in Every Japanese",
+      "descripcion": "En Japón, una de cada dos personas no bebe, donde esta claro que el consumo excesivo de alcohol en esta sociedad, es normal. Mediante algunas entrevistas con bebedores y no bebedores, conocemos ambas versiones de la misma situación.",
+      "inicio": "2026-12-23T23:25:00",
+      "fin": "2026-12-23T23:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/oneineveryjapanese.jpg"
+    },
+    {
+      "titulo": "Japanology Plus",
+      "descripcion": "Peter Barakan visita a expertos en varios campos para mostrar la cultura japonesa desde una nueva perspectiva.",
+      "inicio": "2026-12-23T23:30:00",
+      "fin": "2026-12-24T00:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/japanologyplus.jpg"
+    },
+    {
+      "titulo": "NHK Newsline",
+      "descripcion": "Todos los días, la actualidad detallada con foco en Japón y otros países de Asia. También el pronóstico global del tiempo y una cobertura especial del mundo de los negocios.",
+      "inicio": "2026-12-24T00:00:00",
+      "fin": "2026-12-24T00:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
+    },
+    {
+      "titulo": "Biz Stream",
+      "descripcion": "Un acercamiento a todas las nuevas novedades económicas y los desarrollos financieros provenientes de Japón con una perspectiva global. Además, se presentan las últimas tendencias comerciales del país asiático, sus estrategias corporativas y los avances tecnológicos con el análisis de invitados expertos.",
+      "inicio": "2026-12-24T00:15:00",
+      "fin": "2026-12-24T00:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
+    },
+    {
+      "titulo": "Trails to Oishii Tokyo",
+      "descripcion": "Eche un vistazo en profundidad a la comida japonesa disponible en el emblemático mercado de Tokio, donde se recolecta todo tipo de alimentos frescos, desde mariscos hasta productos, de todo el país.",
+      "inicio": "2026-12-24T00:30:00",
+      "fin": "2026-12-24T01:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/trailstooishiitokyo.jpg"
+    },
+    {
+      "titulo": "NHK Newsline",
+      "descripcion": "Todos los días, la actualidad detallada con foco en Japón y otros países de Asia. También el pronóstico global del tiempo y una cobertura especial del mundo de los negocios.",
+      "inicio": "2026-12-24T01:00:00",
+      "fin": "2026-12-24T01:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
+    },
+    {
+      "titulo": "Biz Stream",
+      "descripcion": "Un acercamiento a todas las nuevas novedades económicas y los desarrollos financieros provenientes de Japón con una perspectiva global. Además, se presentan las últimas tendencias comerciales del país asiático, sus estrategias corporativas y los avances tecnológicos con el análisis de invitados expertos.",
+      "inicio": "2026-12-24T01:15:00",
+      "fin": "2026-12-24T01:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
+    },
+    {
+      "titulo": "Backstage Japan",
+      "descripcion": "Un programa que propone un vistazo detrás de escena en los lugares más populares e intrigantes de Japón. Descubra experiencia de clase mundial y tecnología avanzada, impulsadas por la imaginación, la dedicación y la atención al detalle.",
+      "inicio": "2026-12-24T01:30:00",
+      "fin": "2026-12-24T02:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
     },
     {
       "titulo": "NHK Newsline",
       "descripcion": "Todos los días, la actualidad detallada con foco en Japón y otros países de Asia. También el pronóstico global del tiempo y una cobertura especial del mundo de los negocios.",
-      "inicio": "2026-12-23T05:00:00",
-      "fin": "2026-12-23T05:15:00",
+      "inicio": "2026-12-24T02:00:00",
+      "fin": "2026-12-24T02:15:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
     },
     {
-      "titulo": "Biz Stream - Special Edition",
-      "descripcion": "Repetición ║ Un acercamiento a todas las nuevas novedades económicas y los desarrollos financieros provenientes de Japón con una perspectiva global. Además, se presentan las últimas tendencias comerciales del país asiático, sus estrategias corporativas y los avances tecnológicos con el análisis de invitados expertos.",
-      "inicio": "2026-12-23T05:15:00",
-      "fin": "2026-12-23T05:30:00",
+      "titulo": "Cinematic Journey",
+      "descripcion": "Documental en el que diversos exploradores invitan a la audiencia en su búsqueda de la belleza cinematográfica de Japón. Kyle Card recorre el largo sendero recientemente designado alrededor del majestuoso Monte Fuji y comparte sus secretos.",
+      "inicio": "2026-12-24T02:15:00",
+      "fin": "2026-12-24T02:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
+    },
+    {
+      "titulo": "The Business Keyhole",
+      "descripcion": "Este programa utiliza temas familiares de Japón y de todo el mundo como punto de partida para profundizar en el funcionamiento interno de diversas industrias. Conoce ideas y perspectivas que pueden iluminar el camino hacia el futuro.",
+      "inicio": "2026-12-24T02:30:00",
+      "fin": "2026-12-24T02:55:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
     },
     {
       "titulo": "Japan Delish",
       "descripcion": "Un banquete de platos de ultramar adoptados por los japoneses. Desde platos con una gran tradición hasta sus numerosas variantes modernas. Esta producción comparte deliciosas historias que se esconden en el corazón de cada receta.",
-      "inicio": "2026-12-23T05:30:00",
-      "fin": "2026-12-23T06:00:00",
+      "inicio": "2026-12-24T02:55:00",
+      "fin": "2026-12-24T03:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/japandelish.jpg"
     },
     {
       "titulo": "NHK Newsline",
       "descripcion": "Todos los días, la actualidad detallada con foco en Japón y otros países de Asia. También el pronóstico global del tiempo y una cobertura especial del mundo de los negocios.",
-      "inicio": "2026-12-23T06:00:00",
-      "fin": "2026-12-23T06:15:00",
+      "inicio": "2026-12-24T03:00:00",
+      "fin": "2026-12-24T03:15:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
     },
     {
-      "titulo": "Biz Stream - Special Edition",
-      "descripcion": "Repetición ║ Un acercamiento a todas las nuevas novedades económicas y los desarrollos financieros provenientes de Japón con una perspectiva global. Además, se presentan las últimas tendencias comerciales del país asiático, sus estrategias corporativas y los avances tecnológicos con el análisis de invitados expertos.",
-      "inicio": "2026-12-23T06:15:00",
-      "fin": "2026-12-23T06:30:00",
+      "titulo": "Somewhere Street: A Short Stroll",
+      "descripcion": "Un breve paseo, un spin-off de 15 minutos de la serie Somewhere Street, explora ciudades de todo el mundo. En esta ocasión visitamos Faro, la ciudad más meridional de Portugal.",
+      "inicio": "2026-12-24T03:15:00",
+      "fin": "2026-12-24T03:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
-    },
-    {
-      "titulo": "Science View",
-      "descripcion": "Repetición ║ Edición en la cual inminentes catedráticos japoneses ahondan en los fascinantes mundos de la tecnología de vanguardia y las ciencias naturales, dando a conocer sus principales descubrimientos y proyectos en el área.",
-      "inicio": "2026-12-23T06:30:00",
-      "fin": "2026-12-23T07:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
-    },
-    {
-      "titulo": "NHK Newsline",
-      "descripcion": "Todos los días, la actualidad detallada con foco en Japón y otros países de Asia. También el pronóstico global del tiempo y una cobertura especial del mundo de los negocios.",
-      "inicio": "2026-12-23T07:00:00",
-      "fin": "2026-12-23T07:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
-    },
-    {
-      "titulo": "Biz Stream - Special Edition",
-      "descripcion": "Repetición ║ Un acercamiento a todas las nuevas novedades económicas y los desarrollos financieros provenientes de Japón con una perspectiva global. Además, se presentan las últimas tendencias comerciales del país asiático, sus estrategias corporativas y los avances tecnológicos con el análisis de invitados expertos.",
-      "inicio": "2026-12-23T07:15:00",
-      "fin": "2026-12-23T07:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
-    },
-    {
-      "titulo": "Japan Delish",
-      "descripcion": "Un banquete de platos de ultramar adoptados por los japoneses. Desde platos con una gran tradición hasta sus numerosas variantes modernas. Esta producción comparte deliciosas historias que se esconden en el corazón de cada receta.",
-      "inicio": "2026-12-23T07:30:00",
-      "fin": "2026-12-23T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/japandelish.jpg"
     },
     {
       "titulo": "NHK World",
       "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-23T08:00:00",
-      "fin": "2026-12-23T12:00:00",
+      "inicio": "2026-12-24T03:30:00",
+      "fin": "2026-12-24T04:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
     },
     {
       "titulo": "NHK World",
       "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-23T12:00:00",
-      "fin": "2026-12-23T16:00:00",
+      "inicio": "2026-12-24T04:00:00",
+      "fin": "2026-12-24T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
+    },
+    {
+      "titulo": "NHK World",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-24T08:00:00",
+      "fin": "2026-12-24T12:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0219_fallback.jpg"
     }
   ]
