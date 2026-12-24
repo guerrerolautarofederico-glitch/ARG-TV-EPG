@@ -1,276 +1,241 @@
 {
   "actual": {
-    "titulo": "Conciertos selecta • Vivaldi Fest II",
-    "descripcion": "Vivaldi Fest II | Un espacio que presenta diversos conciertos y shows de música clásica realizados en todo el mundo. El público podrá disfrutar del talento de artistas, músicos, orquestas y cantantes líricos que hacen gala de su destreza en el escenario.",
-    "inicio": "2026-12-23T11:11:00",
-    "fin": "2026-12-23T12:24:00",
+    "titulo": "Conciertos selecta • Vivaldi Fest",
+    "descripcion": "Vivaldi Fest | Un espacio que presenta diversos conciertos y shows de música clásica realizados en todo el mundo. El público podrá disfrutar del talento de artistas, músicos, orquestas y cantantes líricos que hacen gala de su destreza en el escenario.",
+    "inicio": "2026-12-24T11:18:00",
+    "fin": "2026-12-24T12:16:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conciertosselecta.jpg"
   },
   "siguiente": {
-    "titulo": "La mamá de mi abuela",
-    "descripcion": "Convocado por una compañía de Teatro, un pequeño pueblo de la zona central de Chile descubre su propia historia, se organiza para contarla y se asombra cuando la ve. Los habitantes del pueblo, llamado Villa Alegre, recopilan cuentos, mitos y leyendas de su lugar, aportando a la escritura de un libreto que es puesto en escena por ellos mismos y para ellos mismos por una sola vez en el estadio municipal.",
-    "inicio": "2026-12-23T12:24:00",
-    "fin": "2026-12-23T13:34:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lamamademiabuela.jpg"
+    "titulo": "Isidora",
+    "descripcion": "Largometraje documental que se sumerge, a la manera de un viaje en el tiempo y en el espacio, en la vida y obra de la dramaturga chilena más prolífica: Isidora Aguirre, autora de 30 obras estrenadas, entre ellas \"La pérgola de las flores\". Mezcla escenas de sus principales obras, recreadas por actores como Claudia Cabezas, Catalina Saavedra, Luis Dubó, Marcelo Alonso y César Arredondo, con sus diarios de vida, archivos familiares y entrevistas que dio a los 91 años de edad.",
+    "inicio": "2026-12-24T12:16:00",
+    "fin": "2026-12-24T13:47:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/isidora.jpg"
   },
   "lista": [
-    {
-      "titulo": "Conciertos selecta • Vivaldi Fest II",
-      "descripcion": "Vivaldi Fest II | Un espacio que presenta diversos conciertos y shows de música clásica realizados en todo el mundo. El público podrá disfrutar del talento de artistas, músicos, orquestas y cantantes líricos que hacen gala de su destreza en el escenario.",
-      "inicio": "2026-12-23T11:11:00",
-      "fin": "2026-12-23T12:24:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conciertosselecta.jpg"
-    },
-    {
-      "titulo": "La mamá de mi abuela",
-      "descripcion": "Convocado por una compañía de Teatro, un pequeño pueblo de la zona central de Chile descubre su propia historia, se organiza para contarla y se asombra cuando la ve. Los habitantes del pueblo, llamado Villa Alegre, recopilan cuentos, mitos y leyendas de su lugar, aportando a la escritura de un libreto que es puesto en escena por ellos mismos y para ellos mismos por una sola vez en el estadio municipal.",
-      "inicio": "2026-12-23T12:24:00",
-      "fin": "2026-12-23T13:34:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lamamademiabuela.jpg"
-    },
-    {
-      "titulo": "Memoria Férrea • Concepción",
-      "descripcion": "Concepción | Una serie documental que explora el impacto social, cultural y económico del patrimonio ferroviario en las regiones de Biobío y Ñuble, centrándose en las historias humanas alrededor del tren más que en la historia técnica del mismo.",
-      "inicio": "2026-12-23T13:34:00",
-      "fin": "2026-12-23T14:04:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0620_fallback.jpg"
-    },
-    {
-      "titulo": "Palabras cruzadas: Los amigos de Matta-Clark",
-      "descripcion": "La historia de Gordon Matta-Clark, fallecido en 1978 a los 35 años, considerado uno de los artistas independientes más interesantes y valiosos de Estados Unidos. Hijo del famoso pintor chileno Roberto Matta, nació en Nueva York, ciudad donde desarrolló gran parte de su carrera y fundó el movimiento conocido como \"anarquitectura\".",
-      "inicio": "2026-12-23T14:04:00",
-      "fin": "2026-12-23T15:11:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/palabrascruzadaslosamigosdemattaclark.jpg"
-    },
-    {
-      "titulo": "Espacio ARTV",
-      "descripcion": "Selección de material audiovisual de arte latinoamericano.",
-      "inicio": "2026-12-23T15:11:00",
-      "fin": "2026-12-23T15:46:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/espacioartv.jpg"
-    },
-    {
-      "titulo": "Arte todo • Misticismo",
-      "descripcion": "Misticismo | Carolina Delpiano nos hace sentir y hablar de la humanidad a través de obras de arte.",
-      "inicio": "2026-12-23T15:46:00",
-      "fin": "2026-12-23T16:48:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/artetodo.jpg"
-    },
-    {
-      "titulo": "En obra • Alejandra Prieto",
-      "descripcion": "Alejandra Prieto | Alejandra Prieto en su taller en Melipilla, un espacio alejado que le permite a la artista trabajar libremente con materiales que en otro lugar le sería muy difícil, y que implicaría restringir ciertos aspectos formales y conceptuales de su producción. Alejandra conversa sobre lo reconocible tanto por su particular materialidad como por los objetos que interpreta en sus piezas escultóricas.",
-      "inicio": "2026-12-23T16:48:00",
-      "fin": "2026-12-23T17:16:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enobra.jpg"
-    },
-    {
-      "titulo": "Visita guiada • Mauricio Amster",
-      "descripcion": "Mauricio Amster | Visita Guiada es un programa original de ARTV que se inmiscuye en las colecciones permanentes de los museos más importantes de Santiago",
-      "inicio": "2026-12-23T17:16:00",
-      "fin": "2026-12-23T17:44:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/visitaguiada.jpg"
-    },
-    {
-      "titulo": "Goethe in Sessions • Melt Trio",
-      "descripcion": "Melt Trio | Mini conciertos de exponentes de Alemania y Chile que trabajan nuevas formas musicales en géneros como el pop, el rock o la electrónica.",
-      "inicio": "2026-12-23T17:44:00",
-      "fin": "2026-12-23T18:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/goetheinsessions.jpg"
-    },
-    {
-      "titulo": "Conciertos selecta • Pablo Juarez: el caminante y miradas",
-      "descripcion": "Pablo Juarez: el caminante y miradas | Pianista y compositor, nacido en la ciudad de Rosario, Pablo Juárez ha abordado a lo largo de su carrera diversos géneros y estilos musicales, aunque siempre vinculado a las raíces populares, en particular las del folclore y el jazz. El propio artista, que tocó con innumerables músicos de mucho renombre, ha definido sus propios límites señalando que se considera un exponente cercano a la música popular contemporánea sudamericana. También ha sido señalado como un pianista que habita la ciudad, pero cuya música se impregna de otras geografías, en particular aquellas que se relacionan con el río Paraná. En efecto, resulta posible apreciar las melodías de Pablo Juárez como aguas de ese río, que nunca se quedan quietas y fluyen rumbo al mar, desde donde se muestran al mundo entero. Estas músicas, con un estilo sostenido en la rítmica folclórica sudamericana y el jazz, en particular en lo que hace a sus armonías y al juego de la improvisación, expresan una mixtura y una interesante confluencia de influencias muy diversas que el músico supo aunar en estas piezas que aquí se ofrecen. Tres de ellas nos acercan a Juárez en un formato camarístico, en piano solo, a cuatro manos y en un dúo con flauta. Una cuarta pieza, a la manera de un bonus, añade una muestra enfocada ya más abiertamente hacia el jazz a través de su trío.",
-      "inicio": "2026-12-23T18:15:00",
-      "fin": "2026-12-23T18:44:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conciertosselecta.jpg"
-    },
-    {
-      "titulo": "Espacio ARTV",
-      "descripcion": "Selección de material audiovisual de arte latinoamericano.",
-      "inicio": "2026-12-23T18:44:00",
-      "fin": "2026-12-23T19:19:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/espacioartv.jpg"
-    },
-    {
-      "titulo": "Gabinete • Te devuelvo tu imagen",
-      "descripcion": "Te devuelvo tu imagen | Uno de los fundadores del C.A.D.A. (Colectivo Acciones De Arte) nos cuenta cómo era el contexto bajo el cual decidieron bombardear con poemas Santiago en plena dictadura y las posibilidades del ser humano para con los otros desde el arte.",
-      "inicio": "2026-12-23T19:19:00",
-      "fin": "2026-12-23T19:27:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/gabinete.jpg"
-    },
-    {
-      "titulo": "Gabinete • El portal",
-      "descripcion": "El portal | La artista nos muestra como a través del arte es posible develar momentos de inflexión en la historia de una sociedad, y cómo se puede traer a la actualidad hechos pasados reconstruyendo nuevas figuras y formas hoy.",
-      "inicio": "2026-12-23T19:27:00",
-      "fin": "2026-12-23T19:40:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/gabinete.jpg"
-    },
-    {
-      "titulo": "Gabinete • No tengo nada que revelar",
-      "descripcion": "No tengo nada que revelar | Representa a un nuevo pensamiento y forma de hacer arte en el país, que se ha ido desprendiendo de cargas políticas y se ha volcado a reflexionar y experimentar con los sentidos, percepción y recepción del otro, ese que se enfrenta a la obra.",
-      "inicio": "2026-12-23T19:40:00",
-      "fin": "2026-12-23T19:47:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/gabinete.jpg"
-    },
-    {
-      "titulo": "Gabinete • Pliegue",
-      "descripcion": "Pliegue | Uno de los artistas más renombrados a nivel internacional y Premio Nacional de Artes, Eugenio Dittborn, habla no tan solo de sus conocidos procesos, donde las herramientas y metodologías juegan un rol fundamental, sino que también como una obra es desplazada de su esencia para convertirse en encomienda y viajar por el mundo, no teniendo origen ni destino puntual, y pasando a ser el factor declarativo en él, desprendiéndose de todo protocolo oficial del cubo blanco y el mundo del arte.",
-      "inicio": "2026-12-23T19:47:00",
-      "fin": "2026-12-23T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/gabinete.jpg"
-    },
-    {
-      "titulo": "Pewen: dirá la tierra",
-      "descripcion": "El pewen (araucaria): Explora el valor biocultural del árbol sagrado para el pueblo pewenche y monumento natural de Chile, centrándose en el debilitamiento y las amenazas que ha sufrido la especie, Combina la investigación científica (con el respaldo de CONAF y UC Davis Chile) con la sabiduría ancestral de las comunidades pewenches, guardaparques y actores locales.",
-      "inicio": "2026-12-23T20:00:00",
-      "fin": "2026-12-23T20:31:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0620_fallback.jpg"
-    },
-    {
-      "titulo": "Como me da la gana",
-      "descripcion": "El director del documental interrumpe los rodajes de 5 películas que se realizan en Chile en 1984, para preguntar a cada director cuál es el sentido de lo que están haciendo, en un tiempo en que hacer cine en Chile está casi prohibido.",
-      "inicio": "2026-12-23T20:31:00",
-      "fin": "2026-12-23T21:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/comomedalagana.jpg"
-    },
-    {
-      "titulo": "Arte todo • Fiesta",
-      "descripcion": "Fiesta | Conducido por Carolina Delpiano, una de las creadoras de los míticos programas Plan Z y Gato x Liebre, ahora nos invita a sumergirnos en una exposición de obras para conversar sobre trascendentes asuntos de la humanidad.",
-      "inicio": "2026-12-23T21:00:00",
-      "fin": "2026-12-23T21:58:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/artetodo.jpg"
-    },
-    {
-      "titulo": "Cien niños esperando un tren",
-      "descripcion": "Cuenta la historia de un grupo de niños chilenos que descubren una realidad más grande y un mundo diferente a través del cine. Cada sábado, Alicia Vega transforma la capilla de Lo Hermida en una sala de proyección de películas mientras conduce un taller para niños bajo los auspicios de la iglesia católica. Los aproximadamente cien niños involucrados nunca habían visto una película, y en el taller ven y aprenden sobre el cine: fotogramas e imágenes en movimiento, proyección, ángulos de cámara y movimiento, géneros cinematográficos y mucho más. Y miran películas: Chaplin, Disney, El globo rojo de Lamorisse, Los lumieres, La llegada del tren a la estación. Finalmente, cada niño diseña su propia película con dibujos. Y luego, por primera vez en la mayoría de sus vidas, los niños llegaron al cine en el centro de Santiago.",
-      "inicio": "2026-12-23T21:58:00",
-      "fin": "2026-12-23T22:55:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cienninosesperandountren.jpg"
-    },
-    {
-      "titulo": "El optimista irracional",
-      "descripcion": "En un mundo cada vez más abrumador, el artista holandés Theo Jansen propone volver a la naturaleza, a observar y a aprender de ella. Realizado durante su visita a Chile para inaugurar la exposición Algoritmos del viento -visitada por más de 47 mil personas-, este documental propone revisar su vida, sus obras, sus procesos creativos e inquietudes a través de un recorrido desde la Cordillera de Los Andes hacia la costa del Pacífico que muestra la interconexión fundamental del medio ambiente.",
-      "inicio": "2026-12-23T22:55:00",
-      "fin": "2026-12-23T23:27:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0620_fallback.jpg"
-    },
-    {
-      "titulo": "Conciertos selecta • Richard Strauss: Concertino para clarinete, fagot y orquesta",
-      "descripcion": "Richard Strauss: Concertino para clarinete, fagot y orquesta | Un espacio que presenta diversos conciertos y shows de música clásica realizados en todo el mundo. El público podrá disfrutar del talento de artistas, músicos, orquestas y cantantes líricos que hacen gala de su destreza en el escenario.",
-      "inicio": "2026-12-23T23:27:00",
-      "fin": "2026-12-23T23:49:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conciertosselecta.jpg"
-    },
-    {
-      "titulo": "Arte todo • Metaversos",
-      "descripcion": "Metaversos | Natalia Cabrera y Melisa Nicitich, creativas y directoras de diferentes proyectos audiovisuales relativos a la realidad virtual, son quienes nos introducen al mundo de los metaversos.",
-      "inicio": "2026-12-23T23:49:00",
-      "fin": "2026-12-24T00:48:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/artetodo.jpg"
-    },
-    {
-      "titulo": "Espacio ARTV",
-      "descripcion": "Selección de material audiovisual de arte latinoamericano.",
-      "inicio": "2026-12-24T00:48:00",
-      "fin": "2026-12-24T01:23:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/espacioartv.jpg"
-    },
-    {
-      "titulo": "Electrodomésticos: El Frío Misterio",
-      "descripcion": "En el Chile de la década de 1980, se rechazó cualquier intento de expresión artística innovadora, pero un movimiento clandestino joven decidió omitir estas prohibiciones. Electrodomésticos fue la banda que lideró esta resistencia, más ocupada en acercar al Chile reprimido con las nuevas tendencias artísticas del mundo que en adherirse a un discurso político específico. En este contexto, a principios de la década de 1980, los artistas Silvio Paredes y Ernesto Medina comienzan a experimentar con sonidos tan ingeniosos como mezcladores, Casiotones y grabaciones de estaciones de radio locales. En 1984, se encuentran con un controlador de tráfico aéreo de interés común, Carlos Cabezas, con quien forman una banda tan innovadora que sonaba como nunca antes.",
-      "inicio": "2026-12-24T01:23:00",
-      "fin": "2026-12-24T03:29:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/electrodomesticoselfriomisterio.jpg"
-    },
-    {
-      "titulo": "Aula ARTV • Rupestre Andino",
-      "descripcion": "Rupestre Andino | Espacio en el que distintas voces especialistas expondrán sobre historia del arte, cine, literatura, música y otras expresiones de la cultura contemporánea.",
-      "inicio": "2026-12-24T03:29:00",
-      "fin": "2026-12-24T03:54:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0620_fallback.jpg"
-    },
-    {
-      "titulo": "Material expuesto • Orlando Lübbert",
-      "descripcion": "Orlando Lübbert | Obligado por el Golpe Militar, Lübbert debió suspender y terminar en Alemania su primer documental filmado en Chile sobre la historia del movimiento obrero, mientras que realizó su primer largometraje de ficción en los estudios DEFA de la RDA. Además, es autor de la primera película de denuncia sobre los horrores de Colonia Dignidad en Alemania Occidental.",
-      "inicio": "2026-12-24T03:54:00",
-      "fin": "2026-12-24T04:52:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/materialexpuesto.jpg"
-    },
-    {
-      "titulo": "Visita guiada • Cómo diseñar una revolución",
-      "descripcion": "Cómo diseñar una revolución | Visita Guiada es un programa original de ARTV que se inmiscuye en las colecciones permanentes de los museos más importantes de Santiago",
-      "inicio": "2026-12-24T04:52:00",
-      "fin": "2026-12-24T05:21:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/visitaguiada.jpg"
-    },
-    {
-      "titulo": "La narración de Chile • Maria Luisa Bombal",
-      "descripcion": "Maria Luisa Bombal | Vida y obra de una reconocidísima escritora nacional, gran aporte a la literatura chilena: María Luisa Bombal Anthes, hija de Martín Bombal Videla y Blanca Anthes Precht. Su obra, relativamente breve, está basada principalmente en personajes femeninos y su mundo interior con el cual escapan de la realidad. La Amortajada y La Última Niebla son algunas de sus novelas más famosas.",
-      "inicio": "2026-12-24T05:21:00",
-      "fin": "2026-12-24T05:53:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lanarraciondechile.jpg"
-    },
-    {
-      "titulo": "Conciertos selecta • Franz Schubert: Quinteto en Do Mayor D. 956",
-      "descripcion": "Franz Schubert: Quinteto en Do Mayor D. 956 | La primera interpretación del Quinteto para cuerdas en Do mayor, D. 956 de Franz Schubert tuvo lugar el 17 de noviembre de 1850, más de 22 años después de la muerte del compositor en 1828. Este quinteto es una de sus obras más aclamadas, compuesta en el año de su fallecimiento. Se distingue por su instrumentación inusual: en lugar de los dos violas típicos en un quinteto de cuerdas (como en Mozart), Schubert utiliza dos violonchelos, lo que le da una sonoridad más profunda y cálida. La obra fue publicada póstumamente, como muchas otras de Schubert, y hoy es considerada una de las cumbres de la música de cámara del Romanticismo.",
-      "inicio": "2026-12-24T05:53:00",
-      "fin": "2026-12-24T06:47:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conciertosselecta.jpg"
-    },
-    {
-      "titulo": "Espacio ARTV",
-      "descripcion": "Selección de material audiovisual de arte latinoamericano.",
-      "inicio": "2026-12-24T06:47:00",
-      "fin": "2026-12-24T07:22:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/espacioartv.jpg"
-    },
-    {
-      "titulo": "Conciertos selecta • Manos a las obras - Parte 2",
-      "descripcion": "Manos a las obras - Parte 2 | Un espacio que presenta diversos conciertos y shows de música clásica realizados en todo el mundo. El público podrá disfrutar del talento de artistas, músicos, orquestas y cantantes líricos que hacen gala de su destreza en el escenario.",
-      "inicio": "2026-12-24T07:22:00",
-      "fin": "2026-12-24T08:43:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conciertosselecta.jpg"
-    },
-    {
-      "titulo": "Nosferatu, una escenita criolla",
-      "descripcion": "Un vampiro alienígena viaja por la galaxia y aterriza en su tumba en Santiago de Chile. La producción refleja el carácter de su modesta producción y hace guiños a la identidad del país en tono de sátira.",
-      "inicio": "2026-12-24T08:43:00",
-      "fin": "2026-12-24T09:13:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0620_fallback.jpg"
-    },
-    {
-      "titulo": "Material expuesto • Nosferatu, una escenita criolla",
-      "descripcion": "Nosferatu, una escenita criolla | Vida y obra de distintos directores nacionales.",
-      "inicio": "2026-12-24T09:13:00",
-      "fin": "2026-12-24T09:44:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/materialexpuesto.jpg"
-    },
-    {
-      "titulo": "Conciertos selecta • Solo piano: Marco Sanguinetti",
-      "descripcion": "Solo piano: Marco Sanguinetti | Un espacio que presenta diversos conciertos y shows de música clásica realizados en todo el mundo. El público podrá disfrutar del talento de artistas, músicos, orquestas y cantantes líricos que hacen gala de su destreza en el escenario.",
-      "inicio": "2026-12-24T09:44:00",
-      "fin": "2026-12-24T10:16:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conciertosselecta.jpg"
-    },
-    {
-      "titulo": "Conciertos selecta • Solo piano: Gustavo Hernández",
-      "descripcion": "Solo piano: Gustavo Hernández | Gustavo Hernández, además de ser un notable pianista, se ha revelado a menudo como un amante de la música más allá de cualquier género. Su formación académica se revela cuando aborda trabajos musicales cercanos al jazz, y también cuando trabaja con otra de sus especialidades: la música de inspiración folclórica argentina. En este recital Gustavo Hernández asume el desafío de la improvisación en prácticamente todas sus facetas.",
-      "inicio": "2026-12-24T10:16:00",
-      "fin": "2026-12-24T10:52:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conciertosselecta.jpg"
-    },
-    {
-      "titulo": "Goethe in Sessions • MKRNI",
-      "descripcion": "MKRNI | Mini conciertos de exponentes de Alemania y Chile que trabajan nuevas formas musicales en géneros como el pop, el rock o la electrónica.",
-      "inicio": "2026-12-24T10:52:00",
-      "fin": "2026-12-24T11:18:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/goetheinsessions.jpg"
-    },
     {
       "titulo": "Conciertos selecta • Vivaldi Fest",
       "descripcion": "Vivaldi Fest | Un espacio que presenta diversos conciertos y shows de música clásica realizados en todo el mundo. El público podrá disfrutar del talento de artistas, músicos, orquestas y cantantes líricos que hacen gala de su destreza en el escenario.",
       "inicio": "2026-12-24T11:18:00",
       "fin": "2026-12-24T12:16:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conciertosselecta.jpg"
+    },
+    {
+      "titulo": "Isidora",
+      "descripcion": "Largometraje documental que se sumerge, a la manera de un viaje en el tiempo y en el espacio, en la vida y obra de la dramaturga chilena más prolífica: Isidora Aguirre, autora de 30 obras estrenadas, entre ellas \"La pérgola de las flores\". Mezcla escenas de sus principales obras, recreadas por actores como Claudia Cabezas, Catalina Saavedra, Luis Dubó, Marcelo Alonso y César Arredondo, con sus diarios de vida, archivos familiares y entrevistas que dio a los 91 años de edad.",
+      "inicio": "2026-12-24T12:16:00",
+      "fin": "2026-12-24T13:47:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/isidora.jpg"
+    },
+    {
+      "titulo": "Material expuesto • Rodrigo Gonçalves",
+      "descripcion": "Rodrigo Gonçalves | Gonçalves conversa sobre el abandono de Chile poco tiempo después del golpe de Estado, al que dedica sus primeros cortometrajes de denuncia. A principios de los ochenta se radica en Mozambique, donde documentaría el nacimiento de la nación africana tras siglos de salvaje colonialismo.",
+      "inicio": "2026-12-24T13:47:00",
+      "fin": "2026-12-24T14:32:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/materialexpuesto.jpg"
+    },
+    {
+      "titulo": "Espacio ARTV",
+      "descripcion": "Selección de material audiovisual de arte latinoamericano.",
+      "inicio": "2026-12-24T14:32:00",
+      "fin": "2026-12-24T15:07:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/espacioartv.jpg"
+    },
+    {
+      "titulo": "Goethe in Sessions • Salomea",
+      "descripcion": "Salomea | La banda SALOMEA ofrece una actuación íntima y cautivadora con su mezcla de jazz, electrónica y hip-hop. Liderada por Rebekka Salomea, se completa con Yannis Anft en teclados, Oliver Lutz en bajo y Leif Berger en batería.",
+      "inicio": "2026-12-24T15:07:00",
+      "fin": "2026-12-24T15:36:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/goetheinsessions.jpg"
+    },
+    {
+      "titulo": "Visita guiada • Museo Taller carpintería",
+      "descripcion": "Museo Taller carpintería | Visita Guiada es un programa original de ARTV que se inmiscuye en las colecciones permanentes de los museos más importantes de Santiago.",
+      "inicio": "2026-12-24T15:36:00",
+      "fin": "2026-12-24T16:07:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/visitaguiada.jpg"
+    },
+    {
+      "titulo": "En obra • Delight Lab",
+      "descripcion": "Delight Lab | Serie documental sobre el proceso creativo en distintas disciplinas artísticas. Creadores exponen la intimidad de sus espacios, mostrando el inicio de lo que luego serán sus obras.",
+      "inicio": "2026-12-24T16:07:00",
+      "fin": "2026-12-24T16:37:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enobra.jpg"
+    },
+    {
+      "titulo": "Material expuesto • Angelina Vásquez",
+      "descripcion": "Angelina Vásquez | Vida y obra de distintos directores nacionales.",
+      "inicio": "2026-12-24T16:37:00",
+      "fin": "2026-12-24T17:33:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/materialexpuesto.jpg"
+    },
+    {
+      "titulo": "Conciertos selecta • Franz Schubert: Quinteto en Do Mayor D. 956",
+      "descripcion": "Franz Schubert: Quinteto en Do Mayor D. 956 | La primera interpretación del Quinteto para cuerdas en Do mayor, D. 956 de Franz Schubert tuvo lugar el 17 de noviembre de 1850, más de 22 años después de la muerte del compositor en 1828. Este quinteto es una de sus obras más aclamadas, compuesta en el año de su fallecimiento. Se distingue por su instrumentación inusual: en lugar de los dos violas típicos en un quinteto de cuerdas (como en Mozart), Schubert utiliza dos violonchelos, lo que le da una sonoridad más profunda y cálida. La obra fue publicada póstumamente, como muchas otras de Schubert, y hoy es considerada una de las cumbres de la música de cámara del Romanticismo.",
+      "inicio": "2026-12-24T17:33:00",
+      "fin": "2026-12-24T18:27:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conciertosselecta.jpg"
+    },
+    {
+      "titulo": "Conciertos selecta • Solo piano: Nicolás Guerschberg",
+      "descripcion": "Solo piano: Nicolás Guerschberg | Un espacio que presenta diversos conciertos y shows de música clásica realizados en todo el mundo. El público podrá disfrutar del talento de artistas, músicos, orquestas y cantantes líricos que hacen gala de su destreza en el escenario.",
+      "inicio": "2026-12-24T18:27:00",
+      "fin": "2026-12-24T18:57:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conciertosselecta.jpg"
+    },
+    {
+      "titulo": "Espacio ARTV",
+      "descripcion": "Selección de material audiovisual de arte latinoamericano.",
+      "inicio": "2026-12-24T18:57:00",
+      "fin": "2026-12-24T19:32:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/espacioartv.jpg"
+    },
+    {
+      "titulo": "Como me da la gana",
+      "descripcion": "El director del documental interrumpe los rodajes de 5 películas que se realizan en Chile en 1984, para preguntar a cada director cuál es el sentido de lo que están haciendo, en un tiempo en que hacer cine en Chile está casi prohibido.",
+      "inicio": "2026-12-24T19:32:00",
+      "fin": "2026-12-24T20:01:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/comomedalagana.jpg"
+    },
+    {
+      "titulo": "Arte todo • Cielo",
+      "descripcion": "Cielo | Conducido por Carolina Delpiano, una de las creadoras de los míticos programas Plan Z y Gato x Liebre, ahora nos invita a sumergirnos en una exposición de obras para conversar sobre trascendentes asuntos de la humanidad.",
+      "inicio": "2026-12-24T20:01:00",
+      "fin": "2026-12-24T21:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/artetodo.jpg"
+    },
+    {
+      "titulo": "La mamá de mi abuela",
+      "descripcion": "Convocado por una compañía de Teatro, un pequeño pueblo de la zona central de Chile descubre su propia historia, se organiza para contarla y se asombra cuando la ve. Los habitantes del pueblo, llamado Villa Alegre, recopilan cuentos, mitos y leyendas de su lugar, aportando a la escritura de un libreto que es puesto en escena por ellos mismos y para ellos mismos por una sola vez en el estadio municipal.",
+      "inicio": "2026-12-24T21:00:00",
+      "fin": "2026-12-24T22:10:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lamamademiabuela.jpg"
+    },
+    {
+      "titulo": "Isidora",
+      "descripcion": "Largometraje documental que se sumerge, a la manera de un viaje en el tiempo y en el espacio, en la vida y obra de la dramaturga chilena más prolífica: Isidora Aguirre, autora de 30 obras estrenadas, entre ellas \"La pérgola de las flores\". Mezcla escenas de sus principales obras, recreadas por actores como Claudia Cabezas, Catalina Saavedra, Luis Dubó, Marcelo Alonso y César Arredondo, con sus diarios de vida, archivos familiares y entrevistas que dio a los 91 años de edad.",
+      "inicio": "2026-12-24T22:10:00",
+      "fin": "2026-12-24T23:41:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/isidora.jpg"
+    },
+    {
+      "titulo": "Conciertos selecta • Cuatro estaciones porteñas",
+      "descripcion": "Cuatro estaciones porteñas | Un espacio que presenta diversos conciertos y shows de música clásica realizados en todo el mundo. El público podrá disfrutar del talento de artistas, músicos, orquestas y cantantes líricos que hacen gala de su destreza en el escenario.",
+      "inicio": "2026-12-24T23:41:00",
+      "fin": "2026-12-25T00:12:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conciertosselecta.jpg"
+    },
+    {
+      "titulo": "Arte todo • Muerte",
+      "descripcion": "Muerte | Conducido por Carolina Delpiano, una de las creadoras de los míticos programas Plan Z y Gato x Liebre, ahora nos invita a sumergirnos en una exposición de obras para conversar sobre trascendentes asuntos de la humanidad.",
+      "inicio": "2026-12-25T00:12:00",
+      "fin": "2026-12-25T01:20:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/artetodo.jpg"
+    },
+    {
+      "titulo": "Espacio ARTV",
+      "descripcion": "Selección de material audiovisual de arte latinoamericano.",
+      "inicio": "2026-12-25T01:20:00",
+      "fin": "2026-12-25T01:55:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/espacioartv.jpg"
+    },
+    {
+      "titulo": "El otro día",
+      "descripcion": "La casa del realizador tiene una puerta que da a la vereda. Esta puerta separa el interior del exterior. El interior contiene la historia personal del realizador y su mundo de objetos, pensamientos e imaginaciones. El espacio exterior contiene la ciudad de Santiago de Chile. Las historias del mundo interior de la casa son interrumpidas cuando desconocidos tocan el timbre y de ese modo entran en la película.",
+      "inicio": "2026-12-25T01:55:00",
+      "fin": "2026-12-25T03:57:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elotrodia.jpg"
+    },
+    {
+      "titulo": "Aula ARTV • La lira popular",
+      "descripcion": "La lira popular | Aula es una prodicción original de ARTV, un espacio en el que distintas voces especialistas expondrán sobre la historia chilena del arte, cine, literatura, música y otras expresiones de la cultura contemporánea.",
+      "inicio": "2026-12-25T03:57:00",
+      "fin": "2026-12-25T04:28:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/aulaartv.jpg"
+    },
+    {
+      "titulo": "Material expuesto • Cine chileno en U-MATIC",
+      "descripcion": "Cine chileno en U-MATIC | Vida y obra de distintos directores nacionales",
+      "inicio": "2026-12-25T04:28:00",
+      "fin": "2026-12-25T05:25:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/materialexpuesto.jpg"
+    },
+    {
+      "titulo": "Visita guiada • Un espacio",
+      "descripcion": "Un espacio | Visita Guiada es un programa original de ARTV que se inmiscuye en las colecciones permanentes de los museos más importantes de Santiago",
+      "inicio": "2026-12-25T05:25:00",
+      "fin": "2026-12-25T06:11:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/visitaguiada.jpg"
+    },
+    {
+      "titulo": "La narración de Chile • Manuel Rojas",
+      "descripcion": "Manuel Rojas | El escritor Manuel Rojas vivió en un mundo de privaciones y soledad, gracias a su fuerza ética e instintiva que se expresó a través de sus personajes.",
+      "inicio": "2026-12-25T06:11:00",
+      "fin": "2026-12-25T06:38:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lanarraciondechile.jpg"
+    },
+    {
+      "titulo": "Conciertos selecta • Johann Sebastian Bach: 18 pequeños preludios",
+      "descripcion": "Johann Sebastian Bach: 18 pequeños preludios | Un espacio que presenta diversos conciertos y shows de música clásica realizados en todo el mundo. El público podrá disfrutar del talento de artistas, músicos, orquestas y cantantes líricos que hacen gala de su destreza en el escenario.",
+      "inicio": "2026-12-25T06:38:00",
+      "fin": "2026-12-25T06:58:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conciertosselecta.jpg"
+    },
+    {
+      "titulo": "Espacio ARTV",
+      "descripcion": "Selección de material audiovisual de arte latinoamericano.",
+      "inicio": "2026-12-25T06:58:00",
+      "fin": "2026-12-25T07:33:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/espacioartv.jpg"
+    },
+    {
+      "titulo": "Conciertos selecta • Manos a las obras - Parte 1",
+      "descripcion": "Manos a las obras - Parte 1 | Un espacio que presenta diversos conciertos y shows de música clásica realizados en todo el mundo. El público podrá disfrutar del talento de artistas, músicos, orquestas y cantantes líricos que hacen gala de su destreza en el escenario.",
+      "inicio": "2026-12-25T07:33:00",
+      "fin": "2026-12-25T08:46:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conciertosselecta.jpg"
+    },
+    {
+      "titulo": "Material expuesto • Valeria Sarmiento",
+      "descripcion": "Valeria Sarmiento | Vida y obra de distintos directores nacionales.",
+      "inicio": "2026-12-25T08:46:00",
+      "fin": "2026-12-25T09:17:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/materialexpuesto.jpg"
+    },
+    {
+      "titulo": "Material expuesto • Arnold Antonin",
+      "descripcion": "Arnold Antonin | Vida y obra de distintos directores nacionales de documentales y de cine.",
+      "inicio": "2026-12-25T09:17:00",
+      "fin": "2026-12-25T09:53:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/materialexpuesto.jpg"
+    },
+    {
+      "titulo": "Conciertos selecta • Solo piano: Nicolás Guerschberg",
+      "descripcion": "Solo piano: Nicolás Guerschberg | Un espacio que presenta diversos conciertos y shows de música clásica realizados en todo el mundo. El público podrá disfrutar del talento de artistas, músicos, orquestas y cantantes líricos que hacen gala de su destreza en el escenario.",
+      "inicio": "2026-12-25T09:53:00",
+      "fin": "2026-12-25T10:23:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conciertosselecta.jpg"
+    },
+    {
+      "titulo": "Conciertos selecta • Solo piano: María José Maito",
+      "descripcion": "Solo piano: María José Maito | Un espacio que presenta diversos conciertos y shows de música clásica realizados en todo el mundo. El público podrá disfrutar del talento de artistas, músicos, orquestas y cantantes líricos que hacen gala de su destreza en el escenario.",
+      "inicio": "2026-12-25T10:23:00",
+      "fin": "2026-12-25T10:53:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conciertosselecta.jpg"
+    },
+    {
+      "titulo": "Goethe in Sessions • Gisbert Zu Knyphausen & Kai Schumacher",
+      "descripcion": "Gisbert Zu Knyphausen & Kai Schumacher | Mini conciertos de exponentes de Alemania y Chile que trabajan nuevas formas musicales en géneros como el pop, el rock o la electrónica.",
+      "inicio": "2026-12-25T10:53:00",
+      "fin": "2026-12-25T11:16:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/goetheinsessions.jpg"
+    },
+    {
+      "titulo": "Conciertos selecta • Canciones argentinas: Celia Layseca y Nélida Sánchez",
+      "descripcion": "Canciones argentinas: Celia Layseca y Nélida Sánchez | Un recorrido por destacados conciertos y espectáculos de música clásica realizados en escenarios de todo el mundo. Solistas, orquestas y cantantes líricos ofrecen interpretaciones de excelencia que celebran la riqueza del repertorio clásico.",
+      "inicio": "2026-12-25T11:16:00",
+      "fin": "2026-12-25T12:08:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conciertosselecta.jpg"
     }
   ]
