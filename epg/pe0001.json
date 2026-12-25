@@ -1,192 +1,129 @@
 {
   "actual": {
-    "titulo": "América hoy",
-    "descripcion": "Un vistazo a lo último del espectáculo, las mejores recetas, entrevistas, consultorios, juegos y más.",
-    "inicio": "2026-12-24T11:30:00",
-    "fin": "2026-12-24T13:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/americahoy.jpg"
+    "titulo": "Arthur Christmas: operación regalo",
+    "descripcion": "El hijo menor de Papá Noel realiza una misión urgente para entregar un regalo a un niño del que su padre se olvidó antes de que llegue la mañana de Navidad.",
+    "inicio": "2026-12-25T11:10:00",
+    "fin": "2026-12-25T12:40:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
   },
   "siguiente": {
-    "titulo": "América espectáculos",
-    "descripcion": "Lo último en información del mundo del espectáculo nacional e internacional, con entrevistas y música en vivo.",
-    "inicio": "2026-12-24T13:00:00",
-    "fin": "2026-12-24T14:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/americaespectaculos.jpg"
+    "titulo": "El gato con botas",
+    "descripcion": "El Gato con botas junto con un viejo amigo, Humpty Dumpty, y la astuta Kitty buscarán a La gallina de los huevos de oro. Sin embargo, la temible pareja de bandidos, Jack & Jill, también quiere conseguir al preciado animal.",
+    "inicio": "2026-12-25T12:40:00",
+    "fin": "2026-12-25T14:10:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elgatoconbotas.jpg"
   },
   "lista": [
-    {
-      "titulo": "América hoy",
-      "descripcion": "Un vistazo a lo último del espectáculo, las mejores recetas, entrevistas, consultorios, juegos y más.",
-      "inicio": "2026-12-24T11:30:00",
-      "fin": "2026-12-24T13:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/americahoy.jpg"
-    },
-    {
-      "titulo": "América espectáculos",
-      "descripcion": "Lo último en información del mundo del espectáculo nacional e internacional, con entrevistas y música en vivo.",
-      "inicio": "2026-12-24T13:00:00",
-      "fin": "2026-12-24T14:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/americaespectaculos.jpg"
-    },
-    {
-      "titulo": "América Noticias: Edición mediodía",
-      "descripcion": "El resumen diario más ágil del acontecer nacional e internacional.",
-      "inicio": "2026-12-24T14:00:00",
-      "fin": "2026-12-24T14:35:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/americanoticiasedicionmediodia.jpg"
-    },
-    {
-      "titulo": "América Deportes",
-      "descripcion": "La mejor información deportiva con noticias actuales, las principales ligas, torneos y más.",
-      "inicio": "2026-12-24T14:35:00",
-      "fin": "2026-12-24T14:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/americadeportes.jpg"
-    },
-    {
-      "titulo": "América espectáculos",
-      "descripcion": "Lo último en información del mundo del espectáculo nacional e internacional, con entrevistas y música en vivo.",
-      "inicio": "2026-12-24T14:45:00",
-      "fin": "2026-12-24T15:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/americaespectaculos.jpg"
-    },
-    {
-      "titulo": "Destilando amor",
-      "descripcion": "Nace el amor entre una joven campesina y el nieto del fallecido dueño de una empresa tequilera. El joven promete volver a casarse con su novia en cuanto termine sus estudios en el extranjero, sin saber que ella ha quedado embarazada.",
-      "inicio": "2026-12-24T15:00:00",
-      "fin": "2026-12-24T15:40:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/destilandoamor.jpg"
-    },
-    {
-      "titulo": "Mande quien mande",
-      "descripcion": "Un programa innovador que brinda información, entretenimiento e invitados de lujo. Se abordan temas de moda, salud, cocina, talentos y más.",
-      "inicio": "2026-12-24T15:40:00",
-      "fin": "2026-12-24T17:10:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Al fondo hay sitio",
-      "descripcion": "Los González son una familia muy peculiar. Descomplicados, alegres y muy orgullosos de sus costumbres campesinas, tienen orgullo de lo que son. Por azares del destino, heredarán una casa en uno de los barrios más exclusivos de la capital y lejos de adaptarse a su nuevo entorno, continuarán con sus hábitos que molestarán a más de una familia.",
-      "inicio": "2026-12-24T17:10:00",
-      "fin": "2026-12-24T18:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/alfondohaysitio.jpg"
-    },
-    {
-      "titulo": "Los hilos del pasado",
-      "descripcion": "Carolina, una reconocida diseñadora de moda, se obsesiona con arruinarle la vida a Cristina, una joven modelo, por enamorarse de su hijastro. Sin saberlo, Cristina es la hija perdida que lleva 20 años buscando.",
-      "inicio": "2026-12-24T18:00:00",
-      "fin": "2026-12-24T19:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/loshilosdelpasado.jpg"
-    },
-    {
-      "titulo": "El Chavo del ocho",
-      "descripcion": "Las vivencias de un grupo de personas que habitan en una vecindad mexicana, donde el Chavo junto con sus amigos, llevan a cabo travesuras que ocasionan malentendidos y discusiones entre los mismos vecinos.",
-      "inicio": "2026-12-24T19:00:00",
-      "fin": "2026-12-24T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elchavodelocho.jpg"
-    },
-    {
-      "titulo": "Los milagros de la rosa, Perú",
-      "descripcion": "Historias de personas víctimas de bullying, violencia, drogas, entre otros casos, que experimentan milagros en sus vidas.",
-      "inicio": "2026-12-24T20:00:00",
-      "fin": "2026-12-24T23:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Los milagros de la rosa, Perú",
-      "descripcion": "Historias de personas víctimas de bullying, violencia, drogas, entre otros casos, que experimentan milagros en sus vidas.",
-      "inicio": "2026-12-24T23:00:00",
-      "fin": "2026-12-25T00:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "La vida que me robaste",
-      "descripcion": "Tras diez años en prisión, Mariana recupera su libertad y busca reencontrarse con sus hijas y probar su inocencia.",
-      "inicio": "2026-12-25T00:00:00",
-      "fin": "2026-12-25T01:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "América noticias: Edición central",
-      "descripcion": "Los acontecimientos más destacados de Perú y el mundo, con la información más veraz y actualizada del momento. Los reportajes presentados objetivamente cubren diferentes áreas como la política, la economía, la salud y el deporte.",
-      "inicio": "2026-12-25T01:00:00",
-      "fin": "2026-12-25T01:17:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/americanoticiasedicioncentral.jpg"
-    },
-    {
-      "titulo": "América Deportes",
-      "descripcion": "La mejor información deportiva con noticias actuales, las principales ligas, torneos y más.",
-      "inicio": "2026-12-25T01:17:00",
-      "fin": "2026-12-25T01:24:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/americadeportes.jpg"
-    },
-    {
-      "titulo": "América noticias: Edición central",
-      "descripcion": "Los acontecimientos más destacados de Perú y el mundo, con la información más veraz y actualizada del momento. Los reportajes presentados objetivamente cubren diferentes áreas como la política, la economía, la salud y el deporte.",
-      "inicio": "2026-12-25T01:24:00",
-      "fin": "2026-12-25T01:27:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/americanoticiasedicioncentral.jpg"
-    },
-    {
-      "titulo": "América espectáculos",
-      "descripcion": "Lo último en información del mundo del espectáculo nacional e internacional, con entrevistas y música en vivo.",
-      "inicio": "2026-12-25T01:27:00",
-      "fin": "2026-12-25T01:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/americaespectaculos.jpg"
-    },
-    {
-      "titulo": "Extraordinario",
-      "descripcion": "La historia increíblemente inspiradora y conmovedora de August Pullman. Nacido con diferencias faciales que, hasta ahora, le han impedido ir a una escuela convencional, Auggie se convierte en el héroe más improbable cuando ingresa al quinto grado local. A medida que su familia, sus nuevos compañeros de clase y la comunidad en general luchan por descubrir su compasión y aceptación, el extraordinario viaje de Auggie los unirá a todos y demostrará que no se puede mezclar cuando nació para destacarse.",
-      "inicio": "2026-12-25T01:45:00",
-      "fin": "2026-12-25T03:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/extraordinario.jpg"
-    },
-    {
-      "titulo": "Navidad, la historia detrás de las tradiciones",
-      "descripcion": "Un documental sobre el significado de los diversos símbolos navideños en el mundo.",
-      "inicio": "2026-12-25T03:45:00",
-      "fin": "2026-12-25T04:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "América espectáculos",
-      "descripcion": "Lo último en información del mundo del espectáculo nacional e internacional, con entrevistas y música en vivo.",
-      "inicio": "2026-12-25T04:30:00",
-      "fin": "2026-12-25T05:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/americaespectaculos.jpg"
-    },
-    {
-      "titulo": "Mande quien mande",
-      "descripcion": "Un programa innovador que brinda información, entretenimiento e invitados de lujo. Se abordan temas de moda, salud, cocina, talentos y más.",
-      "inicio": "2026-12-25T05:30:00",
-      "fin": "2026-12-25T07:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "El súper libro",
-      "descripcion": "Aventuras que capturan la imaginación de niños alrededor del mundo con Anita, Luis y su simpático robot, Tuercas. Junto con ellos, niños de todas las edades aprenden sobre las asombrosas historias de la Biblia.",
-      "inicio": "2026-12-25T07:00:00",
-      "fin": "2026-12-25T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "El chapulín colorado • Blanca Nieves y los siete Churi Churín Fun Flais",
-      "descripcion": "Blanca Nieves y los siete Churi Churín Fun Flais | El Chapulín Colorado sigue en el salón de clases relatando el cuento de Blanca Nieves y los siete Churi Churín Fun Flais, en el que cantan el tema de Las brujas. Al final, el superhéroe deja a todos sorprendidos.",
-      "inicio": "2026-12-25T08:00:00",
-      "fin": "2026-12-25T09:40:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elchapulincolorado.jpg"
-    },
-    {
-      "titulo": "El Grinch",
-      "descripcion": "Cuando el Grinch, un ogro que odia la Navidad, decide robarse los regalos, conoce a una niña que tampoco siente el espíritu navideño. Ambos tienen muchas cosas en común y juntos van a descubrirlas.",
-      "inicio": "2026-12-25T09:40:00",
-      "fin": "2026-12-25T11:10:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elgrinch.jpg"
-    },
     {
       "titulo": "Arthur Christmas: operación regalo",
       "descripcion": "El hijo menor de Papá Noel realiza una misión urgente para entregar un regalo a un niño del que su padre se olvidó antes de que llegue la mañana de Navidad.",
       "inicio": "2026-12-25T11:10:00",
       "fin": "2026-12-25T12:40:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "El gato con botas",
+      "descripcion": "El Gato con botas junto con un viejo amigo, Humpty Dumpty, y la astuta Kitty buscarán a La gallina de los huevos de oro. Sin embargo, la temible pareja de bandidos, Jack & Jill, también quiere conseguir al preciado animal.",
+      "inicio": "2026-12-25T12:40:00",
+      "fin": "2026-12-25T14:10:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elgatoconbotas.jpg"
+    },
+    {
+      "titulo": "Daniel, el travieso",
+      "descripcion": "La señora Wilson acepta hospedar al pequeño Daniel en su casa mientras sus padres están de viaje. La pobre señora no imagina el problema que acaba de crear para su malhumorado esposo.",
+      "inicio": "2026-12-25T14:10:00",
+      "fin": "2026-12-25T15:50:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/danieleltravieso.jpg"
+    },
+    {
+      "titulo": "El origen de los guardianes",
+      "descripcion": "Los Guardianes Inmortales son un grupo que poseen extraordinarias facultades. Cuando Pitch, un espíritu maligno, acepta el reto de destruir el mundo, tendrán que unir sus fuerzas por primera vez para proteger a los niños de todo el mundo.",
+      "inicio": "2026-12-25T15:50:00",
+      "fin": "2026-12-25T17:20:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elorigendelosguardianes.jpg"
+    },
+    {
+      "titulo": "Los Pitufos 2",
+      "descripcion": "El malvado brujo Gargamel crea una pareja de criaturas revoltosas, una copia de sus enemigos, llamados Los Malotes, esperando que éstas le permitan aprovecharse de su poderosa y mágica esencia. Pero cuando descubre que sólo un auténtico líder le puede dar lo que quiere, el villano secuestra a Pitufina ya que ella conoce un secreto y, tiene la habilidad de poder transformar a sus némesis en verdaderos seres de su raza. Ahora, Papá, Torpe, Gruñón y Vanidoso regresan a nuestro mundo y se unen a sus amigos humanos Patrick y Grace Winslow, para ir a rescatar a la pobre e indefensa criatura.",
+      "inicio": "2026-12-25T17:20:00",
+      "fin": "2026-12-25T19:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lospitufos2.jpg"
+    },
+    {
+      "titulo": "Charlie y la fábrica de chocolate",
+      "descripcion": "Charlie Bucket, un niño muy bueno de una familia muy pobre, gana un concurso para disfrutar de una visita de un día a la gigantesca fábrica de chocolate del excéntrico Willy Wonka y su equipo de Oompa-Loompas. Cuatro niños más de diferentes partes del mundo lo acompañan a través de un mundo fantástico y mágico lleno de diferentes sabores.",
+      "inicio": "2026-12-25T19:00:00",
+      "fin": "2026-12-25T21:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/charlieylafabricadechocolate.jpg"
+    },
+    {
+      "titulo": "El gran corso 2026",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-25T21:00:00",
+      "fin": "2026-12-25T23:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "El Grinch",
+      "descripcion": "Cuando el Grinch decide robar la Navidad, haciéndose pasar por Santa Claus, una dulce niña planea atrapar al legendario personaje para darle las gracias. Las buenas intenciones de la pequeña amenazan con chocar con las del Grinch.",
+      "inicio": "2026-12-25T23:00:00",
+      "fin": "2026-12-26T00:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elgrinch.jpg"
+    },
+    {
+      "titulo": "Milagros del cielo",
+      "descripcion": "Cuando Christy descubre que su hija de 10 años, Anna, tiene una enfermedad rara e incurable, buscará una solución. Pero entonces un gran accidente ocurre, y un milagro sobreviene, sorprendiendo a los médicos y a toda la comunidad.",
+      "inicio": "2026-12-26T00:45:00",
+      "fin": "2026-12-26T02:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/milagrosdelcielo.jpg"
+    },
+    {
+      "titulo": "La decisión más difícil",
+      "descripcion": "Una niña que fue concebida como donadora de médula ósea para su hermana enferma denuncia a sus padres para emanciparse y evitar que los tejidos de su cuerpo sigan siendo usados.",
+      "inicio": "2026-12-26T02:30:00",
+      "fin": "2026-12-26T04:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Navidad, la historia detrás de las tradiciones",
+      "descripcion": "Un documental sobre el significado de los diversos símbolos navideños en el mundo.",
+      "inicio": "2026-12-26T04:15:00",
+      "fin": "2026-12-26T05:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Cocina nostra",
+      "descripcion": "Un programa dedicado a recetas italianas con insumos o técnicas peruanas.",
+      "inicio": "2026-12-26T05:00:00",
+      "fin": "2026-12-26T07:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "América espectáculos",
+      "descripcion": "Lo último en información del mundo del espectáculo nacional e internacional, con entrevistas y música en vivo.",
+      "inicio": "2026-12-26T07:00:00",
+      "fin": "2026-12-26T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/americaespectaculos.jpg"
+    },
+    {
+      "titulo": "América Noticias: Edición sabatina matutino",
+      "descripcion": "Las noticias más destacadas del acontecer del Perú y el mundo.",
+      "inicio": "2026-12-26T08:00:00",
+      "fin": "2026-12-26T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "América Noticias: Edición sabatina",
+      "descripcion": "El resumen semanal con las noticias más destacadas.",
+      "inicio": "2026-12-26T09:00:00",
+      "fin": "2026-12-26T11:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "¡Estás en todas!",
+      "descripcion": "Programa de entretenimiento con un contenido de pura diversión.",
+      "inicio": "2026-12-26T11:00:00",
+      "fin": "2026-12-26T13:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     }
   ]

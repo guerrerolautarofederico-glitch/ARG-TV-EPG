@@ -1,178 +1,157 @@
 {
   "actual": {
-    "titulo": "El noticiero",
-    "descripcion": "Toda la información de Paraguay y el mundo.",
-    "inicio": "2026-12-24T11:30:00",
-    "fin": "2026-12-24T13:00:00",
+    "titulo": "Prensa",
+    "descripcion": "Despachos del acontecer nacional y avances de noticias de la próxima edición.",
+    "inicio": "2026-12-25T11:30:00",
+    "fin": "2026-12-25T13:00:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
   },
   "siguiente": {
-    "titulo": "Doble Check",
-    "descripcion": "Dos miradas diferentes con el objetivo de mantenerte conectado con los temás más relevantes de la actualidad.",
-    "inicio": "2026-12-24T13:00:00",
-    "fin": "2026-12-24T14:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    "titulo": "Copa Mundial de la FIFA 2026 • Turquía vs Paraguay, Fecha 2 - Grupo D, Levi's Stadium",
+    "descripcion": "Turquía vs Paraguay, Fecha 2 - Grupo D, Levi's Stadium | Turquía se enfrenta a Paraguay en un emocionante partido de la Copa Mundial de la FIFA 2026. Ambos equipos buscarán sumar puntos cruciales en esta fase del torneo. ¡Un duelo imperdible!",
+    "inicio": "2026-12-25T13:00:00",
+    "fin": "2026-12-25T15:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/copamundialdelafifa2026.jpg"
   },
   "lista": [
-    {
-      "titulo": "El noticiero",
-      "descripcion": "Toda la información de Paraguay y el mundo.",
-      "inicio": "2026-12-24T11:30:00",
-      "fin": "2026-12-24T13:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Doble Check",
-      "descripcion": "Dos miradas diferentes con el objetivo de mantenerte conectado con los temás más relevantes de la actualidad.",
-      "inicio": "2026-12-24T13:00:00",
-      "fin": "2026-12-24T14:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Noticiero internacional",
-      "descripcion": "El noticiero que hace un completo recuento de los sucesos más resaltantes que ocurrieron en el mundo a lo largo de la semana.",
-      "inicio": "2026-12-24T14:00:00",
-      "fin": "2026-12-24T14:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Compacto económico",
-      "descripcion": "Segmento que abarca temas del ámbito económico de Paraguay de la mano de la conductora Nadia Delgado.",
-      "inicio": "2026-12-24T14:30:00",
-      "fin": "2026-12-24T14:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "De la claqueta",
-      "descripcion": "Conversación con diversos personajes que constituyen el cine paraguayo, tales como productores, guionistas, actores, post-productores y más, quienes exponen sus materiales, generalmente inéditos, sobre temas históricos o actuales.",
-      "inicio": "2026-12-24T14:45:00",
-      "fin": "2026-12-24T15:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Vero Vega presenta",
-      "descripcion": "Un espacio para el mundo de la moda, el lifestyle, el arte y mucho más.",
-      "inicio": "2026-12-24T15:00:00",
-      "fin": "2026-12-24T16:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Calle y data • Emisión del día miercoles",
-      "descripcion": "Emisión del día miercoles | Marilia Quevedo y Toto González conduce un magazine de actualidad.",
-      "inicio": "2026-12-24T16:00:00",
-      "fin": "2026-12-24T17:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Vero Vega presenta",
-      "descripcion": "Un espacio para el mundo de la moda, el lifestyle, el arte y mucho más.",
-      "inicio": "2026-12-24T17:30:00",
-      "fin": "2026-12-24T18:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Deportes Unicanal • Emisión del día miercoles",
-      "descripcion": "Emisión del día miercoles | Soledad Franco y Marly Cáceres te llevan a un recuento de las noticias deportivas más destacadas de la jornada. Mucha información sobre fútbol y espacios de entretenimiento que te harán vivir la disciplina deportiva de una manera diferente.",
-      "inicio": "2026-12-24T18:00:00",
-      "fin": "2026-12-24T19:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Prensa",
-      "descripcion": "Despachos del acontecer nacional y avances de noticias de la próxima edición.",
-      "inicio": "2026-12-24T19:00:00",
-      "fin": "2026-12-24T20:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Empresariales",
-      "descripcion": "Todas las noticias del mundo empresarial de la mano de Dulce Banti.",
-      "inicio": "2026-12-24T20:30:00",
-      "fin": "2026-12-24T20:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Cantemos la navidad",
-      "descripcion": "Especial con villancicos navideños.",
-      "inicio": "2026-12-24T20:45:00",
-      "fin": "2026-12-24T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Todos juntos",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-24T22:00:00",
-      "fin": "2026-12-25T00:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Prensa",
-      "descripcion": "Despachos del acontecer nacional y avances de noticias de la próxima edición.",
-      "inicio": "2026-12-25T00:00:00",
-      "fin": "2026-12-25T01:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Javorai Geek",
-      "descripcion": "Un programa sobre tecnología y videojuegos.",
-      "inicio": "2026-12-25T01:30:00",
-      "fin": "2026-12-25T03:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Noticiero internacional",
-      "descripcion": "El noticiero que hace un completo recuento de los sucesos más resaltantes que ocurrieron en el mundo a lo largo de la semana.",
-      "inicio": "2026-12-25T03:00:00",
-      "fin": "2026-12-25T04:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Enlaces",
-      "descripcion": "Un magacín sobre tecnología digital donde se analizan los temas del momento, se habla con expertos y se proporcionan los principales datos y hechos en la materia.",
-      "inicio": "2026-12-25T04:00:00",
-      "fin": "2026-12-25T04:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enlaces.jpg"
-    },
-    {
-      "titulo": "Visión futuro",
-      "descripcion": "Visión futuro es la emisión de DW sobre ciencia. Este magazín va dirigido a todos los que se interesan por la investigación en Alemania y Europa. Con un lenguaje comprensible y una presentación atractiva, sus dinámicos reportajes cubren un amplio espectro de temas cruciales para el futuro: desde la astronáutica hasta la protección medioambiental, pasando por la ingeniería genética, los descubrimientos en la medicina y las propuestas urbanísticas del mañana. Visión futuro transmite las ideas de personas que piensan más allá: científicos destacados, cerebros únicos y visionarios.",
-      "inicio": "2026-12-25T04:30:00",
-      "fin": "2026-12-25T05:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/visionfuturo.jpg"
-    },
-    {
-      "titulo": "Amanece Paraguay",
-      "descripcion": "Toda la actualidad para que puedas salir de tu casa bien informado.",
-      "inicio": "2026-12-25T05:00:00",
-      "fin": "2026-12-25T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Modo mañana • Emisión del día jueves",
-      "descripcion": "Emisión del día jueves | Un espacio para continuar el día informados y con una mirada diferente sobre lo que sucede. Noticias, móviles en vivo, análisis, verificación de datos y conversaciones junto a Toto González, Marilia Quevedo, Ricky Alderete y Francesco Fiorio.",
-      "inicio": "2026-12-25T08:00:00",
-      "fin": "2026-12-25T10:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Noticiero internacional • Emisión del día jueves",
-      "descripcion": "Emisión del día jueves | El noticiero que hace un completo recuento de los sucesos más resaltantes que ocurrieron en el mundo a lo largo de la semana.",
-      "inicio": "2026-12-25T10:30:00",
-      "fin": "2026-12-25T11:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "De la claqueta",
-      "descripcion": "Conversación con diversos personajes que constituyen el cine paraguayo, tales como productores, guionistas, actores, post-productores y más, quienes exponen sus materiales, generalmente inéditos, sobre temas históricos o actuales.",
-      "inicio": "2026-12-25T11:00:00",
-      "fin": "2026-12-25T11:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
     {
       "titulo": "Prensa",
       "descripcion": "Despachos del acontecer nacional y avances de noticias de la próxima edición.",
       "inicio": "2026-12-25T11:30:00",
       "fin": "2026-12-25T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Copa Mundial de la FIFA 2026 • Turquía vs Paraguay, Fecha 2 - Grupo D, Levi's Stadium",
+      "descripcion": "Turquía vs Paraguay, Fecha 2 - Grupo D, Levi's Stadium | Turquía se enfrenta a Paraguay en un emocionante partido de la Copa Mundial de la FIFA 2026. Ambos equipos buscarán sumar puntos cruciales en esta fase del torneo. ¡Un duelo imperdible!",
+      "inicio": "2026-12-25T13:00:00",
+      "fin": "2026-12-25T15:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/copamundialdelafifa2026.jpg"
+    },
+    {
+      "titulo": "Vero Vega presenta",
+      "descripcion": "Un espacio para el mundo de la moda, el lifestyle, el arte y mucho más.",
+      "inicio": "2026-12-25T15:00:00",
+      "fin": "2026-12-25T16:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Copa Mundial de la FIFA 2026 • Paraguay vs Francia, Octavos de final, Lincoln Financial Field",
+      "descripcion": "Paraguay vs Francia, Octavos de final, Lincoln Financial Field | Paraguay se enfrenta a Francia en un emocionante partido de octavos de final de la Copa Mundial de la FIFA 2026. Ambos equipos buscan avanzar en esta prestigiosa competencia.",
+      "inicio": "2026-12-25T16:00:00",
+      "fin": "2026-12-25T18:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/copamundialdelafifa2026.jpg"
+    },
+    {
+      "titulo": "Especial Musical",
+      "descripcion": "Un espacio dedicado a la música, con conciertos en vivo, videoclips, entrevistas a artistas y especiales temáticos sobre géneros y épocas musicales.",
+      "inicio": "2026-12-25T18:30:00",
+      "fin": "2026-12-25T19:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especialmusical.jpg"
+    },
+    {
+      "titulo": "Prensa",
+      "descripcion": "Despachos del acontecer nacional y avances de noticias de la próxima edición.",
+      "inicio": "2026-12-25T19:00:00",
+      "fin": "2026-12-25T20:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Copa Mundial de la FIFA 2026 • Alemania vs Paraguay, 16vos de final, Gillette Stadium",
+      "descripcion": "Alemania vs Paraguay, 16vos de final, Gillette Stadium | Alemania se enfrenta a Paraguay en los 16vos de final de la Copa Mundial de la FIFA 2026. Un duelo emocionante donde ambos equipos buscarán avanzar en el torneo.",
+      "inicio": "2026-12-25T20:30:00",
+      "fin": "2026-12-25T23:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/copamundialdelafifa2026.jpg"
+    },
+    {
+      "titulo": "Especial Musical",
+      "descripcion": "Un espacio dedicado a la música, con conciertos en vivo, videoclips, entrevistas a artistas y especiales temáticos sobre géneros y épocas musicales.",
+      "inicio": "2026-12-25T23:30:00",
+      "fin": "2026-12-26T00:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especialmusical.jpg"
+    },
+    {
+      "titulo": "Especial de Navidad",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-26T00:00:00",
+      "fin": "2026-12-26T02:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especialdenavidad.jpg"
+    },
+    {
+      "titulo": "Ciclo de cultura",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-26T02:00:00",
+      "fin": "2026-12-26T03:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Noticiero internacional",
+      "descripcion": "El noticiero que hace un completo recuento de los sucesos más resaltantes que ocurrieron en el mundo a lo largo de la semana.",
+      "inicio": "2026-12-26T03:00:00",
+      "fin": "2026-12-26T04:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Enlaces",
+      "descripcion": "Un magacín sobre tecnología digital donde se analizan los temas del momento, se habla con expertos y se proporcionan los principales datos y hechos en la materia.",
+      "inicio": "2026-12-26T04:00:00",
+      "fin": "2026-12-26T04:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enlaces.jpg"
+    },
+    {
+      "titulo": "Visión futuro",
+      "descripcion": "Visión futuro es la emisión de DW sobre ciencia. Este magazín va dirigido a todos los que se interesan por la investigación en Alemania y Europa. Con un lenguaje comprensible y una presentación atractiva, sus dinámicos reportajes cubren un amplio espectro de temas cruciales para el futuro: desde la astronáutica hasta la protección medioambiental, pasando por la ingeniería genética, los descubrimientos en la medicina y las propuestas urbanísticas del mañana. Visión futuro transmite las ideas de personas que piensan más allá: científicos destacados, cerebros únicos y visionarios.",
+      "inicio": "2026-12-26T04:30:00",
+      "fin": "2026-12-26T05:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/visionfuturo.jpg"
+    },
+    {
+      "titulo": "En Forma",
+      "descripcion": "En Forma es un programa de televisión de la cadena alemana DW (Deutsche Welle) enfocado en la salud, el bienestar, la actividad física, la nutrición y un estilo de vida saludable. Presenta reportajes, consejos prácticos de ejercicio y bienestar integral desde una perspectiva dinámica y moderna.",
+      "inicio": "2026-12-26T05:00:00",
+      "fin": "2026-12-26T05:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enforma.jpg"
+    },
+    {
+      "titulo": "Cultura.21",
+      "descripcion": "Descubrir ideas nuevas y describir fenómenos culturales, que marcan nuestra historia, nuestro presente y nuestro futuro. Cultura.21 se mete de lleno en el panorama creativo. ¿Quiénes son sus protagonistas y cuáles sus obras?",
+      "inicio": "2026-12-26T05:30:00",
+      "fin": "2026-12-26T06:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cultura21.jpg"
+    },
+    {
+      "titulo": "Amanece el finde",
+      "descripcion": "Un magazine con todas las noticias, el entretenimiento, la actualidad, buena compañía y esa energía que necesitás para empezar el día arriba",
+      "inicio": "2026-12-26T06:00:00",
+      "fin": "2026-12-26T10:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Noticiero internacional",
+      "descripcion": "El noticiero que hace un completo recuento de los sucesos más resaltantes que ocurrieron en el mundo a lo largo de la semana.",
+      "inicio": "2026-12-26T10:00:00",
+      "fin": "2026-12-26T11:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Visión futuro",
+      "descripcion": "Visión futuro es la emisión de DW sobre ciencia. Este magazín va dirigido a todos los que se interesan por la investigación en Alemania y Europa. Con un lenguaje comprensible y una presentación atractiva, sus dinámicos reportajes cubren un amplio espectro de temas cruciales para el futuro: desde la astronáutica hasta la protección medioambiental, pasando por la ingeniería genética, los descubrimientos en la medicina y las propuestas urbanísticas del mañana. Visión futuro transmite las ideas de personas que piensan más allá: científicos destacados, cerebros únicos y visionarios.",
+      "inicio": "2026-12-26T11:00:00",
+      "fin": "2026-12-26T11:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/visionfuturo.jpg"
+    },
+    {
+      "titulo": "Empresariales",
+      "descripcion": "Todas las noticias del mundo empresarial de la mano de Dulce Banti.",
+      "inicio": "2026-12-26T11:30:00",
+      "fin": "2026-12-26T11:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Unitech",
+      "descripcion": "Franja diaria dedicada a lo ultimo de la tecno y tendencias.",
+      "inicio": "2026-12-26T11:45:00",
+      "fin": "2026-12-26T12:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     }
   ]

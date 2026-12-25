@@ -1,138 +1,19 @@
 {
   "actual": {
-    "titulo": "Hoy es tu día",
-    "descripcion": "Inicia tu mañana de la mano de un reconocido equipo que te trae hasta tu pantalla la mejor información con alegría, motivación y con la energía que necesitas cada día. Ellos te guiarán hacia diversos temas como la salud, la familia, la economía, el humor y mucho más.",
-    "inicio": "2026-12-24T12:00:00",
-    "fin": "2026-12-24T14:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    "titulo": "La entrevista",
+    "descripcion": "Andrés Lafuente, después de varios fracasos, se enfrenta a su gran oportunidad: un puesto de responsable financiero de una multinacional. Ana Peláez, una reclutadora despiadada, plantea a Lafuente cinco pruebas. Cada uno de los ejercicios rompen y vulneran las premisas de una entrevista convencional, sometiendo a Andrés a un vía crucis continuado y humillante. Finalmente, Ana desafía a Andrés con una prueba donde nada es lo que parece.",
+    "inicio": "2026-12-25T10:00:00",
+    "fin": "2026-12-25T12:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/laentrevista.jpg"
   },
   "siguiente": {
-    "titulo": "El consultorio",
-    "descripcion": "Un espacio en el que profesionales de la salud responden en vivo todas las dudas y consultas de la audiencia.",
-    "inicio": "2026-12-24T14:00:00",
-    "fin": "2026-12-24T15:00:00",
+    "titulo": "Hoy es tu día",
+    "descripcion": "Inicia tu mañana de la mano de un reconocido equipo que te trae hasta tu pantalla la mejor información con alegría, motivación y con la energía que necesitas cada día. Ellos te guiarán hacia diversos temas como la salud, la familia, la economía, el humor y mucho más.",
+    "inicio": "2026-12-25T12:00:00",
+    "fin": "2026-12-25T14:00:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
   },
   "lista": [
-    {
-      "titulo": "Hoy es tu día",
-      "descripcion": "Inicia tu mañana de la mano de un reconocido equipo que te trae hasta tu pantalla la mejor información con alegría, motivación y con la energía que necesitas cada día. Ellos te guiarán hacia diversos temas como la salud, la familia, la economía, el humor y mucho más.",
-      "inicio": "2026-12-24T12:00:00",
-      "fin": "2026-12-24T14:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "El consultorio",
-      "descripcion": "Un espacio en el que profesionales de la salud responden en vivo todas las dudas y consultas de la audiencia.",
-      "inicio": "2026-12-24T14:00:00",
-      "fin": "2026-12-24T15:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "🔴 Once noticias - Meridiano",
-      "descripcion": "En vivo ║ Las últimas noticias más relevantes para la región están en este segmento informativo.",
-      "inicio": "2026-12-24T15:00:00",
-      "fin": "2026-12-24T17:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Nuevo rico, nuevo pobre",
-      "descripcion": "Dos hombres que de niños fueron intercambiados, vuelven con sus familias biológicas para vivir vidas en clases sociales diferentes.",
-      "inicio": "2026-12-24T17:00:00",
-      "fin": "2026-12-24T18:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/nuevoriconuevopobre.jpg"
-    },
-    {
-      "titulo": "Doble Play",
-      "descripcion": "Un espacio pensado para quienes quieren estar al día con lo que sucede en el mundo digital, la música y las tendencias que marcan la conversación en redes sociales. Entre música, entretenimiento y actualidad, cada emisión promete ser un punto de encuentro para quienes disfrutan de estar informados y entretenidos.",
-      "inicio": "2026-12-24T18:00:00",
-      "fin": "2026-12-24T18:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "OMG!",
-      "descripcion": "Un programa juvenil moderado por Paola Marini, que cada fin de semana presenta contenido para el aprendizaje y el entretenimiento con distintas perspectivas para aportar herramientas y posibilidades al momento de tomar decisiones.",
-      "inicio": "2026-12-24T18:30:00",
-      "fin": "2026-12-24T19:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "🔴 Once Deportes",
-      "descripcion": "En vivo ║ Ofrecemos una cobertura completa de la actualidad deportiva nacional e internacional, desde los últimos resultados hasta análisis y entrevistas exclusivas.",
-      "inicio": "2026-12-24T19:30:00",
-      "fin": "2026-12-24T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "🔴 Once noticias - Vespertino",
-      "descripcion": "En vivo ║ La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-24T20:00:00",
-      "fin": "2026-12-24T21:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "La goleada",
-      "descripcion": "El nuevo espacio deportivo donde vivirás el fútbol con análisis, debates, actualidad y la opinión de expertos.",
-      "inicio": "2026-12-24T21:00:00",
-      "fin": "2026-12-24T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Corazón Negro",
-      "descripcion": "Abandonados al nacer, los hermanos Nuh y Melek idean un plan de venganza tras descubrir que su rica madre vive sin remordimientos.",
-      "inicio": "2026-12-24T22:00:00",
-      "fin": "2026-12-24T23:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/corazonnegro.jpg"
-    },
-    {
-      "titulo": "En tierra lejana",
-      "descripcion": "Alya Albora llega a Mardin para asistir al funeral de su difunto esposo junto a su hijo de cinco años. Sin embargo, esta llegada marca un punto de no retorno: el jefe de la tribu, Cihan, se niega a permitir que se lleve a su hijo y se marche. Enfrentando la oscuridad del pasado, los secretos ocultos y las duras realidades de la región, Alya se ve atrapada en una feroz lucha con la familia de su difunto esposo.",
-      "inicio": "2026-12-24T23:00:00",
-      "fin": "2026-12-24T23:55:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/entierralejana.jpg"
-    },
-    {
-      "titulo": "🔴 Once noticias - Estelar",
-      "descripcion": "En vivo ║ La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-24T23:55:00",
-      "fin": "2026-12-25T00:50:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Once Deportes",
-      "descripcion": "Ofrecemos una cobertura completa de la actualidad deportiva nacional e internacional, desde los últimos resultados hasta análisis y entrevistas exclusivas.",
-      "inicio": "2026-12-25T00:50:00",
-      "fin": "2026-12-25T01:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Las muñecas de la mafia",
-      "descripcion": "Los sueños, las ambiciones, el amor, el odio, las pretensiones, la belleza y la búsqueda de poder son algunas de las condiciones inherentes a las vidas de las protagonistas de esta historia, quienes están envueltas en las extravagancias, los placeres y las adversidades del mundo del narcotráfico.",
-      "inicio": "2026-12-25T01:30:00",
-      "fin": "2026-12-25T02:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lasmunecasdelamafia.jpg"
-    },
-    {
-      "titulo": "La entrevista",
-      "descripcion": "Andrés Lafuente, después de varios fracasos, se enfrenta a su gran oportunidad: un puesto de responsable financiero de una multinacional. Ana Peláez, una reclutadora despiadada, plantea a Lafuente cinco pruebas. Cada uno de los ejercicios rompen y vulneran las premisas de una entrevista convencional, sometiendo a Andrés a un vía crucis continuado y humillante. Finalmente, Ana desafía a Andrés con una prueba donde nada es lo que parece.",
-      "inicio": "2026-12-25T02:30:00",
-      "fin": "2026-12-25T04:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/laentrevista.jpg"
-    },
-    {
-      "titulo": "Cierre de transmisiones",
-      "descripcion": "El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.",
-      "inicio": "2026-12-25T04:30:00",
-      "fin": "2026-12-25T08:55:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
-    },
-    {
-      "titulo": "🔴 Once noticias - Primera hora",
-      "descripcion": "En vivo ║ El análisis de los acontecimientos mas destacados de la jornada desde la primera hora para arrancar informados.",
-      "inicio": "2026-12-25T08:55:00",
-      "fin": "2026-12-25T10:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
     {
       "titulo": "La entrevista",
       "descripcion": "Andrés Lafuente, después de varios fracasos, se enfrenta a su gran oportunidad: un puesto de responsable financiero de una multinacional. Ana Peláez, una reclutadora despiadada, plantea a Lafuente cinco pruebas. Cada uno de los ejercicios rompen y vulneran las premisas de una entrevista convencional, sometiendo a Andrés a un vía crucis continuado y humillante. Finalmente, Ana desafía a Andrés con una prueba donde nada es lo que parece.",
@@ -146,6 +27,125 @@
       "inicio": "2026-12-25T12:00:00",
       "fin": "2026-12-25T14:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "El consultorio",
+      "descripcion": "Un espacio en el que profesionales de la salud responden en vivo todas las dudas y consultas de la audiencia.",
+      "inicio": "2026-12-25T14:00:00",
+      "fin": "2026-12-25T15:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "🔴 Once noticias - Meridiano",
+      "descripcion": "En vivo ║ Las últimas noticias más relevantes para la región están en este segmento informativo.",
+      "inicio": "2026-12-25T15:00:00",
+      "fin": "2026-12-25T17:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Nuevo rico, nuevo pobre",
+      "descripcion": "Dos hombres que de niños fueron intercambiados, vuelven con sus familias biológicas para vivir vidas en clases sociales diferentes.",
+      "inicio": "2026-12-25T17:00:00",
+      "fin": "2026-12-25T18:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/nuevoriconuevopobre.jpg"
+    },
+    {
+      "titulo": "Doble Play",
+      "descripcion": "Un espacio pensado para quienes quieren estar al día con lo que sucede en el mundo digital, la música y las tendencias que marcan la conversación en redes sociales. Entre música, entretenimiento y actualidad, cada emisión promete ser un punto de encuentro para quienes disfrutan de estar informados y entretenidos.",
+      "inicio": "2026-12-25T18:00:00",
+      "fin": "2026-12-25T18:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "OMG!",
+      "descripcion": "Un programa juvenil moderado por Paola Marini, que cada fin de semana presenta contenido para el aprendizaje y el entretenimiento con distintas perspectivas para aportar herramientas y posibilidades al momento de tomar decisiones.",
+      "inicio": "2026-12-25T18:30:00",
+      "fin": "2026-12-25T19:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "🔴 Once Deportes",
+      "descripcion": "En vivo ║ Ofrecemos una cobertura completa de la actualidad deportiva nacional e internacional, desde los últimos resultados hasta análisis y entrevistas exclusivas.",
+      "inicio": "2026-12-25T19:30:00",
+      "fin": "2026-12-25T20:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "🔴 Once noticias - Vespertino",
+      "descripcion": "En vivo ║ La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-25T20:00:00",
+      "fin": "2026-12-25T21:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "La goleada",
+      "descripcion": "El nuevo espacio deportivo donde vivirás el fútbol con análisis, debates, actualidad y la opinión de expertos.",
+      "inicio": "2026-12-25T21:00:00",
+      "fin": "2026-12-25T22:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Corazón Negro",
+      "descripcion": "Abandonados al nacer, los hermanos Nuh y Melek idean un plan de venganza tras descubrir que su rica madre vive sin remordimientos.",
+      "inicio": "2026-12-25T22:00:00",
+      "fin": "2026-12-25T23:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/corazonnegro.jpg"
+    },
+    {
+      "titulo": "En tierra lejana",
+      "descripcion": "Alya Albora llega a Mardin para asistir al funeral de su difunto esposo junto a su hijo de cinco años. Sin embargo, esta llegada marca un punto de no retorno: el jefe de la tribu, Cihan, se niega a permitir que se lleve a su hijo y se marche. Enfrentando la oscuridad del pasado, los secretos ocultos y las duras realidades de la región, Alya se ve atrapada en una feroz lucha con la familia de su difunto esposo.",
+      "inicio": "2026-12-25T23:00:00",
+      "fin": "2026-12-25T23:55:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/entierralejana.jpg"
+    },
+    {
+      "titulo": "🔴 Once noticias - Estelar",
+      "descripcion": "En vivo ║ La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-25T23:55:00",
+      "fin": "2026-12-26T00:50:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Once Deportes",
+      "descripcion": "Ofrecemos una cobertura completa de la actualidad deportiva nacional e internacional, desde los últimos resultados hasta análisis y entrevistas exclusivas.",
+      "inicio": "2026-12-26T00:50:00",
+      "fin": "2026-12-26T01:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Las muñecas de la mafia",
+      "descripcion": "Los sueños, las ambiciones, el amor, el odio, las pretensiones, la belleza y la búsqueda de poder son algunas de las condiciones inherentes a las vidas de las protagonistas de esta historia, quienes están envueltas en las extravagancias, los placeres y las adversidades del mundo del narcotráfico.",
+      "inicio": "2026-12-26T01:30:00",
+      "fin": "2026-12-26T02:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lasmunecasdelamafia.jpg"
+    },
+    {
+      "titulo": "La entrevista",
+      "descripcion": "Andrés Lafuente, después de varios fracasos, se enfrenta a su gran oportunidad: un puesto de responsable financiero de una multinacional. Ana Peláez, una reclutadora despiadada, plantea a Lafuente cinco pruebas. Cada uno de los ejercicios rompen y vulneran las premisas de una entrevista convencional, sometiendo a Andrés a un vía crucis continuado y humillante. Finalmente, Ana desafía a Andrés con una prueba donde nada es lo que parece.",
+      "inicio": "2026-12-26T02:30:00",
+      "fin": "2026-12-26T04:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/laentrevista.jpg"
+    },
+    {
+      "titulo": "Cierre de transmisiones",
+      "descripcion": "El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.",
+      "inicio": "2026-12-26T04:30:00",
+      "fin": "2026-12-26T08:55:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
+    },
+    {
+      "titulo": "La traición",
+      "descripcion": "Hugo y Alcides de Medina son gemelos idénticos en apariencia, pero distintos de corazón. A la vida de ambos llega Soledad de Obregón, una joven hermosa, de aspecto dulce, llena de vitalidad y alegría, pero dispuesta a oponerse a los convencionalismos de la época.",
+      "inicio": "2026-12-26T08:55:00",
+      "fin": "2026-12-26T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/latraicion.jpg"
+    },
+    {
+      "titulo": "Nuevo rico, nuevo pobre",
+      "descripcion": "Dos hombres que de niños fueron intercambiados, vuelven con sus familias biológicas para vivir vidas en clases sociales diferentes.",
+      "inicio": "2026-12-26T09:00:00",
+      "fin": "2026-12-26T13:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/nuevoriconuevopobre.jpg"
     }
   ]
 }

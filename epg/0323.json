@@ -1,66 +1,682 @@
 {
   "actual": {
-    "titulo": "Discovery Kids",
-    "descripcion": "La información de este programa no se encuentra disponible.",
-    "inicio": "2026-12-24T12:00:00",
-    "fin": "2026-12-24T16:00:00",
+    "titulo": "Mermicorno: lluvia de estrellas • Adiós al baile",
+    "descripcion": "Adiós al baile | Los Mermicornos conocen a una comunidad de peces que han prohibido el baile, pero Nautique cambia las cosas enseñándole movimientos a un niño rebelde.",
+    "inicio": "2026-12-25T11:56:00",
+    "fin": "2026-12-25T12:17:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0323_fallback.jpg"
   },
   "siguiente": {
-    "titulo": "Discovery Kids",
-    "descripcion": "La información de este programa no se encuentra disponible.",
-    "inicio": "2026-12-24T16:00:00",
-    "fin": "2026-12-24T20:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0323_fallback.jpg"
+    "titulo": "Hello Kitty: Super Style! • El ganador hornea todo",
+    "descripcion": "El ganador hornea todo | Kitty, Frido, Zonty, Pinky y Río forman una banda, pero sus disputas hacen que se separen. Kitty Superestrella debe reunirlos a tiempo para su primer concierto.",
+    "inicio": "2026-12-25T12:17:00",
+    "fin": "2026-12-25T12:30:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hellokittysuperstyle.jpg"
   },
   "lista": [
     {
-      "titulo": "Discovery Kids",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-24T12:00:00",
-      "fin": "2026-12-24T16:00:00",
+      "titulo": "Mermicorno: lluvia de estrellas • Adiós al baile",
+      "descripcion": "Adiós al baile | Los Mermicornos conocen a una comunidad de peces que han prohibido el baile, pero Nautique cambia las cosas enseñándole movimientos a un niño rebelde.",
+      "inicio": "2026-12-25T11:56:00",
+      "fin": "2026-12-25T12:17:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0323_fallback.jpg"
     },
     {
-      "titulo": "Discovery Kids",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-24T16:00:00",
-      "fin": "2026-12-24T20:00:00",
+      "titulo": "Hello Kitty: Super Style! • El ganador hornea todo",
+      "descripcion": "El ganador hornea todo | Kitty, Frido, Zonty, Pinky y Río forman una banda, pero sus disputas hacen que se separen. Kitty Superestrella debe reunirlos a tiempo para su primer concierto.",
+      "inicio": "2026-12-25T12:17:00",
+      "fin": "2026-12-25T12:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hellokittysuperstyle.jpg"
+    },
+    {
+      "titulo": "Hello Kitty: Super Style! • Caos en el museo",
+      "descripcion": "Caos en el museo | Kitty Exploradora cubre a P.I. en el museo para que pueda disfrutar de su nuevo pasatiempo: el levantamiento de pesas. ¡Pero sin querer despierta a una antigua y poderosa estatua pingüinesa!",
+      "inicio": "2026-12-25T12:30:00",
+      "fin": "2026-12-25T12:43:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hellokittysuperstyle.jpg"
+    },
+    {
+      "titulo": "La Navidad de Peppa",
+      "descripcion": "Es Nochebuena, Peppa y George le dejan cartitas a Papá Noel y toda la familia sale a comprar el árbol de Navidad. En la casa, todos lo decoran, pero a la hora de irse a dormir la cerdita decide esperar despierta toda la noche para ver a Santa Claus.",
+      "inicio": "2026-12-25T12:43:00",
+      "fin": "2026-12-25T12:54:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lanavidaddepeppa.jpg"
+    },
+    {
+      "titulo": "Peppa Pig • El escondite de Santa Claus",
+      "descripcion": "El escondite de Santa Claus | Peppa, George y sus amigos visitan a Santa en su gruta. Después, descubren que su familia se quedará en la casa de la abuela y el abuelo Pig por Navidad. Peppa pide un muñeco muy especial como regalo, pero ¿Papá Noel podrá entregárselo?",
+      "inicio": "2026-12-25T12:54:00",
+      "fin": "2026-12-25T12:59:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peppapig.jpg"
+    },
+    {
+      "titulo": "Peppa Pig • La visita de Santa Claus",
+      "descripcion": "La visita de Santa Claus | Peppa está preocupada porque Santa lleva regalos para todos menos para ella. Pero pronto regresa para entregar el regalo perdido en persona.",
+      "inicio": "2026-12-25T12:59:00",
+      "fin": "2026-12-25T13:04:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peppapig.jpg"
+    },
+    {
+      "titulo": "Peppa Pig • El espectáculo de Navidad",
+      "descripcion": "El espectáculo de Navidad | ¡Ya llega Navidad! Los niños de la guardería irán a ver una actuación especial en el teatro. Para algunos, es su primera vez en el teatro.",
+      "inicio": "2026-12-25T13:04:00",
+      "fin": "2026-12-25T13:09:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peppapig.jpg"
+    },
+    {
+      "titulo": "Peppa Pig • La Navidad",
+      "descripcion": "La Navidad | Peppa y sus amigos preparan un gran espectáculo navideño para sus papás. Mientras Dany Perro se disfraza de Santa, los visita Papá Noel.",
+      "inicio": "2026-12-25T13:09:00",
+      "fin": "2026-12-25T13:14:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peppapig.jpg"
+    },
+    {
+      "titulo": "Peppa Pig • Navidad en el hospital",
+      "descripcion": "Navidad en el hospital | Es Navidad en la casa de Peppa, y todos están abriendo sus regalos. Peppa está tan contenta que se cae y se lastima, y toda la familia debe ir al hospital. Allí, hay una visita especial.",
+      "inicio": "2026-12-25T13:14:00",
+      "fin": "2026-12-25T13:19:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peppapig.jpg"
+    },
+    {
+      "titulo": "Peppa Pig • Navidad en Australia",
+      "descripcion": "Navidad en Australia | Peppa y su familia viajan en avión hasta Australia para pasar la Navidad con Kylie Canguro y su familia. Todos se dirigen a la playa para hacer una parrillada para el almuerzo de Navidad y el Sr. Wallaby también está allí.",
+      "inicio": "2026-12-25T13:19:00",
+      "fin": "2026-12-25T13:24:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peppapig.jpg"
+    },
+    {
+      "titulo": "Peppa Pig • Tarjetas de Navidad",
+      "descripcion": "Tarjetas de Navidad | En el salón de clases, los niños, Señora Gacela y con la ayuda de Abuela Oveja, crean una tarjeta de Navidad gigante llena de mensajes, dibujos y regalos para dar las gracias a Papá Noel.",
+      "inicio": "2026-12-25T13:24:00",
+      "fin": "2026-12-25T13:29:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peppapig.jpg"
+    },
+    {
+      "titulo": "7 chances para: Cortos • Oceanografía sincronizada",
+      "descripcion": "Oceanografía sincronizada | Nina se puso triste porque casi nadie fue a ayudarla a recoger botellas de plástico en la playa. Inspirada por Nana Nina, decide llamar la atención de todos usando los siete chances para crear una coreografía. ¿Nina lo logrará?",
+      "inicio": "2026-12-25T13:29:00",
+      "fin": "2026-12-25T13:31:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0323_fallback.jpg"
     },
     {
-      "titulo": "Discovery Kids",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-24T20:00:00",
-      "fin": "2026-12-25T00:00:00",
+      "titulo": "Peppa Pig • Paseo en el bosque",
+      "descripcion": "Paseo en el bosque | En el primer día de vacaciones, las familias conocen a Bobby Castor, quien les sugiere subir en bicicleta al mirador panorámico. Durante el trayecto, Peppa y Suzy discuten, pero logran reconciliarse justo a tiempo para descubrir una señal de hadas.",
+      "inicio": "2026-12-25T13:31:00",
+      "fin": "2026-12-25T13:36:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peppapig.jpg"
+    },
+    {
+      "titulo": "Peppa Pig • La cápsula de tiempo / ¡A nadar! / El paseo en bicicleta",
+      "descripcion": "La cápsula de tiempo / ¡A nadar! / El paseo en bicicleta | Madame Gazelle enseña a Peppa y sus compañeros cómo hacer una cápsula de tiempo. / Peppa y su familia van a la piscina. / Peppa y su familia dan un paseo en bicicleta.",
+      "inicio": "2026-12-25T13:36:00",
+      "fin": "2026-12-25T14:02:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peppapig.jpg"
+    },
+    {
+      "titulo": "Peppa Pig • En las rocas / Animalitos/ Casitas / La riña / Emilia la Elefanta",
+      "descripcion": "En las rocas / Animalitos/ Casitas / La riña / Emilia la Elefanta | Peppa y George van a la playa con sus abuelos. A Peppa y George les gusta la arena, pero esta playa es diferente, tiene rocas y piscinas de roca para explorar. / El abuelo Pig presenta algunos animales a Peppa y sus amigos. / Peppa decide que solo las niñas pueden jugar en su casa del árbol, por lo que el abuelo Pig construye su propia guarida para los niños. / Peppa y Suzy Sheep se pelean por un juego de cartas./ Una niña nueva visita el grupo de juego y es un poco tímido. Su nombre es Emily Elephant.",
+      "inicio": "2026-12-25T14:02:00",
+      "fin": "2026-12-25T14:27:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peppapig.jpg"
+    },
+    {
+      "titulo": "Jorge, el curioso • El desastre del disco volador de Jorge / Hundley y el problema de las trufas",
+      "descripcion": "El desastre del disco volador de Jorge / Hundley y el problema de las trufas | Jorge está fascinado con el disco volador de Bill, así que Bill le muestra su sistema de lanzamiento de tres pasos. / Al visitar a Jorge en el campo, Hundley come por error algunas trufas gourmet raras que los Renkins encontraron en su tierra.",
+      "inicio": "2026-12-25T14:27:00",
+      "fin": "2026-12-25T14:51:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/jorgeelcurioso.jpg"
+    },
+    {
+      "titulo": "Mermaid Magic • El poder de las perlas",
+      "descripcion": "El poder de las perlas | Con la confianza renovada, Merlinda está lista para derrotar a Barbarossa de una vez por todas. ¿Podrá salvar a sus amigos y a Sirenotopia?",
+      "inicio": "2026-12-25T14:51:00",
+      "fin": "2026-12-25T15:13:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mermaidmagic.jpg"
+    },
+    {
+      "titulo": "LEGO DreamZzz • Inicia la pesadilla",
+      "descripcion": "Inicia la pesadilla | El Rey Pesadilla invade el festival de otoño con su ejército para intentar capturar el Mundo Despierto. Los Cazadores de Sueños tienen que luchar y parar al Rey Pesadilla de una vez por todas. Pero sin el apoyo de la Agencia Nocturna, los chicos tienen que confiar los unos en los otros mientras intentan reunir las dos mitades de Z-Blob y cerrar la grieta del Mundo Despierto.",
+      "inicio": "2026-12-25T15:13:00",
+      "fin": "2026-12-25T15:36:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/legodreamzzz.jpg"
+    },
+    {
+      "titulo": "Tres espías sin límite • Se renta guarida",
+      "descripcion": "Se renta guarida | Las madres de las espías deciden simular una misión para sorprender a sus hijas y pasar tiempo con ellas. Una reunión informativa dudosa, artilugios falsos, un escondite misterioso, todo parece bajo control hasta que un verdadero villano irrumpe en escena.",
+      "inicio": "2026-12-25T15:36:00",
+      "fin": "2026-12-25T15:59:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tresespiassinlimite.jpg"
+    },
+    {
+      "titulo": "Peppa Pig • Mariposas / Abuelo Conejo al rescate / Un auto perdido / El auto eléctrico / La Edad de Pie",
+      "descripcion": "Mariposas / Abuelo Conejo al rescate / Un auto perdido / El auto eléctrico / La Edad de Pie | La Dra. Hámster va a la escuela a hablar de las mariposas. / El Abuelo Conejo construyó una mochila cohete. / Peppa y George están viendo al Detective Papas en televisión. / Papá Cerdito llega en un nuevo auto eléctrico. / La sociedad de recreación histórica de la abuela y sus amigos son cavernícolas.",
+      "inicio": "2026-12-25T15:59:00",
+      "fin": "2026-12-25T16:24:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peppapig.jpg"
+    },
+    {
+      "titulo": "Peppa Pig • ¡Aventura espacial! / La estación de bomberos / Sr. Toribio, el profesor / El juego de busc",
+      "descripcion": "¡Aventura espacial! / La estación de bomberos / Sr. Toribio, el profesor / El juego de busc | La sociedad de recreación histórica de Granny Pig está recreando el alunizaje del Apolo. Todas las abuelas, Peppa y George se unen con disfraces y accesorios. / Es el día de práctica del parque de bomberos y Mamá Pig se une a las otras madres para practicar cómo apagar incendios. / Madame Gazelle debe ir al dentista por la mañana, por lo que deja la clase en las competentes manos del Sr. Bull, pero los niños ya conocen todas las materias que él sugiere enseñar. / Mamá Pig está horneando una tarta de manzana y, mientras esperan, Papá Pig sugiere que jueguen a buscar cosas.",
+      "inicio": "2026-12-25T16:24:00",
+      "fin": "2026-12-25T16:49:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peppapig.jpg"
+    },
+    {
+      "titulo": "Mini Beat Power Rockers • Dolores vs Baby Duende",
+      "descripcion": "Dolores vs Baby Duende | Dolores está ordenando la guardería con ayuda de Super Popper cuando accidentalmente toma el silbato irlandés de Baby Duende, quien intentará recuperar el instrumento cueste lo que cueste.",
+      "inicio": "2026-12-25T16:49:00",
+      "fin": "2026-12-25T16:54:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/minibeatpowerrockers.jpg"
+    },
+    {
+      "titulo": "Mini Beat Power Rockers • Los buenos viejos tiempos",
+      "descripcion": "Los buenos viejos tiempos | Dolores trae un antiguo gramófono para hacer que los Power Rockers duerman la siesta, pero éste tiene otra idea. Al darle cuerda, cobra vida y se llama Frank.",
+      "inicio": "2026-12-25T16:54:00",
+      "fin": "2026-12-25T16:59:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/minibeatpowerrockers.jpg"
+    },
+    {
+      "titulo": "Mini Beat Power Rockers • ¡Atrapa las notas",
+      "descripcion": "¡Atrapa las notas | La serie presenta la vida llena de rimas y aventuras de una banda poco común de jóvenes músicos de diferentes orígenes que pasan su tiempo en una guardería bajo la atenta mirada de una niñera que frunce el ceño ante su música. En este episodio,Dolores encuentra el libro perfecto para leerles a los Mini Beat, un libro sobre notas musicales. Cuando los Power Rockers quedan a solas con el libro, este cobra vida y cientos de notas musicales comienzan a brotar de él.",
+      "inicio": "2026-12-25T16:59:00",
+      "fin": "2026-12-25T17:04:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/minibeatpowerrockers.jpg"
+    },
+    {
+      "titulo": "Talking Tom Heroes: Los Superpoderosos • Día nacional de los villanos",
+      "descripcion": "Día nacional de los villanos | A los Héroes de Ciudad Cubre les van a entregar la 'llave de la ciudad', pero la ceremonia es interrumpida por viejos enemigos.",
+      "inicio": "2026-12-25T17:04:00",
+      "fin": "2026-12-25T17:16:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0323_fallback.jpg"
     },
     {
-      "titulo": "Discovery Kids",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-25T00:00:00",
-      "fin": "2026-12-25T04:00:00",
+      "titulo": "Mojo Swoptops • Correo de Mojo",
+      "descripcion": "Correo de Mojo | Mojo y Bo arma todo un equipo de reparto de paquetes a gran velocidad, en la ciudad de Swoppiton. Pero antes, deben decidir cuál de las partes superiores intercambiables de Mojo, es la más adecuada para la tarea. Ya sea viajando por tierra, cruzando el agua o volando por los aires, deben encontrar la manera de entregar todos los paquetes.",
+      "inicio": "2026-12-25T17:16:00",
+      "fin": "2026-12-25T17:29:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mojoswoptops.jpg"
+    },
+    {
+      "titulo": "Karters • Una aventura fuera del cascarón",
+      "descripcion": "Una aventura fuera del cascarón | Durante la Búsqueda real de huevos, los Karters buscan un huevo de Unipet, pero los Rorks se lo roban. Tras un rescate fallido, Victoria deberá prestar atención a cada detalle para recuperarlo y salvar el día.",
+      "inicio": "2026-12-25T17:29:00",
+      "fin": "2026-12-25T17:40:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/karters.jpg"
+    },
+    {
+      "titulo": "Winx Club: Vuelve la magia • Un truco de las Trix",
+      "descripcion": "Un truco de las Trix | Las Winx enfrentan la prueba física más difícil de Alfea, y las Trix urden un plan. Bloom intenta hacerse amiga de Damien, un joven hechicero que esconde un secreto.",
+      "inicio": "2026-12-25T17:40:00",
+      "fin": "2026-12-25T18:02:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/winxclubvuelvelamagia.jpg"
+    },
+    {
+      "titulo": "Topo Gigio • El rescate",
+      "descripcion": "El rescate | Twyla está desesperada, su perrito Dogzilla se perdió. Gigio decide ayudar a Zoe y a Twyla a encontrar al aterrador Dogzilla. Y, con el consejo de Bob, las cosas se complican.",
+      "inicio": "2026-12-25T18:02:00",
+      "fin": "2026-12-25T18:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/topogigio.jpg"
+    },
+    {
+      "titulo": "Peppa Pig • La casa de verano / Vacaciones en el sol / De regreso a casa / Espejos / Pedro llega tarde",
+      "descripcion": "La casa de verano / Vacaciones en el sol / De regreso a casa / Espejos / Pedro llega tarde | Peppa y su familia acaban de llegar a Italia y descubren que todos hablan en otro idioma. A Papá Cerdito le cuesta un poco conducir por la ciudad. Peppa llama a los Abuelos para ver cómo está Goldie. / Es el primer día de vacaciones, y Peppa y su familia salen a conocer el pueblo, donde podrán comer pizza, comprar regalos para llevar y comprar una tarjeta postal para enviarle a la pececita Goldie. / Peppa disfrutó mucho sus vacaciones en el exterior, pero ya es hora de volver a casa. Susy extrañó mucho a Peppa y está muy ansiosa por verla. Peppa no ve la hora de ver a su pececita Goldie. / George se divierte mirándose en el espejo. Junto con Peppa, busca objetos brillantes donde puedan mirarse. / Los amigos hacen una salida al museo, pero cuando todos están ya preparados en el autobús, se dan cuenta de que Pedro Pony no ha llegado.",
+      "inicio": "2026-12-25T18:15:00",
+      "fin": "2026-12-25T18:40:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peppapig.jpg"
+    },
+    {
+      "titulo": "Peppa Pig • Juegos en el jardín / A navegar / La tetera del señor Toribio / Fruta / El globo de George",
+      "descripcion": "Juegos en el jardín / A navegar / La tetera del señor Toribio / Fruta / El globo de George | Peppa y Suzy no tienen nada que hacer, así que papá Pig encuentra una vieja caja de juegos de jardín. Pero no todos los juegos son fáciles para George. / Todas las familias tienen una carrera de botes en el lago, papá Pig lamenta haber escogido un bote con pedales. / Mientras disfruta de una pausa de té, el Sr. Bull rompe accidentalmente su delicada tetera. Por ello, lleva las piezas a la señorita Rabbit con la esperanza de que ella pueda arreglarla. / Miss Rabbit le da a George un batido de fruta especial de dinosaurio. / A George le resulta difícil mantener su globo de dinosaurio y teme que se vuele lejos.",
+      "inicio": "2026-12-25T18:40:00",
+      "fin": "2026-12-25T19:03:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peppapig.jpg"
+    },
+    {
+      "titulo": "Peppa Pig • La cápsula de tiempo / ¡A nadar! / El paseo en bicicleta",
+      "descripcion": "La cápsula de tiempo / ¡A nadar! / El paseo en bicicleta | Madame Gazelle enseña a Peppa y sus compañeros cómo hacer una cápsula de tiempo. / Peppa y su familia van a la piscina. / Peppa y su familia dan un paseo en bicicleta.",
+      "inicio": "2026-12-25T19:03:00",
+      "fin": "2026-12-25T19:28:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peppapig.jpg"
+    },
+    {
+      "titulo": "Peppa Pig • En las rocas / Animalitos/ Casitas / La riña / Emilia la Elefanta",
+      "descripcion": "En las rocas / Animalitos/ Casitas / La riña / Emilia la Elefanta | Peppa y George van a la playa con sus abuelos. A Peppa y George les gusta la arena, pero esta playa es diferente, tiene rocas y piscinas de roca para explorar. / El abuelo Pig presenta algunos animales a Peppa y sus amigos. / Peppa decide que solo las niñas pueden jugar en su casa del árbol, por lo que el abuelo Pig construye su propia guarida para los niños. / Peppa y Suzy Sheep se pelean por un juego de cartas./ Una niña nueva visita el grupo de juego y es un poco tímido. Su nombre es Emily Elephant.",
+      "inicio": "2026-12-25T19:28:00",
+      "fin": "2026-12-25T19:52:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peppapig.jpg"
+    },
+    {
+      "titulo": "Lluvia de hamburguesas 2: la venganza de las sobras",
+      "descripcion": "Tiempo después de abandonar la ciudad llenó de comida, y trabajando en un puesto en The Live Corp Company, con su ídolo Chester V. Flint Lockwood descubre que su máquina todavía funciona y ahora crea bestias alimenticias mutantes, entonces él y sus amigos deben regresar para salvar el mundo.",
+      "inicio": "2026-12-25T19:52:00",
+      "fin": "2026-12-25T21:21:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lluviadehamburguesas2lavenganzadelassobras.jpg"
+    },
+    {
+      "titulo": "Peppa Pig • El espectáculo de Navidad",
+      "descripcion": "El espectáculo de Navidad | ¡Ya llega Navidad! Los niños de la guardería irán a ver una actuación especial en el teatro. Para algunos, es su primera vez en el teatro.",
+      "inicio": "2026-12-25T21:21:00",
+      "fin": "2026-12-25T21:26:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peppapig.jpg"
+    },
+    {
+      "titulo": "Karters • Una aventura fuera del cascarón",
+      "descripcion": "Una aventura fuera del cascarón | Durante la Búsqueda real de huevos, los Karters buscan un huevo de Unipet, pero los Rorks se lo roban. Tras un rescate fallido, Victoria deberá prestar atención a cada detalle para recuperarlo y salvar el día.",
+      "inicio": "2026-12-25T21:26:00",
+      "fin": "2026-12-25T21:39:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/karters.jpg"
+    },
+    {
+      "titulo": "Academia Unicornio • El sueño de Wildstar",
+      "descripcion": "El sueño de Wildstar | Con la excusa de una pijamada en los establos, la pandilla del dormitorio Zafiro sale en busca de las estrellas de la corona. Pero no son los únicos que están tras ellas.",
+      "inicio": "2026-12-25T21:39:00",
+      "fin": "2026-12-25T22:03:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/academiaunicornio.jpg"
+    },
+    {
+      "titulo": "Tres espías sin límite • Se renta guarida",
+      "descripcion": "Se renta guarida | Las madres de las espías deciden simular una misión para sorprender a sus hijas y pasar tiempo con ellas. Una reunión informativa dudosa, artilugios falsos, un escondite misterioso, todo parece bajo control hasta que un verdadero villano irrumpe en escena.",
+      "inicio": "2026-12-25T22:03:00",
+      "fin": "2026-12-25T22:27:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tresespiassinlimite.jpg"
+    },
+    {
+      "titulo": "Mermaid Magic • El poder de las perlas",
+      "descripcion": "El poder de las perlas | Con la confianza renovada, Merlinda está lista para derrotar a Barbarossa de una vez por todas. ¿Podrá salvar a sus amigos y a Sirenotopia?",
+      "inicio": "2026-12-25T22:27:00",
+      "fin": "2026-12-25T22:50:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mermaidmagic.jpg"
+    },
+    {
+      "titulo": "Topo Gigio • Tormenta en Navidad - Segunda parte",
+      "descripcion": "Tormenta en Navidad - Segunda parte | Gigio y el Equipo G tienen que encontrar la manera de hacer llegar a tiempo las cartas de sus amigos a Papá Noel. ¿Serán capaces de salvar la fiesta más navideña del año?",
+      "inicio": "2026-12-25T22:50:00",
+      "fin": "2026-12-25T23:01:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/topogigio.jpg"
+    },
+    {
+      "titulo": "Peppa Pig • Mariposas / Abuelo Conejo al rescate / Un auto perdido / El auto eléctrico / La Edad de Pie",
+      "descripcion": "Mariposas / Abuelo Conejo al rescate / Un auto perdido / El auto eléctrico / La Edad de Pie | La Dra. Hámster va a la escuela a hablar de las mariposas. / El Abuelo Conejo construyó una mochila cohete. / Peppa y George están viendo al Detective Papas en televisión. / Papá Cerdito llega en un nuevo auto eléctrico. / La sociedad de recreación histórica de la abuela y sus amigos son cavernícolas.",
+      "inicio": "2026-12-25T23:01:00",
+      "fin": "2026-12-25T23:26:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peppapig.jpg"
+    },
+    {
+      "titulo": "Peppa Pig • ¡Aventura espacial! / La estación de bomberos / Sr. Toribio, el profesor / El juego de busc",
+      "descripcion": "¡Aventura espacial! / La estación de bomberos / Sr. Toribio, el profesor / El juego de busc | La sociedad de recreación histórica de Granny Pig está recreando el alunizaje del Apolo. Todas las abuelas, Peppa y George se unen con disfraces y accesorios. / Es el día de práctica del parque de bomberos y Mamá Pig se une a las otras madres para practicar cómo apagar incendios. / Madame Gazelle debe ir al dentista por la mañana, por lo que deja la clase en las competentes manos del Sr. Bull, pero los niños ya conocen todas las materias que él sugiere enseñar. / Mamá Pig está horneando una tarta de manzana y, mientras esperan, Papá Pig sugiere que jueguen a buscar cosas.",
+      "inicio": "2026-12-25T23:26:00",
+      "fin": "2026-12-25T23:51:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peppapig.jpg"
+    },
+    {
+      "titulo": "La Navidad de Peppa",
+      "descripcion": "Es Nochebuena, Peppa y George le dejan cartitas a Papá Noel y toda la familia sale a comprar el árbol de Navidad. En la casa, todos lo decoran, pero a la hora de irse a dormir la cerdita decide esperar despierta toda la noche para ver a Santa Claus.",
+      "inicio": "2026-12-25T23:51:00",
+      "fin": "2026-12-26T00:01:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lanavidaddepeppa.jpg"
+    },
+    {
+      "titulo": "Peppa Pig • El escondite de Santa Claus",
+      "descripcion": "El escondite de Santa Claus | Peppa, George y sus amigos visitan a Santa en su gruta. Después, descubren que su familia se quedará en la casa de la abuela y el abuelo Pig por Navidad. Peppa pide un muñeco muy especial como regalo, pero ¿Papá Noel podrá entregárselo?",
+      "inicio": "2026-12-26T00:01:00",
+      "fin": "2026-12-26T00:06:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peppapig.jpg"
+    },
+    {
+      "titulo": "Peppa Pig • La visita de Santa Claus",
+      "descripcion": "La visita de Santa Claus | Peppa está preocupada porque Santa lleva regalos para todos menos para ella. Pero pronto regresa para entregar el regalo perdido en persona.",
+      "inicio": "2026-12-26T00:06:00",
+      "fin": "2026-12-26T00:12:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peppapig.jpg"
+    },
+    {
+      "titulo": "Peppa Pig • El espectáculo de Navidad",
+      "descripcion": "El espectáculo de Navidad | ¡Ya llega Navidad! Los niños de la guardería irán a ver una actuación especial en el teatro. Para algunos, es su primera vez en el teatro.",
+      "inicio": "2026-12-26T00:12:00",
+      "fin": "2026-12-26T00:17:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peppapig.jpg"
+    },
+    {
+      "titulo": "Peppa Pig • La Navidad",
+      "descripcion": "La Navidad | Peppa y sus amigos preparan un gran espectáculo navideño para sus papás. Mientras Dany Perro se disfraza de Santa, los visita Papá Noel.",
+      "inicio": "2026-12-26T00:17:00",
+      "fin": "2026-12-26T00:22:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peppapig.jpg"
+    },
+    {
+      "titulo": "Peppa Pig • Navidad en el hospital",
+      "descripcion": "Navidad en el hospital | Es Navidad en la casa de Peppa, y todos están abriendo sus regalos. Peppa está tan contenta que se cae y se lastima, y toda la familia debe ir al hospital. Allí, hay una visita especial.",
+      "inicio": "2026-12-26T00:22:00",
+      "fin": "2026-12-26T00:27:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peppapig.jpg"
+    },
+    {
+      "titulo": "Peppa Pig • Navidad en Australia",
+      "descripcion": "Navidad en Australia | Peppa y su familia viajan en avión hasta Australia para pasar la Navidad con Kylie Canguro y su familia. Todos se dirigen a la playa para hacer una parrillada para el almuerzo de Navidad y el Sr. Wallaby también está allí.",
+      "inicio": "2026-12-26T00:27:00",
+      "fin": "2026-12-26T00:32:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peppapig.jpg"
+    },
+    {
+      "titulo": "Peppa Pig • Tarjetas de Navidad",
+      "descripcion": "Tarjetas de Navidad | En el salón de clases, los niños, Señora Gacela y con la ayuda de Abuela Oveja, crean una tarjeta de Navidad gigante llena de mensajes, dibujos y regalos para dar las gracias a Papá Noel.",
+      "inicio": "2026-12-26T00:32:00",
+      "fin": "2026-12-26T00:37:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peppapig.jpg"
+    },
+    {
+      "titulo": "7 chances para: Cortos • El hada ninja",
+      "descripcion": "El hada ninja | Nina está decidida a mostrar que las hadas ninjas existen para que su historia sea publicada en una revista especializada. Tendrá que enfrentar un entrenamiento físico y fuertes convicciones, incluso de sus primos. ¿Los siete chances serán suficientes?",
+      "inicio": "2026-12-26T00:37:00",
+      "fin": "2026-12-26T00:39:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0323_fallback.jpg"
     },
     {
-      "titulo": "Discovery Kids",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-25T04:00:00",
-      "fin": "2026-12-25T08:00:00",
+      "titulo": "Peppa Pig • Los sonidos favoritos",
+      "descripcion": "Los sonidos favoritos | Ahora que George puede escuchar mucho mejor con su nuevo audífono, Peppa se propone mostrarle sus sonidos favoritos. ¡Después de un día lleno de diferentes sonidos, George finalmente aprende el nombre de Peppa!",
+      "inicio": "2026-12-26T00:39:00",
+      "fin": "2026-12-26T00:44:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peppapig.jpg"
+    },
+    {
+      "titulo": "Peppa Pig • Pijamada en el hospital",
+      "descripcion": "Pijamada en el hospital | El Abuelo Cerdito se ha lastimado y lo llevan de urgencia al hospital. Una vez allí, le hacen una radiografía. Por suerte no se ha roto nada, pero el doctor recomienda que se quede a pasar la noche, por precaución, como si fuera una pijamada.",
+      "inicio": "2026-12-26T00:44:00",
+      "fin": "2026-12-26T00:49:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peppapig.jpg"
+    },
+    {
+      "titulo": "Shasha y Milo: cortos • Un día en la vida de Bong Bong",
+      "descripcion": "Un día en la vida de Bong Bong | Shasha cumple su deseo de vivir la vida de un perro como Bong Bong cuando es golpeada por un dispositivo. Ella aprende que vivir como un perro no es tan fácil. Con los secuaces siguiéndola, necesita recuperar su cuerpo antes de que sea demasiado tarde.",
+      "inicio": "2026-12-26T00:49:00",
+      "fin": "2026-12-26T01:11:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0323_fallback.jpg"
     },
     {
-      "titulo": "Discovery Kids",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-25T08:00:00",
-      "fin": "2026-12-25T12:00:00",
+      "titulo": "Polly Pocket • El fantasma de la Popera",
+      "descripcion": "El fantasma de la Popera | Un fantasma en el teatro amenaza con cancelar el musical que Shani tiene tantas ganas de ver. ¿Podrán Polly y sus amigos ayudar al fantasma con sus asuntos pendientes para que el espectáculo continúe?.",
+      "inicio": "2026-12-26T01:11:00",
+      "fin": "2026-12-26T01:24:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pollypocket.jpg"
+    },
+    {
+      "titulo": "Topo Gigio • Viaje a Marte",
+      "descripcion": "Viaje a Marte | Después de ver una película de ciencia ficción, Gigio y Zoe planean volar a Marte. Mientras Zoe lee sobre el tema, Gigio construye una nave espacial en el jardín, pero el recolector de residuos la confunde con basura.",
+      "inicio": "2026-12-26T01:24:00",
+      "fin": "2026-12-26T01:37:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/topogigio.jpg"
+    },
+    {
+      "titulo": "Topo Gigio • La clase de judo",
+      "descripcion": "La clase de judo | Mientras Gigio y Bob prueban un nuevo dron, Zoe se suma a la clase de judo que enseña la madre de Jo. Pero Gigio, que ve la lección en el dron, cree que Zoe está en peligro y hace planes para liberarla y luchar contra el 'ninja', que es la mamá de Jo.",
+      "inicio": "2026-12-26T01:37:00",
+      "fin": "2026-12-26T01:48:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/topogigio.jpg"
+    },
+    {
+      "titulo": "Mini Beat Power Rockers • Serenata",
+      "descripcion": "Serenata | Es San Valentín y Dolores tiene un regalo especial para Jay. Cuando los Power Rockers lo rompen accidentalmente, la ayudan a sorprender a Jay con el poder de la música.",
+      "inicio": "2026-12-26T01:48:00",
+      "fin": "2026-12-26T01:53:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/minibeatpowerrockers.jpg"
+    },
+    {
+      "titulo": "Mini Beat Power Rockers • Los buenos viejos tiempos",
+      "descripcion": "Los buenos viejos tiempos | Dolores trae un antiguo gramófono para hacer que los Power Rockers duerman la siesta, pero éste tiene otra idea. Al darle cuerda, cobra vida y se llama Frank.",
+      "inicio": "2026-12-26T01:53:00",
+      "fin": "2026-12-26T01:57:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/minibeatpowerrockers.jpg"
+    },
+    {
+      "titulo": "Mini Beat Power Rockers • Sonidos misteriosos",
+      "descripcion": "Sonidos misteriosos | Un cometa pasará sobre la Guardería Arcoíris y Dolores organiza todo para que los bebés puedan verlo por el telescopio. El problema es que los Mini Beat Power Rockers comienzan a escuchar ruidos de miedo en el jardín. Juntos descubren que no todo sonido es lo que parece.",
+      "inicio": "2026-12-26T01:57:00",
+      "fin": "2026-12-26T02:02:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/minibeatpowerrockers.jpg"
+    },
+    {
+      "titulo": "Hello Kitty: Super Style! • Un puente entre castores",
+      "descripcion": "Un puente entre castores | El puente de Ciudad Cereza se rompe y los castores trillizos discuten sobre cómo arreglarlo. Van a necesitar la ayuda de Kitty constructora para arreglar el puente juntos.",
+      "inicio": "2026-12-26T02:02:00",
+      "fin": "2026-12-26T02:13:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hellokittysuperstyle.jpg"
+    },
+    {
+      "titulo": "Hello Kitty: Super Style! • Buenas noches, Zing",
+      "descripcion": "Buenas noches, Zing | Una tormenta provoca un apagón en Ciudad Cereza, pero además, Zing le teme a la oscuridad. ¿Podrá Kitty exploradora ayudarle a superarlo encendiendo el faro antes de que el barco de Keroppi se quede varado?",
+      "inicio": "2026-12-26T02:13:00",
+      "fin": "2026-12-26T02:26:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hellokittysuperstyle.jpg"
+    },
+    {
+      "titulo": "Peppa Pig • Charcos de lodo / ¿Dónde está el señor Dinosaurio? / Mejores amigas / Lucas, el loro / Las escon",
+      "descripcion": "Charcos de lodo / ¿Dónde está el señor Dinosaurio? / Mejores amigas / Lucas, el loro / Las escon | Llueve y Peppa está triste porque no puede jugar afuera. Cuando deja de llover, ella y George pueden disfrutar uno de sus juegos favoritos: saltar en charcos de lodo. Y cuando mamá y papá se les unen, las cosas se empantanan más.",
+      "inicio": "2026-12-26T02:26:00",
+      "fin": "2026-12-26T02:51:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peppapig.jpg"
+    },
+    {
+      "titulo": "Peppa Pig • Mr. Dinosaur Is Lost / Secrets / Treasure Hunt / Camping / At the Beach",
+      "descripcion": "Mr. Dinosaur Is Lost / Secrets / Treasure Hunt / Camping / At the Beach | Mr. Dinosaur es el juguete favorito de George./ Mamá hace una caja especial para que Peppa pueda guardar sus secretos allí./ La Abuela y el Abuelo Cerdito entierran un tesoro en su jardín./ Peppa y su familia van de acampada al campo./ Peppa y George van a la playa, ellos llevan un balón con pintas.",
+      "inicio": "2026-12-26T02:51:00",
+      "fin": "2026-12-26T03:14:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peppapig.jpg"
+    },
+    {
+      "titulo": "Peppa Pig • La gran remodelación",
+      "descripcion": "La gran remodelación | Durante la renovación de la casa de Peppa, descubren que el equipo de construcción usó el plano de la casa robot que Peppa y George hicieron. Por suerte, Peppa encuentra el diseño original para reconstruir la casa y convertirla en su nuevo hogar.",
+      "inicio": "2026-12-26T03:14:00",
+      "fin": "2026-12-26T03:19:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peppapig.jpg"
+    },
+    {
+      "titulo": "Héroes y hermanos • Saltando el aburrimiento",
+      "descripcion": "Saltando el aburrimiento | Mo le pide al cetro espectral el poder de eliminar los momentos aburridos de su serie favorita para descubrir qué sucede al final. ¿El resultado? Cada vez que alguien le habla durante más de cinco segundos, 'avanza rápidamente' a un momento posterior.",
+      "inicio": "2026-12-26T03:19:00",
+      "fin": "2026-12-26T03:31:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heroesyhermanos.jpg"
+    },
+    {
+      "titulo": "Héroes y hermanos • El miedo de Mo",
+      "descripcion": "El miedo de Mo | Cuando Mo se entera de que Stella Maldini es su compañera en el gran videojuego 'en vivo' del año, es el día más feliz de su vida. Pero su alegría se convierte en desesperación cuando el juego elegido resulta ser 'Reino Pepinillo'.",
+      "inicio": "2026-12-26T03:31:00",
+      "fin": "2026-12-26T03:44:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heroesyhermanos.jpg"
+    },
+    {
+      "titulo": "Héroes y hermanos • La nueva personalidad de Mo",
+      "descripcion": "La nueva personalidad de Mo | John Cedric acusa a Mo de desencadenar una gran guerra de agua en la cafetería, mientras que él fue quien realmente la inició. Como castigo, se le asigna a Mo limpiar el aula más horrible de la escuela.",
+      "inicio": "2026-12-26T03:44:00",
+      "fin": "2026-12-26T03:54:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heroesyhermanos.jpg"
+    },
+    {
+      "titulo": "Ba da Bean • Mi amigo Benny",
+      "descripcion": "Mi amigo Benny | Bean conoce a Benny, una cáscara de plátano atlética que vino de Garbage Can, y juntos se pierden en el Bosque de la Perplejidad Óptica. Los dos deben unir sus habilidades y trabajar en equipo para salir de esa trampa y encontrar el camino de regreso a casa.",
+      "inicio": "2026-12-26T03:54:00",
+      "fin": "2026-12-26T04:05:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/badabean.jpg"
+    },
+    {
+      "titulo": "Ba da Bean • Un York en el nido",
+      "descripcion": "Un York en el nido | Bean y Cosa organizan una fiesta sorpresa de cumpleaños para York en la biblioteca, pero él termina perdiéndose y piensa que todos olvidaron su gran día. Sintiéndose rechazado, York se aleja y escucha chirridos a la distancia.",
+      "inicio": "2026-12-26T04:05:00",
+      "fin": "2026-12-26T04:16:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/badabean.jpg"
+    },
+    {
+      "titulo": "Ba da Bean • El misterio del bosque",
+      "descripcion": "El misterio del bosque | Bean, York y Cosa, después de visitar el bosque de los hisopos, dicen que Mesa Grande ha sido invadida por monstruos peludos, criaturas aladas y... ¡pizzas voladoras! Mientras los tres amigos presentan su versión del extraño evento, un sabio y racional Kami intenta desentrañar lo que los aterroriza, demostrando que las apariencias engañan.",
+      "inicio": "2026-12-26T04:16:00",
+      "fin": "2026-12-26T04:29:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/badabean.jpg"
+    },
+    {
+      "titulo": "Underdogs United • El Superclásico",
+      "descripcion": "El Superclásico | Los Underdogs United se preparan para enfrentar las trampas de los Super Spikes, el equipo más tramposo de Sportsville. Sin embargo, los Underdogs quedan desconcertados al ver que los Super Spikes están jugando limpio.",
+      "inicio": "2026-12-26T04:29:00",
+      "fin": "2026-12-26T04:42:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0323_fallback.jpg"
     },
     {
-      "titulo": "Discovery Kids",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-25T12:00:00",
-      "fin": "2026-12-25T16:00:00",
+      "titulo": "Underdogs United • Competencia de cerebros",
+      "descripcion": "Competencia de cerebros | Los Underdogs United asisten a la competición académica de Emma pero cuando su equipo queda atrapado en el vestuario, deberán tomar su lugar y ayudar a su amiga. Si bien su especialidad es el deporte, se las ingeniarán para responder todas las preguntas.",
+      "inicio": "2026-12-26T04:42:00",
+      "fin": "2026-12-26T04:53:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0323_fallback.jpg"
+    },
+    {
+      "titulo": "Underdogs United • El consejo silencioso",
+      "descripcion": "El consejo silencioso | Cuando los Underdogs United deben enfrentar a uno de sus rivales más difíciles, acuden al legendario Gurú para que los ayude, pero descubren que ha tomado un voto de silencio y solo puede comunicarse a través de señas.",
+      "inicio": "2026-12-26T04:53:00",
+      "fin": "2026-12-26T05:04:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0323_fallback.jpg"
+    },
+    {
+      "titulo": "Mini Beat Power Rockers • De la lluvia al sol / Los buenos viejos tiempos / ¡Eureka! / El asombroso pez payaso",
+      "descripcion": "De la lluvia al sol / Los buenos viejos tiempos / ¡Eureka! / El asombroso pez payaso | Una tormenta frustra el pícnic de los Power Rockers. Dolores trae un antiguo gramófono. Baby Eureka llega a la guardería. Dolores lleva un pez payaso a la guardería. Los Power Rockers no logran ponerse de acuerdo en cómo coordinar sus canciones.",
+      "inicio": "2026-12-26T05:04:00",
+      "fin": "2026-12-26T05:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/minibeatpowerrockers.jpg"
+    },
+    {
+      "titulo": "Mini Beat Power Rockers • Solas tu y yo / Música enmascarada / ¡Adios, osito! / Melodía inolvidable / Un día de rodeo",
+      "descripcion": "Solas tu y yo / Música enmascarada / ¡Adios, osito! / Melodía inolvidable / Un día de rodeo | La serie presenta la vida llena de rimas y aventuras de una banda poco común de jóvenes músicos de diferentes orígenes que pasan su tiempo en una guardería bajo la atenta mirada de una niñera que frunce el ceño ante su música.",
+      "inicio": "2026-12-26T05:30:00",
+      "fin": "2026-12-26T05:56:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/minibeatpowerrockers.jpg"
+    },
+    {
+      "titulo": "¡Agente Binky al rescate! • Grullas de papel",
+      "descripcion": "Grullas de papel | El equipo confunde el proyecto de artesanía de papel del joven humano, imaginando que es una amenaza para MALVE, los agentes deben recuperarlo antes de que los humanos noten que falta y piensen que no les gustó su regalo.",
+      "inicio": "2026-12-26T05:56:00",
+      "fin": "2026-12-26T06:18:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/agentebinkyalrescate.jpg"
+    },
+    {
+      "titulo": "¡Agente Binky al rescate! • Volteretas en la siesta",
+      "descripcion": "Volteretas en la siesta | Cu le quita el control remoto a un Gordon mientras duerme, para llevarse todos sus dispositivos, entonces la tripulación tiene que recuperar el control antes de que los humanos vean lo que está pasando.",
+      "inicio": "2026-12-26T06:18:00",
+      "fin": "2026-12-26T06:42:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/agentebinkyalrescate.jpg"
+    },
+    {
+      "titulo": "Mini Beat Power Rockers • De la lluvia al sol / Los buenos viejos tiempos / ¡Eureka! / El asombroso pez payaso",
+      "descripcion": "De la lluvia al sol / Los buenos viejos tiempos / ¡Eureka! / El asombroso pez payaso | Una tormenta frustra el pícnic de los Power Rockers. Dolores trae un antiguo gramófono. Baby Eureka llega a la guardería. Dolores lleva un pez payaso a la guardería. Los Power Rockers no logran ponerse de acuerdo en cómo coordinar sus canciones.",
+      "inicio": "2026-12-26T06:42:00",
+      "fin": "2026-12-26T07:08:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/minibeatpowerrockers.jpg"
+    },
+    {
+      "titulo": "Mini Beat Power Rockers • Solas tu y yo / Música enmascarada / ¡Adios, osito! / Melodía inolvidable / Un día de rodeo",
+      "descripcion": "Solas tu y yo / Música enmascarada / ¡Adios, osito! / Melodía inolvidable / Un día de rodeo | La serie presenta la vida llena de rimas y aventuras de una banda poco común de jóvenes músicos de diferentes orígenes que pasan su tiempo en una guardería bajo la atenta mirada de una niñera que frunce el ceño ante su música.",
+      "inicio": "2026-12-26T07:08:00",
+      "fin": "2026-12-26T07:34:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/minibeatpowerrockers.jpg"
+    },
+    {
+      "titulo": "Mini Beat Power Rockers • La mudanza de Wat / El twist de los piojos / El bebé más hermoso del mundo",
+      "descripcion": "La mudanza de Wat / El twist de los piojos / El bebé más hermoso del mundo | Los Power Rockers se enteran de una terrible noticia: Wat tiene que mudarse. Cuando su madre la viene a buscar, sus amigos ponen en marcha un plan para evitarlo. / Una epidemia de piojos invade la guardería y Dolores tiene la terrible idea de cortarle el pelo a Fuz. Pero los Power Rockers no dejarán que eso suceda. / Fuz finalmente muestra su cara y descubre un increíble poder. ¡Es el bebé más hermoso del mundo! Dolores queda obnubilada ante su belleza y los Power Rockers sacarán provecho de este nuevo poder.",
+      "inicio": "2026-12-26T07:34:00",
+      "fin": "2026-12-26T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/minibeatpowerrockers.jpg"
+    },
+    {
+      "titulo": "Peppa Pig • La tienda del señor zorro / Sombras / El día de los países / Un día lluvioso / Un nuevo cone",
+      "descripcion": "La tienda del señor zorro / Sombras / El día de los países / Un día lluvioso / Un nuevo cone | Es el aniversario de los abuelos. Peppa y George se dan cuenta de que tienen sombras. / Es día de las naciones en la guardería. / Está lloviendo, así que Peppa y George deben quedarse adentro. / Mamá Rabbit viene de visita y tiene el vientre muy grande.",
+      "inicio": "2026-12-26T08:00:00",
+      "fin": "2026-12-26T08:25:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peppapig.jpg"
+    },
+    {
+      "titulo": "Peppa Pig • Tarjetas de Navidad",
+      "descripcion": "Tarjetas de Navidad | En el salón de clases, los niños, Señora Gacela y con la ayuda de Abuela Oveja, crean una tarjeta de Navidad gigante llena de mensajes, dibujos y regalos para dar las gracias a Papá Noel.",
+      "inicio": "2026-12-26T08:25:00",
+      "fin": "2026-12-26T08:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peppapig.jpg"
+    },
+    {
+      "titulo": "Peppa Pig • Lorenzo León",
+      "descripcion": "Lorenzo León | Hoy, Mamá Cerdita y Peppa están en el zoológico y conocen a Lorenzo León, que vive allí. Está ayudando a su papá, el Sr. León, el guardián del zoológico, a cuidar de él. Lorenzo le enseña a Peppa su zoológico de juguete.",
+      "inicio": "2026-12-26T08:30:00",
+      "fin": "2026-12-26T08:35:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peppapig.jpg"
+    },
+    {
+      "titulo": "Mini Beat Power Rockers • La matrioshka / Un regalo para Dolores / ¡Un día perfecto! / Tres pasitos / ¡A todo color",
+      "descripcion": "La matrioshka / Un regalo para Dolores / ¡Un día perfecto! / Tres pasitos / ¡A todo color | La serie presenta la vida llena de rimas y aventuras de una banda poco común de jóvenes músicos de diferentes orígenes que pasan su tiempo en una guardería bajo la atenta mirada de una niñera que frunce el ceño ante su música.",
+      "inicio": "2026-12-26T08:35:00",
+      "fin": "2026-12-26T09:01:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/minibeatpowerrockers.jpg"
+    },
+    {
+      "titulo": "Bubble's Hotel • Ardilla confundida",
+      "descripcion": "Ardilla confundida | Bubble y Nabi deben investigar a su propio personal, porque los paquetes de los huéspedes, se están mezclando misteriosamente.",
+      "inicio": "2026-12-26T09:01:00",
+      "fin": "2026-12-26T09:14:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bubbleshotel.jpg"
+    },
+    {
+      "titulo": "Bubble's Hotel • Dando giros",
+      "descripcion": "Dando giros | Cuando Yeona se siente decepcionada por no tener una compañera de patinaje artístico, Bubble emprende una misión para encontrar a su pareja perfecta.",
+      "inicio": "2026-12-26T09:14:00",
+      "fin": "2026-12-26T09:26:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bubbleshotel.jpg"
+    },
+    {
+      "titulo": "Peppa Pig • La cámara de video / La obra de teatro / El cumpleaños de mamá / Secretos / Los animales del jardín",
+      "descripcion": "La cámara de video / La obra de teatro / El cumpleaños de mamá / Secretos / Los animales del jardín | Daddy Pig tiene una grabadora nueva y Peppa le enseña a usarla. / Peppa y sus amigos practican para una obra de teatro y Peppa será Caperucita Roja. / Peppa, George y Daddy Pig están entusiasmados con el cumpleaños de Mummy Pig, y tienen un montón de divertidas sorpresas para ella. / Mummy Pig le da a Peppa una caja especial para guardar cosas secretas. / Peppa y George se divierten en el jardín del abuelo.",
+      "inicio": "2026-12-26T09:26:00",
+      "fin": "2026-12-26T09:51:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peppapig.jpg"
+    },
+    {
+      "titulo": "Peppa Pig • Clase de gimnasia / Pastel de moras / Artesanía / Aviones de papel / El cumpleaños de Edmond",
+      "descripcion": "Clase de gimnasia / Pastel de moras / Artesanía / Aviones de papel / El cumpleaños de Edmond | Madame Gazelle lleva a los niños a la clase de gimnasia. Peppa cosecha moras. El Sr. Cebra enseña a Peppa hacer un juego de té con arcilla. Peppa usa papeles del trabajo de papá Pig para hacer aviones de papel. Peppa va al cumpleaños de Edmond Elephant.",
+      "inicio": "2026-12-26T09:51:00",
+      "fin": "2026-12-26T10:16:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peppapig.jpg"
+    },
+    {
+      "titulo": "Peppa Pig • El charco más grande",
+      "descripcion": "El charco más grande | Peppa y George se despiertan una mañana y ven que la lluvia provocó una inundación y que su casa ahora es una isla desierta.",
+      "inicio": "2026-12-26T10:16:00",
+      "fin": "2026-12-26T10:41:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peppapig.jpg"
+    },
+    {
+      "titulo": "Mojo Swoptops • Mojo rockea",
+      "descripcion": "Mojo rockea | Un derrumbe bloquea el paso de Ted, el autobús, y sus pasajeros en la montaña. La poderosa excavadora de Mojo despejará las rocas enseguida... ¡si Mojo y Bo logran trabajar en equipo!",
+      "inicio": "2026-12-26T10:41:00",
+      "fin": "2026-12-26T10:52:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mojoswoptops.jpg"
+    },
+    {
+      "titulo": "Karters • Una aventura fuera del cascarón",
+      "descripcion": "Una aventura fuera del cascarón | Durante la Búsqueda real de huevos, los Karters buscan un huevo de Unipet, pero los Rorks se lo roban. Tras un rescate fallido, Victoria deberá prestar atención a cada detalle para recuperarlo y salvar el día.",
+      "inicio": "2026-12-26T10:52:00",
+      "fin": "2026-12-26T11:03:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/karters.jpg"
+    },
+    {
+      "titulo": "Talking Tom Heroes: Los Superpoderosos • Cambio repentino",
+      "descripcion": "Cambio repentino | Cuando una falla de EGG intercambia los poderes de los héroes, todos necesitan aprender sobre las habilidades de los demás.",
+      "inicio": "2026-12-26T11:03:00",
+      "fin": "2026-12-26T11:16:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0323_fallback.jpg"
+    },
+    {
+      "titulo": "Academia Unicornio • Corazones rotos",
+      "descripcion": "Corazones rotos | Sin la ayuda de los maestros, los estudiantes deben trabajar en equipo para vencer a la malvada Ravenzella. ¡El futuro de la Academia Unicornio depende de ello!",
+      "inicio": "2026-12-26T11:16:00",
+      "fin": "2026-12-26T11:40:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/academiaunicornio.jpg"
+    },
+    {
+      "titulo": "Mermicorno: lluvia de estrellas • Un mar de estrellas - Parte 1",
+      "descripcion": "Un mar de estrellas - Parte 1 | Un cruel engaño obliga a Astra a idear un arriesgado plan para salvar a los Mermicornos de una mayor división.",
+      "inicio": "2026-12-26T11:40:00",
+      "fin": "2026-12-26T12:02:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0323_fallback.jpg"
     }
   ]

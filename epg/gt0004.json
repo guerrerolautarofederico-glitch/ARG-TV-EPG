@@ -1,173 +1,19 @@
 {
   "actual": {
-    "titulo": "Despierta América",
-    "descripcion": "Revista matutina con noticias, temas de actualidad, reportajes de farándula y música.",
-    "inicio": "2026-12-24T12:00:00",
-    "fin": "2026-12-24T16:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/despiertaamerica.jpg"
-  },
-  "siguiente": {
-    "titulo": "Ben 10: Omniverse",
-    "descripcion": "Ben está listo para ser un héroe independiente, pero el abuelo Max lo hace formar un equipo con un compañero inexperto, que sigue las reglas al pie de la letra. Juntos explorarán una ciudad alienígena secreta.",
-    "inicio": "2026-12-24T16:00:00",
-    "fin": "2026-12-24T16:30:00",
+    "titulo": "Guinness récords oficialmente asombrosos",
+    "descripcion": "las hazañas más sorprendentes que puede realizar un ser humano, como la cantidad bloques de cemento que pueden romper en un minuto con la cabeza o la cantidad de hot dogs que se pueden comer en 5 minutos esto y más con la única intención de hacer historia en el libro GUINNESS.",
+    "inicio": "2026-12-25T11:30:00",
+    "fin": "2026-12-25T12:00:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
   },
+  "siguiente": {
+    "titulo": "Despierta América",
+    "descripcion": "Revista matutina con noticias, temas de actualidad, reportajes de farándula y música.",
+    "inicio": "2026-12-25T12:00:00",
+    "fin": "2026-12-25T16:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/despiertaamerica.jpg"
+  },
   "lista": [
-    {
-      "titulo": "Despierta América",
-      "descripcion": "Revista matutina con noticias, temas de actualidad, reportajes de farándula y música.",
-      "inicio": "2026-12-24T12:00:00",
-      "fin": "2026-12-24T16:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/despiertaamerica.jpg"
-    },
-    {
-      "titulo": "Ben 10: Omniverse",
-      "descripcion": "Ben está listo para ser un héroe independiente, pero el abuelo Max lo hace formar un equipo con un compañero inexperto, que sigue las reglas al pie de la letra. Juntos explorarán una ciudad alienígena secreta.",
-      "inicio": "2026-12-24T16:00:00",
-      "fin": "2026-12-24T16:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Jake y los piratas del país de Nunca Jamás",
-      "descripcion": "Jake y sus amigos, Izzy y Cubby, dirigen a un grupo de piratas para vivir aventuras en el país de Nunca Jamás.",
-      "inicio": "2026-12-24T16:30:00",
-      "fin": "2026-12-24T17:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/jakeylospiratasdelpaisdenuncajamas.jpg"
-    },
-    {
-      "titulo": "Princesita Sofía",
-      "descripcion": "La pequeña Sofía comienza su vida como una niña común. Pero cuando su mamá Miranda se casa con el Rey Roland II, ella rápidamente pasa a un glamoroso mundo de castillos y realeza con nuevos hermanastros: Amber y James.",
-      "inicio": "2026-12-24T17:00:00",
-      "fin": "2026-12-24T17:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/princesitasofia.jpg"
-    },
-    {
-      "titulo": "LEGO Star Wars: las aventuras de los Freemaker",
-      "descripcion": "Conoce a los Freemakers, una familia de escarbadores que construyen y venden naves hechas de los escombros esparcidos por toda la galaxia, que quedan como residuo de las batallas espaciales. Cuando el Freemaker más joven descubre que tiene una conexión natural con la Fuerza a través de un artefacto antiguo, el Kyber Saber, su mundo se pone patas arriba, y él y su familia deberán iniciar una lucha épica contra el Imperio para restablecer la paz y la libertad de la galaxia.",
-      "inicio": "2026-12-24T17:30:00",
-      "fin": "2026-12-24T18:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Ultimate Spider-Man",
-      "descripcion": "Peter Parker ha sido Spider-Man solo un año. Él ha salvado vidas y luchado con supervillanos, pero aún está en proceso de aprender a ser un superhéroe. Nick Fury de S.H.I.E.L.D. le ofrece a Peter la oportunidad de entrenar para conseguirlo y convertirse en el último Hombre Araña.",
-      "inicio": "2026-12-24T18:00:00",
-      "fin": "2026-12-24T18:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ultimatespiderman.jpg"
-    },
-    {
-      "titulo": "Beyblade Burst",
-      "descripcion": "Valt Aoi y sus compañeros de clases luchan, a su manera, en diferentes torneos con sus ojos puestos en el título de Blader número uno.",
-      "inicio": "2026-12-24T18:30:00",
-      "fin": "2026-12-24T19:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/beybladeburst.jpg"
-    },
-    {
-      "titulo": "Los Vengadores unidos",
-      "descripcion": "\"Los Vengadores Unidos\" reúne al equipo de súper héroes más popular - Iron Man, Hulk, Capitán América, Thor, Ojo de Halcón y la Viuda Negra, junto con el recién llegado Halcón, siendo la primera vez en la historia de la animación que este heterogéneo grupo de héroes une sus fuerzas. Dirigido por Iron Man, los héroes entrenan y viven juntos en su nueva sede en la Torre Vengadores. Los villanos más peligrosos del planeta no tienen ninguna oportunidad cuando los Vengadores se reúnen - ya sea que eviten que el Dr. Doom conquiste Asgard, que Attuma conduzca al ejército Atlante contra la Ciudad de Nueva York o que Dracula desate hordas de vampiros, los Vengadores deben trabajar juntos para tener éxito.",
-      "inicio": "2026-12-24T19:00:00",
-      "fin": "2026-12-24T19:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/losvengadoresunidos.jpg"
-    },
-    {
-      "titulo": "Bugs Bunny show",
-      "descripcion": "Disfrute con los clásicos cortos animados de Looney Tunes.",
-      "inicio": "2026-12-24T19:30:00",
-      "fin": "2026-12-24T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsbunnyshow.jpg"
-    },
-    {
-      "titulo": "Taz-Mania",
-      "descripcion": "El glotón demonio de Tazmania que come cualquier cosa que se mueve y tiene un temperamento desagradable, está de vuelta, esta vez rodeado de toda su familia con quien vivirá salvajes aventuras.",
-      "inicio": "2026-12-24T20:00:00",
-      "fin": "2026-12-24T20:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tazmania.jpg"
-    },
-    {
-      "titulo": "El show de Porky",
-      "descripcion": "\"El Show de Porky\" está compuesto por capítulos de dibujos animados de los Looney Tunes y Merrie Melodies, creados entre 1935 y 1963.",
-      "inicio": "2026-12-24T20:30:00",
-      "fin": "2026-12-24T21:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Pierre Nodoyuna y Patán",
-      "descripcion": "El villano Nodoyuna y su compañero canino, Patán, llevan sus travesuras destructivas de los caminos a los cielos y su misión es evitar que el Palomo Yankee Doodle entregue cualquiera de los mensajes urgentes que contiene su bolsa.",
-      "inicio": "2026-12-24T21:00:00",
-      "fin": "2026-12-24T21:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Los Supersónicos",
-      "descripcion": "Las aventuras de la familia Sónico, que vive en el futuro, en el siglo XXI, una era en donde los artefactos robóticos y los avances tecnológicos están al servicio de la humanidad. Se presenta una sociedad impulsada con aerocohetes veloces, llena de dispositivos para toda las necesidades: caminar, vestirse, labores domésticas, cocinar, lavarse los dientes, afeitarse, peinarse, entre otros. Además de teléfonos con pantalla llamados \"visófonos\", bandas transportadoras, paseadores de perros automáticos y poderosas supercomputadoras capaces de resolver cualquier problema en segundos.",
-      "inicio": "2026-12-24T21:30:00",
-      "fin": "2026-12-24T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lossupersonicos.jpg"
-    },
-    {
-      "titulo": "El show de Tom y Jerry",
-      "descripcion": "¡Acompaña a Tom y Jerry en su nuevo show en el que vivirán nuevas y divertidísimas aventuras mientras pelean por su territorio! Este travieso dúo está listo para volver a la acción con nuevas diabluras, aunque siempre manteniendo la esencia del show original. ¿Los atraparán esta vez?",
-      "inicio": "2026-12-24T22:00:00",
-      "fin": "2026-12-24T22:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elshowdetomyjerry.jpg"
-    },
-    {
-      "titulo": "Los Picapiedra",
-      "descripcion": "Únete a la diversión en el pueblo de Piedradura con esta familia fabulosamente famosa y moderna de la Edad de Piedra. Cortar el césped con un dinosaurio con dientes de sierra regar las plantas con agua que sale de la trompa de un mamut lanudo y comer hamburguesas de brontosaurio son sucesos de todos los días para los adorables Pedro y Vilma Picapiedra y sus amigos Pablo y Betty Mármol. Vivir en tiempos prehistóricos tiene sus desventajas pero los Picapiedras y sus vecinos sobreviven con estilo. No te pierdas de estos momentos yabba-dabba-too con los Picapiedras.",
-      "inicio": "2026-12-24T22:30:00",
-      "fin": "2026-12-24T23:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lospicapiedra.jpg"
-    },
-    {
-      "titulo": "T 13 noticias",
-      "descripcion": "Un noticiero con todo el acontecer nacional e internacional, deportes y farándula.",
-      "inicio": "2026-12-24T23:30:00",
-      "fin": "2026-12-25T00:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Scorpion",
-      "descripcion": "Walter O Brien es un genio excéntrico que está empeñado en detener todas las amenazas del mundo moderno, así que recluta un equipo de jóvenes brillantes en diferentes aptitudes para dicha labor. Entre ellos se encuentran Happy Quinn, un erudito de la mecánica, Toby Curtis, una persona capaz de descubrir a cualquiera en base a su comportamiento y por último Sylvester Dodd, un experto en estadística.",
-      "inicio": "2026-12-25T00:30:00",
-      "fin": "2026-12-25T01:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/scorpion.jpg"
-    },
-    {
-      "titulo": "La ley y el orden: intento criminal",
-      "descripcion": "El detective Robert Goren es el mejor en la Policía de Nueva York, y el capitán James Deakins lo convoca para casos especiales. Se trata de delitos de alto perfil y casos complejos que necesitan imperiosamente ser resueltos, exponiendo los móviles del crimen: la intención del criminal.",
-      "inicio": "2026-12-25T01:30:00",
-      "fin": "2026-12-25T03:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Cierre de transmisiones",
-      "descripcion": "El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.",
-      "inicio": "2026-12-25T03:00:00",
-      "fin": "2026-12-25T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
-    },
-    {
-      "titulo": "Planet's Funniest Animals",
-      "descripcion": "Un programa que muestra una serie de películas caseras en video, presentadas por espectadores que presentan comportamiento humorístico y extraño de mascotas y animales que son expresados por el anfitrión, quien usualmente describe la acción en los clips de una manera especialmente divertida.",
-      "inicio": "2026-12-25T09:00:00",
-      "fin": "2026-12-25T10:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "America's Funniest Home Videos",
-      "descripcion": "Acompaña a Alfonso Ribeiro en este espectáculo de entretenimiento en el cual se encarga de presentar los videos más hilarantes y divertidos que te harán reír sin parar, escogidos por votación de la audiencia.",
-      "inicio": "2026-12-25T10:00:00",
-      "fin": "2026-12-25T11:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/americasfunniesthomevideos.jpg"
-    },
-    {
-      "titulo": "Popcorn TV",
-      "descripcion": "Espacio en el cual podrás conocer datos, curiosidades y entrevistas de los principales protagonistas de tus series y películas favoritas y, a la vez, disfrutar de los estrenos cinematográficos que han sido récord en taquilla.",
-      "inicio": "2026-12-25T11:00:00",
-      "fin": "2026-12-25T11:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
     {
       "titulo": "Guinness récords oficialmente asombrosos",
       "descripcion": "las hazañas más sorprendentes que puede realizar un ser humano, como la cantidad bloques de cemento que pueden romper en un minuto con la cabeza o la cantidad de hot dogs que se pueden comer en 5 minutos esto y más con la única intención de hacer historia en el libro GUINNESS.",
@@ -181,6 +27,153 @@
       "inicio": "2026-12-25T12:00:00",
       "fin": "2026-12-25T16:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/despiertaamerica.jpg"
+    },
+    {
+      "titulo": "Ben 10: Omniverse",
+      "descripcion": "Ben está listo para ser un héroe independiente, pero el abuelo Max lo hace formar un equipo con un compañero inexperto, que sigue las reglas al pie de la letra. Juntos explorarán una ciudad alienígena secreta.",
+      "inicio": "2026-12-25T16:00:00",
+      "fin": "2026-12-25T16:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Jake y los piratas del país de Nunca Jamás",
+      "descripcion": "Jake y sus amigos, Izzy y Cubby, dirigen a un grupo de piratas para vivir aventuras en el país de Nunca Jamás.",
+      "inicio": "2026-12-25T16:30:00",
+      "fin": "2026-12-25T17:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/jakeylospiratasdelpaisdenuncajamas.jpg"
+    },
+    {
+      "titulo": "Princesita Sofía",
+      "descripcion": "La pequeña Sofía comienza su vida como una niña común. Pero cuando su mamá Miranda se casa con el Rey Roland II, ella rápidamente pasa a un glamoroso mundo de castillos y realeza con nuevos hermanastros: Amber y James.",
+      "inicio": "2026-12-25T17:00:00",
+      "fin": "2026-12-25T17:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/princesitasofia.jpg"
+    },
+    {
+      "titulo": "LEGO Star Wars: las aventuras de los Freemaker",
+      "descripcion": "Conoce a los Freemakers, una familia de escarbadores que construyen y venden naves hechas de los escombros esparcidos por toda la galaxia, que quedan como residuo de las batallas espaciales. Cuando el Freemaker más joven descubre que tiene una conexión natural con la Fuerza a través de un artefacto antiguo, el Kyber Saber, su mundo se pone patas arriba, y él y su familia deberán iniciar una lucha épica contra el Imperio para restablecer la paz y la libertad de la galaxia.",
+      "inicio": "2026-12-25T17:30:00",
+      "fin": "2026-12-25T18:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Ultimate Spider-Man",
+      "descripcion": "Peter Parker ha sido Spider-Man solo un año. Él ha salvado vidas y luchado con supervillanos, pero aún está en proceso de aprender a ser un superhéroe. Nick Fury de S.H.I.E.L.D. le ofrece a Peter la oportunidad de entrenar para conseguirlo y convertirse en el último Hombre Araña.",
+      "inicio": "2026-12-25T18:00:00",
+      "fin": "2026-12-25T18:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ultimatespiderman.jpg"
+    },
+    {
+      "titulo": "Beyblade Burst",
+      "descripcion": "Valt Aoi y sus compañeros de clases luchan, a su manera, en diferentes torneos con sus ojos puestos en el título de Blader número uno.",
+      "inicio": "2026-12-25T18:30:00",
+      "fin": "2026-12-25T19:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/beybladeburst.jpg"
+    },
+    {
+      "titulo": "Los Vengadores unidos",
+      "descripcion": "\"Los Vengadores Unidos\" reúne al equipo de súper héroes más popular - Iron Man, Hulk, Capitán América, Thor, Ojo de Halcón y la Viuda Negra, junto con el recién llegado Halcón, siendo la primera vez en la historia de la animación que este heterogéneo grupo de héroes une sus fuerzas. Dirigido por Iron Man, los héroes entrenan y viven juntos en su nueva sede en la Torre Vengadores. Los villanos más peligrosos del planeta no tienen ninguna oportunidad cuando los Vengadores se reúnen - ya sea que eviten que el Dr. Doom conquiste Asgard, que Attuma conduzca al ejército Atlante contra la Ciudad de Nueva York o que Dracula desate hordas de vampiros, los Vengadores deben trabajar juntos para tener éxito.",
+      "inicio": "2026-12-25T19:00:00",
+      "fin": "2026-12-25T19:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/losvengadoresunidos.jpg"
+    },
+    {
+      "titulo": "Bugs Bunny show",
+      "descripcion": "Disfrute con los clásicos cortos animados de Looney Tunes.",
+      "inicio": "2026-12-25T19:30:00",
+      "fin": "2026-12-25T20:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsbunnyshow.jpg"
+    },
+    {
+      "titulo": "Taz-Mania",
+      "descripcion": "El glotón demonio de Tazmania que come cualquier cosa que se mueve y tiene un temperamento desagradable, está de vuelta, esta vez rodeado de toda su familia con quien vivirá salvajes aventuras.",
+      "inicio": "2026-12-25T20:00:00",
+      "fin": "2026-12-25T20:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tazmania.jpg"
+    },
+    {
+      "titulo": "El show de Porky",
+      "descripcion": "\"El Show de Porky\" está compuesto por capítulos de dibujos animados de los Looney Tunes y Merrie Melodies, creados entre 1935 y 1963.",
+      "inicio": "2026-12-25T20:30:00",
+      "fin": "2026-12-25T21:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Pierre Nodoyuna y Patán",
+      "descripcion": "El villano Nodoyuna y su compañero canino, Patán, llevan sus travesuras destructivas de los caminos a los cielos y su misión es evitar que el Palomo Yankee Doodle entregue cualquiera de los mensajes urgentes que contiene su bolsa.",
+      "inicio": "2026-12-25T21:00:00",
+      "fin": "2026-12-25T21:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Los Supersónicos",
+      "descripcion": "Las aventuras de la familia Sónico, que vive en el futuro, en el siglo XXI, una era en donde los artefactos robóticos y los avances tecnológicos están al servicio de la humanidad. Se presenta una sociedad impulsada con aerocohetes veloces, llena de dispositivos para toda las necesidades: caminar, vestirse, labores domésticas, cocinar, lavarse los dientes, afeitarse, peinarse, entre otros. Además de teléfonos con pantalla llamados \"visófonos\", bandas transportadoras, paseadores de perros automáticos y poderosas supercomputadoras capaces de resolver cualquier problema en segundos.",
+      "inicio": "2026-12-25T21:30:00",
+      "fin": "2026-12-25T22:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lossupersonicos.jpg"
+    },
+    {
+      "titulo": "El show de Tom y Jerry",
+      "descripcion": "¡Acompaña a Tom y Jerry en su nuevo show en el que vivirán nuevas y divertidísimas aventuras mientras pelean por su territorio! Este travieso dúo está listo para volver a la acción con nuevas diabluras, aunque siempre manteniendo la esencia del show original. ¿Los atraparán esta vez?",
+      "inicio": "2026-12-25T22:00:00",
+      "fin": "2026-12-25T22:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elshowdetomyjerry.jpg"
+    },
+    {
+      "titulo": "Los Picapiedra",
+      "descripcion": "Únete a la diversión en el pueblo de Piedradura con esta familia fabulosamente famosa y moderna de la Edad de Piedra. Cortar el césped con un dinosaurio con dientes de sierra regar las plantas con agua que sale de la trompa de un mamut lanudo y comer hamburguesas de brontosaurio son sucesos de todos los días para los adorables Pedro y Vilma Picapiedra y sus amigos Pablo y Betty Mármol. Vivir en tiempos prehistóricos tiene sus desventajas pero los Picapiedras y sus vecinos sobreviven con estilo. No te pierdas de estos momentos yabba-dabba-too con los Picapiedras.",
+      "inicio": "2026-12-25T22:30:00",
+      "fin": "2026-12-25T23:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lospicapiedra.jpg"
+    },
+    {
+      "titulo": "T 13 noticias",
+      "descripcion": "Un noticiero con todo el acontecer nacional e internacional, deportes y farándula.",
+      "inicio": "2026-12-25T23:30:00",
+      "fin": "2026-12-26T00:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Scorpion",
+      "descripcion": "Walter O Brien es un genio excéntrico que está empeñado en detener todas las amenazas del mundo moderno, así que recluta un equipo de jóvenes brillantes en diferentes aptitudes para dicha labor. Entre ellos se encuentran Happy Quinn, un erudito de la mecánica, Toby Curtis, una persona capaz de descubrir a cualquiera en base a su comportamiento y por último Sylvester Dodd, un experto en estadística.",
+      "inicio": "2026-12-26T00:30:00",
+      "fin": "2026-12-26T01:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/scorpion.jpg"
+    },
+    {
+      "titulo": "La ley y el orden: intento criminal",
+      "descripcion": "El detective Robert Goren es el mejor en la Policía de Nueva York, y el capitán James Deakins lo convoca para casos especiales. Se trata de delitos de alto perfil y casos complejos que necesitan imperiosamente ser resueltos, exponiendo los móviles del crimen: la intención del criminal.",
+      "inicio": "2026-12-26T01:30:00",
+      "fin": "2026-12-26T03:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Cierre de transmisiones",
+      "descripcion": "El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.",
+      "inicio": "2026-12-26T03:00:00",
+      "fin": "2026-12-26T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
+    },
+    {
+      "titulo": "Cámara loca",
+      "descripcion": "Divertido espacio con mucho entretenimiento que presenta a buen ritmo vídeos inéditos, realizados por los espectadores para compartir los momentos más divertidos de sus mascotas favoritas y las personas.",
+      "inicio": "2026-12-26T09:00:00",
+      "fin": "2026-12-26T10:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Amazing Race",
+      "descripcion": "Varios equipos corren alrededor del mundo hasta ubicaciones 'increíbles', para ganar el premio de un millón de dólares.",
+      "inicio": "2026-12-26T10:00:00",
+      "fin": "2026-12-26T11:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/amazingrace.jpg"
+    },
+    {
+      "titulo": "Desafío extremo",
+      "descripcion": "Acompaña al escalador y piloto leonés Jesús Calleja en sus aventuras a lo largo y ancho del planeta.",
+      "inicio": "2026-12-26T11:00:00",
+      "fin": "2026-12-26T12:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     }
   ]
 }

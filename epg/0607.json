@@ -1,362 +1,19 @@
 {
   "actual": {
-    "titulo": "El mejor hotel • Nueva York",
-    "descripcion": "Nueva York | Tom y Michelle Billionis realizan su primer viaje a Nueva York, donde tienen la oportunidad de probar tres hoteles muy diferentes. Con un presupuesto de 4.500 dólares, elegir el mejor será un reto.",
-    "inicio": "2026-12-24T12:00:00",
-    "fin": "2026-12-24T12:24:00",
+    "titulo": "Tocinolandia • El sándwich de cerdo",
+    "descripcion": "El sándwich de cerdo | Todd conoce al campeón del tocino de Detroit y comparte su amor por el tocino con los creadores de un sandwich puro cerdo y luego conoce a un chef obsesionado con el tocino, creador de una hamburguesa con cuatro tipos diferentes de tocino.",
+    "inicio": "2026-12-25T11:36:00",
+    "fin": "2026-12-25T12:00:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
   },
   "siguiente": {
-    "titulo": "Pantano: se vende • Cuidado, navegantes",
-    "descripcion": "Cuidado, navegantes | Matt y Laurie no buscan la típica casa lista para habitar. Les encanta armar los sitios a su gusto. Ven tres casas poco comunes en meandros de Louisiana. Cualquier hogar les servirá siempre que tenga espacio para todos sus botes.",
-    "inicio": "2026-12-24T12:24:00",
-    "fin": "2026-12-24T12:48:00",
+    "titulo": "El mejor hotel • Nueva Orleans",
+    "descripcion": "Nueva Orleans | Después de viajar por el sur de Estados Unidos, Tim quiere llevar a su esposa, Kiki, a ver Nueva Orleans, Luisiana. Deben decidir entre el lujo del Barrio Francés, las atracciones de Bourbon Street y el tradicional Garden District.",
+    "inicio": "2026-12-25T12:00:00",
+    "fin": "2026-12-25T12:24:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
   },
   "lista": [
-    {
-      "titulo": "El mejor hotel • Nueva York",
-      "descripcion": "Nueva York | Tom y Michelle Billionis realizan su primer viaje a Nueva York, donde tienen la oportunidad de probar tres hoteles muy diferentes. Con un presupuesto de 4.500 dólares, elegir el mejor será un reto.",
-      "inicio": "2026-12-24T12:00:00",
-      "fin": "2026-12-24T12:24:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Pantano: se vende • Cuidado, navegantes",
-      "descripcion": "Cuidado, navegantes | Matt y Laurie no buscan la típica casa lista para habitar. Les encanta armar los sitios a su gusto. Ven tres casas poco comunes en meandros de Louisiana. Cualquier hogar les servirá siempre que tenga espacio para todos sus botes.",
-      "inicio": "2026-12-24T12:24:00",
-      "fin": "2026-12-24T12:48:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Buying Alaska • La capital del salmón",
-      "descripcion": "La capital del salmón | A Scott y Kelly, que nacieron y se criaron en Alaska, les encanta pescar. Scott busca un sitio cerca del río Kenai, donde se pesca el mejor salmón real de Alaska. Ahora, lo que quiere es poder pescar desde el patio de su casa.",
-      "inicio": "2026-12-24T12:48:00",
-      "fin": "2026-12-24T13:12:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/buyingalaska.jpg"
-    },
-    {
-      "titulo": "Mi casa en la playa • En Texas todo es más grande",
-      "descripcion": "En Texas todo es más grande | En Texas todo es más grande, ¡hasta las playas! Por eso, Dillon y Amy están buscando su propia casa frente al mar en la península Bolívar, Texas, donde pueden sentarse en la playa durante el día y asistir al rodeo por la noche.",
-      "inicio": "2026-12-24T13:12:00",
-      "fin": "2026-12-24T13:36:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Pioneros de Polonia",
-      "descripcion": "Esta serie documental sigue a un conjunto de personas que intenta sobrevivir un largo y duro año en las hermosas y salvajes montañas de Bieszczady. Siga esta historia de autosuficiencia y superación personal.",
-      "inicio": "2026-12-24T13:36:00",
-      "fin": "2026-12-24T14:24:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Pantano: se vende • Mi primera casa",
-      "descripcion": "Mi primera casa | Josh se graduó en la universidad, obtuvo su primer empleo y ahora busca su primer hogar. Es un ávido pescador y cazador de patos y espera hallar un hogar en el que pueda dedicarse a la caza y la pesca. Además, su amiga Hanna lo guía en la búsqueda.",
-      "inicio": "2026-12-24T14:24:00",
-      "fin": "2026-12-24T14:48:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Buying Alaska • Aldea aislada",
-      "descripcion": "Aldea aislada | Sean y Jolene quieren una casa en Gustavus, un pueblo de Alaska rodeado de vida silvestre. No hay caminos y la vivienda está tan aislada que hasta pueden llegar a entrar osos en ella.",
-      "inicio": "2026-12-24T14:48:00",
-      "fin": "2026-12-24T15:12:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/buyingalaska.jpg"
-    },
-    {
-      "titulo": "El mejor hotel • Londres",
-      "descripcion": "Londres | Los Rudawsky recorren tres hoteles para su estadía de ensueño en Londres.",
-      "inicio": "2026-12-24T15:12:00",
-      "fin": "2026-12-24T15:34:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Tocinolandia • La superhamburguesa",
-      "descripcion": "La superhamburguesa | En Portland, Todd prueba un enorme sándwich monstruoso conocido como Filler, que tiene tocino, huevo y queso... ¡en una hamburguesa! También, visita un restaurante local con un legendario sándwich de panceta de cerdo.",
-      "inicio": "2026-12-24T15:34:00",
-      "fin": "2026-12-24T16:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Pantano: se vende • Bayou Tropics",
-      "descripcion": "Bayou Tropics | En Pensacola, Florida, gran parte de la vida diaria transcurre en un barco. Luego de viajar por todos lados con la Fuerza Aérea, Ron y su esposa no podrían vivir en otro lugar, así que visitan casas en diferentes comunidades marítimas de la zona.",
-      "inicio": "2026-12-24T16:00:00",
-      "fin": "2026-12-24T16:24:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Mi casa en la montaña • Cabaña de montaña",
-      "descripcion": "Cabaña de montaña | Courtney y Brian acaban de empezar su vida juntos y quieren comprar su primera casa en Colorado, en las montañas Rocosas. Pero no pueden pagar más que una cabaña rústica y sencilla, que, con suerte, tendrá agua corriente, pero no un baño adentro.",
-      "inicio": "2026-12-24T16:24:00",
-      "fin": "2026-12-24T16:48:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Buying Alaska • Ensenadas remotas",
-      "descripcion": "Ensenadas remotas | Charlie y Toni son adictos a las aventuras al aire libre. Quieren una casa ubicada en un lugar que les permita pescar su comida directamente desde el porche, así que buscan en las caletas de la Bahía de Kachemak, en Alaska.",
-      "inicio": "2026-12-24T16:48:00",
-      "fin": "2026-12-24T17:12:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/buyingalaska.jpg"
-    },
-    {
-      "titulo": "Piscinas fabulosas • Escapada en pareja",
-      "descripcion": "Escapada en pareja | Desde servicio de cócteles en barco hasta la fiesta en la piscina más grande de todo México, venga a sumergirse mientras conocemos las mejores piscinas de resort solo para adultos del planeta.",
-      "inicio": "2026-12-24T17:12:00",
-      "fin": "2026-12-24T17:36:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Mi casa en la playa • En Texas todo es más grande",
-      "descripcion": "En Texas todo es más grande | En Texas todo es más grande, ¡hasta las playas! Por eso, Dillon y Amy están buscando su propia casa frente al mar en la península Bolívar, Texas, donde pueden sentarse en la playa durante el día y asistir al rodeo por la noche.",
-      "inicio": "2026-12-24T17:36:00",
-      "fin": "2026-12-24T18:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Tocinolandia • Alitas de cerdo",
-      "descripcion": "Alitas de cerdo | Todd se dirige a Milwaukee a probar una hamburguesa con tocino y mantequilla de maní. Luego, se detiene en un bar con happy hour de tocino y, en Kenosha, visita un lugar con platos de desayuno monstruosos llamados Platos Basura.",
-      "inicio": "2026-12-24T18:00:00",
-      "fin": "2026-12-24T18:24:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Buying Alaska • Grandes autos y grandes tratos",
-      "descripcion": "Grandes autos y grandes tratos | Ron y Lacey tienen un camión y un presupuesto limitado para su casa nueva. Prefieren sacrificar el espacio para el camión por estar a orillas del lago cerca de Big Lake, Alaska, pero ¿encontrarán suficiente espacio para su familia?",
-      "inicio": "2026-12-24T18:24:00",
-      "fin": "2026-12-24T18:48:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/buyingalaska.jpg"
-    },
-    {
-      "titulo": "Pantano: se vende • Mi primera casa",
-      "descripcion": "Mi primera casa | Josh se graduó en la universidad, obtuvo su primer empleo y ahora busca su primer hogar. Es un ávido pescador y cazador de patos y espera hallar un hogar en el que pueda dedicarse a la caza y la pesca. Además, su amiga Hanna lo guía en la búsqueda.",
-      "inicio": "2026-12-24T18:48:00",
-      "fin": "2026-12-24T19:12:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Mi casa en la montaña • Cabaña de montaña",
-      "descripcion": "Cabaña de montaña | Courtney y Brian acaban de empezar su vida juntos y quieren comprar su primera casa en Colorado, en las montañas Rocosas. Pero no pueden pagar más que una cabaña rústica y sencilla, que, con suerte, tendrá agua corriente, pero no un baño adentro.",
-      "inicio": "2026-12-24T19:12:00",
-      "fin": "2026-12-24T19:36:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Tocinolandia • El pastel de la muerte",
-      "descripcion": "El pastel de la muerte | Todd se dirige a Atlanta y cena una versión con tocino del clásico combo: pollo frito y waffles. Luego devora una hamburguesa con queso y tocino apilada entre dos panecillos dulces y pegajosos.",
-      "inicio": "2026-12-24T19:36:00",
-      "fin": "2026-12-24T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Renuévelo usted mismo • Una sala de amigos",
-      "descripcion": "Una sala de amigos | Los amigos Leo, José, Camila y Lorena comparten un apartamento que tiene una sala de estar que es el punto de encuentro, pero quieren que ese ambiente sea acogedor y que tenga personalidad y mucho verde.",
-      "inicio": "2026-12-24T20:00:00",
-      "fin": "2026-12-24T20:24:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Renuévelo usted mismo • Habitación juvenil",
-      "descripcion": "Habitación juvenil | Al ser responsable de su hermano de ocho años, el joven Lucas recurre a Eva para darle al más pequeño una habitación donde pueda relajarse, estudiar y divertirse. La diseñadora crea un ambiente para el niño de hoy y el adolescente de mañana.",
-      "inicio": "2026-12-24T20:24:00",
-      "fin": "2026-12-24T20:48:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Mi casa en la montaña • Cabaña de montaña",
-      "descripcion": "Cabaña de montaña | Courtney y Brian acaban de empezar su vida juntos y quieren comprar su primera casa en Colorado, en las montañas Rocosas. Pero no pueden pagar más que una cabaña rústica y sencilla, que, con suerte, tendrá agua corriente, pero no un baño adentro.",
-      "inicio": "2026-12-24T20:48:00",
-      "fin": "2026-12-24T21:12:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Pantano: se vende • Bayou Tropics",
-      "descripcion": "Bayou Tropics | En Pensacola, Florida, gran parte de la vida diaria transcurre en un barco. Luego de viajar por todos lados con la Fuerza Aérea, Ron y su esposa no podrían vivir en otro lugar, así que visitan casas en diferentes comunidades marítimas de la zona.",
-      "inicio": "2026-12-24T21:12:00",
-      "fin": "2026-12-24T21:36:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "El mejor hotel • Vancouver",
-      "descripcion": "Vancouver | Los Traister recorren tres hoteles completamente diferentes en Vancouver.",
-      "inicio": "2026-12-24T21:36:00",
-      "fin": "2026-12-24T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Pioneros de Polonia",
-      "descripcion": "Esta serie documental sigue a un conjunto de personas que intenta sobrevivir un largo y duro año en las hermosas y salvajes montañas de Bieszczady. Siga esta historia de autosuficiencia y superación personal.",
-      "inicio": "2026-12-24T22:00:00",
-      "fin": "2026-12-24T22:48:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Buying Alaska • Paraíso del pescador",
-      "descripcion": "Paraíso del pescador | Cada año Robert y Kristen Lamb viajan desde Utah con sus cuatro hijos para pescar los mejores salmones y fletanes de Alaska. Ellos buscan una cabaña en la bahía Kachemak, cerca de sus sitios de pesca preferidos.",
-      "inicio": "2026-12-24T22:48:00",
-      "fin": "2026-12-24T23:12:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/buyingalaska.jpg"
-    },
-    {
-      "titulo": "Pioneros de Polonia",
-      "descripcion": "Esta serie documental sigue a un conjunto de personas que intenta sobrevivir un largo y duro año en las hermosas y salvajes montañas de Bieszczady. Siga esta historia de autosuficiencia y superación personal.",
-      "inicio": "2026-12-24T23:12:00",
-      "fin": "2026-12-25T00:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Casas rodantes increíbles • Featherlite Luxury Coach, Thor Toy, y Duba's Horse Trailer",
-      "descripcion": "Featherlite Luxury Coach, Thor Toy, y Duba's Horse Trailer | Una estrella de rodeo recibe un remolque único, con espacio para su familia y cuatro caballos.",
-      "inicio": "2026-12-25T00:00:00",
-      "fin": "2026-12-25T00:48:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Casas rodantes increíbles • Caravana musical y una casa rodante personalizada",
-      "descripcion": "Caravana musical y una casa rodante personalizada | Hemphill Brothers Coach acaban un autobús turístico de dos millones de dólares y luego se van al desierto para el transportador de juguetes personalizado del corredor profesional Patrick Clark. Además, Tyrese Gibson muestra su sprinter diseñado personalmente.",
-      "inicio": "2026-12-25T00:48:00",
-      "fin": "2026-12-25T01:36:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Tocinolandia • El pastel de la muerte",
-      "descripcion": "El pastel de la muerte | Todd se dirige a Atlanta y cena una versión con tocino del clásico combo: pollo frito y waffles. Luego devora una hamburguesa con queso y tocino apilada entre dos panecillos dulces y pegajosos.",
-      "inicio": "2026-12-25T01:36:00",
-      "fin": "2026-12-25T02:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Buying Alaska • Paraíso del pescador",
-      "descripcion": "Paraíso del pescador | Cada año Robert y Kristen Lamb viajan desde Utah con sus cuatro hijos para pescar los mejores salmones y fletanes de Alaska. Ellos buscan una cabaña en la bahía Kachemak, cerca de sus sitios de pesca preferidos.",
-      "inicio": "2026-12-25T02:00:00",
-      "fin": "2026-12-25T02:24:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/buyingalaska.jpg"
-    },
-    {
-      "titulo": "El mejor hotel • Las Vegas",
-      "descripcion": "Las Vegas | Los Craft prueban tres hoteles diferentes en Las Vegas.",
-      "inicio": "2026-12-25T02:24:00",
-      "fin": "2026-12-25T02:48:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Pantano: se vende • Hogar antihuracán",
-      "descripcion": "Hogar antihuracán | Jeff y Amelia Harding recorren la costa del golfo en Mississippi en busca de una casa nueva. Amelia perdió la suya en la época del Katrina, así que buscan una sólida, que pueda resistir huracanes.",
-      "inicio": "2026-12-25T02:48:00",
-      "fin": "2026-12-25T03:12:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "El mejor hotel • Vancouver",
-      "descripcion": "Vancouver | Los Traister recorren tres hoteles completamente diferentes en Vancouver.",
-      "inicio": "2026-12-25T03:12:00",
-      "fin": "2026-12-25T03:36:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Mi casa en la playa • En Texas todo es más grande",
-      "descripcion": "En Texas todo es más grande | En Texas todo es más grande, ¡hasta las playas! Por eso, Dillon y Amy están buscando su propia casa frente al mar en la península Bolívar, Texas, donde pueden sentarse en la playa durante el día y asistir al rodeo por la noche.",
-      "inicio": "2026-12-25T03:36:00",
-      "fin": "2026-12-25T04:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Tocinolandia • El pastel de la muerte",
-      "descripcion": "El pastel de la muerte | Todd se dirige a Atlanta y cena una versión con tocino del clásico combo: pollo frito y waffles. Luego devora una hamburguesa con queso y tocino apilada entre dos panecillos dulces y pegajosos.",
-      "inicio": "2026-12-25T04:00:00",
-      "fin": "2026-12-25T04:24:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Pantano: se vende • Hogar antihuracán",
-      "descripcion": "Hogar antihuracán | Jeff y Amelia Harding recorren la costa del golfo en Mississippi en busca de una casa nueva. Amelia perdió la suya en la época del Katrina, así que buscan una sólida, que pueda resistir huracanes.",
-      "inicio": "2026-12-25T04:24:00",
-      "fin": "2026-12-25T04:48:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Casas rodantes increíbles • King Aire, Forks Continental Coach, EarthRoamer",
-      "descripcion": "King Aire, Forks Continental Coach, EarthRoamer | Newmar diseña el autobús más extravagante para un fanático de NASCAR.",
-      "inicio": "2026-12-25T04:48:00",
-      "fin": "2026-12-25T05:36:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Casas rodantes increíbles • Caravana musical y una casa rodante personalizada",
-      "descripcion": "Caravana musical y una casa rodante personalizada | Hemphill Brothers Coach acaban un autobús turístico de dos millones de dólares y luego se van al desierto para el transportador de juguetes personalizado del corredor profesional Patrick Clark. Además, Tyrese Gibson muestra su sprinter diseñado personalmente.",
-      "inicio": "2026-12-25T05:36:00",
-      "fin": "2026-12-25T06:24:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Casas rodantes increíbles • Guerreros de la carretera",
-      "descripcion": "Guerreros de la carretera | Marathon Coach construye su casa rodante más desafiante hasta la fecha, y el cliente se conformará con nada menos que la perfección. Cuatro casas rodantes cubren el espectro desde el lujo extremo hasta la guerrera todoterreno.",
-      "inicio": "2026-12-25T06:24:00",
-      "fin": "2026-12-25T07:12:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Tocinolandia • El pastel de la muerte",
-      "descripcion": "El pastel de la muerte | Todd se dirige a Atlanta y cena una versión con tocino del clásico combo: pollo frito y waffles. Luego devora una hamburguesa con queso y tocino apilada entre dos panecillos dulces y pegajosos.",
-      "inicio": "2026-12-25T07:12:00",
-      "fin": "2026-12-25T07:36:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "El mejor hotel • Las Vegas",
-      "descripcion": "Las Vegas | Los Craft prueban tres hoteles diferentes en Las Vegas.",
-      "inicio": "2026-12-25T07:36:00",
-      "fin": "2026-12-25T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Tocinolandia • Salchicha con tocino",
-      "descripcion": "Salchicha con tocino | En Seattle, Todd va a un camión de venta de cerdo e investiga un restaurante hamburguesas que construye una torre de tocino todos los días.",
-      "inicio": "2026-12-25T08:00:00",
-      "fin": "2026-12-25T08:24:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Pantano: se vende • Reyes del bagre",
-      "descripcion": "Reyes del bagre | Jack y su hija Amanda adoran atrapar bagres con la mano. Cansados de acarrear su bote hasta el Lago D'Arbonne, buscan un hogar donde vivir en familia que además pueda transformarse en un campamento de bagre.",
-      "inicio": "2026-12-25T08:24:00",
-      "fin": "2026-12-25T08:48:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Mi casa en la playa • Millonarios en la isla",
-      "descripcion": "Millonarios en la isla | Buck y Rosie disponen de un millón de dólares para comprar una casa y buscan una que tenga cocina exterior, un muelle y una vista privilegiada a la playa.",
-      "inicio": "2026-12-25T08:48:00",
-      "fin": "2026-12-25T09:12:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Pantano: se vende • Bayou Dock Party",
-      "descripcion": "Bayou Dock Party | Mari y Tommy crecieron en los pantanos del Mississippi y adoran las fiestas junto al río. Ahora quieren comprar una casa con dos requisitos: una cocina al aire libre, porque Tommy es chef; y un muelle grande, porque la familia de Mari viaja en barco.",
-      "inicio": "2026-12-25T09:12:00",
-      "fin": "2026-12-25T09:36:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Casas rodantes increíbles • Foretravel Quad Slide, American Coach y un Airfloat Landyacht de 1957",
-      "descripcion": "Foretravel Quad Slide, American Coach y un Airfloat Landyacht de 1957 | American Coach construye un autobús de fiesta de primera clase. Además, restauran un Airfloat de 1957.",
-      "inicio": "2026-12-25T09:36:00",
-      "fin": "2026-12-25T10:24:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Pioneros de Polonia",
-      "descripcion": "Esta serie documental sigue a un conjunto de personas que intenta sobrevivir un largo y duro año en las hermosas y salvajes montañas de Bieszczady. Siga esta historia de autosuficiencia y superación personal.",
-      "inicio": "2026-12-25T10:24:00",
-      "fin": "2026-12-25T11:12:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
-    {
-      "titulo": "Mi casa en la montaña • Una casa para Sasquatch",
-      "descripcion": "Una casa para Sasquatch | Matt Eastman trabaja como guía, y le gustan tanto las aventuras al aire libre que sus amigos lo llaman 'Piegrande'. Pero su esposa Michelle prefiere estar en su casa. Juntos visitan tres casas en Park City, Utah, ubicadas en plena naturaleza.",
-      "inicio": "2026-12-25T11:12:00",
-      "fin": "2026-12-25T11:36:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
-    },
     {
       "titulo": "Tocinolandia • El sándwich de cerdo",
       "descripcion": "El sándwich de cerdo | Todd conoce al campeón del tocino de Detroit y comparte su amor por el tocino con los creadores de un sandwich puro cerdo y luego conoce a un chef obsesionado con el tocino, creador de una hamburguesa con cuatro tipos diferentes de tocino.",
@@ -369,6 +26,349 @@
       "descripcion": "Nueva Orleans | Después de viajar por el sur de Estados Unidos, Tim quiere llevar a su esposa, Kiki, a ver Nueva Orleans, Luisiana. Deben decidir entre el lujo del Barrio Francés, las atracciones de Bourbon Street y el tradicional Garden District.",
       "inicio": "2026-12-25T12:00:00",
       "fin": "2026-12-25T12:24:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Pantano: se vende • Remodelaciones en el pantano",
+      "descripcion": "Remodelaciones en el pantano | A David y Jackie les encanta la vida en la región pantanosa del Mississippi. Ahora que sus dos hijos están en la universidad, quieren comprar una casa más pequeña cerca del agua, una propiedad para reparar a la que le puedan dar su toque personal.",
+      "inicio": "2026-12-25T12:24:00",
+      "fin": "2026-12-25T12:48:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Buying Alaska • Oso a la vista",
+      "descripcion": "Oso a la vista | Mike York y su hijo Hunter viven en la isla más agreste de Alaska: Kodiak. Son grandes amigos y compañeros de caza, y buscan una casa de vacaciones alejada para cazar al mayor depredador de esas tierras: el oso pardo de Kodiak.",
+      "inicio": "2026-12-25T12:48:00",
+      "fin": "2026-12-25T13:12:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/buyingalaska.jpg"
+    },
+    {
+      "titulo": "Mi casa en la playa • De isla en isla",
+      "descripcion": "De isla en isla | En la costa de Hilton Head, Carolina del Sur, hay numerosas playas privadas espectaculares y Andy y Sheila tienen el sueño de comprar una.",
+      "inicio": "2026-12-25T13:12:00",
+      "fin": "2026-12-25T13:36:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Pioneros de Polonia",
+      "descripcion": "Esta serie documental sigue a un conjunto de personas que intenta sobrevivir un largo y duro año en las hermosas y salvajes montañas de Bieszczady. Siga esta historia de autosuficiencia y superación personal.",
+      "inicio": "2026-12-25T13:36:00",
+      "fin": "2026-12-25T14:24:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Pantano: se vende • Casas flotantes",
+      "descripcion": "Casas flotantes | Bryan y Stephanie se describen como adictos al trabajo que quieren una casa flotante fin de semana en el Río Pearl. Se encontrarán con muchas sorpresas al haber elegido tener un río en el jardín.",
+      "inicio": "2026-12-25T14:24:00",
+      "fin": "2026-12-25T14:48:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Buying Alaska • La Sra. Alaska y el militar",
+      "descripcion": "La Sra. Alaska y el militar | Al soldado Pat Harrigan lo emplazan en una base de Fairbanks, Alaska. Rocky, su esposa, que acaba de ser coronada Sra. Alaska, siempre ha sido una chica urbana. Ahora que necesitan comprar una casa, ¿podrá ella adaptarse a un ambiente tan agreste?",
+      "inicio": "2026-12-25T14:48:00",
+      "fin": "2026-12-25T15:12:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/buyingalaska.jpg"
+    },
+    {
+      "titulo": "El mejor hotel • Islas Vírgenes",
+      "descripcion": "Islas Vírgenes | Los Michael ponen a prueba tres paquetes de vacaciones en el Caribe.",
+      "inicio": "2026-12-25T15:12:00",
+      "fin": "2026-12-25T15:36:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Tocinolandia • Tocino frito a presión",
+      "descripcion": "Tocino frito a presión | En la zona de San Francisco, en California, Todd descubre la receta original del pollo frito de Harlan Sanders y fríe algo aún más original. Luego va a un conocido lugar con un menú cambiante de platos de tocino experimentales.",
+      "inicio": "2026-12-25T15:36:00",
+      "fin": "2026-12-25T16:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Pantano: se vende • 0,000 Waterfront Bargains",
+      "descripcion": "0,000 Waterfront Bargains | El capitán Henry y su esposa, Danielle, buscan una casa que no cueste más de 100,000 dólares. Para encontrar una propiedad a buen precio junto al río deben recorrer dos estados: Louisiana y Mississippi.",
+      "inicio": "2026-12-25T16:00:00",
+      "fin": "2026-12-25T16:24:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Mi casa en la montaña • Oasis alpino",
+      "descripcion": "Oasis alpino | A Jon y Mandy les encanta practicar senderismo y ciclismo de montaña, pero su casa actual está muy lejos de las zonas donde hacen estas actividades. Por eso quieren comprar una casa en un pueblo minero, Black Hawk, en el área montañosa de Colorado.",
+      "inicio": "2026-12-25T16:24:00",
+      "fin": "2026-12-25T16:48:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Buying Alaska • En Homer",
+      "descripcion": "En Homer | Nathan y Lindsay acaban de llegar a la última frontera de Alaska. Quieren una casa como la del abuelo de Nathan, en Homer, un pueblo junto a la bahía, rodeado de naturaleza. Pero para adaptarse a este entorno deberán cambiar todo su estilo de vida.",
+      "inicio": "2026-12-25T16:48:00",
+      "fin": "2026-12-25T17:12:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/buyingalaska.jpg"
+    },
+    {
+      "titulo": "Piscinas fabulosas • Piscinas desmesuradas",
+      "descripcion": "Piscinas desmesuradas | Los complejos turísticos de todo el mundo están reinventando el tiempo libre junto a la piscina. Desde un ascensor de agua hasta un acuario en el que se puede nadar, sumérjase en las piscinas más increíbles del planeta.",
+      "inicio": "2026-12-25T17:12:00",
+      "fin": "2026-12-25T17:36:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Mi casa en la playa • De isla en isla",
+      "descripcion": "De isla en isla | En la costa de Hilton Head, Carolina del Sur, hay numerosas playas privadas espectaculares y Andy y Sheila tienen el sueño de comprar una.",
+      "inicio": "2026-12-25T17:36:00",
+      "fin": "2026-12-25T18:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Tocinolandia • La hamburguesa tortuga",
+      "descripcion": "La hamburguesa tortuga | Todd llega a la ciudad de los vientos, lugar de uno de los festivales de tocino más grandes. Allí visita una institución de medio siglo por una pizza con mucha carne y extra tocino y, además, diseña un nuevo plato de tocino, la hamburguesa B-L-Turtle.",
+      "inicio": "2026-12-25T18:00:00",
+      "fin": "2026-12-25T18:24:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Buying Alaska • Pioneros",
+      "descripcion": "Pioneros | En un pueblo remoto de Alaska, los vehículos todoterreno y las motonieves son los mejores medios de transporte. Kolin y su novia Alissa buscan una casa con acceso a los caminos rurales.",
+      "inicio": "2026-12-25T18:24:00",
+      "fin": "2026-12-25T18:48:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/buyingalaska.jpg"
+    },
+    {
+      "titulo": "Pantano: se vende • Casas flotantes",
+      "descripcion": "Casas flotantes | Bryan y Stephanie se describen como adictos al trabajo que quieren una casa flotante fin de semana en el Río Pearl. Se encontrarán con muchas sorpresas al haber elegido tener un río en el jardín.",
+      "inicio": "2026-12-25T18:48:00",
+      "fin": "2026-12-25T19:12:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Mi casa en la montaña • Oasis alpino",
+      "descripcion": "Oasis alpino | A Jon y Mandy les encanta practicar senderismo y ciclismo de montaña, pero su casa actual está muy lejos de las zonas donde hacen estas actividades. Por eso quieren comprar una casa en un pueblo minero, Black Hawk, en el área montañosa de Colorado.",
+      "inicio": "2026-12-25T19:12:00",
+      "fin": "2026-12-25T19:36:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Tocinolandia • El sándwich de cerdo",
+      "descripcion": "El sándwich de cerdo | Todd conoce al campeón del tocino de Detroit y comparte su amor por el tocino con los creadores de un sandwich puro cerdo y luego conoce a un chef obsesionado con el tocino, creador de una hamburguesa con cuatro tipos diferentes de tocino.",
+      "inicio": "2026-12-25T19:36:00",
+      "fin": "2026-12-25T20:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Renuévelo usted mismo • La oficina en casa de Lila y Sanção",
+      "descripcion": "La oficina en casa de Lila y Sanção | La tienda virtual de Lila y Sanção creció, pero su escritorio sigue siendo pequeño y terminan trabajando entre productos y materiales. Perdidos en el desorden, Eva Mota los ayuda para que tengan un área de trabajo funcional.",
+      "inicio": "2026-12-25T20:00:00",
+      "fin": "2026-12-25T20:24:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Renuévelo usted mismo • Habitación creativa",
+      "descripcion": "Habitación creativa | Los amigos Myllena, Diego y Leo quieren hacer de su pequeña habitación un espacio de relajación y creatividad para producir contenido. Para lograr este equilibrio, confían en Eva, que une ambos usos y da vida a un lienzo en blanco.",
+      "inicio": "2026-12-25T20:24:00",
+      "fin": "2026-12-25T20:48:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Mi casa en la montaña • Oasis alpino",
+      "descripcion": "Oasis alpino | A Jon y Mandy les encanta practicar senderismo y ciclismo de montaña, pero su casa actual está muy lejos de las zonas donde hacen estas actividades. Por eso quieren comprar una casa en un pueblo minero, Black Hawk, en el área montañosa de Colorado.",
+      "inicio": "2026-12-25T20:48:00",
+      "fin": "2026-12-25T21:12:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Pantano: se vende • 0,000 Waterfront Bargains",
+      "descripcion": "0,000 Waterfront Bargains | El capitán Henry y su esposa, Danielle, buscan una casa que no cueste más de 100,000 dólares. Para encontrar una propiedad a buen precio junto al río deben recorrer dos estados: Louisiana y Mississippi.",
+      "inicio": "2026-12-25T21:12:00",
+      "fin": "2026-12-25T21:36:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "El mejor hotel • Nueva York",
+      "descripcion": "Nueva York | Tom y Michelle Billionis realizan su primer viaje a Nueva York, donde tienen la oportunidad de probar tres hoteles muy diferentes. Con un presupuesto de 4.500 dólares, elegir el mejor será un reto.",
+      "inicio": "2026-12-25T21:36:00",
+      "fin": "2026-12-25T22:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Pioneros de Polonia",
+      "descripcion": "Esta serie documental sigue a un conjunto de personas que intenta sobrevivir un largo y duro año en las hermosas y salvajes montañas de Bieszczady. Siga esta historia de autosuficiencia y superación personal.",
+      "inicio": "2026-12-25T22:00:00",
+      "fin": "2026-12-25T22:48:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Buying Alaska • Fuera de lo normal",
+      "descripcion": "Fuera de lo normal | Ryan y Skippy quieren poder conseguir todo lo que necesitan para vivir en su propio terreno. Ya han comprado casas con varios problemas y quieren que ésta sea la definitiva: su propio trozo de Alaska.",
+      "inicio": "2026-12-25T22:48:00",
+      "fin": "2026-12-25T23:12:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/buyingalaska.jpg"
+    },
+    {
+      "titulo": "Pioneros de Polonia",
+      "descripcion": "Esta serie documental sigue a un conjunto de personas que intenta sobrevivir un largo y duro año en las hermosas y salvajes montañas de Bieszczady. Siga esta historia de autosuficiencia y superación personal.",
+      "inicio": "2026-12-25T23:12:00",
+      "fin": "2026-12-26T00:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Casas rodantes increíbles • Marathon Coach, Volkner Mobil y un Airstream retro",
+      "descripcion": "Marathon Coach, Volkner Mobil y un Airstream retro | Germany's Volkner Mobil es el único remolque que lleva un auto compacto dentro.",
+      "inicio": "2026-12-26T00:00:00",
+      "fin": "2026-12-26T00:48:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Casas rodantes increíbles • El gran tour de Winnebago y el autobús de Willie Nelson",
+      "descripcion": "El gran tour de Winnebago y el autobús de Willie Nelson | Industrias Winnebago, creadores de casas rodantes, construye su empresa más lujosa hasta la fecha y los históricos Astrovans de la NASA comparten el viaje hacia el espacio exterior. Además, Willie Nelson llama a un autobús turístico su hogar sobre ruedas.",
+      "inicio": "2026-12-26T00:48:00",
+      "fin": "2026-12-26T01:36:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Tocinolandia • El sándwich de cerdo",
+      "descripcion": "El sándwich de cerdo | Todd conoce al campeón del tocino de Detroit y comparte su amor por el tocino con los creadores de un sandwich puro cerdo y luego conoce a un chef obsesionado con el tocino, creador de una hamburguesa con cuatro tipos diferentes de tocino.",
+      "inicio": "2026-12-26T01:36:00",
+      "fin": "2026-12-26T02:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Buying Alaska • Fuera de lo normal",
+      "descripcion": "Fuera de lo normal | Ryan y Skippy quieren poder conseguir todo lo que necesitan para vivir en su propio terreno. Ya han comprado casas con varios problemas y quieren que ésta sea la definitiva: su propio trozo de Alaska.",
+      "inicio": "2026-12-26T02:00:00",
+      "fin": "2026-12-26T02:24:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/buyingalaska.jpg"
+    },
+    {
+      "titulo": "El mejor hotel • Vancouver",
+      "descripcion": "Vancouver | Los Traister recorren tres hoteles completamente diferentes en Vancouver.",
+      "inicio": "2026-12-26T02:24:00",
+      "fin": "2026-12-26T02:48:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Pantano: se vende • Playa contra pantano",
+      "descripcion": "Playa contra pantano | C. J. y Marty buscan un lugar junto a la ribera que les sirva como refugio de fin de semana, pero no saben si comprarlo en la zona del pantano o en la playa.",
+      "inicio": "2026-12-26T02:48:00",
+      "fin": "2026-12-26T03:12:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "El mejor hotel • Nueva York",
+      "descripcion": "Nueva York | Tom y Michelle Billionis realizan su primer viaje a Nueva York, donde tienen la oportunidad de probar tres hoteles muy diferentes. Con un presupuesto de 4.500 dólares, elegir el mejor será un reto.",
+      "inicio": "2026-12-26T03:12:00",
+      "fin": "2026-12-26T03:36:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Mi casa en la playa • De isla en isla",
+      "descripcion": "De isla en isla | En la costa de Hilton Head, Carolina del Sur, hay numerosas playas privadas espectaculares y Andy y Sheila tienen el sueño de comprar una.",
+      "inicio": "2026-12-26T03:36:00",
+      "fin": "2026-12-26T04:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Tocinolandia • El sándwich de cerdo",
+      "descripcion": "El sándwich de cerdo | Todd conoce al campeón del tocino de Detroit y comparte su amor por el tocino con los creadores de un sandwich puro cerdo y luego conoce a un chef obsesionado con el tocino, creador de una hamburguesa con cuatro tipos diferentes de tocino.",
+      "inicio": "2026-12-26T04:00:00",
+      "fin": "2026-12-26T04:24:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Pantano: se vende • Playa contra pantano",
+      "descripcion": "Playa contra pantano | C. J. y Marty buscan un lugar junto a la ribera que les sirva como refugio de fin de semana, pero no saben si comprarlo en la zona del pantano o en la playa.",
+      "inicio": "2026-12-26T04:24:00",
+      "fin": "2026-12-26T04:48:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Casas rodantes increíbles • Foretravel Quad Slide, American Coach y un Airfloat Landyacht de 1957",
+      "descripcion": "Foretravel Quad Slide, American Coach y un Airfloat Landyacht de 1957 | American Coach construye un autobús de fiesta de primera clase. Además, restauran un Airfloat de 1957.",
+      "inicio": "2026-12-26T04:48:00",
+      "fin": "2026-12-26T05:36:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Casas rodantes increíbles • El gran tour de Winnebago y el autobús de Willie Nelson",
+      "descripcion": "El gran tour de Winnebago y el autobús de Willie Nelson | Industrias Winnebago, creadores de casas rodantes, construye su empresa más lujosa hasta la fecha y los históricos Astrovans de la NASA comparten el viaje hacia el espacio exterior. Además, Willie Nelson llama a un autobús turístico su hogar sobre ruedas.",
+      "inicio": "2026-12-26T05:36:00",
+      "fin": "2026-12-26T06:24:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Casas rodantes increíbles • Más grande y más mala",
+      "descripcion": "Más grande y más mala | Marathon Coach construye una casa rodante de lujo de alto perfil y totalmente personalizada para un cliente no revelado. Con los niños al frente de su esquema de diseño, los clientes quieren un autocar familiar que refleje las comodidades del hogar.",
+      "inicio": "2026-12-26T06:24:00",
+      "fin": "2026-12-26T07:12:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Tocinolandia • El sándwich de cerdo",
+      "descripcion": "El sándwich de cerdo | Todd conoce al campeón del tocino de Detroit y comparte su amor por el tocino con los creadores de un sandwich puro cerdo y luego conoce a un chef obsesionado con el tocino, creador de una hamburguesa con cuatro tipos diferentes de tocino.",
+      "inicio": "2026-12-26T07:12:00",
+      "fin": "2026-12-26T07:36:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "El mejor hotel • Vancouver",
+      "descripcion": "Vancouver | Los Traister recorren tres hoteles completamente diferentes en Vancouver.",
+      "inicio": "2026-12-26T07:36:00",
+      "fin": "2026-12-26T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Tocinolandia • Alitas de cerdo",
+      "descripcion": "Alitas de cerdo | Todd se dirige a Milwaukee a probar una hamburguesa con tocino y mantequilla de maní. Luego, se detiene en un bar con happy hour de tocino y, en Kenosha, visita un lugar con platos de desayuno monstruosos llamados Platos Basura.",
+      "inicio": "2026-12-26T08:00:00",
+      "fin": "2026-12-26T08:24:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Pantano: se vende • Mi primera casa",
+      "descripcion": "Mi primera casa | Josh se graduó en la universidad, obtuvo su primer empleo y ahora busca su primer hogar. Es un ávido pescador y cazador de patos y espera hallar un hogar en el que pueda dedicarse a la caza y la pesca. Además, su amiga Hanna lo guía en la búsqueda.",
+      "inicio": "2026-12-26T08:24:00",
+      "fin": "2026-12-26T08:48:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Mi casa en la playa • Costa para autos todoterreno",
+      "descripcion": "Costa para autos todoterreno | Bill y Shelley Harold se acaban de casar, y quieren establecerse y formar una familia en alguna playa de la costa de la Barrera de Islas, en Carolina del Norte. Pero tienen un pedido especial: quieren poder llegar a la playa en su vehículo 4x4.",
+      "inicio": "2026-12-26T08:48:00",
+      "fin": "2026-12-26T09:12:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Pantano: se vende • Bayou Tropics",
+      "descripcion": "Bayou Tropics | En Pensacola, Florida, gran parte de la vida diaria transcurre en un barco. Luego de viajar por todos lados con la Fuerza Aérea, Ron y su esposa no podrían vivir en otro lugar, así que visitan casas en diferentes comunidades marítimas de la zona.",
+      "inicio": "2026-12-26T09:12:00",
+      "fin": "2026-12-26T09:36:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Casas rodantes increíbles • Entegra Cornerstone, Renegade IKON, Global Expedition Vehicles Pangea",
+      "descripcion": "Entegra Cornerstone, Renegade IKON, Global Expedition Vehicles Pangea | Renegade RV construye un IKON, y Entegra Coach produce casas rodantes de calidad en masa.",
+      "inicio": "2026-12-26T09:36:00",
+      "fin": "2026-12-26T10:24:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Pioneros de Polonia",
+      "descripcion": "Esta serie documental sigue a un conjunto de personas que intenta sobrevivir un largo y duro año en las hermosas y salvajes montañas de Bieszczady. Siga esta historia de autosuficiencia y superación personal.",
+      "inicio": "2026-12-26T10:24:00",
+      "fin": "2026-12-26T11:12:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Mi casa en la montaña • Ocho en la montaña",
+      "descripcion": "Ocho en la montaña | Oney y Bobby acaban de casarse y necesitan un lugar grande para ellos y sus seis hijos ahora que sus familias viven bajo el mismo techo. Esta familia amante del aire libre busca una casa de troncos en Island Park, Idaho, en plenas montañas Rocosas.",
+      "inicio": "2026-12-26T11:12:00",
+      "fin": "2026-12-26T11:36:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
+    },
+    {
+      "titulo": "Tocinolandia • Deliciosas combinaciones",
+      "descripcion": "Deliciosas combinaciones | Todd viaja a Los Ángeles para probar una deliciosa carne a la pimienta, acompañada de tocino chisporroteante. También visita una casa de barbacoas para probar un pollo relleno Cajun envuelto en tocino ahumado.",
+      "inicio": "2026-12-26T11:36:00",
+      "fin": "2026-12-26T12:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0607_fallback.jpg"
     }
   ]

@@ -1,39 +1,102 @@
 {
   "actual": {
-    "titulo": "Cine y series",
-    "descripcion": "La información de este programa no se encuentra disponible.",
-    "inicio": "2026-12-24T09:00:00",
-    "fin": "2026-12-24T21:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0859_fallback.jpg"
+    "titulo": "Sadako",
+    "descripcion": "Mayu es una doctora que está al cuidado de una chica que padece amnesia, una joven que se encuentra bajo vigilancia policíaca y que despierta gran interés en las autoridades locales. La Policía está al pendiente de su evolución porque estuvo involucrada en un incendio que dejó 5 personas muertas, entre las que se encuentra su madre.",
+    "inicio": "2026-12-25T11:01:00",
+    "fin": "2026-12-25T13:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sadako.jpg"
   },
   "siguiente": {
-    "titulo": "Cine y series",
-    "descripcion": "La información de este programa no se encuentra disponible.",
-    "inicio": "2026-12-24T21:00:00",
-    "fin": "2026-12-25T09:00:00",
+    "titulo": "Mononoke Hospital",
+    "descripcion": "Un hospital maldito se convierte en una trampa mortal cuando entidades del folclore japonés emergen de las sombras para reclamar nuevas víctimas.",
+    "inicio": "2026-12-25T13:00:00",
+    "fin": "2026-12-25T15:00:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0859_fallback.jpg"
   },
   "lista": [
     {
-      "titulo": "Cine y series",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-24T09:00:00",
-      "fin": "2026-12-24T21:00:00",
+      "titulo": "Sadako",
+      "descripcion": "Mayu es una doctora que está al cuidado de una chica que padece amnesia, una joven que se encuentra bajo vigilancia policíaca y que despierta gran interés en las autoridades locales. La Policía está al pendiente de su evolución porque estuvo involucrada en un incendio que dejó 5 personas muertas, entre las que se encuentra su madre.",
+      "inicio": "2026-12-25T11:01:00",
+      "fin": "2026-12-25T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sadako.jpg"
+    },
+    {
+      "titulo": "Mononoke Hospital",
+      "descripcion": "Un hospital maldito se convierte en una trampa mortal cuando entidades del folclore japonés emergen de las sombras para reclamar nuevas víctimas.",
+      "inicio": "2026-12-25T13:00:00",
+      "fin": "2026-12-25T15:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0859_fallback.jpg"
     },
     {
-      "titulo": "Cine y series",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-24T21:00:00",
-      "fin": "2026-12-25T09:00:00",
+      "titulo": "A Bucket of Blood",
+      "descripcion": "Walter Paisley es un humilde camarero de un café bohemio, celoso del talento y la popularidad de sus clientes regulares. Pero cuando por accidente mata al gato de su casera y lo cubre de arcilla, este es tomado por un brillante escultor. Consumido por su ego de artista, las figuras empiezan a multiplicarse mientras la gente del lugar empieza a desaparecer.",
+      "inicio": "2026-12-25T15:00:00",
+      "fin": "2026-12-25T17:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/abucketofblood.jpg"
+    },
+    {
+      "titulo": "The Boss",
+      "descripcion": "La historia se desarrolla en Palermo y comienza con un brutal atentado con bomba en un cine que aniquila a los miembros de una familia mafiosa.",
+      "inicio": "2026-12-25T17:00:00",
+      "fin": "2026-12-25T19:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0859_fallback.jpg"
     },
     {
-      "titulo": "Cine y series",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-25T09:00:00",
+      "titulo": "The Shallows",
+      "descripcion": "Nancy es una joven que trata de superar la pérdida de su madre. Un día, practicando surf en una solitaria playa mexicana, queda atrapada en un islote a sólo cien metros de la costa. El problema es que un enorme tiburón blanco se interpone entre ella y la otra orilla. La supervivencia requiere de todo su ingenio, fortaleza y capacidad.",
+      "inicio": "2026-12-25T19:00:00",
       "fin": "2026-12-25T21:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/theshallows.jpg"
+    },
+    {
+      "titulo": "Night of the Living Dead",
+      "descripcion": "Siete desconocidos se refugian en una granja solitaria mientras una horda de muertos que recobraron vida por la influencia de una onda espacial radiactiva, emprenden un ataque despiadado y terminarán con todo aquel que encuentran a su paso. Remake del clásico de terror homónimo de 1968.",
+      "inicio": "2026-12-25T21:00:00",
+      "fin": "2026-12-25T23:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0859_fallback.jpg"
+    },
+    {
+      "titulo": "Santa Claus Conquers the Martians",
+      "descripcion": "Los marcianos llegan a la Tierra a secuestrar a Santa Claus porque no existe uno en Marte que pueda darles regalos a sus hijos. Entonces los terrícolas Billy y Betty emprenden una misión para salvar a Santa y devolverlo a la Tierra.",
+      "inicio": "2026-12-25T23:00:00",
+      "fin": "2026-12-26T01:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0859_fallback.jpg"
+    },
+    {
+      "titulo": "Christmas Evil",
+      "descripcion": "Un trabajador de una fábrica de juguetes mentalmente marcado en su niñez al saber que Santa Claus no es real, sufre de un ataque de nervios al ser menospreciado en el trabajo y comienza una matanza navideña.",
+      "inicio": "2026-12-26T01:00:00",
+      "fin": "2026-12-26T05:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0859_fallback.jpg"
+    },
+    {
+      "titulo": "Tetsuo: The Iron Man",
+      "descripcion": "Un extraño hombre conocido como 'el fetichista de metales' tiene la insana costumbre de clavarse trozos de metal en el cuerpo. Un buen día, sufre un accidente de coche y choca contra otro hombre que empezará a sufrir extraños síntomas en su propio cuerpo.",
+      "inicio": "2026-12-26T05:00:00",
+      "fin": "2026-12-26T06:59:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0859_fallback.jpg"
+    },
+    {
+      "titulo": "Chopping Mall",
+      "descripcion": "Ocho adolescentes quedan atrapados en un centro comercial, donde los robots guardianes, que empiezan a funcionar mal, les provocarán un peligro mortal.",
+      "inicio": "2026-12-26T06:59:00",
+      "fin": "2026-12-26T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/choppingmall.jpg"
+    },
+    {
+      "titulo": "The Perfume of the Lady in Black",
+      "descripcion": "Silvia es una científica que comienza a perder el contacto con la realidad al sufrir alucinaciones inquietantes donde su propio 'yo' infantil la manipula y la aísla.",
+      "inicio": "2026-12-26T09:00:00",
+      "fin": "2026-12-26T11:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0859_fallback.jpg"
+    },
+    {
+      "titulo": "Stake Land",
+      "descripcion": "Martin era un adolescente normal antes de que el país colapsara y cayera en un pozo sin fondo de desastre político y económico. Una epidemia vampírica ha arrasado lo que queda de los pueblos y ciudades abandonadas del país, y depende de Mister, un renegado cazador de vampiros, que Martin llegue a salvo a Canadá, el nuevo Edén del continente.",
+      "inicio": "2026-12-26T11:00:00",
+      "fin": "2026-12-26T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/stakeland.jpg"
     }
   ]
 }

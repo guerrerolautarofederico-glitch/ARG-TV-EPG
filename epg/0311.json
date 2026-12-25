@@ -1,67 +1,410 @@
 {
   "actual": {
-    "titulo": "Disney Junior",
-    "descripcion": "La información de este programa no se encuentra disponible.",
-    "inicio": "2026-12-24T12:00:00",
-    "fin": "2026-12-24T16:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/disneyjunior.jpg"
+    "titulo": "La casa de Mickey Mouse+ • The Twelve Pies of Christmas",
+    "descripcion": "The Twelve Pies of Christmas | Mickey y sus amigos deben viajar por la nieve para asistir a la fiesta de Minnie's Doce Pies of Christmas Eve.",
+    "inicio": "2026-12-25T11:31:00",
+    "fin": "2026-12-25T12:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lacasademickeymouse.jpg"
   },
   "siguiente": {
-    "titulo": "Disney Junior",
-    "descripcion": "La información de este programa no se encuentra disponible.",
-    "inicio": "2026-12-24T16:00:00",
-    "fin": "2026-12-24T20:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/disneyjunior.jpg"
+    "titulo": "Princesita Sofía: magia real • Caos mágico / Diplomacia Real",
+    "descripcion": "Caos mágico / Diplomacia Real | Camila quiere ser la aprendiz de Cedric, pero desata el caos con hechizos avanzados. A Sofía le toca hacer equipo con Zaria, la hermana de Zane, para una actividad de los tres castillos, pero no tienen nada en común.",
+    "inicio": "2026-12-25T12:00:00",
+    "fin": "2026-12-25T12:30:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/princesitasofiamagiareal.jpg"
   },
   "lista": [
     {
-      "titulo": "Disney Junior",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-24T12:00:00",
-      "fin": "2026-12-24T16:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/disneyjunior.jpg"
-    },
-    {
-      "titulo": "Disney Junior",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-24T16:00:00",
-      "fin": "2026-12-24T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/disneyjunior.jpg"
-    },
-    {
-      "titulo": "Disney Junior",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-24T20:00:00",
-      "fin": "2026-12-25T00:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/disneyjunior.jpg"
-    },
-    {
-      "titulo": "Disney Junior",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-25T00:00:00",
-      "fin": "2026-12-25T04:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/disneyjunior.jpg"
-    },
-    {
-      "titulo": "Disney Junior",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-25T04:00:00",
-      "fin": "2026-12-25T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/disneyjunior.jpg"
-    },
-    {
-      "titulo": "Disney Junior",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-25T08:00:00",
+      "titulo": "La casa de Mickey Mouse+ • The Twelve Pies of Christmas",
+      "descripcion": "The Twelve Pies of Christmas | Mickey y sus amigos deben viajar por la nieve para asistir a la fiesta de Minnie's Doce Pies of Christmas Eve.",
+      "inicio": "2026-12-25T11:31:00",
       "fin": "2026-12-25T12:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/disneyjunior.jpg"
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lacasademickeymouse.jpg"
     },
     {
-      "titulo": "Disney Junior",
-      "descripcion": "La información de este programa no se encuentra disponible.",
+      "titulo": "Princesita Sofía: magia real • Caos mágico / Diplomacia Real",
+      "descripcion": "Caos mágico / Diplomacia Real | Camila quiere ser la aprendiz de Cedric, pero desata el caos con hechizos avanzados. A Sofía le toca hacer equipo con Zaria, la hermana de Zane, para una actividad de los tres castillos, pero no tienen nada en común.",
       "inicio": "2026-12-25T12:00:00",
-      "fin": "2026-12-25T16:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/disneyjunior.jpg"
+      "fin": "2026-12-25T12:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/princesitasofiamagiareal.jpg"
+    },
+    {
+      "titulo": "La casa de Mickey Mouse+ • La estación de tren de Mickey",
+      "descripcion": "La estación de tren de Mickey | Los amigos abordan el Choo Choo y pasean recogiendo amigos para jugar en la nieve.",
+      "inicio": "2026-12-25T12:30:00",
+      "fin": "2026-12-25T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lacasademickeymouse.jpg"
+    },
+    {
+      "titulo": "Mickey salva la Navidad",
+      "descripcion": "Mickey y sus amigos planean festejar la Navidad perfecta en una cabaña. Sin embargo, debido a un accidente Pluto causa que Papa Noel pierda los juguetes que llevaba en el trineo. Ahora todos deberán viajar al Polo Norte para salvar las fiestas y encontrar el verdadero significado de estas fechas.",
+      "inicio": "2026-12-25T13:00:00",
+      "fin": "2026-12-25T13:25:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0311_fallback.jpg"
+    },
+    {
+      "titulo": "CoComelon Playdates with Sanrio Friends • Hoy ha llegado la primavera",
+      "descripcion": "Hoy ha llegado la primavera | JJ y Hello Kitty plantan flores. Kerropi y Benny las riegan demasiado, creando flores enormes",
+      "inicio": "2026-12-25T13:25:00",
+      "fin": "2026-12-25T13:31:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cocomelonplaydateswithsanriofriends.jpg"
+    },
+    {
+      "titulo": "Spidey y sus sorprendentes amigos • ¡Una navidad con Symbie! / ¡La aventura ártica de la Chica Ardilla",
+      "descripcion": "¡Una navidad con Symbie! / ¡La aventura ártica de la Chica Ardilla | Ghost Spider salva la Navidad, luego de que Symbie y su nuevo Candy-Cane Smile Balls, logren atrapar a todos y él les roba los regalos. / Squirrel Girl ayuda tanto a Team Spidey, como a Santa con las entregas. Sin embargo, Gobby y Rhino tienen otros planes.",
+      "inicio": "2026-12-25T13:31:00",
+      "fin": "2026-12-25T14:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0311_fallback.jpg"
+    },
+    {
+      "titulo": "Mickey Mouse Funhouse • Nochebuena en la Funhouse / Janucá en lo de Hilda",
+      "descripcion": "Nochebuena en la Funhouse / Janucá en lo de Hilda | En Nochebuena, Panchito y José les enseñan a Goofy y a sus amigos sobre la Nochebuena./ Los chicos quedan atrapados en una tormenta de nieve y aprenden cómo Hilda celebra Hanukkah.",
+      "inicio": "2026-12-25T14:00:00",
+      "fin": "2026-12-25T14:29:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mickeymousefunhouse.jpg"
+    },
+    {
+      "titulo": "Bluey • El balcón de Santa / Dos niñeros / Nadando en Navidad",
+      "descripcion": "El balcón de Santa / Dos niñeros / Nadando en Navidad | Es Nochebuena y papá y los niños se turnan para fingir ser Papá Noel./ Cuando el tío Rad y Frisky aparecen accidentalmente para cuidar a Bluey y Bingo la misma noche, tienen que trabajar juntos para hacer que Bluey se sienta mejor con respecto a los insultos de la niñera./ Los Heelers se reúnen para celebrar una Navidad australiana clásica. Bluey recibe un nuevo osito de peluche y se lo presenta a toda la familia.",
+      "inicio": "2026-12-25T14:29:00",
+      "fin": "2026-12-25T15:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bluey.jpg"
+    },
+    {
+      "titulo": "Iron Man y sus increíbles amigos • Una Iron-Navidad / ¡Hannukah con los Iron Friends",
+      "descripcion": "Una Iron-Navidad / ¡Hannukah con los Iron Friends | Iron Man, Iron Heart y Iron Hulk trabajan juntos con trajes de hierro para resolver problemas y proteger su ciudad a través de sus habilidades únicas.",
+      "inicio": "2026-12-25T15:00:00",
+      "fin": "2026-12-25T15:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ironmanysusincreiblesamigos.jpg"
+    },
+    {
+      "titulo": "La casa de Mickey Mouse+ • Pluto al rescate",
+      "descripcion": "Pluto al rescate | Donald y Goofy construyen un muñeco de nieve tan grande que deben ser rescatados por Pluto.",
+      "inicio": "2026-12-25T15:30:00",
+      "fin": "2026-12-25T15:57:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lacasademickeymouse.jpg"
+    },
+    {
+      "titulo": "Supergatitos • Navidad de ratones",
+      "descripcion": "Navidad de ratones | Cuando Cat Burglar roba regalos de Navidad de todo Kittydale, los SuperKitties deben recuperar los regalos robados y el castillo de Bitsy.",
+      "inicio": "2026-12-25T15:57:00",
+      "fin": "2026-12-25T16:24:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0311_fallback.jpg"
+    },
+    {
+      "titulo": "Cachorros a la obra • A Very Merry Christmas Tree / Mountain Dogs",
+      "descripcion": "A Very Merry Christmas Tree / Mountain Dogs | Cuando le piden a Pupstruction que construya un árbol de Navidad gigante, Bobby ve su oportunidad de finalmente estar en la 'Lista de buenos' de Santa. / Pupstruction rescata a los esquiadores atrapados en la montaña Pupcake.",
+      "inicio": "2026-12-25T16:24:00",
+      "fin": "2026-12-25T16:50:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cachorrosalaobra.jpg"
+    },
+    {
+      "titulo": "Disney Junior's Ariel • Querido Santa",
+      "descripcion": "Querido Santa | Cuando Flounder olvida enviar su carta de Navidad a Santa Mer-Claus, Ariel y sus amigos emprenden una aventura navideña para hacérsela llegar.",
+      "inicio": "2026-12-25T16:50:00",
+      "fin": "2026-12-25T17:03:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0311_fallback.jpg"
+    },
+    {
+      "titulo": "Doctora Juguetes • Cosa de caballeros / Un caso de espino - Pinchos",
+      "descripcion": "Cosa de caballeros / Un caso de espino - Pinchos | Cuando el caballero Kirby empieza a pegarse a todas las cosas, la doctora lo diagnostica y ayuda a darse un baño. / Cuando Boppy tiene una fuga, la doctora y sus amigos lo ayudan a vendarse y mostrarle cómo puede evitar que le pase otra vez.",
+      "inicio": "2026-12-25T17:03:00",
+      "fin": "2026-12-25T17:29:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/doctorajuguetes.jpg"
+    },
+    {
+      "titulo": "Doctora Juguetes • Un lagarto muy glotón / Doc da en la tecla",
+      "descripcion": "Un lagarto muy glotón / Doc da en la tecla | Cuando uno de los caimanes de Donny se atasca con demasiadas cañicas, la doctora lo diagnostica y le explica que necesita dejar de comer cuando está lleno./ La Doctora Juguetes arregla un xilófono con una tecla suelta.",
+      "inicio": "2026-12-25T17:29:00",
+      "fin": "2026-12-25T17:59:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/doctorajuguetes.jpg"
+    },
+    {
+      "titulo": "Zootopia",
+      "descripcion": "La moderna metrópoli mamífera de Zootopia es una ciudad absolutamente única, compuesta de barrios con diferentes hábitats como la lujosa Sahara Square y la gélida Tundratown. Es un crisol donde los animales de cada entorno conviven, un lugar donde no importa lo que seas, puedes ser cualquier cosa, desde un elefante enorme hasta la musaraña más diminuta. Pero cuando llega la optimista agente Judy Hopps descubre que ser la primera conejita de un cuerpo policial compuesto de seres duros y enormes no es nada fácil. Aún así, está decidida a demostrar su valía y se mete de cabeza en un caso, a pesar de que eso significa trabajar con Nick Wilde, un zorro parlanchín y estafador, para resolver el misterio.",
+      "inicio": "2026-12-25T17:59:00",
+      "fin": "2026-12-25T19:39:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/zootopia.jpg"
+    },
+    {
+      "titulo": "Mickey: mi pobre angelito",
+      "descripcion": "Los planes navideños de Mickey cambian cuando Minnie regala boletos para Ice Palace. Dejados atrás en la prisa, Mickey y Plutón defienden su hogar de un mapache y comadreja que contemplan su fiesta navideña, mientras Minnie vuelve a correr para reunirse con ellos.",
+      "inicio": "2026-12-25T19:39:00",
+      "fin": "2026-12-25T20:09:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0311_fallback.jpg"
+    },
+    {
+      "titulo": "Equipo de rescate • Decoración sobrecargada / La carrera navideña",
+      "descripcion": "Decoración sobrecargada / La carrera navideña | Sintiendo que Hannukah es subestimada en su ciudad natal, Bo intenta enfatizar la festividad agregando enormes adornos en su casa. / Bo participa en una carrera de trineos cuyo premio en juego es una elegante linterna navideña.",
+      "inicio": "2026-12-25T20:09:00",
+      "fin": "2026-12-25T20:36:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0311_fallback.jpg"
+    },
+    {
+      "titulo": "Mickey: mi pobre angelito",
+      "descripcion": "Los planes navideños de Mickey cambian cuando Minnie regala boletos para Ice Palace. Dejados atrás en la prisa, Mickey y Plutón defienden su hogar de un mapache y comadreja que contemplan su fiesta navideña, mientras Minnie vuelve a correr para reunirse con ellos.",
+      "inicio": "2026-12-25T20:36:00",
+      "fin": "2026-12-25T21:06:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0311_fallback.jpg"
+    },
+    {
+      "titulo": "Mickey: aventuras sobre ruedas • La más feliz de las Fiestas / La fiesta de las Ayudalegres",
+      "descripcion": "La más feliz de las Fiestas / La fiesta de las Ayudalegres | Durante el adorno de Hot Dog Hills, Palooza Chip y Dale compiten para ganar el adorno de estrella dorada para el árbol./ Los Happy Helpers confían en sus amigos para que los ayuden a preparar una fiesta de Navidad en su oficina.",
+      "inicio": "2026-12-25T21:06:00",
+      "fin": "2026-12-25T21:31:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mickeyaventurassobreruedas.jpg"
+    },
+    {
+      "titulo": "Spidey y sus sorprendentes amigos • Festividades detenidas / Feliz Navidad con Spidey",
+      "descripcion": "Festividades detenidas / Feliz Navidad con Spidey | Cuando todos los caminos a la ciudad están bloqueados en el Día de Acción de Gracias, el Equipo Spidey trabaja en conjunto para despejar el tráfico. / El equipo Spidey usa sus Glow Webs para salvar la Navidad después de que los malos intentan arruinarla para todos.",
+      "inicio": "2026-12-25T21:31:00",
+      "fin": "2026-12-25T21:58:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0311_fallback.jpg"
+    },
+    {
+      "titulo": "RoboGobo • Frostival de luces / Navidades saltarinas",
+      "descripcion": "Frostival de luces / Navidades saltarinas | Dax y Allie iluminan el camino para que una familia de patos pueda atravesar una tormenta invernal. / Robogobo corre contra el tiempo para devolver los regalos antes de la mañana de Navidad.",
+      "inicio": "2026-12-25T21:58:00",
+      "fin": "2026-12-25T22:26:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/robogobo.jpg"
+    },
+    {
+      "titulo": "PJ Masks: héroes en pijamas • La máquina espacial de Romeo / Newton y los ninjas",
+      "descripcion": "La máquina espacial de Romeo / Newton y los ninjas | Con la ayuda de los PJ Masks, Newton descubre que no es solo un 'cerebro'. / Después de su experiencia con Romeo, Newton ha renunciado a luchar contra los villanos.",
+      "inicio": "2026-12-25T22:26:00",
+      "fin": "2026-12-25T22:52:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pjmasksheroesenpijamas.jpg"
+    },
+    {
+      "titulo": "PJ Masks: héroes en pijamas • Gecko salva las fiestas",
+      "descripcion": "Gecko salva las fiestas | De día, Connor y Amaya patinaban sobre hielo disfrutando de la diversión, pero Greg se queja de que no sabe patinar y que nunca lo conseguirá. Se dieron cuenta de que todas las luces y adornos del árbol de Navidad se habían ido en la mañana de Nochebuena. Por la noche, Chica Luna estaba robando los regalos, para que no hubiera Navidad. Gekko debe aprender a montar la Luna Board de Luna Girl y salvar la Navidad.",
+      "inicio": "2026-12-25T22:52:00",
+      "fin": "2026-12-25T23:05:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pjmasksheroesenpijamas.jpg"
+    },
+    {
+      "titulo": "Princesita Sofía: magia real • Holiday at Charmswell (Part 1 & 2)",
+      "descripcion": "Holiday at Charmswell (Part 1 & 2) | Sofía y Aurora trabajan juntas cuando la malvada Maléfica llega a Charmswell durante las vacaciones festivas de Wassailia.",
+      "inicio": "2026-12-25T23:05:00",
+      "fin": "2026-12-25T23:31:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/princesitasofiamagiareal.jpg"
+    },
+    {
+      "titulo": "Mickey salva la Navidad",
+      "descripcion": "Mickey y sus amigos planean festejar la Navidad perfecta en una cabaña. Sin embargo, debido a un accidente Pluto causa que Papa Noel pierda los juguetes que llevaba en el trineo. Ahora todos deberán viajar al Polo Norte para salvar las fiestas y encontrar el verdadero significado de estas fechas.",
+      "inicio": "2026-12-25T23:31:00",
+      "fin": "2026-12-25T23:58:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0311_fallback.jpg"
+    },
+    {
+      "titulo": "Mickey: aventuras sobre ruedas • La más feliz de las Fiestas / La fiesta de las Ayudalegres",
+      "descripcion": "La más feliz de las Fiestas / La fiesta de las Ayudalegres | Durante el adorno de Hot Dog Hills, Palooza Chip y Dale compiten para ganar el adorno de estrella dorada para el árbol./ Los Happy Helpers confían en sus amigos para que los ayuden a preparar una fiesta de Navidad en su oficina.",
+      "inicio": "2026-12-25T23:58:00",
+      "fin": "2026-12-26T00:28:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mickeyaventurassobreruedas.jpg"
+    },
+    {
+      "titulo": "Supergatitos • La Casa Aterradora / La pelota de Pumpkin",
+      "descripcion": "La Casa Aterradora / La pelota de Pumpkin | Los gatitos se enfrentan a sus miedos y entran en la casa súper fantasmal. Cuando les roban la bola de calabaza, los supergatitos deben recuperarla a tiempo para la fiesta de Halloween.",
+      "inicio": "2026-12-26T00:28:00",
+      "fin": "2026-12-26T00:53:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0311_fallback.jpg"
+    },
+    {
+      "titulo": "La maravillosa pastelería de Alicia • Fergie cadete / Mira quién toca",
+      "descripcion": "Fergie cadete / Mira quién toca | Fergie tropieza durante el entrenamiento en el Campamento de Cartas de la Guardia, pero Alice lo ayuda a demostrar su valor. / Doorknob lleva a Alice a fiestas de té e intenta sin éxito unirse a las festividades.",
+      "inicio": "2026-12-26T00:53:00",
+      "fin": "2026-12-26T01:18:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lamaravillosapasteleriadealicia.jpg"
+    },
+    {
+      "titulo": "Disney Junior's Ariel: The Little Mermaid • Día del padre perfecto / Día de la tía",
+      "descripcion": "Día del padre perfecto / Día de la tía | Ariel lucha con una idea de regalo para el Día del Padre para Tritón/ Ariel y sus hermanas quieren celebrar un Día de Tantie muy especial haciendo cosas bonitas para Úrsula.",
+      "inicio": "2026-12-26T01:18:00",
+      "fin": "2026-12-26T01:44:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0311_fallback.jpg"
+    },
+    {
+      "titulo": "Doctora Juguetes • Cosa de caballeros / Un caso de espino - Pinchos",
+      "descripcion": "Cosa de caballeros / Un caso de espino - Pinchos | Cuando el caballero Kirby empieza a pegarse a todas las cosas, la doctora lo diagnostica y ayuda a darse un baño. / Cuando Boppy tiene una fuga, la doctora y sus amigos lo ayudan a vendarse y mostrarle cómo puede evitar que le pase otra vez.",
+      "inicio": "2026-12-26T01:44:00",
+      "fin": "2026-12-26T02:08:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/doctorajuguetes.jpg"
+    },
+    {
+      "titulo": "Doctora Juguetes • Un lagarto muy glotón / Doc da en la tecla",
+      "descripcion": "Un lagarto muy glotón / Doc da en la tecla | Cuando uno de los caimanes de Donny se atasca con demasiadas cañicas, la doctora lo diagnostica y le explica que necesita dejar de comer cuando está lleno./ La Doctora Juguetes arregla un xilófono con una tecla suelta.",
+      "inicio": "2026-12-26T02:08:00",
+      "fin": "2026-12-26T02:33:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/doctorajuguetes.jpg"
+    },
+    {
+      "titulo": "PJ Masks: héroes en pijamas • La montaña lobezna / El plan cristalino de Romeo",
+      "descripcion": "La montaña lobezna / El plan cristalino de Romeo | Los Lobeznos pelean por la Montaña Misteriosa con Ninja Nocturno. / Romeo roba el Cristal Lunar, pero los PJ Masks están seguros de que Luna Girl es la culpable.",
+      "inicio": "2026-12-26T02:33:00",
+      "fin": "2026-12-26T02:57:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pjmasksheroesenpijamas.jpg"
+    },
+    {
+      "titulo": "Aventuras de jóvenes Jedi • Atorados en el lodo / Pijamada en el depósito de chatarra",
+      "descripcion": "Atorados en el lodo / Pijamada en el depósito de chatarra | La serie sigue la historia de los jóvenes iniciados a medida que avanzan en aventuras y comienzan sus viajes para convertirse en caballeros jedi. En este episodio, los jóvenes Jedi y Nash viajan a Starlight Beacon para una visita guiada. En el camino, el grupo responde a una llamada de socorro de un grupo de piratas reformados liderados por Chigg. Marlaa está siendo perseguida por una entidad misteriosa que ella cree que es un Gloomling. Los jóvenes Jedi y Nash se quedan a dormir con Marlaa y su droide JG-1 para atrapar al Gloomling.",
+      "inicio": "2026-12-26T02:57:00",
+      "fin": "2026-12-26T03:22:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0311_fallback.jpg"
+    },
+    {
+      "titulo": "Spidey y sus sorprendentes amigos • Gat-ástrofe / Ritmo con un Stomp",
+      "descripcion": "Gat-ástrofe / Ritmo con un Stomp | Bootsie se pierde en el Cat Show y Doc Ock la convierte en una gatita monstruosa de gran tamaño. Durante el concierto, Doc Ock roba la batería y la usa para hipnotizar a toda la audiencia.",
+      "inicio": "2026-12-26T03:22:00",
+      "fin": "2026-12-26T03:46:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0311_fallback.jpg"
+    },
+    {
+      "titulo": "Iron Man y sus increíbles amigos • Maravillas de Wakanda / Thor y Loki en las carreras",
+      "descripcion": "Maravillas de Wakanda / Thor y Loki en las carreras | Tony y Scott ayudan a T'Challa, a montar una exhibición de vibranio en la Stark Expo, pero Ultrón decide robarselo. / Los amigos de Hierro y Thor, corren para recuperar unos autos de carrera a control remoto, que pertenecen a Loki.",
+      "inicio": "2026-12-26T03:46:00",
+      "fin": "2026-12-26T04:10:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ironmanysusincreiblesamigos.jpg"
+    },
+    {
+      "titulo": "Cachorros a la obra • El festival de música de Petsburg",
+      "descripcion": "El festival de música de Petsburg | El grupo de cachorros está emocionado de actuar en el Petsburg Bowl, pero el gran espectáculo casi se arruina cuando Bobby cree que no está invitado y se propone robar los instrumentos de todos.",
+      "inicio": "2026-12-26T04:10:00",
+      "fin": "2026-12-26T04:33:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cachorrosalaobra.jpg"
+    },
+    {
+      "titulo": "Princesita Sofía • Historia de dos equipos",
+      "descripcion": "Historia de dos equipos | Cuando el juego de deslumball enfrenta a la gente del pueblo con la de la realeza, Sofìa deberá decidir si juega para sus viejos amigos o para su nueva familia.",
+      "inicio": "2026-12-26T04:33:00",
+      "fin": "2026-12-26T04:57:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/princesitasofia.jpg"
+    },
+    {
+      "titulo": "Disney Junior's Ariel: The Little Mermaid • Día del padre perfecto / Día de la tía",
+      "descripcion": "Día del padre perfecto / Día de la tía | Ariel lucha con una idea de regalo para el Día del Padre para Tritón/ Ariel y sus hermanas quieren celebrar un Día de Tantie muy especial haciendo cosas bonitas para Úrsula.",
+      "inicio": "2026-12-26T04:57:00",
+      "fin": "2026-12-26T05:20:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0311_fallback.jpg"
+    },
+    {
+      "titulo": "La Guardia del León • La carrera a Tuliza",
+      "descripcion": "La carrera a Tuliza | Fuli se embarca en una misión para encontrar más Tuliza para ayudar a aliviar el dolor de cicatriz de Kion.",
+      "inicio": "2026-12-26T05:20:00",
+      "fin": "2026-12-26T05:43:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/laguardiadelleon.jpg"
+    },
+    {
+      "titulo": "Fancy Nancy Clancy • Las increíbles aventuras de Abi y Abue / Un, Deux, ¡Chachachá",
+      "descripcion": "Las increíbles aventuras de Abi y Abue / Un, Deux, ¡Chachachá | Nancy renueva el aprecio por sus abuelos cuando vienen de visita. / Nancy se asocia con su abuelo para participar en una competencia local de baile de salón.",
+      "inicio": "2026-12-26T05:43:00",
+      "fin": "2026-12-26T06:08:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0311_fallback.jpg"
+    },
+    {
+      "titulo": "Doctora Juguetes • Lleva a tu doctora al trabajo / La moto de viajero cero",
+      "descripcion": "Lleva a tu doctora al trabajo / La moto de viajero cero | Doc está encantada de pasar un día en la oficina de su mamá, donde conoce a una muñeca llamada Curly Q./ Star Blazer Zero sigue estrellándose.",
+      "inicio": "2026-12-26T06:08:00",
+      "fin": "2026-12-26T06:32:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/doctorajuguetes.jpg"
+    },
+    {
+      "titulo": "Vampirina • Siniestriween / La Frankenflor",
+      "descripcion": "Siniestriween / La Frankenflor | Vimpi y su familia invitan a sus amigos de Transilvania a celebrar su primer Halloween en Pensilvania. / Vimpi trata de revivir una flor para una feria de inventores.",
+      "inicio": "2026-12-26T06:32:00",
+      "fin": "2026-12-26T07:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/vampirina.jpg"
+    },
+    {
+      "titulo": "La casa de Mickey Mouse+ • Goofy, el niñero",
+      "descripcion": "Goofy, el niñero | Cuando la máquina del tiempo del profesor Von Drake convierte a Mickey, Minnie, Donald, Daisy y Pluto en bebés, Goofy deberá ayudar a cuidarlos con Clarabella.",
+      "inicio": "2026-12-26T07:00:00",
+      "fin": "2026-12-26T07:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lacasademickeymouse.jpg"
+    },
+    {
+      "titulo": "Supergatitos • A disfrutar / El zoom de Zsa-Zsa",
+      "descripcion": "A disfrutar / El zoom de Zsa-Zsa | Las pelotas de tenis vuelan por un parque en Kittydale. / Los secuaces de Zsa Zsa le roban un miniauto al maestro de Peanut.",
+      "inicio": "2026-12-26T07:30:00",
+      "fin": "2026-12-26T07:58:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0311_fallback.jpg"
+    },
+    {
+      "titulo": "¡Hola, AJ! • Jester-Rella",
+      "descripcion": "Jester-Rella | AJ y Marty deben encontrar a Jessie y devolverle su zapatilla perdida para poder acompañarla al baile.",
+      "inicio": "2026-12-26T07:58:00",
+      "fin": "2026-12-26T08:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/holaaj.jpg"
+    },
+    {
+      "titulo": "CoComelon Playdates with Sanrio Friends • Rema y busca bien",
+      "descripcion": "Rema y busca bien | El barco de Hello Kitty se aleja y JJ, Pita, Eddy y Emmy ayudan a recuperarlo.",
+      "inicio": "2026-12-26T08:15:00",
+      "fin": "2026-12-26T08:18:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cocomelonplaydateswithsanriofriends.jpg"
+    },
+    {
+      "titulo": "CoComelon Playdates with Sanrio Friends • Puedo hacerlo",
+      "descripcion": "Puedo hacerlo | JJ teme bajar en triciclo, pero sus amigos le ayudan a superar su miedo.",
+      "inicio": "2026-12-26T08:18:00",
+      "fin": "2026-12-26T08:22:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cocomelonplaydateswithsanriofriends.jpg"
+    },
+    {
+      "titulo": "CoComelon Playdates with Sanrio Friends • Lluvia, vete ya",
+      "descripcion": "Lluvia, vete ya | JJ y Hello Kitty pintan fuera, pero el agua se acerca a sus pinturas.",
+      "inicio": "2026-12-26T08:22:00",
+      "fin": "2026-12-26T08:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cocomelonplaydateswithsanriofriends.jpg"
+    },
+    {
+      "titulo": "Aventuras de jóvenes Jedi • Mejórate, Nubs / El gigante de chatarra",
+      "descripcion": "Mejórate, Nubs / El gigante de chatarra | Después de que Nubs se enferma antes de un próximo viaje escolar al Kublop Geyser, Brightstar y Solay se embarcan en una misión para adquirir hojas del árbol Yara, que tienen propiedades curativas. Por otro lado, Brightstar, Solay, Nubs, Durango y RJ-83 ayudan a Marlaa Jinara, traficante de chatarra de Chadra-Fan, a investigar una serie de robos en su depósito de chatarra.",
+      "inicio": "2026-12-26T08:30:00",
+      "fin": "2026-12-26T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0311_fallback.jpg"
+    },
+    {
+      "titulo": "Spidey y sus sorprendentes amigos • Fuera luces / El Hombre de Arena no quiere compartir",
+      "descripcion": "Fuera luces / El Hombre de Arena no quiere compartir | El equipo Spidey debe detener el intento de Electro y Green Goblin de mantener despiertos a los ciudadanos de Nueva York toda la noche con un faro sobrealimentado. / El día de playa del equipo Spidey se ve interrumpido por la necesidad de Sandman de demostrar que es el mejor construyendo castillos de arena.",
+      "inicio": "2026-12-26T09:00:00",
+      "fin": "2026-12-26T09:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0311_fallback.jpg"
+    },
+    {
+      "titulo": "Princesita Sofía: magia real • Una jinete sin problemas / El monstruo verde",
+      "descripcion": "Una jinete sin problemas / El monstruo verde | Sofía y su nuevo caballo volador, Superrayo, audicionan para el Derby Volador del Colegium Musicum. / En su afán por ser bueno con las pociones, Zane crea por accidente unos goma-monstruos verdes, pero se terminan descontrolando.",
+      "inicio": "2026-12-26T09:30:00",
+      "fin": "2026-12-26T10:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/princesitasofiamagiareal.jpg"
+    },
+    {
+      "titulo": "Bluey: compilaciones • Beacchhh",
+      "descripcion": "Beacchhh | Bingo y Bluey regresan a la playa, en una compilación de seis episodios distintos, sobre la costa. ¿Los conoces a todos?",
+      "inicio": "2026-12-26T10:00:00",
+      "fin": "2026-12-26T10:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/blueycompilaciones.jpg"
+    },
+    {
+      "titulo": "Doctora Juguetes • Buscando a Rebotón",
+      "descripcion": "Buscando a Rebotón | En el primer día de Stuffy como nuevo dueño de Squibbles, pero no está seguro de cómo cuidar a una mascota.",
+      "inicio": "2026-12-26T10:45:00",
+      "fin": "2026-12-26T10:59:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/doctorajuguetes.jpg"
+    },
+    {
+      "titulo": "Iron Man y sus increíbles amigos • Una Iron-Navidad / ¡Hannukah con los Iron Friends",
+      "descripcion": "Una Iron-Navidad / ¡Hannukah con los Iron Friends | Iron Man, Iron Heart y Iron Hulk trabajan juntos con trajes de hierro para resolver problemas y proteger su ciudad a través de sus habilidades únicas.",
+      "inicio": "2026-12-26T10:59:00",
+      "fin": "2026-12-26T11:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ironmanysusincreiblesamigos.jpg"
+    },
+    {
+      "titulo": "La casa de Mickey Mouse+ • El tren de melodías de Minnie",
+      "descripcion": "El tren de melodías de Minnie | El profesor Von Drake regala un vagón de calíope para el tren Choo-Choo de la casa club. Pronto, Minnie canta una canción y, junto a Mickey, ayudan a sus amigos a terminar las tareas para unirse.",
+      "inicio": "2026-12-26T11:30:00",
+      "fin": "2026-12-26T11:59:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lacasademickeymouse.jpg"
     }
   ]
 }

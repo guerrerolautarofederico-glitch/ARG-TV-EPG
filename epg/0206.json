@@ -1,796 +1,19 @@
 {
   "actual": {
-    "titulo": "Noticias",
-    "descripcion": "Un completo resumen de la actualidad internacional.",
-    "inicio": "2026-12-24T12:00:00",
-    "fin": "2026-12-24T12:15:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
+    "titulo": "Especial",
+    "descripcion": "Un espacio que acerca los especiales noticiosos de France 24 en un solo lugar.",
+    "inicio": "2026-12-25T11:45:00",
+    "fin": "2026-12-25T12:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especial.jpg"
   },
   "siguiente": {
-    "titulo": "En foco",
-    "descripcion": "Un reportaje sobre temas que a menudo están por fuera de las noticias.",
-    "inicio": "2026-12-24T12:15:00",
-    "fin": "2026-12-24T12:22:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enfoco.jpg"
+    "titulo": "Noticias",
+    "descripcion": "Un completo resumen de la actualidad internacional.",
+    "inicio": "2026-12-25T12:00:00",
+    "fin": "2026-12-25T12:15:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
   },
   "lista": [
-    {
-      "titulo": "Noticias",
-      "descripcion": "Un completo resumen de la actualidad internacional.",
-      "inicio": "2026-12-24T12:00:00",
-      "fin": "2026-12-24T12:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
-    },
-    {
-      "titulo": "En foco",
-      "descripcion": "Un reportaje sobre temas que a menudo están por fuera de las noticias.",
-      "inicio": "2026-12-24T12:15:00",
-      "fin": "2026-12-24T12:22:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enfoco.jpg"
-    },
-    {
-      "titulo": "El debate",
-      "descripcion": "El equipo periodístico y las personas invitadas analizan a fondo los temas más relevantes de la actualidad en América Latina y el mundo, en conversaciones dinámicas que aportan contexto, debate y perspectivas diversas.",
-      "inicio": "2026-12-24T12:22:00",
-      "fin": "2026-12-24T13:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/eldebate.jpg"
-    },
-    {
-      "titulo": "Noticias",
-      "descripcion": "Un completo resumen de la actualidad internacional.",
-      "inicio": "2026-12-24T13:00:00",
-      "fin": "2026-12-24T13:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
-    },
-    {
-      "titulo": "Reporteros",
-      "descripcion": "Reportajes de fondo, producidos por los periodistas de France 24 alrededor del mundo, que abordan en profundidad un tema o un hecho de actualidad.",
-      "inicio": "2026-12-24T13:15:00",
-      "fin": "2026-12-24T13:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/reporteros.jpg"
-    },
-    {
-      "titulo": "Noticias",
-      "descripcion": "Un completo resumen de la actualidad internacional.",
-      "inicio": "2026-12-24T13:30:00",
-      "fin": "2026-12-24T13:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
-    },
-    {
-      "titulo": "Especial",
-      "descripcion": "Un espacio que acerca los especiales noticiosos de France 24 en un solo lugar.",
-      "inicio": "2026-12-24T13:45:00",
-      "fin": "2026-12-24T14:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especial.jpg"
-    },
-    {
-      "titulo": "Noticias",
-      "descripcion": "Un completo resumen de la actualidad internacional.",
-      "inicio": "2026-12-24T14:00:00",
-      "fin": "2026-12-24T14:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
-    },
-    {
-      "titulo": "Especial",
-      "descripcion": "Un espacio que acerca los especiales noticiosos de France 24 en un solo lugar.",
-      "inicio": "2026-12-24T14:15:00",
-      "fin": "2026-12-24T14:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especial.jpg"
-    },
-    {
-      "titulo": "Noticias",
-      "descripcion": "Un completo resumen de la actualidad internacional.",
-      "inicio": "2026-12-24T14:30:00",
-      "fin": "2026-12-24T14:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
-    },
-    {
-      "titulo": "Boleto de vuelta",
-      "descripcion": "Los reporteros y corresponsales de France 24 vuelven a lugares que en el pasado estuvieron en primera plana de la actualidad, traumatizados por la guerra y los desastres naturales o industriales, para mostrar cómo viven hoy sus habitantes.",
-      "inicio": "2026-12-24T14:45:00",
-      "fin": "2026-12-24T15:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/boletodevuelta.jpg"
-    },
-    {
-      "titulo": "Noticias",
-      "descripcion": "Un completo resumen de la actualidad internacional.",
-      "inicio": "2026-12-24T15:00:00",
-      "fin": "2026-12-24T15:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
-    },
-    {
-      "titulo": "Francia en foco",
-      "descripcion": "Una mirada en profundidad a los acontecimientos políticos y sociales que marcan a Francia.",
-      "inicio": "2026-12-24T15:15:00",
-      "fin": "2026-12-24T15:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/franciaenfoco.jpg"
-    },
-    {
-      "titulo": "Noticias",
-      "descripcion": "Un completo resumen de la actualidad internacional.",
-      "inicio": "2026-12-24T15:30:00",
-      "fin": "2026-12-24T15:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
-    },
-    {
-      "titulo": "En foco",
-      "descripcion": "Un reportaje sobre temas que a menudo están por fuera de las noticias.",
-      "inicio": "2026-12-24T15:45:00",
-      "fin": "2026-12-24T15:53:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enfoco.jpg"
-    },
-    {
-      "titulo": "Ciencia y tecnología",
-      "descripcion": "Descubrimientos, protagonistas y el acelerado ritmo de nuevas tecnologías que día a día sorprenden al mundo, en una revista semanal hecha por los periodistas de France 24 en español.",
-      "inicio": "2026-12-24T15:53:00",
-      "fin": "2026-12-24T16:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cienciaytecnologia.jpg"
-    },
-    {
-      "titulo": "Noticias",
-      "descripcion": "Un completo resumen de la actualidad internacional.",
-      "inicio": "2026-12-24T16:00:00",
-      "fin": "2026-12-24T16:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
-    },
-    {
-      "titulo": "Así es Asia",
-      "descripcion": "Reportajes exclusivos, artículos y análisis de los eventos políticos y sociales de todo el continente asiático.",
-      "inicio": "2026-12-24T16:15:00",
-      "fin": "2026-12-24T16:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/asiesasia.jpg"
-    },
-    {
-      "titulo": "Noticias",
-      "descripcion": "Un completo resumen de la actualidad internacional.",
-      "inicio": "2026-12-24T16:30:00",
-      "fin": "2026-12-24T16:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
-    },
-    {
-      "titulo": "Ellas Hoy",
-      "descripcion": "El espacio para aquellas mujeres que son quienes impulsan el cambio en un mundo todavía muy dominado por los hombres. Una cita con iniciativas de mujeres y de hombres que luchan por sociedades con mayor igualdad de género. Con la conducción de Liliana Valencia, nos propone un debate sobre los problemas apremiantes que enfrentan las mujeres en América Latina.",
-      "inicio": "2026-12-24T16:45:00",
-      "fin": "2026-12-24T17:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ellashoy.jpg"
-    },
-    {
-      "titulo": "Noticias",
-      "descripcion": "Un completo resumen de la actualidad internacional.",
-      "inicio": "2026-12-24T17:00:00",
-      "fin": "2026-12-24T17:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
-    },
-    {
-      "titulo": "Especial",
-      "descripcion": "Un espacio que acerca los especiales noticiosos de France 24 en un solo lugar.",
-      "inicio": "2026-12-24T17:15:00",
-      "fin": "2026-12-24T17:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especial.jpg"
-    },
-    {
-      "titulo": "Noticias",
-      "descripcion": "Un completo resumen de la actualidad internacional.",
-      "inicio": "2026-12-24T17:30:00",
-      "fin": "2026-12-24T17:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
-    },
-    {
-      "titulo": "Especial",
-      "descripcion": "Un espacio que acerca los especiales noticiosos de France 24 en un solo lugar.",
-      "inicio": "2026-12-24T17:45:00",
-      "fin": "2026-12-24T18:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especial.jpg"
-    },
-    {
-      "titulo": "Noticias",
-      "descripcion": "Un completo resumen de la actualidad internacional.",
-      "inicio": "2026-12-24T18:00:00",
-      "fin": "2026-12-24T18:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
-    },
-    {
-      "titulo": "El Expreso de Oriente",
-      "descripcion": "Las últimas noticias políticas y sociales de Oriente Medio con informes de nuestros corresponsales.",
-      "inicio": "2026-12-24T18:15:00",
-      "fin": "2026-12-24T18:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elexpresodeoriente.jpg"
-    },
-    {
-      "titulo": "Noticias",
-      "descripcion": "Un completo resumen de la actualidad internacional.",
-      "inicio": "2026-12-24T18:30:00",
-      "fin": "2026-12-24T18:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
-    },
-    {
-      "titulo": "Especial",
-      "descripcion": "Un espacio que acerca los especiales noticiosos de France 24 en un solo lugar.",
-      "inicio": "2026-12-24T18:45:00",
-      "fin": "2026-12-24T19:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especial.jpg"
-    },
-    {
-      "titulo": "Noticias",
-      "descripcion": "Un completo resumen de la actualidad internacional.",
-      "inicio": "2026-12-24T19:00:00",
-      "fin": "2026-12-24T19:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
-    },
-    {
-      "titulo": "Carrusel de las artes",
-      "descripcion": "¿Cómo ven el mundo los artistas? Cada quince días encontramos cineastas, escritores, fotógrafos, músicos y asistimos a muestras y exposiciones para llevarle toda la vibrante actualidad cultural de París y de Francia.",
-      "inicio": "2026-12-24T19:15:00",
-      "fin": "2026-12-24T19:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/carruseldelasartes.jpg"
-    },
-    {
-      "titulo": "Noticias",
-      "descripcion": "Un completo resumen de la actualidad internacional.",
-      "inicio": "2026-12-24T19:30:00",
-      "fin": "2026-12-24T19:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
-    },
-    {
-      "titulo": "Medio Ambiente",
-      "descripcion": "Calentamiento global, especies en extinción, destrucción de bosques, contaminación: la Tierra es un planeta con muchas amenazas. Pero también lleno de ideas innovadoras y soluciones sostenibles.",
-      "inicio": "2026-12-24T19:45:00",
-      "fin": "2026-12-24T19:54:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/medioambiente.jpg"
-    },
-    {
-      "titulo": "En foco",
-      "descripcion": "Un reportaje sobre temas que a menudo están por fuera de las noticias.",
-      "inicio": "2026-12-24T19:54:00",
-      "fin": "2026-12-24T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enfoco.jpg"
-    },
-    {
-      "titulo": "Noticias",
-      "descripcion": "Un completo resumen de la actualidad internacional.",
-      "inicio": "2026-12-24T20:00:00",
-      "fin": "2026-12-24T20:10:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
-    },
-    {
-      "titulo": "Los observadores",
-      "descripcion": "Un programa colaborativo realizado a partir de videos, fotografías y testimonios enviados por testigos de primera mano, que se verifican en la redacción de France 24. Un programa emblemático por su dimensión humana y participativa.",
-      "inicio": "2026-12-24T20:10:00",
-      "fin": "2026-12-24T20:16:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/losobservadores.jpg"
-    },
-    {
-      "titulo": "Francia en foco",
-      "descripcion": "Una mirada en profundidad a los acontecimientos políticos y sociales que marcan a Francia.",
-      "inicio": "2026-12-24T20:16:00",
-      "fin": "2026-12-24T20:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/franciaenfoco.jpg"
-    },
-    {
-      "titulo": "Noticias",
-      "descripcion": "Un completo resumen de la actualidad internacional.",
-      "inicio": "2026-12-24T20:30:00",
-      "fin": "2026-12-24T20:40:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
-    },
-    {
-      "titulo": "En foco",
-      "descripcion": "Un reportaje sobre temas que a menudo están por fuera de las noticias.",
-      "inicio": "2026-12-24T20:40:00",
-      "fin": "2026-12-24T20:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enfoco.jpg"
-    },
-    {
-      "titulo": "Cultura",
-      "descripcion": "Prop Culture es una serie de antología que tiene una visión única de películas queridas a través de los accesorios y disfraces (ahora 'artefactos' modernos) que los hicieron únicos, desde los artesanos que los crearon, los actores que interactuaron con ellos y los coleccionistas / archivos quienes los poseen y los aprecian. El espectáculo será presentado por el historiador / coleccionista de cine Dan Lanigan. Entre las películas presentadas en los primeros ocho episodios se encuentran \"Pirates of the Caribbean: The Curse of the Black Pearl\", \"Mary Poppins\", \"The Muppet Movie,, \"Tron\" y \"Who Framed Roger Rabbit?\".",
-      "inicio": "2026-12-24T20:45:00",
-      "fin": "2026-12-24T21:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cultura.jpg"
-    },
-    {
-      "titulo": "Noticias",
-      "descripcion": "Un completo resumen de la actualidad internacional.",
-      "inicio": "2026-12-24T21:00:00",
-      "fin": "2026-12-24T21:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
-    },
-    {
-      "titulo": "Ciencia y tecnología",
-      "descripcion": "Descubrimientos, protagonistas y el acelerado ritmo de nuevas tecnologías que día a día sorprenden al mundo, en una revista semanal hecha por los periodistas de France 24 en español.",
-      "inicio": "2026-12-24T21:15:00",
-      "fin": "2026-12-24T21:22:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cienciaytecnologia.jpg"
-    },
-    {
-      "titulo": "El debate",
-      "descripcion": "El equipo periodístico y las personas invitadas analizan a fondo los temas más relevantes de la actualidad en América Latina y el mundo, en conversaciones dinámicas que aportan contexto, debate y perspectivas diversas.",
-      "inicio": "2026-12-24T21:22:00",
-      "fin": "2026-12-24T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/eldebate.jpg"
-    },
-    {
-      "titulo": "Noticias",
-      "descripcion": "Un completo resumen de la actualidad internacional.",
-      "inicio": "2026-12-24T22:00:00",
-      "fin": "2026-12-24T22:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
-    },
-    {
-      "titulo": "Especial",
-      "descripcion": "Un espacio que acerca los especiales noticiosos de France 24 en un solo lugar.",
-      "inicio": "2026-12-24T22:15:00",
-      "fin": "2026-12-24T22:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especial.jpg"
-    },
-    {
-      "titulo": "Noticias",
-      "descripcion": "Un completo resumen de la actualidad internacional.",
-      "inicio": "2026-12-24T22:30:00",
-      "fin": "2026-12-24T22:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
-    },
-    {
-      "titulo": "Especial",
-      "descripcion": "Un espacio que acerca los especiales noticiosos de France 24 en un solo lugar.",
-      "inicio": "2026-12-24T22:45:00",
-      "fin": "2026-12-24T23:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especial.jpg"
-    },
-    {
-      "titulo": "Noticias",
-      "descripcion": "Un completo resumen de la actualidad internacional.",
-      "inicio": "2026-12-24T23:00:00",
-      "fin": "2026-12-24T23:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
-    },
-    {
-      "titulo": "Especial",
-      "descripcion": "Un espacio que acerca los especiales noticiosos de France 24 en un solo lugar.",
-      "inicio": "2026-12-24T23:15:00",
-      "fin": "2026-12-24T23:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especial.jpg"
-    },
-    {
-      "titulo": "Noticias",
-      "descripcion": "Un completo resumen de la actualidad internacional.",
-      "inicio": "2026-12-24T23:30:00",
-      "fin": "2026-12-24T23:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
-    },
-    {
-      "titulo": "Escala en París",
-      "descripcion": "Una cita semanal con personalidades de las artes, la ciencia, la política y el deporte. Más que una escala, un puente entre París y América Latina.",
-      "inicio": "2026-12-24T23:45:00",
-      "fin": "2026-12-25T00:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/escalaenparis.jpg"
-    },
-    {
-      "titulo": "Noticias - Edición nocturna",
-      "descripcion": "Cobertura de las últimas noticias y la actualidad, con análisis y comentarios de nuestros expertos.",
-      "inicio": "2026-12-25T00:00:00",
-      "fin": "2026-12-25T00:10:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiasedicionnocturna.jpg"
-    },
-    {
-      "titulo": "Enlace",
-      "descripcion": "Una cita semanal con los temas más importantes de los países del continente americano, presentada por los principales corresponsales.",
-      "inicio": "2026-12-25T00:10:00",
-      "fin": "2026-12-25T00:16:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enlace.jpg"
-    },
-    {
-      "titulo": "El debate",
-      "descripcion": "El equipo periodístico y las personas invitadas analizan a fondo los temas más relevantes de la actualidad en América Latina y el mundo, en conversaciones dinámicas que aportan contexto, debate y perspectivas diversas.",
-      "inicio": "2026-12-25T00:16:00",
-      "fin": "2026-12-25T00:54:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/eldebate.jpg"
-    },
-    {
-      "titulo": "En foco",
-      "descripcion": "Un reportaje sobre temas que a menudo están por fuera de las noticias.",
-      "inicio": "2026-12-25T00:54:00",
-      "fin": "2026-12-25T01:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enfoco.jpg"
-    },
-    {
-      "titulo": "Noticias - Edición nocturna",
-      "descripcion": "Cobertura de las últimas noticias y la actualidad, con análisis y comentarios de nuestros expertos.",
-      "inicio": "2026-12-25T01:00:00",
-      "fin": "2026-12-25T01:10:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiasedicionnocturna.jpg"
-    },
-    {
-      "titulo": "Los observadores",
-      "descripcion": "Un programa colaborativo realizado a partir de videos, fotografías y testimonios enviados por testigos de primera mano, que se verifican en la redacción de France 24. Un programa emblemático por su dimensión humana y participativa.",
-      "inicio": "2026-12-25T01:10:00",
-      "fin": "2026-12-25T01:16:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/losobservadores.jpg"
-    },
-    {
-      "titulo": "Especial",
-      "descripcion": "Un espacio que acerca los especiales noticiosos de France 24 en un solo lugar.",
-      "inicio": "2026-12-25T01:16:00",
-      "fin": "2026-12-25T01:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especial.jpg"
-    },
-    {
-      "titulo": "Noticias - Edición nocturna",
-      "descripcion": "Cobertura de las últimas noticias y la actualidad, con análisis y comentarios de nuestros expertos.",
-      "inicio": "2026-12-25T01:30:00",
-      "fin": "2026-12-25T01:40:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiasedicionnocturna.jpg"
-    },
-    {
-      "titulo": "Boleto de vuelta",
-      "descripcion": "Los reporteros y corresponsales de France 24 vuelven a lugares que en el pasado estuvieron en primera plana de la actualidad, traumatizados por la guerra y los desastres naturales o industriales, para mostrar cómo viven hoy sus habitantes.",
-      "inicio": "2026-12-25T01:40:00",
-      "fin": "2026-12-25T02:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/boletodevuelta.jpg"
-    },
-    {
-      "titulo": "Noticias - Edición nocturna",
-      "descripcion": "Cobertura de las últimas noticias y la actualidad, con análisis y comentarios de nuestros expertos.",
-      "inicio": "2026-12-25T02:00:00",
-      "fin": "2026-12-25T02:10:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiasedicionnocturna.jpg"
-    },
-    {
-      "titulo": "Cultura",
-      "descripcion": "Prop Culture es una serie de antología que tiene una visión única de películas queridas a través de los accesorios y disfraces (ahora 'artefactos' modernos) que los hicieron únicos, desde los artesanos que los crearon, los actores que interactuaron con ellos y los coleccionistas / archivos quienes los poseen y los aprecian. El espectáculo será presentado por el historiador / coleccionista de cine Dan Lanigan. Entre las películas presentadas en los primeros ocho episodios se encuentran \"Pirates of the Caribbean: The Curse of the Black Pearl\", \"Mary Poppins\", \"The Muppet Movie,, \"Tron\" y \"Who Framed Roger Rabbit?\".",
-      "inicio": "2026-12-25T02:10:00",
-      "fin": "2026-12-25T02:23:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cultura.jpg"
-    },
-    {
-      "titulo": "En 5 minutos",
-      "descripcion": "En un mundo complejo y plagado de desinformación, En 5 minutos es una herramienta para entender a fondo y en pocas palabras los temas que forjan la actualidad mundial.",
-      "inicio": "2026-12-25T02:23:00",
-      "fin": "2026-12-25T02:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/en5minutos.jpg"
-    },
-    {
-      "titulo": "Noticias - Edición nocturna",
-      "descripcion": "Cobertura de las últimas noticias y la actualidad, con análisis y comentarios de nuestros expertos.",
-      "inicio": "2026-12-25T02:30:00",
-      "fin": "2026-12-25T02:40:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiasedicionnocturna.jpg"
-    },
-    {
-      "titulo": "Migrantes",
-      "descripcion": "Entrevistas a mexicanos que se mudaron a los Estados Unidos y los placeres de la cultura mexicana que extrañan.",
-      "inicio": "2026-12-25T02:40:00",
-      "fin": "2026-12-25T02:46:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/migrantes.jpg"
-    },
-    {
-      "titulo": "En foco",
-      "descripcion": "Un reportaje sobre temas que a menudo están por fuera de las noticias.",
-      "inicio": "2026-12-25T02:46:00",
-      "fin": "2026-12-25T02:53:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enfoco.jpg"
-    },
-    {
-      "titulo": "En 5 minutos",
-      "descripcion": "En un mundo complejo y plagado de desinformación, En 5 minutos es una herramienta para entender a fondo y en pocas palabras los temas que forjan la actualidad mundial.",
-      "inicio": "2026-12-25T02:53:00",
-      "fin": "2026-12-25T03:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/en5minutos.jpg"
-    },
-    {
-      "titulo": "Noticias - Edición nocturna",
-      "descripcion": "Cobertura de las últimas noticias y la actualidad, con análisis y comentarios de nuestros expertos.",
-      "inicio": "2026-12-25T03:00:00",
-      "fin": "2026-12-25T03:10:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiasedicionnocturna.jpg"
-    },
-    {
-      "titulo": "El debate",
-      "descripcion": "El equipo periodístico y las personas invitadas analizan a fondo los temas más relevantes de la actualidad en América Latina y el mundo, en conversaciones dinámicas que aportan contexto, debate y perspectivas diversas.",
-      "inicio": "2026-12-25T03:10:00",
-      "fin": "2026-12-25T03:46:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/eldebate.jpg"
-    },
-    {
-      "titulo": "El Expreso de Oriente",
-      "descripcion": "Las últimas noticias políticas y sociales de Oriente Medio con informes de nuestros corresponsales.",
-      "inicio": "2026-12-25T03:46:00",
-      "fin": "2026-12-25T04:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elexpresodeoriente.jpg"
-    },
-    {
-      "titulo": "Noticias - Edición nocturna",
-      "descripcion": "Cobertura de las últimas noticias y la actualidad, con análisis y comentarios de nuestros expertos.",
-      "inicio": "2026-12-25T04:00:00",
-      "fin": "2026-12-25T04:10:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiasedicionnocturna.jpg"
-    },
-    {
-      "titulo": "Ciencia y tecnología",
-      "descripcion": "Descubrimientos, protagonistas y el acelerado ritmo de nuevas tecnologías que día a día sorprenden al mundo, en una revista semanal hecha por los periodistas de France 24 en español.",
-      "inicio": "2026-12-25T04:10:00",
-      "fin": "2026-12-25T04:16:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cienciaytecnologia.jpg"
-    },
-    {
-      "titulo": "África 7 Dias",
-      "descripcion": "En este programa, presentado por Andrés Meza, la audiencia conocerá más sobre el desarrollo, costumbres y cultura del continente que cuenta con una extensión de 30.3 millones de kilómetros cuadrados.",
-      "inicio": "2026-12-25T04:16:00",
-      "fin": "2026-12-25T04:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/africa7dias.jpg"
-    },
-    {
-      "titulo": "Noticias - Edición nocturna",
-      "descripcion": "Cobertura de las últimas noticias y la actualidad, con análisis y comentarios de nuestros expertos.",
-      "inicio": "2026-12-25T04:30:00",
-      "fin": "2026-12-25T04:40:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiasedicionnocturna.jpg"
-    },
-    {
-      "titulo": "Medio Ambiente",
-      "descripcion": "Calentamiento global, especies en extinción, destrucción de bosques, contaminación: la Tierra es un planeta con muchas amenazas. Pero también lleno de ideas innovadoras y soluciones sostenibles.",
-      "inicio": "2026-12-25T04:40:00",
-      "fin": "2026-12-25T04:46:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/medioambiente.jpg"
-    },
-    {
-      "titulo": "Ellas Hoy",
-      "descripcion": "El espacio para aquellas mujeres que son quienes impulsan el cambio en un mundo todavía muy dominado por los hombres. Una cita con iniciativas de mujeres y de hombres que luchan por sociedades con mayor igualdad de género. Con la conducción de Liliana Valencia, nos propone un debate sobre los problemas apremiantes que enfrentan las mujeres en América Latina.",
-      "inicio": "2026-12-25T04:46:00",
-      "fin": "2026-12-25T05:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ellashoy.jpg"
-    },
-    {
-      "titulo": "Noticias - Edición nocturna",
-      "descripcion": "Cobertura de las últimas noticias y la actualidad, con análisis y comentarios de nuestros expertos.",
-      "inicio": "2026-12-25T05:00:00",
-      "fin": "2026-12-25T05:10:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiasedicionnocturna.jpg"
-    },
-    {
-      "titulo": "Especial",
-      "descripcion": "Un espacio que acerca los especiales noticiosos de France 24 en un solo lugar.",
-      "inicio": "2026-12-25T05:10:00",
-      "fin": "2026-12-25T05:23:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especial.jpg"
-    },
-    {
-      "titulo": "Enlace",
-      "descripcion": "Una cita semanal con los temas más importantes de los países del continente americano, presentada por los principales corresponsales.",
-      "inicio": "2026-12-25T05:23:00",
-      "fin": "2026-12-25T05:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enlace.jpg"
-    },
-    {
-      "titulo": "Noticias - Edición nocturna",
-      "descripcion": "Cobertura de las últimas noticias y la actualidad, con análisis y comentarios de nuestros expertos.",
-      "inicio": "2026-12-25T05:30:00",
-      "fin": "2026-12-25T05:40:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiasedicionnocturna.jpg"
-    },
-    {
-      "titulo": "Así es Asia",
-      "descripcion": "Reportajes exclusivos, artículos y análisis de los eventos políticos y sociales de todo el continente asiático.",
-      "inicio": "2026-12-25T05:40:00",
-      "fin": "2026-12-25T05:53:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/asiesasia.jpg"
-    },
-    {
-      "titulo": "En foco",
-      "descripcion": "Un reportaje sobre temas que a menudo están por fuera de las noticias.",
-      "inicio": "2026-12-25T05:53:00",
-      "fin": "2026-12-25T06:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enfoco.jpg"
-    },
-    {
-      "titulo": "Noticias - Edición nocturna",
-      "descripcion": "Cobertura de las últimas noticias y la actualidad, con análisis y comentarios de nuestros expertos.",
-      "inicio": "2026-12-25T06:00:00",
-      "fin": "2026-12-25T06:10:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiasedicionnocturna.jpg"
-    },
-    {
-      "titulo": "Escala en París",
-      "descripcion": "Una cita semanal con personalidades de las artes, la ciencia, la política y el deporte. Más que una escala, un puente entre París y América Latina.",
-      "inicio": "2026-12-25T06:10:00",
-      "fin": "2026-12-25T06:23:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/escalaenparis.jpg"
-    },
-    {
-      "titulo": "En foco",
-      "descripcion": "Un reportaje sobre temas que a menudo están por fuera de las noticias.",
-      "inicio": "2026-12-25T06:23:00",
-      "fin": "2026-12-25T06:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enfoco.jpg"
-    },
-    {
-      "titulo": "Noticias - Edición nocturna",
-      "descripcion": "Cobertura de las últimas noticias y la actualidad, con análisis y comentarios de nuestros expertos.",
-      "inicio": "2026-12-25T06:30:00",
-      "fin": "2026-12-25T06:40:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiasedicionnocturna.jpg"
-    },
-    {
-      "titulo": "Reporteros",
-      "descripcion": "Reportajes de fondo, producidos por los periodistas de France 24 alrededor del mundo, que abordan en profundidad un tema o un hecho de actualidad.",
-      "inicio": "2026-12-25T06:40:00",
-      "fin": "2026-12-25T06:53:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/reporteros.jpg"
-    },
-    {
-      "titulo": "En foco",
-      "descripcion": "Un reportaje sobre temas que a menudo están por fuera de las noticias.",
-      "inicio": "2026-12-25T06:53:00",
-      "fin": "2026-12-25T07:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enfoco.jpg"
-    },
-    {
-      "titulo": "Noticias - Edición nocturna",
-      "descripcion": "Cobertura de las últimas noticias y la actualidad, con análisis y comentarios de nuestros expertos.",
-      "inicio": "2026-12-25T07:00:00",
-      "fin": "2026-12-25T07:10:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiasedicionnocturna.jpg"
-    },
-    {
-      "titulo": "La entrevista",
-      "descripcion": "Una cita semanal con un personaje de América Latina o del mundo.",
-      "inicio": "2026-12-25T07:10:00",
-      "fin": "2026-12-25T07:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/laentrevista.jpg"
-    },
-    {
-      "titulo": "Noticias - Edición nocturna",
-      "descripcion": "Cobertura de las últimas noticias y la actualidad, con análisis y comentarios de nuestros expertos.",
-      "inicio": "2026-12-25T07:30:00",
-      "fin": "2026-12-25T07:40:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiasedicionnocturna.jpg"
-    },
-    {
-      "titulo": "África 7 Dias",
-      "descripcion": "En este programa, presentado por Andrés Meza, la audiencia conocerá más sobre el desarrollo, costumbres y cultura del continente que cuenta con una extensión de 30.3 millones de kilómetros cuadrados.",
-      "inicio": "2026-12-25T07:40:00",
-      "fin": "2026-12-25T07:53:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/africa7dias.jpg"
-    },
-    {
-      "titulo": "En 5 minutos",
-      "descripcion": "En un mundo complejo y plagado de desinformación, En 5 minutos es una herramienta para entender a fondo y en pocas palabras los temas que forjan la actualidad mundial.",
-      "inicio": "2026-12-25T07:53:00",
-      "fin": "2026-12-25T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/en5minutos.jpg"
-    },
-    {
-      "titulo": "Noticias - Edición matinal",
-      "descripcion": "Un resumen completo de las noticias internacionales, presentado en vivo desde la redacción. El espacio reúne los principales hechos del día e incluye análisis y contextos que ayudan al público a comprender lo que sucede en el escenario global.",
-      "inicio": "2026-12-25T08:00:00",
-      "fin": "2026-12-25T08:10:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiasedicionmatinal.jpg"
-    },
-    {
-      "titulo": "Especial",
-      "descripcion": "Un espacio que acerca los especiales noticiosos de France 24 en un solo lugar.",
-      "inicio": "2026-12-25T08:10:00",
-      "fin": "2026-12-25T08:24:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especial.jpg"
-    },
-    {
-      "titulo": "En foco",
-      "descripcion": "Un reportaje sobre temas que a menudo están por fuera de las noticias.",
-      "inicio": "2026-12-25T08:24:00",
-      "fin": "2026-12-25T08:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enfoco.jpg"
-    },
-    {
-      "titulo": "Noticias - Edición matinal",
-      "descripcion": "Un resumen completo de las noticias internacionales, presentado en vivo desde la redacción. El espacio reúne los principales hechos del día e incluye análisis y contextos que ayudan al público a comprender lo que sucede en el escenario global.",
-      "inicio": "2026-12-25T08:30:00",
-      "fin": "2026-12-25T08:40:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiasedicionmatinal.jpg"
-    },
-    {
-      "titulo": "Cultura",
-      "descripcion": "Prop Culture es una serie de antología que tiene una visión única de películas queridas a través de los accesorios y disfraces (ahora 'artefactos' modernos) que los hicieron únicos, desde los artesanos que los crearon, los actores que interactuaron con ellos y los coleccionistas / archivos quienes los poseen y los aprecian. El espectáculo será presentado por el historiador / coleccionista de cine Dan Lanigan. Entre las películas presentadas en los primeros ocho episodios se encuentran \"Pirates of the Caribbean: The Curse of the Black Pearl\", \"Mary Poppins\", \"The Muppet Movie,, \"Tron\" y \"Who Framed Roger Rabbit?\".",
-      "inicio": "2026-12-25T08:40:00",
-      "fin": "2026-12-25T08:53:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cultura.jpg"
-    },
-    {
-      "titulo": "En foco",
-      "descripcion": "Un reportaje sobre temas que a menudo están por fuera de las noticias.",
-      "inicio": "2026-12-25T08:53:00",
-      "fin": "2026-12-25T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enfoco.jpg"
-    },
-    {
-      "titulo": "Noticias",
-      "descripcion": "Un completo resumen de la actualidad internacional.",
-      "inicio": "2026-12-25T09:00:00",
-      "fin": "2026-12-25T09:10:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
-    },
-    {
-      "titulo": "Boleto de vuelta",
-      "descripcion": "Los reporteros y corresponsales de France 24 vuelven a lugares que en el pasado estuvieron en primera plana de la actualidad, traumatizados por la guerra y los desastres naturales o industriales, para mostrar cómo viven hoy sus habitantes.",
-      "inicio": "2026-12-25T09:10:00",
-      "fin": "2026-12-25T09:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/boletodevuelta.jpg"
-    },
-    {
-      "titulo": "Noticias",
-      "descripcion": "Un completo resumen de la actualidad internacional.",
-      "inicio": "2026-12-25T09:30:00",
-      "fin": "2026-12-25T09:40:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
-    },
-    {
-      "titulo": "Reporteros",
-      "descripcion": "Reportajes de fondo, producidos por los periodistas de France 24 alrededor del mundo, que abordan en profundidad un tema o un hecho de actualidad.",
-      "inicio": "2026-12-25T09:40:00",
-      "fin": "2026-12-25T09:54:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/reporteros.jpg"
-    },
-    {
-      "titulo": "En foco",
-      "descripcion": "Un reportaje sobre temas que a menudo están por fuera de las noticias.",
-      "inicio": "2026-12-25T09:54:00",
-      "fin": "2026-12-25T10:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enfoco.jpg"
-    },
-    {
-      "titulo": "Noticias",
-      "descripcion": "Un completo resumen de la actualidad internacional.",
-      "inicio": "2026-12-25T10:00:00",
-      "fin": "2026-12-25T10:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
-    },
-    {
-      "titulo": "Especial",
-      "descripcion": "Un espacio que acerca los especiales noticiosos de France 24 en un solo lugar.",
-      "inicio": "2026-12-25T10:15:00",
-      "fin": "2026-12-25T10:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especial.jpg"
-    },
-    {
-      "titulo": "Noticias",
-      "descripcion": "Un completo resumen de la actualidad internacional.",
-      "inicio": "2026-12-25T10:30:00",
-      "fin": "2026-12-25T10:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
-    },
-    {
-      "titulo": "Especial",
-      "descripcion": "Un espacio que acerca los especiales noticiosos de France 24 en un solo lugar.",
-      "inicio": "2026-12-25T10:45:00",
-      "fin": "2026-12-25T11:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especial.jpg"
-    },
-    {
-      "titulo": "Noticias",
-      "descripcion": "Un completo resumen de la actualidad internacional.",
-      "inicio": "2026-12-25T11:00:00",
-      "fin": "2026-12-25T11:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
-    },
-    {
-      "titulo": "Ciencia y tecnología",
-      "descripcion": "Descubrimientos, protagonistas y el acelerado ritmo de nuevas tecnologías que día a día sorprenden al mundo, en una revista semanal hecha por los periodistas de France 24 en español.",
-      "inicio": "2026-12-25T11:15:00",
-      "fin": "2026-12-25T11:24:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cienciaytecnologia.jpg"
-    },
-    {
-      "titulo": "En foco",
-      "descripcion": "Un reportaje sobre temas que a menudo están por fuera de las noticias.",
-      "inicio": "2026-12-25T11:24:00",
-      "fin": "2026-12-25T11:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enfoco.jpg"
-    },
-    {
-      "titulo": "Noticias",
-      "descripcion": "Un completo resumen de la actualidad internacional.",
-      "inicio": "2026-12-25T11:30:00",
-      "fin": "2026-12-25T11:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
-    },
     {
       "titulo": "Especial",
       "descripcion": "Un espacio que acerca los especiales noticiosos de France 24 en un solo lugar.",
@@ -804,6 +27,811 @@
       "inicio": "2026-12-25T12:00:00",
       "fin": "2026-12-25T12:15:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
+    },
+    {
+      "titulo": "En foco",
+      "descripcion": "Un reportaje sobre temas que a menudo están por fuera de las noticias.",
+      "inicio": "2026-12-25T12:15:00",
+      "fin": "2026-12-25T12:22:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enfoco.jpg"
+    },
+    {
+      "titulo": "El debate",
+      "descripcion": "El equipo periodístico y las personas invitadas analizan a fondo los temas más relevantes de la actualidad en América Latina y el mundo, en conversaciones dinámicas que aportan contexto, debate y perspectivas diversas.",
+      "inicio": "2026-12-25T12:22:00",
+      "fin": "2026-12-25T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/eldebate.jpg"
+    },
+    {
+      "titulo": "Noticias",
+      "descripcion": "Un completo resumen de la actualidad internacional.",
+      "inicio": "2026-12-25T13:00:00",
+      "fin": "2026-12-25T13:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
+    },
+    {
+      "titulo": "Reporteros",
+      "descripcion": "Un equipo de reporteros de France 24 aborda un tema en profundidad o analiza un hecho destacado de la actualidad.",
+      "inicio": "2026-12-25T13:15:00",
+      "fin": "2026-12-25T13:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/reporteros.jpg"
+    },
+    {
+      "titulo": "Noticias",
+      "descripcion": "Un completo resumen de la actualidad internacional.",
+      "inicio": "2026-12-25T13:30:00",
+      "fin": "2026-12-25T13:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
+    },
+    {
+      "titulo": "Escala en París",
+      "descripcion": "Una cita semanal con personalidades de las artes, la ciencia, la política y el deporte que viven en París o la visitan. Más que una escala, un puente entre París y América Latina.",
+      "inicio": "2026-12-25T13:45:00",
+      "fin": "2026-12-25T14:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/escalaenparis.jpg"
+    },
+    {
+      "titulo": "Noticias",
+      "descripcion": "Un completo resumen de la actualidad internacional.",
+      "inicio": "2026-12-25T14:00:00",
+      "fin": "2026-12-25T14:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
+    },
+    {
+      "titulo": "Especial",
+      "descripcion": "Un espacio que acerca los especiales noticiosos de France 24 en un solo lugar.",
+      "inicio": "2026-12-25T14:15:00",
+      "fin": "2026-12-25T14:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especial.jpg"
+    },
+    {
+      "titulo": "Noticias",
+      "descripcion": "Un completo resumen de la actualidad internacional.",
+      "inicio": "2026-12-25T14:30:00",
+      "fin": "2026-12-25T14:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
+    },
+    {
+      "titulo": "Boleto de vuelta",
+      "descripcion": "Los reporteros y corresponsales de France 24 vuelven a lugares que en el pasado estuvieron en primera plana de la actualidad, traumatizados por la guerra y los desastres naturales o industriales, para mostrar cómo viven hoy sus habitantes.",
+      "inicio": "2026-12-25T14:45:00",
+      "fin": "2026-12-25T15:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/boletodevuelta.jpg"
+    },
+    {
+      "titulo": "Noticias",
+      "descripcion": "Un completo resumen de la actualidad internacional.",
+      "inicio": "2026-12-25T15:00:00",
+      "fin": "2026-12-25T15:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
+    },
+    {
+      "titulo": "Francia en foco",
+      "descripcion": "Una mirada en profundidad a los acontecimientos políticos y sociales que marcan a Francia.",
+      "inicio": "2026-12-25T15:15:00",
+      "fin": "2026-12-25T15:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/franciaenfoco.jpg"
+    },
+    {
+      "titulo": "Noticias",
+      "descripcion": "Un completo resumen de la actualidad internacional.",
+      "inicio": "2026-12-25T15:30:00",
+      "fin": "2026-12-25T15:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
+    },
+    {
+      "titulo": "Cultura",
+      "descripcion": "¿Cómo nos relatan el mundo los cineastas, los novelistas, los artistas? France 24 sale al encuentro de una cultura comprometida con su época y te trae un segmento lleno de los colores de nuestra sociedad.",
+      "inicio": "2026-12-25T15:45:00",
+      "fin": "2026-12-25T16:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cultura.jpg"
+    },
+    {
+      "titulo": "Noticias",
+      "descripcion": "Un completo resumen de la actualidad internacional.",
+      "inicio": "2026-12-25T16:00:00",
+      "fin": "2026-12-25T16:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
+    },
+    {
+      "titulo": "Especial",
+      "descripcion": "Un espacio que acerca los especiales noticiosos de France 24 en un solo lugar.",
+      "inicio": "2026-12-25T16:15:00",
+      "fin": "2026-12-25T16:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especial.jpg"
+    },
+    {
+      "titulo": "Noticias",
+      "descripcion": "Un completo resumen de la actualidad internacional.",
+      "inicio": "2026-12-25T16:30:00",
+      "fin": "2026-12-25T16:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
+    },
+    {
+      "titulo": "Especial",
+      "descripcion": "Un espacio que acerca los especiales noticiosos de France 24 en un solo lugar.",
+      "inicio": "2026-12-25T16:45:00",
+      "fin": "2026-12-25T17:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especial.jpg"
+    },
+    {
+      "titulo": "Noticias",
+      "descripcion": "Un completo resumen de la actualidad internacional.",
+      "inicio": "2026-12-25T17:00:00",
+      "fin": "2026-12-25T17:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
+    },
+    {
+      "titulo": "Especial",
+      "descripcion": "Un espacio que acerca los especiales noticiosos de France 24 en un solo lugar.",
+      "inicio": "2026-12-25T17:15:00",
+      "fin": "2026-12-25T17:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especial.jpg"
+    },
+    {
+      "titulo": "Noticias",
+      "descripcion": "Un completo resumen de la actualidad internacional.",
+      "inicio": "2026-12-25T17:30:00",
+      "fin": "2026-12-25T17:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
+    },
+    {
+      "titulo": "Ellas Hoy",
+      "descripcion": "El espacio para aquellas mujeres que son quienes impulsan el cambio en un mundo todavía muy dominado por los hombres. Una cita con iniciativas de mujeres y de hombres que luchan por sociedades con mayor igualdad de género. Con la conducción de Liliana Valencia, nos propone un debate sobre los problemas apremiantes que enfrentan las mujeres en América Latina.",
+      "inicio": "2026-12-25T17:45:00",
+      "fin": "2026-12-25T18:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ellashoy.jpg"
+    },
+    {
+      "titulo": "Noticias",
+      "descripcion": "Un completo resumen de la actualidad internacional.",
+      "inicio": "2026-12-25T18:00:00",
+      "fin": "2026-12-25T18:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
+    },
+    {
+      "titulo": "Así es Asia",
+      "descripcion": "Reportajes exclusivos, artículos y análisis de los eventos políticos y sociales de todo el continente asiático.",
+      "inicio": "2026-12-25T18:15:00",
+      "fin": "2026-12-25T18:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/asiesasia.jpg"
+    },
+    {
+      "titulo": "Noticias",
+      "descripcion": "Un completo resumen de la actualidad internacional.",
+      "inicio": "2026-12-25T18:30:00",
+      "fin": "2026-12-25T18:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
+    },
+    {
+      "titulo": "África 7 Dias",
+      "descripcion": "En este programa, presentado por Andrés Meza, la audiencia conocerá más sobre el desarrollo, costumbres y cultura del continente que cuenta con una extensión de 30.3 millones de kilómetros cuadrados.",
+      "inicio": "2026-12-25T18:45:00",
+      "fin": "2026-12-25T19:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/africa7dias.jpg"
+    },
+    {
+      "titulo": "Noticias",
+      "descripcion": "Un completo resumen de la actualidad internacional.",
+      "inicio": "2026-12-25T19:00:00",
+      "fin": "2026-12-25T19:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
+    },
+    {
+      "titulo": "Migrantes",
+      "descripcion": "Un programa dedicado a las tribulaciones (y también los logros y las alegrías) de millones de personas que, en América Latina y en el mundo, dejan sus países en busca de una vida mejor.",
+      "inicio": "2026-12-25T19:15:00",
+      "fin": "2026-12-25T19:23:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/migrantes.jpg"
+    },
+    {
+      "titulo": "En 5 minutos",
+      "descripcion": "En un mundo complejo y plagado de desinformación, En 5 minutos es una herramienta para entender a fondo y en pocas palabras los temas que forjan la actualidad mundial.",
+      "inicio": "2026-12-25T19:23:00",
+      "fin": "2026-12-25T19:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/en5minutos.jpg"
+    },
+    {
+      "titulo": "Noticias",
+      "descripcion": "Un completo resumen de la actualidad internacional.",
+      "inicio": "2026-12-25T19:30:00",
+      "fin": "2026-12-25T19:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
+    },
+    {
+      "titulo": "Ciencia y tecnología",
+      "descripcion": "Descubrimientos, protagonistas y el acelerado ritmo de nuevas tecnologías que día a día sorprenden al mundo, en una revista semanal hecha por los periodistas de France 24 en español.",
+      "inicio": "2026-12-25T19:45:00",
+      "fin": "2026-12-25T19:54:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cienciaytecnologia.jpg"
+    },
+    {
+      "titulo": "En foco",
+      "descripcion": "Un reportaje sobre temas que a menudo están por fuera de las noticias.",
+      "inicio": "2026-12-25T19:54:00",
+      "fin": "2026-12-25T20:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enfoco.jpg"
+    },
+    {
+      "titulo": "Noticias",
+      "descripcion": "Un completo resumen de la actualidad internacional.",
+      "inicio": "2026-12-25T20:00:00",
+      "fin": "2026-12-25T20:10:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
+    },
+    {
+      "titulo": "La entrevista",
+      "descripcion": "Andrés Lafuente, después de varios fracasos, se enfrenta a su gran oportunidad: un puesto de responsable financiero de una multinacional. Ana Peláez, una reclutadora despiadada, plantea a Lafuente cinco pruebas. Cada uno de los ejercicios rompen y vulneran las premisas de una entrevista convencional, sometiendo a Andrés a un vía crucis continuado y humillante. Finalmente, Ana desafía a Andrés con una prueba donde nada es lo que parece.",
+      "inicio": "2026-12-25T20:10:00",
+      "fin": "2026-12-25T20:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/laentrevista.jpg"
+    },
+    {
+      "titulo": "Noticias",
+      "descripcion": "Un completo resumen de la actualidad internacional.",
+      "inicio": "2026-12-25T20:30:00",
+      "fin": "2026-12-25T20:40:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
+    },
+    {
+      "titulo": "En foco",
+      "descripcion": "Un reportaje sobre temas que a menudo están por fuera de las noticias.",
+      "inicio": "2026-12-25T20:40:00",
+      "fin": "2026-12-25T20:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enfoco.jpg"
+    },
+    {
+      "titulo": "Des-informando",
+      "descripcion": "Un programa dedicado a la verificación de hechos en medio del mar de desinformación presente en las redes sociales.",
+      "inicio": "2026-12-25T20:45:00",
+      "fin": "2026-12-25T20:51:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/desinformando.jpg"
+    },
+    {
+      "titulo": "Enlace",
+      "descripcion": "Magazine informativo de France 24 con la actualidad informativa europea y del resto del mundo.",
+      "inicio": "2026-12-25T20:51:00",
+      "fin": "2026-12-25T21:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enlace.jpg"
+    },
+    {
+      "titulo": "Noticias",
+      "descripcion": "Un completo resumen de la actualidad internacional.",
+      "inicio": "2026-12-25T21:00:00",
+      "fin": "2026-12-25T21:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
+    },
+    {
+      "titulo": "En foco",
+      "descripcion": "Un reportaje sobre temas que a menudo están por fuera de las noticias.",
+      "inicio": "2026-12-25T21:15:00",
+      "fin": "2026-12-25T21:22:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enfoco.jpg"
+    },
+    {
+      "titulo": "El debate",
+      "descripcion": "El equipo periodístico y las personas invitadas analizan a fondo los temas más relevantes de la actualidad en América Latina y el mundo, en conversaciones dinámicas que aportan contexto, debate y perspectivas diversas.",
+      "inicio": "2026-12-25T21:22:00",
+      "fin": "2026-12-25T22:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/eldebate.jpg"
+    },
+    {
+      "titulo": "Noticias",
+      "descripcion": "Un completo resumen de la actualidad internacional.",
+      "inicio": "2026-12-25T22:00:00",
+      "fin": "2026-12-25T22:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
+    },
+    {
+      "titulo": "Economía",
+      "descripcion": "Una mirada europea al mundo de la economía y los negocios. Hechos, análisis y las historias reales desde las principales plazas financieras, los mercados clave y las empresas líderes..",
+      "inicio": "2026-12-25T22:15:00",
+      "fin": "2026-12-25T22:21:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/economia.jpg"
+    },
+    {
+      "titulo": "En foco",
+      "descripcion": "Un reportaje sobre temas que a menudo están por fuera de las noticias.",
+      "inicio": "2026-12-25T22:21:00",
+      "fin": "2026-12-25T22:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enfoco.jpg"
+    },
+    {
+      "titulo": "Noticias",
+      "descripcion": "Un completo resumen de la actualidad internacional.",
+      "inicio": "2026-12-25T22:30:00",
+      "fin": "2026-12-25T22:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
+    },
+    {
+      "titulo": "Especial",
+      "descripcion": "Un espacio que acerca los especiales noticiosos de France 24 en un solo lugar.",
+      "inicio": "2026-12-25T22:45:00",
+      "fin": "2026-12-25T23:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especial.jpg"
+    },
+    {
+      "titulo": "Noticias",
+      "descripcion": "Un completo resumen de la actualidad internacional.",
+      "inicio": "2026-12-25T23:00:00",
+      "fin": "2026-12-25T23:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
+    },
+    {
+      "titulo": "En foco",
+      "descripcion": "Un reportaje sobre temas que a menudo están por fuera de las noticias.",
+      "inicio": "2026-12-25T23:15:00",
+      "fin": "2026-12-25T23:20:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enfoco.jpg"
+    },
+    {
+      "titulo": "En primera plana",
+      "descripcion": "Cada semana, analistas y corresponsales de la prensa extranjera basados en París comentan lo más candente de la actualidad. Una mirada aguda desde la Ciudad Luz.",
+      "inicio": "2026-12-25T23:20:00",
+      "fin": "2026-12-25T23:50:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enprimeraplana.jpg"
+    },
+    {
+      "titulo": "Enlace",
+      "descripcion": "Magazine informativo de France 24 con la actualidad informativa europea y del resto del mundo.",
+      "inicio": "2026-12-25T23:50:00",
+      "fin": "2026-12-26T00:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enlace.jpg"
+    },
+    {
+      "titulo": "Noticias - Edición nocturna",
+      "descripcion": "Cobertura de las últimas noticias y la actualidad, con análisis y comentarios de nuestros expertos.",
+      "inicio": "2026-12-26T00:00:00",
+      "fin": "2026-12-26T00:10:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiasedicionnocturna.jpg"
+    },
+    {
+      "titulo": "En foco",
+      "descripcion": "Un reportaje sobre temas que a menudo están por fuera de las noticias.",
+      "inicio": "2026-12-26T00:10:00",
+      "fin": "2026-12-26T00:16:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enfoco.jpg"
+    },
+    {
+      "titulo": "El debate",
+      "descripcion": "El equipo periodístico y las personas invitadas analizan a fondo los temas más relevantes de la actualidad en América Latina y el mundo, en conversaciones dinámicas que aportan contexto, debate y perspectivas diversas.",
+      "inicio": "2026-12-26T00:16:00",
+      "fin": "2026-12-26T00:54:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/eldebate.jpg"
+    },
+    {
+      "titulo": "En foco",
+      "descripcion": "Un reportaje sobre temas que a menudo están por fuera de las noticias.",
+      "inicio": "2026-12-26T00:54:00",
+      "fin": "2026-12-26T01:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enfoco.jpg"
+    },
+    {
+      "titulo": "Noticias - Edición nocturna",
+      "descripcion": "Cobertura de las últimas noticias y la actualidad, con análisis y comentarios de nuestros expertos.",
+      "inicio": "2026-12-26T01:00:00",
+      "fin": "2026-12-26T01:10:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiasedicionnocturna.jpg"
+    },
+    {
+      "titulo": "Migrantes",
+      "descripcion": "Un programa dedicado a las tribulaciones (y también los logros y las alegrías) de millones de personas que, en América Latina y en el mundo, dejan sus países en busca de una vida mejor.",
+      "inicio": "2026-12-26T01:10:00",
+      "fin": "2026-12-26T01:16:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/migrantes.jpg"
+    },
+    {
+      "titulo": "El Expreso de Oriente",
+      "descripcion": "Las últimas noticias políticas y sociales de Oriente Medio con informes de nuestros corresponsales.",
+      "inicio": "2026-12-26T01:16:00",
+      "fin": "2026-12-26T01:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elexpresodeoriente.jpg"
+    },
+    {
+      "titulo": "Noticias - Edición nocturna",
+      "descripcion": "Cobertura de las últimas noticias y la actualidad, con análisis y comentarios de nuestros expertos.",
+      "inicio": "2026-12-26T01:30:00",
+      "fin": "2026-12-26T01:40:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiasedicionnocturna.jpg"
+    },
+    {
+      "titulo": "Especial",
+      "descripcion": "Un espacio que acerca los especiales noticiosos de France 24 en un solo lugar.",
+      "inicio": "2026-12-26T01:40:00",
+      "fin": "2026-12-26T01:53:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especial.jpg"
+    },
+    {
+      "titulo": "Enlace",
+      "descripcion": "Magazine informativo de France 24 con la actualidad informativa europea y del resto del mundo.",
+      "inicio": "2026-12-26T01:53:00",
+      "fin": "2026-12-26T02:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enlace.jpg"
+    },
+    {
+      "titulo": "Noticias - Edición nocturna",
+      "descripcion": "Cobertura de las últimas noticias y la actualidad, con análisis y comentarios de nuestros expertos.",
+      "inicio": "2026-12-26T02:00:00",
+      "fin": "2026-12-26T02:10:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiasedicionnocturna.jpg"
+    },
+    {
+      "titulo": "Des-informando",
+      "descripcion": "Un programa dedicado a la verificación de hechos en medio del mar de desinformación presente en las redes sociales.",
+      "inicio": "2026-12-26T02:10:00",
+      "fin": "2026-12-26T02:16:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/desinformando.jpg"
+    },
+    {
+      "titulo": "Así es Asia",
+      "descripcion": "Reportajes exclusivos, artículos y análisis de los eventos políticos y sociales de todo el continente asiático.",
+      "inicio": "2026-12-26T02:16:00",
+      "fin": "2026-12-26T02:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/asiesasia.jpg"
+    },
+    {
+      "titulo": "Noticias - Edición nocturna",
+      "descripcion": "Cobertura de las últimas noticias y la actualidad, con análisis y comentarios de nuestros expertos.",
+      "inicio": "2026-12-26T02:30:00",
+      "fin": "2026-12-26T02:40:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiasedicionnocturna.jpg"
+    },
+    {
+      "titulo": "Reporteros",
+      "descripcion": "Un equipo de reporteros de France 24 aborda un tema en profundidad o analiza un hecho destacado de la actualidad.",
+      "inicio": "2026-12-26T02:40:00",
+      "fin": "2026-12-26T02:53:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/reporteros.jpg"
+    },
+    {
+      "titulo": "Historia",
+      "descripcion": "France 24 analiza las fechas más significativas de la historia de América Latina y del resto del mundo, poniéndolas en perspectiva con la actualidad.",
+      "inicio": "2026-12-26T02:53:00",
+      "fin": "2026-12-26T03:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/historia.jpg"
+    },
+    {
+      "titulo": "Noticias - Edición nocturna",
+      "descripcion": "Cobertura de las últimas noticias y la actualidad, con análisis y comentarios de nuestros expertos.",
+      "inicio": "2026-12-26T03:00:00",
+      "fin": "2026-12-26T03:10:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiasedicionnocturna.jpg"
+    },
+    {
+      "titulo": "El debate",
+      "descripcion": "El equipo periodístico y las personas invitadas analizan a fondo los temas más relevantes de la actualidad en América Latina y el mundo, en conversaciones dinámicas que aportan contexto, debate y perspectivas diversas.",
+      "inicio": "2026-12-26T03:10:00",
+      "fin": "2026-12-26T03:46:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/eldebate.jpg"
+    },
+    {
+      "titulo": "Cultura",
+      "descripcion": "¿Cómo nos relatan el mundo los cineastas, los novelistas, los artistas? France 24 sale al encuentro de una cultura comprometida con su época y te trae un segmento lleno de los colores de nuestra sociedad.",
+      "inicio": "2026-12-26T03:46:00",
+      "fin": "2026-12-26T04:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cultura.jpg"
+    },
+    {
+      "titulo": "Noticias - Edición nocturna",
+      "descripcion": "Cobertura de las últimas noticias y la actualidad, con análisis y comentarios de nuestros expertos.",
+      "inicio": "2026-12-26T04:00:00",
+      "fin": "2026-12-26T04:10:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiasedicionnocturna.jpg"
+    },
+    {
+      "titulo": "En 5 minutos",
+      "descripcion": "En un mundo complejo y plagado de desinformación, En 5 minutos es una herramienta para entender a fondo y en pocas palabras los temas que forjan la actualidad mundial.",
+      "inicio": "2026-12-26T04:10:00",
+      "fin": "2026-12-26T04:16:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/en5minutos.jpg"
+    },
+    {
+      "titulo": "Carrusel de las artes",
+      "descripcion": "¿Cómo ven el mundo los artistas? Cada quince días encontramos cineastas, escritores, fotógrafos, músicos y asistimos a muestras y exposiciones para llevarle toda la vibrante actualidad cultural de París y de Francia.",
+      "inicio": "2026-12-26T04:16:00",
+      "fin": "2026-12-26T04:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/carruseldelasartes.jpg"
+    },
+    {
+      "titulo": "Noticias - Edición nocturna",
+      "descripcion": "Cobertura de las últimas noticias y la actualidad, con análisis y comentarios de nuestros expertos.",
+      "inicio": "2026-12-26T04:30:00",
+      "fin": "2026-12-26T04:40:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiasedicionnocturna.jpg"
+    },
+    {
+      "titulo": "Ciencia y tecnología",
+      "descripcion": "Descubrimientos, protagonistas y el acelerado ritmo de nuevas tecnologías que día a día sorprenden al mundo, en una revista semanal hecha por los periodistas de France 24 en español.",
+      "inicio": "2026-12-26T04:40:00",
+      "fin": "2026-12-26T04:46:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cienciaytecnologia.jpg"
+    },
+    {
+      "titulo": "África 7 Dias",
+      "descripcion": "En este programa, presentado por Andrés Meza, la audiencia conocerá más sobre el desarrollo, costumbres y cultura del continente que cuenta con una extensión de 30.3 millones de kilómetros cuadrados.",
+      "inicio": "2026-12-26T04:46:00",
+      "fin": "2026-12-26T05:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/africa7dias.jpg"
+    },
+    {
+      "titulo": "Noticias - Edición nocturna",
+      "descripcion": "Cobertura de las últimas noticias y la actualidad, con análisis y comentarios de nuestros expertos.",
+      "inicio": "2026-12-26T05:00:00",
+      "fin": "2026-12-26T05:10:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiasedicionnocturna.jpg"
+    },
+    {
+      "titulo": "Escala en París",
+      "descripcion": "Una cita semanal con personalidades de las artes, la ciencia, la política y el deporte que viven en París o la visitan. Más que una escala, un puente entre París y América Latina.",
+      "inicio": "2026-12-26T05:10:00",
+      "fin": "2026-12-26T05:23:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/escalaenparis.jpg"
+    },
+    {
+      "titulo": "Ciencia y tecnología",
+      "descripcion": "Descubrimientos, protagonistas y el acelerado ritmo de nuevas tecnologías que día a día sorprenden al mundo, en una revista semanal hecha por los periodistas de France 24 en español.",
+      "inicio": "2026-12-26T05:23:00",
+      "fin": "2026-12-26T05:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cienciaytecnologia.jpg"
+    },
+    {
+      "titulo": "Noticias - Edición nocturna",
+      "descripcion": "Cobertura de las últimas noticias y la actualidad, con análisis y comentarios de nuestros expertos.",
+      "inicio": "2026-12-26T05:30:00",
+      "fin": "2026-12-26T05:40:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiasedicionnocturna.jpg"
+    },
+    {
+      "titulo": "Especial",
+      "descripcion": "Un espacio que acerca los especiales noticiosos de France 24 en un solo lugar.",
+      "inicio": "2026-12-26T05:40:00",
+      "fin": "2026-12-26T05:53:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especial.jpg"
+    },
+    {
+      "titulo": "Enlace",
+      "descripcion": "Magazine informativo de France 24 con la actualidad informativa europea y del resto del mundo.",
+      "inicio": "2026-12-26T05:53:00",
+      "fin": "2026-12-26T06:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enlace.jpg"
+    },
+    {
+      "titulo": "Noticias - Edición nocturna",
+      "descripcion": "Cobertura de las últimas noticias y la actualidad, con análisis y comentarios de nuestros expertos.",
+      "inicio": "2026-12-26T06:00:00",
+      "fin": "2026-12-26T06:10:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiasedicionnocturna.jpg"
+    },
+    {
+      "titulo": "El Expreso de Oriente",
+      "descripcion": "Las últimas noticias políticas y sociales de Oriente Medio con informes de nuestros corresponsales.",
+      "inicio": "2026-12-26T06:10:00",
+      "fin": "2026-12-26T06:23:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elexpresodeoriente.jpg"
+    },
+    {
+      "titulo": "En foco",
+      "descripcion": "Un reportaje sobre temas que a menudo están por fuera de las noticias.",
+      "inicio": "2026-12-26T06:23:00",
+      "fin": "2026-12-26T06:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enfoco.jpg"
+    },
+    {
+      "titulo": "Noticias - Edición nocturna",
+      "descripcion": "Cobertura de las últimas noticias y la actualidad, con análisis y comentarios de nuestros expertos.",
+      "inicio": "2026-12-26T06:30:00",
+      "fin": "2026-12-26T06:40:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiasedicionnocturna.jpg"
+    },
+    {
+      "titulo": "En foco",
+      "descripcion": "Un reportaje sobre temas que a menudo están por fuera de las noticias.",
+      "inicio": "2026-12-26T06:40:00",
+      "fin": "2026-12-26T06:46:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enfoco.jpg"
+    },
+    {
+      "titulo": "En primera plana",
+      "descripcion": "Cada semana, analistas y corresponsales de la prensa extranjera basados en París comentan lo más candente de la actualidad. Una mirada aguda desde la Ciudad Luz.",
+      "inicio": "2026-12-26T06:46:00",
+      "fin": "2026-12-26T07:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enprimeraplana.jpg"
+    },
+    {
+      "titulo": "Noticias - Edición nocturna",
+      "descripcion": "Cobertura de las últimas noticias y la actualidad, con análisis y comentarios de nuestros expertos.",
+      "inicio": "2026-12-26T07:00:00",
+      "fin": "2026-12-26T07:10:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiasedicionnocturna.jpg"
+    },
+    {
+      "titulo": "En primera plana",
+      "descripcion": "Cada semana, analistas y corresponsales de la prensa extranjera basados en París comentan lo más candente de la actualidad. Una mirada aguda desde la Ciudad Luz.",
+      "inicio": "2026-12-26T07:10:00",
+      "fin": "2026-12-26T07:23:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enprimeraplana.jpg"
+    },
+    {
+      "titulo": "Migrantes",
+      "descripcion": "Un programa dedicado a las tribulaciones (y también los logros y las alegrías) de millones de personas que, en América Latina y en el mundo, dejan sus países en busca de una vida mejor.",
+      "inicio": "2026-12-26T07:23:00",
+      "fin": "2026-12-26T07:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/migrantes.jpg"
+    },
+    {
+      "titulo": "Noticias - Edición nocturna",
+      "descripcion": "Cobertura de las últimas noticias y la actualidad, con análisis y comentarios de nuestros expertos.",
+      "inicio": "2026-12-26T07:30:00",
+      "fin": "2026-12-26T07:40:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiasedicionnocturna.jpg"
+    },
+    {
+      "titulo": "Especial",
+      "descripcion": "Un espacio que acerca los especiales noticiosos de France 24 en un solo lugar.",
+      "inicio": "2026-12-26T07:40:00",
+      "fin": "2026-12-26T07:53:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especial.jpg"
+    },
+    {
+      "titulo": "Historia",
+      "descripcion": "France 24 analiza las fechas más significativas de la historia de América Latina y del resto del mundo, poniéndolas en perspectiva con la actualidad.",
+      "inicio": "2026-12-26T07:53:00",
+      "fin": "2026-12-26T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/historia.jpg"
+    },
+    {
+      "titulo": "Noticias - Edición matinal",
+      "descripcion": "Un resumen completo de las noticias internacionales, presentado en vivo desde la redacción. El espacio reúne los principales hechos del día e incluye análisis y contextos que ayudan al público a comprender lo que sucede en el escenario global.",
+      "inicio": "2026-12-26T08:00:00",
+      "fin": "2026-12-26T08:10:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiasedicionmatinal.jpg"
+    },
+    {
+      "titulo": "Reporteros",
+      "descripcion": "Un equipo de reporteros de France 24 aborda un tema en profundidad o analiza un hecho destacado de la actualidad.",
+      "inicio": "2026-12-26T08:10:00",
+      "fin": "2026-12-26T08:23:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/reporteros.jpg"
+    },
+    {
+      "titulo": "Migrantes",
+      "descripcion": "Un programa dedicado a las tribulaciones (y también los logros y las alegrías) de millones de personas que, en América Latina y en el mundo, dejan sus países en busca de una vida mejor.",
+      "inicio": "2026-12-26T08:23:00",
+      "fin": "2026-12-26T08:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/migrantes.jpg"
+    },
+    {
+      "titulo": "Noticias - Edición matinal",
+      "descripcion": "Un resumen completo de las noticias internacionales, presentado en vivo desde la redacción. El espacio reúne los principales hechos del día e incluye análisis y contextos que ayudan al público a comprender lo que sucede en el escenario global.",
+      "inicio": "2026-12-26T08:30:00",
+      "fin": "2026-12-26T08:40:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiasedicionmatinal.jpg"
+    },
+    {
+      "titulo": "Especial",
+      "descripcion": "Un espacio que acerca los especiales noticiosos de France 24 en un solo lugar.",
+      "inicio": "2026-12-26T08:40:00",
+      "fin": "2026-12-26T08:53:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especial.jpg"
+    },
+    {
+      "titulo": "Enlace",
+      "descripcion": "Magazine informativo de France 24 con la actualidad informativa europea y del resto del mundo.",
+      "inicio": "2026-12-26T08:53:00",
+      "fin": "2026-12-26T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enlace.jpg"
+    },
+    {
+      "titulo": "Noticias",
+      "descripcion": "Un completo resumen de la actualidad internacional.",
+      "inicio": "2026-12-26T09:00:00",
+      "fin": "2026-12-26T09:10:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
+    },
+    {
+      "titulo": "En foco",
+      "descripcion": "Un reportaje sobre temas que a menudo están por fuera de las noticias.",
+      "inicio": "2026-12-26T09:10:00",
+      "fin": "2026-12-26T09:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enfoco.jpg"
+    },
+    {
+      "titulo": "Especial",
+      "descripcion": "Un espacio que acerca los especiales noticiosos de France 24 en un solo lugar.",
+      "inicio": "2026-12-26T09:15:00",
+      "fin": "2026-12-26T09:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especial.jpg"
+    },
+    {
+      "titulo": "Noticias",
+      "descripcion": "Un completo resumen de la actualidad internacional.",
+      "inicio": "2026-12-26T09:30:00",
+      "fin": "2026-12-26T09:40:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
+    },
+    {
+      "titulo": "En 5 minutos",
+      "descripcion": "En un mundo complejo y plagado de desinformación, En 5 minutos es una herramienta para entender a fondo y en pocas palabras los temas que forjan la actualidad mundial.",
+      "inicio": "2026-12-26T09:40:00",
+      "fin": "2026-12-26T09:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/en5minutos.jpg"
+    },
+    {
+      "titulo": "Ellas Hoy",
+      "descripcion": "El espacio para aquellas mujeres que son quienes impulsan el cambio en un mundo todavía muy dominado por los hombres. Una cita con iniciativas de mujeres y de hombres que luchan por sociedades con mayor igualdad de género. Con la conducción de Liliana Valencia, nos propone un debate sobre los problemas apremiantes que enfrentan las mujeres en América Latina.",
+      "inicio": "2026-12-26T09:45:00",
+      "fin": "2026-12-26T10:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ellashoy.jpg"
+    },
+    {
+      "titulo": "Noticias",
+      "descripcion": "Un completo resumen de la actualidad internacional.",
+      "inicio": "2026-12-26T10:00:00",
+      "fin": "2026-12-26T10:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
+    },
+    {
+      "titulo": "Ciencia y tecnología",
+      "descripcion": "Descubrimientos, protagonistas y el acelerado ritmo de nuevas tecnologías que día a día sorprenden al mundo, en una revista semanal hecha por los periodistas de France 24 en español.",
+      "inicio": "2026-12-26T10:15:00",
+      "fin": "2026-12-26T10:23:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cienciaytecnologia.jpg"
+    },
+    {
+      "titulo": "En foco",
+      "descripcion": "Un reportaje sobre temas que a menudo están por fuera de las noticias.",
+      "inicio": "2026-12-26T10:23:00",
+      "fin": "2026-12-26T10:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enfoco.jpg"
+    },
+    {
+      "titulo": "Noticias",
+      "descripcion": "Un completo resumen de la actualidad internacional.",
+      "inicio": "2026-12-26T10:30:00",
+      "fin": "2026-12-26T10:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
+    },
+    {
+      "titulo": "Carrusel de las artes",
+      "descripcion": "¿Cómo ven el mundo los artistas? Cada quince días encontramos cineastas, escritores, fotógrafos, músicos y asistimos a muestras y exposiciones para llevarle toda la vibrante actualidad cultural de París y de Francia.",
+      "inicio": "2026-12-26T10:45:00",
+      "fin": "2026-12-26T11:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/carruseldelasartes.jpg"
+    },
+    {
+      "titulo": "Noticias",
+      "descripcion": "Un completo resumen de la actualidad internacional.",
+      "inicio": "2026-12-26T11:00:00",
+      "fin": "2026-12-26T11:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
+    },
+    {
+      "titulo": "Historia",
+      "descripcion": "France 24 analiza las fechas más significativas de la historia de América Latina y del resto del mundo, poniéndolas en perspectiva con la actualidad.",
+      "inicio": "2026-12-26T11:15:00",
+      "fin": "2026-12-26T11:24:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/historia.jpg"
+    },
+    {
+      "titulo": "En foco",
+      "descripcion": "Un reportaje sobre temas que a menudo están por fuera de las noticias.",
+      "inicio": "2026-12-26T11:24:00",
+      "fin": "2026-12-26T11:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enfoco.jpg"
+    },
+    {
+      "titulo": "Noticias",
+      "descripcion": "Un completo resumen de la actualidad internacional.",
+      "inicio": "2026-12-26T11:30:00",
+      "fin": "2026-12-26T11:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
+    },
+    {
+      "titulo": "Así es Asia",
+      "descripcion": "Reportajes exclusivos, artículos y análisis de los eventos políticos y sociales de todo el continente asiático.",
+      "inicio": "2026-12-26T11:45:00",
+      "fin": "2026-12-26T12:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/asiesasia.jpg"
     }
   ]
 }
