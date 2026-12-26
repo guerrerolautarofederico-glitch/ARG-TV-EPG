@@ -1,157 +1,108 @@
 {
   "actual": {
-    "titulo": "Get Up!",
-    "descripcion": "Un segmento matutino presentado por Mike Greenberg junto a Jalen Rose y Michelle Beadle, quienes reciben a un invitado y presentan noticias, opiniones y análisis de los anfitriones y del mundo del deporte.",
-    "inicio": "2026-12-25T10:00:00",
-    "fin": "2026-12-25T12:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/getup.jpg"
+    "titulo": "SportsCenter",
+    "descripcion": "Ofrece informaciones, análisis y comentarios profundos del deporte internacional, pero con especial énfasis sobre todo lo referente a las disciplinas sudamericanas.",
+    "inicio": "2026-12-26T10:00:00",
+    "fin": "2026-12-26T14:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
   },
   "siguiente": {
-    "titulo": "First Take",
-    "descripcion": "Los analistas y reporteros deportivos con destacada trayectoria Max Kellerman y Stephen A. Smith, junto con otros invitados, realizan una mesa redonda para debatir temas deportivos actuales y de interés para los estadounidenses.",
-    "inicio": "2026-12-25T12:00:00",
-    "fin": "2026-12-25T13:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/firsttake.jpg"
+    "titulo": "Yankee Stadium, Bronx, NY, USA • Virginia vs Northwestern",
+    "descripcion": "Virginia vs Northwestern | Cobertura de la acción del fútbol universitario de la NCAA, con equipos que compiten en enfrentamientos clave a lo largo de la temporada.",
+    "inicio": "2026-12-26T14:00:00",
+    "fin": "2026-12-26T17:30:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
   },
   "lista": [
-    {
-      "titulo": "Get Up!",
-      "descripcion": "Un segmento matutino presentado por Mike Greenberg junto a Jalen Rose y Michelle Beadle, quienes reciben a un invitado y presentan noticias, opiniones y análisis de los anfitriones y del mundo del deporte.",
-      "inicio": "2026-12-25T10:00:00",
-      "fin": "2026-12-25T12:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/getup.jpg"
-    },
-    {
-      "titulo": "First Take",
-      "descripcion": "Los analistas y reporteros deportivos con destacada trayectoria Max Kellerman y Stephen A. Smith, junto con otros invitados, realizan una mesa redonda para debatir temas deportivos actuales y de interés para los estadounidenses.",
-      "inicio": "2026-12-25T12:00:00",
-      "fin": "2026-12-25T13:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/firsttake.jpg"
-    },
-    {
-      "titulo": "NBA Tip-Off",
-      "descripcion": "Vive toda la emoción de los partidos de NBA Tip-Off en su edición del 2026, que marca la campaña promocional para el inicio de la temporada de la NBA. Disfruta de los enfrentamientos entre los equipos que participan y conoce a los talentos.",
-      "inicio": "2026-12-25T13:00:00",
-      "fin": "2026-12-25T14:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/nbatipoff.jpg"
-    },
-    {
-      "titulo": "Branch Field at University Stadium, Albuquerque, NM, USA • Wyoming vs Tulane",
-      "descripcion": "Wyoming vs Tulane | Cobertura de la acción del fútbol universitario de la NCAA, con equipos que compiten en enfrentamientos clave a lo largo de la temporada.",
-      "inicio": "2026-12-25T14:00:00",
-      "fin": "2026-12-25T16:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
-    },
-    {
-      "titulo": "ICC World Cheerleading Championship",
-      "descripcion": "Vive toda la emoción con la cobertura del Campeonato Mundial de Animación de la ICU, donde equipos estadounidenses compiten en diferentes divisiones mostrando habilidades de animación y actuación de élite.",
-      "inicio": "2026-12-25T16:00:00",
-      "fin": "2026-12-25T17:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
-    },
-    {
-      "titulo": "New York Series • International Dance League",
-      "descripcion": "International Dance League | Vive las emociones de esta competencia internacional de baile profesional, en la que participan 6 equipos de élite.",
-      "inicio": "2026-12-25T17:00:00",
-      "fin": "2026-12-25T18:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
-    },
-    {
-      "titulo": "Vancouver Series • International Dance League",
-      "descripcion": "International Dance League | Vive las emociones de esta competencia internacional de baile profesional, en la que participan 6 equipos de élite.",
-      "inicio": "2026-12-25T18:00:00",
-      "fin": "2026-12-25T19:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
-    },
-    {
-      "titulo": "Sydney Series • International Dance League",
-      "descripcion": "International Dance League | Vive las emociones de esta competencia internacional de baile profesional, en la que participan 6 equipos de élite.",
-      "inicio": "2026-12-25T19:00:00",
-      "fin": "2026-12-25T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
-    },
-    {
-      "titulo": "Seoul Series • International Dance League",
-      "descripcion": "International Dance League | Vive las emociones de esta competencia internacional de baile profesional, en la que participan 6 equipos de élite.",
-      "inicio": "2026-12-25T20:00:00",
-      "fin": "2026-12-25T21:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
-    },
-    {
-      "titulo": "1A Hip Hop • UDA College Dance Team Championship",
-      "descripcion": "UDA College Dance Team Championship | Mira la cobertura de las jornadas del campeonato de equipos de baile universitario de la UDA. Conoce a los talentosos bailarines que se presentan en la competición y disfruta de las presentaciones.",
-      "inicio": "2026-12-25T21:00:00",
-      "fin": "2026-12-25T21:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
-    },
-    {
-      "titulo": "Inside the NBA",
-      "descripcion": "Un panel de expertos comentará lo más importante en el planeta de los gigantes, llevando hasta ti la mayor actualidad de lo que sucede dentro de la NBA.",
-      "inicio": "2026-12-25T21:30:00",
-      "fin": "2026-12-25T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/insidethenba.jpg"
-    },
-    {
-      "titulo": "Los Angeles, The Shrine Expo Hall, Los Angeles, CA, USA • International Dance League",
-      "descripcion": "International Dance League | Vive las emociones de esta competencia internacional de baile profesional, en la que participan 6 equipos de élite.",
-      "inicio": "2026-12-25T22:00:00",
-      "fin": "2026-12-25T23:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
-    },
-    {
-      "titulo": "Championship, The Shrine Expo Hall, Los Angeles, CA, USA • International Dance League",
-      "descripcion": "International Dance League | Vive las emociones de esta competencia internacional de baile profesional, en la que participan 6 equipos de élite.",
-      "inicio": "2026-12-25T23:00:00",
-      "fin": "2026-12-26T00:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
-    },
-    {
-      "titulo": "One Last Backhand, Palexpo Convention Center, Geneve, Switzerland • Abierto de Australia",
-      "descripcion": "Abierto de Australia | Vive las emociones del primer Grand Slam de 2026 desde Melbourne Park. Los mejores del mundo y nuevas estrellas chocan en las canchas duras. Gloria, historia y el primer título mayor de la temporada están en juego.",
-      "inicio": "2026-12-26T00:00:00",
-      "fin": "2026-12-26T02:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
-    },
-    {
-      "titulo": "Temporada regular, TD Garden • Miami Heat vs Boston Celtics",
-      "descripcion": "Miami Heat vs Boston Celtics | Vive los partidos de la 81º temporada de la NBA, la competición norteamericana de baloncesto que reúne a los basquetbolistas más talentosos del mundo.",
-      "inicio": "2026-12-26T02:00:00",
-      "fin": "2026-12-26T04:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
-    },
-    {
-      "titulo": "Temporada regular, Crypto.com Arena • Philadelphia 76ers vs Los Angeles Lakers",
-      "descripcion": "Philadelphia 76ers vs Los Angeles Lakers | Vive los partidos de la 81º temporada de la NBA, la competición norteamericana de baloncesto que reúne a los basquetbolistas más talentosos del mundo.",
-      "inicio": "2026-12-26T04:00:00",
-      "fin": "2026-12-26T06:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
-    },
-    {
-      "titulo": "Temporada regular, Target Center • Oklahoma City Thunder vs Minnesota Timberwolves",
-      "descripcion": "Oklahoma City Thunder vs Minnesota Timberwolves | Vive los partidos de la 81º temporada de la NBA, la competición norteamericana de baloncesto que reúne a los basquetbolistas más talentosos del mundo.",
-      "inicio": "2026-12-26T06:00:00",
-      "fin": "2026-12-26T08:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
-    },
-    {
-      "titulo": "1A Hip Hop • UDA College Dance Team Championship",
-      "descripcion": "UDA College Dance Team Championship | Mira la cobertura de las jornadas del campeonato de equipos de baile universitario de la UDA. Conoce a los talentosos bailarines que se presentan en la competición y disfruta de las presentaciones.",
-      "inicio": "2026-12-26T08:30:00",
-      "fin": "2026-12-26T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
-    },
-    {
-      "titulo": "MLB",
-      "descripcion": "Vive los partidos de la temporada 2026 de la MLB, con las emociones de la liga de béisbol más importante del mundo.",
-      "inicio": "2026-12-26T09:00:00",
-      "fin": "2026-12-26T10:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
-    },
     {
       "titulo": "SportsCenter",
       "descripcion": "Ofrece informaciones, análisis y comentarios profundos del deporte internacional, pero con especial énfasis sobre todo lo referente a las disciplinas sudamericanas.",
       "inicio": "2026-12-26T10:00:00",
       "fin": "2026-12-26T14:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
+    },
+    {
+      "titulo": "Yankee Stadium, Bronx, NY, USA • Virginia vs Northwestern",
+      "descripcion": "Virginia vs Northwestern | Cobertura de la acción del fútbol universitario de la NCAA, con equipos que compiten en enfrentamientos clave a lo largo de la temporada.",
+      "inicio": "2026-12-26T14:00:00",
+      "fin": "2026-12-26T17:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
+    },
+    {
+      "titulo": "Lo mejor del año • ESPN Knockout, el show",
+      "descripcion": "ESPN Knockout, el show | El show de box más importante del mundo, porque cuenta con una cobertura global del deporte de contacto más emblemático y porque ofrece la mayor variedad de voces y opiniones de habla hispana.",
+      "inicio": "2026-12-26T17:30:00",
+      "fin": "2026-12-26T18:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
+    },
+    {
+      "titulo": "Coed • ICC World Cheerleading Championship",
+      "descripcion": "ICC World Cheerleading Championship | Vive toda la emoción con la cobertura del Campeonato Mundial de Animación de la ICU, donde equipos estadounidenses compiten en diferentes divisiones mostrando habilidades de animación y actuación de élite.",
+      "inicio": "2026-12-26T18:30:00",
+      "fin": "2026-12-26T19:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
+    },
+    {
+      "titulo": "Hancock Whitney Stadium, Mobile, AL, USA • Marshall vs Central Michigan",
+      "descripcion": "Marshall vs Central Michigan | Cobertura de la acción del fútbol universitario de la NCAA, con equipos que compiten en enfrentamientos clave a lo largo de la temporada.",
+      "inicio": "2026-12-26T19:30:00",
+      "fin": "2026-12-26T23:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
+    },
+    {
+      "titulo": "Lo mejor del año • ESPN Knockout, el show",
+      "descripcion": "ESPN Knockout, el show | El show de box más importante del mundo, porque cuenta con una cobertura global del deporte de contacto más emblemático y porque ofrece la mayor variedad de voces y opiniones de habla hispana.",
+      "inicio": "2026-12-26T23:00:00",
+      "fin": "2026-12-27T00:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
+    },
+    {
+      "titulo": "SportsCenter",
+      "descripcion": "Ofrece informaciones, análisis y comentarios profundos del deporte internacional, pero con especial énfasis sobre todo lo referente a las disciplinas sudamericanas.",
+      "inicio": "2026-12-27T00:00:00",
+      "fin": "2026-12-27T01:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
+    },
+    {
+      "titulo": "ICC World Cheerleading Championship",
+      "descripcion": "Vive toda la emoción con la cobertura del Campeonato Mundial de Animación de la ICU, donde equipos estadounidenses compiten en diferentes divisiones mostrando habilidades de animación y actuación de élite.",
+      "inicio": "2026-12-27T01:00:00",
+      "fin": "2026-12-27T02:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
+    },
+    {
+      "titulo": "Fecha 23, Bramall Lane • Sheffield Utd. vs Middlesbrough",
+      "descripcion": "Sheffield Utd. vs Middlesbrough | Vive los partidos de la 25º edición de la segunda división de Inglaterra, la English Football League Championship con un total de 24 equipos que competirán por el trofeo y el ascenso a la Primera división.",
+      "inicio": "2026-12-27T02:00:00",
+      "fin": "2026-12-27T04:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
+    },
+    {
+      "titulo": "Fecha 23, Ewood Park • Blackburn Rovers vs Birmingham City",
+      "descripcion": "Blackburn Rovers vs Birmingham City | Vive los partidos de la 25º edición de la segunda división de Inglaterra, la English Football League Championship con un total de 24 equipos que competirán por el trofeo y el ascenso a la Primera división.",
+      "inicio": "2026-12-27T04:00:00",
+      "fin": "2026-12-27T06:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
+    },
+    {
+      "titulo": "Yankee Stadium, Bronx, NY, USA • Virginia vs Northwestern",
+      "descripcion": "Virginia vs Northwestern | Cobertura de la acción del fútbol universitario de la NCAA, con equipos que compiten en enfrentamientos clave a lo largo de la temporada.",
+      "inicio": "2026-12-27T06:00:00",
+      "fin": "2026-12-27T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
+    },
+    {
+      "titulo": "CHI Geneva",
+      "descripcion": "Destacada competición de salto, el CHI Geneva es uno de los cuatro Majors que componen el Rolex Grand Slam of Show Jumping, considerado por este deporte como el reto ecuestre definitivo.",
+      "inicio": "2026-12-27T08:00:00",
+      "fin": "2026-12-27T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
+    },
+    {
+      "titulo": "SportsCenter",
+      "descripcion": "Ofrece informaciones, análisis y comentarios profundos del deporte internacional, pero con especial énfasis sobre todo lo referente a las disciplinas sudamericanas.",
+      "inicio": "2026-12-27T09:00:00",
+      "fin": "2026-12-27T12:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
     }
   ]

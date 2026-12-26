@@ -1,150 +1,115 @@
 {
   "actual": {
-    "titulo": "Despierta América",
-    "descripcion": "Despierta América",
-    "inicio": "2026-12-25T09:00:00",
-    "fin": "2026-12-25T12:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/despiertaamerica.jpg"
-  },
-  "siguiente": {
     "titulo": "La Rosa De Guadalupe",
     "descripcion": "La Rosa De Guadalupe",
-    "inicio": "2026-12-25T12:00:00",
-    "fin": "2026-12-25T13:00:00",
+    "inicio": "2026-12-26T10:00:00",
+    "fin": "2026-12-26T13:00:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/larosadeguadalupe.jpg"
   },
+  "siguiente": {
+    "titulo": "Cin3ma Tr3s 1era Tanda",
+    "descripcion": "Cin3Ma Tr3S 1Era Tanda",
+    "inicio": "2026-12-26T13:00:00",
+    "fin": "2026-12-26T15:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg"
+  },
   "lista": [
-    {
-      "titulo": "Despierta América",
-      "descripcion": "Despierta América",
-      "inicio": "2026-12-25T09:00:00",
-      "fin": "2026-12-25T12:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/despiertaamerica.jpg"
-    },
-    {
-      "titulo": "La Rosa De Guadalupe",
-      "descripcion": "La Rosa De Guadalupe",
-      "inicio": "2026-12-25T12:00:00",
-      "fin": "2026-12-25T13:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/larosadeguadalupe.jpg"
-    },
-    {
-      "titulo": "Rosalinda",
-      "descripcion": "Rosalinda",
-      "inicio": "2026-12-25T13:00:00",
-      "fin": "2026-12-25T14:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/rosalinda.jpg"
-    },
-    {
-      "titulo": "Tan Cerca De Ti, Nace El Amor",
-      "descripcion": "Tan Cerca De Ti, Nace El Amor",
-      "inicio": "2026-12-25T14:00:00",
-      "fin": "2026-12-25T15:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tancercadetinaceelamor.jpg"
-    },
-    {
-      "titulo": "Noticias Telemicro",
-      "descripcion": "Noticias Telemicro",
-      "inicio": "2026-12-25T15:00:00",
-      "fin": "2026-12-25T16:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg"
-    },
-    {
-      "titulo": "Amor Bravio",
-      "descripcion": "Amor Bravio",
-      "inicio": "2026-12-25T16:00:00",
-      "fin": "2026-12-25T17:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg"
-    },
-    {
-      "titulo": "Desiguales",
-      "descripcion": "Desiguales",
-      "inicio": "2026-12-25T17:00:00",
-      "fin": "2026-12-25T18:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/desiguales.jpg"
-    },
-    {
-      "titulo": "El gordo y la flaca",
-      "descripcion": "Un programa dedicado a los chismes, noticias y entrevistas con estrellas del mundo del show.",
-      "inicio": "2026-12-25T18:00:00",
-      "fin": "2026-12-25T19:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elgordoylaflaca.jpg"
-    },
-    {
-      "titulo": "Primer Impacto",
-      "descripcion": "Primer Impacto",
-      "inicio": "2026-12-25T19:00:00",
-      "fin": "2026-12-25T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/primerimpacto.jpg"
-    },
-    {
-      "titulo": "Sabor A Ti",
-      "descripcion": "Sabor A Ti",
-      "inicio": "2026-12-25T20:00:00",
-      "fin": "2026-12-25T21:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg"
-    },
-    {
-      "titulo": "Guardian De Mi Vida",
-      "descripcion": "Guardian De Mi Vida",
-      "inicio": "2026-12-25T21:00:00",
-      "fin": "2026-12-25T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/guardiandemivida.jpg"
-    },
-    {
-      "titulo": "Karsu",
-      "descripcion": "Karsu",
-      "inicio": "2026-12-25T22:00:00",
-      "fin": "2026-12-25T23:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg"
-    },
-    {
-      "titulo": "Noticias Telemicro",
-      "descripcion": "Noticias Telemicro",
-      "inicio": "2026-12-25T23:00:00",
-      "fin": "2026-12-26T00:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg"
-    },
-    {
-      "titulo": "Noticiero Univisión",
-      "descripcion": "Noticiero Univision",
-      "inicio": "2026-12-26T00:00:00",
-      "fin": "2026-12-26T03:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticierounivision.jpg"
-    },
-    {
-      "titulo": "Bloque De Repetición",
-      "descripcion": "Bloque De Repetición",
-      "inicio": "2026-12-26T03:00:00",
-      "fin": "2026-12-26T07:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg"
-    },
-    {
-      "titulo": "Renta congelada",
-      "descripcion": "Dos parejas de recién casados deben convivir en el mismo hogar. Una situación impensada para los cuatro, pero que tuvieron que afrontar después de haber sido víctimas de un fraude inmobiliario previo a sus bodas. Así las cosas, deberán poner lo mejor de cada uno para compartir el espacio común de la mejor manera posible.",
-      "inicio": "2026-12-26T07:00:00",
-      "fin": "2026-12-26T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/rentacongelada.jpg"
-    },
-    {
-      "titulo": "Una familia de diez",
-      "descripcion": "Una familia de diez (conocida como Una familia de diez + 2 en su segunda temporada) es una serie de televisión de comedia de situación creada y producida por Jorge Ortiz de Pinedo en conjunto con su hijo Pedro Ortiz de Pinedo para Televisa. La serie se centra en la familia López, una familia que vive constantemente situaciones divertidas, la cual habita en un apartamento que apenas tiene espacio para los integrantes. Se estrenó el 22 de marzo de 2007.",
-      "inicio": "2026-12-26T08:00:00",
-      "fin": "2026-12-26T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/unafamiliadediez.jpg"
-    },
-    {
-      "titulo": "Vecinos",
-      "descripcion": "La vida cotidiana de la gente en los barrios mexicanos, donde cualquier cosa puede ser encontrada, por ejemplo: un ama de casa celosa, familias extrañas, entre otros. En cada episodio, los protagonistas interactúan entre sí, quienes se encuentran con problemas reales y ficticios, como fantasmas y luchas.",
-      "inicio": "2026-12-26T09:00:00",
-      "fin": "2026-12-26T10:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/vecinos.jpg"
-    },
     {
       "titulo": "La Rosa De Guadalupe",
       "descripcion": "La Rosa De Guadalupe",
       "inicio": "2026-12-26T10:00:00",
       "fin": "2026-12-26T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/larosadeguadalupe.jpg"
+    },
+    {
+      "titulo": "Cin3ma Tr3s 1era Tanda",
+      "descripcion": "Cin3Ma Tr3S 1Era Tanda",
+      "inicio": "2026-12-26T13:00:00",
+      "fin": "2026-12-26T15:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg"
+    },
+    {
+      "titulo": "Cin3ma Tr3s 2da Tanda",
+      "descripcion": "Cin3Ma Tr3S 2Da Tanda",
+      "inicio": "2026-12-26T15:00:00",
+      "fin": "2026-12-26T17:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg"
+    },
+    {
+      "titulo": "Cin3ma Tr3s 3era Tanda",
+      "descripcion": "Cin3Ma Tr3S 3Era Tanda",
+      "inicio": "2026-12-26T17:00:00",
+      "fin": "2026-12-26T19:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg"
+    },
+    {
+      "titulo": "Batman",
+      "descripcion": "Después de dos años acechando por las calles de la ciudad como Batman, e infundiendo miedo en las mentes perversas de los criminales, Bruce Wayne está sumido en las profundidades de las sombras de Gotham City. Este vigilante solitario cuenta con pocos aliados de confianza y eso le ha llevado a convertirse en la única encarnación de la venganza entre sus conciudadanos. Cuando un asesino apunta a la élite de Gotham con una serie de maquinaciones sádicas, un rastro de pistas crípticas lleva a Batman a realizar una investigación en el inframundo.",
+      "inicio": "2026-12-26T19:00:00",
+      "fin": "2026-12-26T20:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batman.jpg"
+    },
+    {
+      "titulo": "Objetivo 5",
+      "descripcion": "Objetivo 5",
+      "inicio": "2026-12-26T20:00:00",
+      "fin": "2026-12-26T21:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg"
+    },
+    {
+      "titulo": "El Show De La Comedia",
+      "descripcion": "El Show De La Comedia",
+      "inicio": "2026-12-26T21:00:00",
+      "fin": "2026-12-26T22:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg"
+    },
+    {
+      "titulo": "Boca De Piano Es Un Show",
+      "descripcion": "Boca De Piano Es Un Show",
+      "inicio": "2026-12-26T22:00:00",
+      "fin": "2026-12-26T23:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg"
+    },
+    {
+      "titulo": "Zona 5",
+      "descripcion": "Zona 5",
+      "inicio": "2026-12-26T23:00:00",
+      "fin": "2026-12-27T01:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg"
+    },
+    {
+      "titulo": "Bloque De Repetición",
+      "descripcion": "Bloque De Repetición",
+      "inicio": "2026-12-27T01:00:00",
+      "fin": "2026-12-27T07:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg"
+    },
+    {
+      "titulo": "La Casa De La Risa",
+      "descripcion": "La Casa De La Risa",
+      "inicio": "2026-12-27T07:00:00",
+      "fin": "2026-12-27T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg"
+    },
+    {
+      "titulo": "Misa Padre Alegria",
+      "descripcion": "Misa Padre Alegria",
+      "inicio": "2026-12-27T08:00:00",
+      "fin": "2026-12-27T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg"
+    },
+    {
+      "titulo": "Como dice el dicho",
+      "descripcion": "Espacio en el que se darán a conocer historias conmovedoras y divertidas con una fórmula muy peculiar: llevan los dichos más populares de nuestro país a la televisión.",
+      "inicio": "2026-12-27T09:00:00",
+      "fin": "2026-12-27T10:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/comodiceeldicho.jpg"
+    },
+    {
+      "titulo": "La Rosa De Guadalupe",
+      "descripcion": "La Rosa De Guadalupe",
+      "inicio": "2026-12-27T10:00:00",
+      "fin": "2026-12-27T12:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/larosadeguadalupe.jpg"
     }
   ]

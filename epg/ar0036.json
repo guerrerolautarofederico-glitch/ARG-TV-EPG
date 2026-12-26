@@ -1,136 +1,66 @@
 {
   "actual": {
-    "titulo": "Mercados en Chacra TV",
-    "descripcion": "Cotizaciones de granos, hacienda, divisas y tendencias comerciales.",
-    "inicio": "2026-12-25T11:30:00",
-    "fin": "2026-12-25T12:00:00",
+    "titulo": "Edición Especial de Fin de Semana",
+    "descripcion": "Ciclos especiales y lo mejor de la semana agroindustrial en Chacra TV.",
+    "inicio": "2026-12-26T07:00:00",
+    "fin": "2026-12-26T12:00:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0036_fallback.jpg"
   },
   "siguiente": {
-    "titulo": "🔴 Chacra TV Noticias • Edición Mediodía",
-    "descripcion": "En vivo ║ Edición Mediodía | Toda la información agropecuaria, mercados y actualidad en vivo.",
-    "inicio": "2026-12-25T12:00:00",
-    "fin": "2026-12-25T13:00:00",
+    "titulo": "Edición Especial de Fin de Semana",
+    "descripcion": "Ciclos especiales y lo mejor de la semana agroindustrial en Chacra TV.",
+    "inicio": "2026-12-26T12:00:00",
+    "fin": "2026-12-26T16:00:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0036_fallback.jpg"
   },
   "lista": [
-    {
-      "titulo": "Mercados en Chacra TV",
-      "descripcion": "Cotizaciones de granos, hacienda, divisas y tendencias comerciales.",
-      "inicio": "2026-12-25T11:30:00",
-      "fin": "2026-12-25T12:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0036_fallback.jpg"
-    },
-    {
-      "titulo": "🔴 Chacra TV Noticias • Edición Mediodía",
-      "descripcion": "En vivo ║ Edición Mediodía | Toda la información agropecuaria, mercados y actualidad en vivo.",
-      "inicio": "2026-12-25T12:00:00",
-      "fin": "2026-12-25T13:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0036_fallback.jpg"
-    },
-    {
-      "titulo": "Producción animal",
-      "descripcion": "Ganadería, lechería, nutrición, sanidad y genética pecuaria.",
-      "inicio": "2026-12-25T13:00:00",
-      "fin": "2026-12-25T13:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0036_fallback.jpg"
-    },
-    {
-      "titulo": "El INTA en tu vida",
-      "descripcion": "Innovación tecnológica, investigación y extensión rural en todo el país.",
-      "inicio": "2026-12-25T13:30:00",
-      "fin": "2026-12-25T14:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0036_fallback.jpg"
-    },
-    {
-      "titulo": "Difusión empresarial",
-      "descripcion": "Novedades comerciales, lanzamientos y soluciones para el productor.",
-      "inicio": "2026-12-25T14:30:00",
-      "fin": "2026-12-25T15:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0036_fallback.jpg"
-    },
-    {
-      "titulo": "El INTA en tu vida",
-      "descripcion": "Segunda entrega con desarrollos científicos, cultivos y economías regionales.",
-      "inicio": "2026-12-25T15:00:00",
-      "fin": "2026-12-25T16:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0036_fallback.jpg"
-    },
-    {
-      "titulo": "Agrolíderes",
-      "descripcion": "Testimonios y visión estratégica de los líderes que impulsan el agro.",
-      "inicio": "2026-12-25T16:00:00",
-      "fin": "2026-12-25T16:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0036_fallback.jpg"
-    },
-    {
-      "titulo": "Actividad productiva",
-      "descripcion": "Recorrida por los procesos productivos, maquinaria y trabajo a campo.",
-      "inicio": "2026-12-25T16:30:00",
-      "fin": "2026-12-25T17:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0036_fallback.jpg"
-    },
-    {
-      "titulo": "En el radar",
-      "descripcion": "Actualización meteorológica y perspectivas climáticas.",
-      "inicio": "2026-12-25T17:00:00",
-      "fin": "2026-12-25T17:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0036_fallback.jpg"
-    },
-    {
-      "titulo": "Secretos verdes",
-      "descripcion": "Horticultura, sustentabilidad, producción orgánica y cuidados ambientales.",
-      "inicio": "2026-12-25T17:30:00",
-      "fin": "2026-12-25T18:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0036_fallback.jpg"
-    },
-    {
-      "titulo": "Producción animal",
-      "descripcion": "Especial vespertino sobre manejo ganadero, tambos y producción intensiva.",
-      "inicio": "2026-12-25T18:00:00",
-      "fin": "2026-12-25T18:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0036_fallback.jpg"
-    },
-    {
-      "titulo": "Agenda agraria",
-      "descripcion": "Eventos, remates, exposiciones y el calendario de actividades del sector.",
-      "inicio": "2026-12-25T18:30:00",
-      "fin": "2026-12-25T19:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0036_fallback.jpg"
-    },
-    {
-      "titulo": "🔴 Chacra TV Noticias • Edición Central",
-      "descripcion": "En vivo ║ Edición Central | El balance completo de la jornada agroindustrial y financiera.",
-      "inicio": "2026-12-25T19:00:00",
-      "fin": "2026-12-25T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0036_fallback.jpg"
-    },
-    {
-      "titulo": "Programación Nocturna",
-      "descripcion": "Repeticiones destacadas, especiales agroindustriales y ciclos temáticos de Chacra TV.",
-      "inicio": "2026-12-25T20:00:00",
-      "fin": "2026-12-26T00:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0036_fallback.jpg"
-    },
-    {
-      "titulo": "Programación Nocturna",
-      "descripcion": "Repeticiones destacadas, especiales agroindustriales y ciclos temáticos de Chacra TV.",
-      "inicio": "2026-12-26T00:00:00",
-      "fin": "2026-12-26T04:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0036_fallback.jpg"
-    },
-    {
-      "titulo": "Programación Nocturna",
-      "descripcion": "Repeticiones destacadas, especiales agroindustriales y ciclos temáticos de Chacra TV.",
-      "inicio": "2026-12-26T04:00:00",
-      "fin": "2026-12-26T07:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0036_fallback.jpg"
-    },
     {
       "titulo": "Edición Especial de Fin de Semana",
       "descripcion": "Ciclos especiales y lo mejor de la semana agroindustrial en Chacra TV.",
       "inicio": "2026-12-26T07:00:00",
       "fin": "2026-12-26T12:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0036_fallback.jpg"
+    },
+    {
+      "titulo": "Edición Especial de Fin de Semana",
+      "descripcion": "Ciclos especiales y lo mejor de la semana agroindustrial en Chacra TV.",
+      "inicio": "2026-12-26T12:00:00",
+      "fin": "2026-12-26T16:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0036_fallback.jpg"
+    },
+    {
+      "titulo": "Edición Especial de Fin de Semana",
+      "descripcion": "Ciclos especiales y lo mejor de la semana agroindustrial en Chacra TV.",
+      "inicio": "2026-12-26T16:00:00",
+      "fin": "2026-12-26T20:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0036_fallback.jpg"
+    },
+    {
+      "titulo": "Edición Especial de Fin de Semana",
+      "descripcion": "Ciclos especiales y lo mejor de la semana agroindustrial en Chacra TV.",
+      "inicio": "2026-12-26T20:00:00",
+      "fin": "2026-12-27T00:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0036_fallback.jpg"
+    },
+    {
+      "titulo": "Edición Especial de Fin de Semana",
+      "descripcion": "Ciclos especiales y lo mejor de la semana agroindustrial en Chacra TV.",
+      "inicio": "2026-12-27T00:00:00",
+      "fin": "2026-12-27T04:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0036_fallback.jpg"
+    },
+    {
+      "titulo": "Edición Especial de Fin de Semana",
+      "descripcion": "Ciclos especiales y lo mejor de la semana agroindustrial en Chacra TV.",
+      "inicio": "2026-12-27T04:00:00",
+      "fin": "2026-12-27T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0036_fallback.jpg"
+    },
+    {
+      "titulo": "Edición Especial de Fin de Semana",
+      "descripcion": "Ciclos especiales y lo mejor de la semana agroindustrial en Chacra TV.",
+      "inicio": "2026-12-27T08:00:00",
+      "fin": "2026-12-27T12:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0036_fallback.jpg"
     }
   ]

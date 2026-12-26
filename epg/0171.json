@@ -1,186 +1,193 @@
 {
   "actual": {
-    "titulo": "Noticias e información",
-    "descripcion": "Boletín informativo con las noticias más importantes de cada hora, con entrevistas e información de interés.",
-    "inicio": "2026-12-25T11:00:00",
-    "fin": "2026-12-25T12:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiaseinformacion.jpg"
+    "titulo": "Versus (Girovisual)",
+    "descripcion": "La información de este programa no se encuentra disponible.",
+    "inicio": "2026-12-26T11:00:00",
+    "fin": "2026-12-26T12:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0171_fallback.jpg"
   },
   "siguiente": {
-    "titulo": "Girovisual Noticias - Mediodía",
-    "descripcion": "Recuento de los hechos más importantes hasta esta hora del día.",
-    "inicio": "2026-12-25T12:00:00",
-    "fin": "2026-12-25T13:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/girovisualnoticiasmediodia.jpg"
+    "titulo": "Girovisual noticias",
+    "descripcion": "La información más destacada y las últimas noticias.",
+    "inicio": "2026-12-26T12:00:00",
+    "fin": "2026-12-26T13:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/girovisualnoticias.jpg"
   },
   "lista": [
-    {
-      "titulo": "Noticias e información",
-      "descripcion": "Boletín informativo con las noticias más importantes de cada hora, con entrevistas e información de interés.",
-      "inicio": "2026-12-25T11:00:00",
-      "fin": "2026-12-25T12:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiaseinformacion.jpg"
-    },
-    {
-      "titulo": "Girovisual Noticias - Mediodía",
-      "descripcion": "Recuento de los hechos más importantes hasta esta hora del día.",
-      "inicio": "2026-12-25T12:00:00",
-      "fin": "2026-12-25T13:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/girovisualnoticiasmediodia.jpg"
-    },
-    {
-      "titulo": "Reportajes Girovisual",
-      "descripcion": "Espacio dedicado a los reportajes realizados por las cadenas France 24 y RT.",
-      "inicio": "2026-12-25T13:00:00",
-      "fin": "2026-12-25T14:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/reportajesgirovisual.jpg"
-    },
-    {
-      "titulo": "Girovisual Noticias - Mediodía",
-      "descripcion": "Recuento de los hechos más importantes hasta esta hora del día.",
-      "inicio": "2026-12-25T14:00:00",
-      "fin": "2026-12-25T15:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/girovisualnoticiasmediodia.jpg"
-    },
-    {
-      "titulo": "Reportajes Girovisual",
-      "descripcion": "Espacio dedicado a los reportajes realizados por las cadenas France 24 y RT.",
-      "inicio": "2026-12-25T15:00:00",
-      "fin": "2026-12-25T16:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/reportajesgirovisual.jpg"
-    },
-    {
-      "titulo": "King Kong Radio",
-      "descripcion": "Espacio entrado en el fútbol chileno con comentarios sin filtro, análisis crítico y mordaz, de la mano de Juan Cristobal Guarello y panelistas.",
-      "inicio": "2026-12-25T16:00:00",
-      "fin": "2026-12-25T17:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/kingkongradio.jpg"
-    },
-    {
-      "titulo": "Noticias e información",
-      "descripcion": "Boletín informativo con las noticias más importantes de cada hora, con entrevistas e información de interés.",
-      "inicio": "2026-12-25T17:00:00",
-      "fin": "2026-12-25T18:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiaseinformacion.jpg"
-    },
-    {
-      "titulo": "La Once en el 14",
-      "descripcion": "Actualidad, conversación y grata compañía para la hora de once, junto a grandes invitados.",
-      "inicio": "2026-12-25T18:00:00",
-      "fin": "2026-12-25T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/laonceenel14.jpg"
-    },
-    {
-      "titulo": "En Palco",
-      "descripcion": "Programa regional donde repasa los estrenos del cine, teatro, música y cultura, junto a importantes invitados.",
-      "inicio": "2026-12-25T20:00:00",
-      "fin": "2026-12-25T21:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enpalco.jpg"
-    },
-    {
-      "titulo": "Reportajes Girovisual",
-      "descripcion": "Espacio dedicado a los reportajes realizados por las cadenas France 24 y RT.",
-      "inicio": "2026-12-25T21:00:00",
-      "fin": "2026-12-25T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/reportajesgirovisual.jpg"
-    },
-    {
-      "titulo": "Girovisual Noticias - Central",
-      "descripcion": "Noticiario que resume los hechos más destacados de la jornada con las voces de los protagonistas.",
-      "inicio": "2026-12-25T22:00:00",
-      "fin": "2026-12-25T23:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/girovisualnoticiascentral.jpg"
-    },
-    {
-      "titulo": "Chuby's on Tour",
-      "descripcion": "Te invitamos a conocer y disfrutar de las aventuras de ocho perros, una gata y dos humanos que viajan por el mundo en una motorhome.",
-      "inicio": "2026-12-25T23:00:00",
-      "fin": "2026-12-26T00:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chubysontour.jpg"
-    },
-    {
-      "titulo": "Girovisual Noticias - Central",
-      "descripcion": "Noticiario que resume los hechos más destacados de la jornada con las voces de los protagonistas.",
-      "inicio": "2026-12-26T00:00:00",
-      "fin": "2026-12-26T01:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/girovisualnoticiascentral.jpg"
-    },
-    {
-      "titulo": "Casa Podcast",
-      "descripcion": "Espacio formato podcast protagonizado por destacados influencers de la Región de Valparaíso con los temas que realmente interesan.",
-      "inicio": "2026-12-26T01:00:00",
-      "fin": "2026-12-26T02:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/casapodcast.jpg"
-    },
-    {
-      "titulo": "Deportevisión",
-      "descripcion": "Un espacio informativo y de actualidad sobre todas las novedades del mundo deportivo, abarcando tanto las disciplinas profesionales como amateur a nivel nacional y local, con la conducción de José Luis Verdejo y un gran equpo de profesionales e invitados.",
-      "inicio": "2026-12-26T02:00:00",
-      "fin": "2026-12-26T03:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/deportevision.jpg"
-    },
-    {
-      "titulo": "Chile a la mesa",
-      "descripcion": "Programa cultural gastronómico dedicado a rescatar las recetas tradicionales de Chile. En cada capítulo, se explorará las preparaciones emblemáticas de cada zona del país, reviviendo sabores auténticos y compartiendo historias.",
-      "inicio": "2026-12-26T03:00:00",
-      "fin": "2026-12-26T04:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chilealamesa.jpg"
-    },
-    {
-      "titulo": "Noticias e información",
-      "descripcion": "Boletín informativo con las noticias más importantes de cada hora, con entrevistas e información de interés.",
-      "inicio": "2026-12-26T04:00:00",
-      "fin": "2026-12-26T05:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiaseinformacion.jpg"
-    },
-    {
-      "titulo": "Maravillas del mundo",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-26T05:00:00",
-      "fin": "2026-12-26T06:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/maravillasdelmundo.jpg"
-    },
-    {
-      "titulo": "Reportajes Girovisual",
-      "descripcion": "Espacio dedicado a los reportajes realizados por las cadenas France 24 y RT.",
-      "inicio": "2026-12-26T06:00:00",
-      "fin": "2026-12-26T07:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/reportajesgirovisual.jpg"
-    },
-    {
-      "titulo": "Girovisual Noticias - Resumen semanal",
-      "descripcion": "Resumen informativo de los hechos que marcaron la semana en la Región de Valparaíso, Chile y el mundo.",
-      "inicio": "2026-12-26T07:00:00",
-      "fin": "2026-12-26T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/girovisualnoticiasresumensemanal.jpg"
-    },
-    {
-      "titulo": "Girovisual noticias",
-      "descripcion": "La información más destacada y las últimas noticias.",
-      "inicio": "2026-12-26T08:00:00",
-      "fin": "2026-12-26T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/girovisualnoticias.jpg"
-    },
-    {
-      "titulo": "Pulso animal",
-      "descripcion": "Programa dedicado a la veterinaria, el bienestar animal, el rescate y la tenencia responsable.",
-      "inicio": "2026-12-26T09:00:00",
-      "fin": "2026-12-26T10:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pulsoanimal.jpg"
-    },
-    {
-      "titulo": "Gente",
-      "descripcion": "Programa de turismo, gastronomía, hotelería, cultura, salud, belleza, diseño, arquitectura, temas empresariales y reportajes.",
-      "inicio": "2026-12-26T10:00:00",
-      "fin": "2026-12-26T11:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/gente.jpg"
-    },
     {
       "titulo": "Versus (Girovisual)",
       "descripcion": "La información de este programa no se encuentra disponible.",
       "inicio": "2026-12-26T11:00:00",
       "fin": "2026-12-26T12:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0171_fallback.jpg"
+    },
+    {
+      "titulo": "Girovisual noticias",
+      "descripcion": "La información más destacada y las últimas noticias.",
+      "inicio": "2026-12-26T12:00:00",
+      "fin": "2026-12-26T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/girovisualnoticias.jpg"
+    },
+    {
+      "titulo": "Chuby's on Tour",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-26T13:00:00",
+      "fin": "2026-12-26T14:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chubysontour.jpg"
+    },
+    {
+      "titulo": "Girovisual noticias",
+      "descripcion": "La información más destacada y las últimas noticias.",
+      "inicio": "2026-12-26T14:00:00",
+      "fin": "2026-12-26T15:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/girovisualnoticias.jpg"
+    },
+    {
+      "titulo": "Deportevisión",
+      "descripcion": "Un espacio informativo y de actualidad sobre todas las novedades del mundo deportivo, abarcando tanto las disciplinas profesionales como amateur a nivel nacional y local, con la conducción de José Luis Verdejo y un gran equpo de profesionales e invitados.",
+      "inicio": "2026-12-26T15:00:00",
+      "fin": "2026-12-26T16:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/deportevision.jpg"
+    },
+    {
+      "titulo": "Girovisual noticias",
+      "descripcion": "La información más destacada y las últimas noticias.",
+      "inicio": "2026-12-26T16:00:00",
+      "fin": "2026-12-26T17:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/girovisualnoticias.jpg"
+    },
+    {
+      "titulo": "Charlas TEDx",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-26T17:00:00",
+      "fin": "2026-12-26T18:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/charlastedx.jpg"
+    },
+    {
+      "titulo": "Culturalia",
+      "descripcion": "Proyecto que rescata la música y las artes en distintos rincones de Chile.",
+      "inicio": "2026-12-26T18:00:00",
+      "fin": "2026-12-26T19:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/culturalia.jpg"
+    },
+    {
+      "titulo": "Hobby Motor Sport",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-26T19:00:00",
+      "fin": "2026-12-26T20:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hobbymotorsport.jpg"
+    },
+    {
+      "titulo": "Chile a la mesa",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-26T20:00:00",
+      "fin": "2026-12-26T21:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chilealamesa.jpg"
+    },
+    {
+      "titulo": "Reportajes Girovisual",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-26T21:00:00",
+      "fin": "2026-12-26T22:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/reportajesgirovisual.jpg"
+    },
+    {
+      "titulo": "Girovisual Noticias - Central",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-26T22:00:00",
+      "fin": "2026-12-26T23:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/girovisualnoticiascentral.jpg"
+    },
+    {
+      "titulo": "Casa Podcast",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-26T23:00:00",
+      "fin": "2026-12-27T00:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/casapodcast.jpg"
+    },
+    {
+      "titulo": "Girovisual Noticias - Central",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-27T00:00:00",
+      "fin": "2026-12-27T01:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/girovisualnoticiascentral.jpg"
+    },
+    {
+      "titulo": "Casa Podcast",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-27T01:00:00",
+      "fin": "2026-12-27T02:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/casapodcast.jpg"
+    },
+    {
+      "titulo": "En Palco",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-27T02:00:00",
+      "fin": "2026-12-27T03:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enpalco.jpg"
+    },
+    {
+      "titulo": "Pulso animal",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-27T03:00:00",
+      "fin": "2026-12-27T04:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pulsoanimal.jpg"
+    },
+    {
+      "titulo": "Noticias e información",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-27T04:00:00",
+      "fin": "2026-12-27T05:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiaseinformacion.jpg"
+    },
+    {
+      "titulo": "Maravillas del mundo",
+      "descripcion": "Claudio Iturra nos llevará a recorrer lugares del planeta que nos van a sorprender por su belleza natural o la obra humana. Cada capítulo nos conectará con una maravilla del mundo distinta, para descubrir sus caminos, su gente, su cultura y su historia.",
+      "inicio": "2026-12-27T05:00:00",
+      "fin": "2026-12-27T06:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/maravillasdelmundo.jpg"
+    },
+    {
+      "titulo": "Reportajes Girovisual",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-27T06:00:00",
+      "fin": "2026-12-27T07:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/reportajesgirovisual.jpg"
+    },
+    {
+      "titulo": "Girovisual Noticias - Resumen semanal",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-27T07:00:00",
+      "fin": "2026-12-27T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/girovisualnoticiasresumensemanal.jpg"
+    },
+    {
+      "titulo": "Girovisual noticias",
+      "descripcion": "La información más destacada y las últimas noticias.",
+      "inicio": "2026-12-27T08:00:00",
+      "fin": "2026-12-27T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/girovisualnoticias.jpg"
+    },
+    {
+      "titulo": "Chile a la mesa",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-27T09:00:00",
+      "fin": "2026-12-27T10:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chilealamesa.jpg"
+    },
+    {
+      "titulo": "En Palco",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-27T10:00:00",
+      "fin": "2026-12-27T11:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enpalco.jpg"
+    },
+    {
+      "titulo": "Charlas TEDx",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-27T11:00:00",
+      "fin": "2026-12-27T12:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/charlastedx.jpg"
     }
   ]
 }

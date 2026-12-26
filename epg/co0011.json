@@ -1,208 +1,19 @@
 {
   "actual": {
-    "titulo": "La otra cara de la moneda",
-    "descripcion": "Edición de análisis y opinión que ofrece tres puntos de vista: debate, editorial y entrevista, donde los invitados expresan sus opiniones de los temas que causan gran impacto a escala tanto nacional como internacional.",
-    "inicio": "2026-12-25T11:00:00",
-    "fin": "2026-12-25T12:00:00",
+    "titulo": "Especial de salud",
+    "descripcion": "El organismo es la máquina perfecta, pero que como todo, necesita de cuidados para mantenerlo en buen funcionamiento. Es así, como a través de este espacio se te ofrece detalles sobre cómo mantener tu cuerpo en condiciones óptimas y prevenir futuras enfermedades.",
+    "inicio": "2026-12-26T10:30:00",
+    "fin": "2026-12-26T11:30:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
   },
   "siguiente": {
-    "titulo": "Cablenoticias 6:30 a.m",
-    "descripcion": "Informativo que resume la actualidad nacional e internacional. El registro de los hechos más importantes y llevados a la pantalla en el momento en que se producen. Las noticias en desarrollo, los personajes y el análisis de los sucesos más impactantes.",
-    "inicio": "2026-12-25T12:00:00",
-    "fin": "2026-12-25T14:00:00",
+    "titulo": "TV agro noticias",
+    "descripcion": "Un recorrido periodístico a profundidad con los protagonistas del campo y con la información más completa de nuevas crisis que atraviesan los productores, el alza histórica de los precios, grandes exportaciones colombianas y muchos temas más. Además el análisis se complementa con la perspectiva de diversos actores del secto y expertos.",
+    "inicio": "2026-12-26T11:30:00",
+    "fin": "2026-12-26T12:00:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
   },
   "lista": [
-    {
-      "titulo": "La otra cara de la moneda",
-      "descripcion": "Edición de análisis y opinión que ofrece tres puntos de vista: debate, editorial y entrevista, donde los invitados expresan sus opiniones de los temas que causan gran impacto a escala tanto nacional como internacional.",
-      "inicio": "2026-12-25T11:00:00",
-      "fin": "2026-12-25T12:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
-    },
-    {
-      "titulo": "Cablenoticias 6:30 a.m",
-      "descripcion": "Informativo que resume la actualidad nacional e internacional. El registro de los hechos más importantes y llevados a la pantalla en el momento en que se producen. Las noticias en desarrollo, los personajes y el análisis de los sucesos más impactantes.",
-      "inicio": "2026-12-25T12:00:00",
-      "fin": "2026-12-25T14:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
-    },
-    {
-      "titulo": "Cable noticias al mediodía",
-      "descripcion": "El registro de los hechos más destacados en las últimas horas, con sus protagonistas, lugares y reacciones. En cualquier lugar de la ciudad, el país o el mundo, llevamos la información de manera oportuna equilibrada y directa.",
-      "inicio": "2026-12-25T14:00:00",
-      "fin": "2026-12-25T15:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
-    },
-    {
-      "titulo": "Global Es",
-      "descripcion": "8.000 millones de personas poblamos la Tierra. Y nunca hemos estado tan conectadas. ¿Cómo abordarlo? Global 3000 se convierte en Global Es, porque ahora más que nunca es necesaria una coexistencia consciente. ¿Cómo enfrentar los urgentes problemas mundiales?\n\nEl cambio climático y la pérdida de biodiversidad exigen una nueva forma de economía. Algo va a tener que cambiar si queremos vivir, trabajar y alimentarnos de forma digna en el futuro. El progreso y los cambios tecnológicos pueden ayudarnos a conseguirlo. Global Es da ideas sorprendentes, muestra posibles soluciones y ofrece perspectivas para un mundo que cambia a toda velocidad. Y para ello, parte de personas que buscan e impulsan el cambio y, así, inspiran a los demás.",
-      "inicio": "2026-12-25T15:30:00",
-      "fin": "2026-12-25T16:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/globales.jpg"
-    },
-    {
-      "titulo": "Pulso económico",
-      "descripcion": "Un espacio periodístico que muestra un contenido detallado de los más importantes movimientos financieros que se presentan en el amplio mundo de los negocios, las industrias y las inversiones.",
-      "inicio": "2026-12-25T16:00:00",
-      "fin": "2026-12-25T16:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
-    },
-    {
-      "titulo": "Actualidad en análisis",
-      "descripcion": "El mundo se enfrenta a una inestabilidad no vista en décadas. Un espacio para comprender el por qué de la actualidad informativa y analizar el acontecer geopolítico y geoeconómico global.",
-      "inicio": "2026-12-25T16:30:00",
-      "fin": "2026-12-25T17:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/actualidadenanalisis.jpg"
-    },
-    {
-      "titulo": "Cable noticias a las 3",
-      "descripcion": "Conoce los hechos más importantes que marcan el interés de los televidentes. La jornada informativa de lo que sucede y los personajes más importantes en el desarrollo de los acontecimientos.",
-      "inicio": "2026-12-25T17:00:00",
-      "fin": "2026-12-25T18:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
-    },
-    {
-      "titulo": "Especiales",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-25T18:00:00",
-      "fin": "2026-12-25T19:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
-    },
-    {
-      "titulo": "La otra cara de la moneda",
-      "descripcion": "Edición de análisis y opinión que ofrece tres puntos de vista: debate, editorial y entrevista, donde los invitados expresan sus opiniones de los temas que causan gran impacto a escala tanto nacional como internacional.",
-      "inicio": "2026-12-25T19:00:00",
-      "fin": "2026-12-25T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
-    },
-    {
-      "titulo": "Cable noticias - Edición central",
-      "descripcion": "Informativo que presenta los hechos que marcaron durante el día la atención de los televidentes, crónicas en desarrollo y los personajes que generan impacto durante el día.",
-      "inicio": "2026-12-25T20:00:00",
-      "fin": "2026-12-25T21:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cablenoticiasedicioncentral.jpg"
-    },
-    {
-      "titulo": "Hoy en el mundo",
-      "descripcion": "Un segmento dedicado a destacar los hechos informativos más destacados que se generan en el ámbito internacional, de una manera ágil, dinámica y elocuente. En cada emisión, Johan Rendón recibe a diversos invitados de todas partes del mundo, quienes expresan sus opiniones y conocimientos.",
-      "inicio": "2026-12-25T21:00:00",
-      "fin": "2026-12-25T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hoyenelmundo.jpg"
-    },
-    {
-      "titulo": "La otra cara de la moneda",
-      "descripcion": "Edición de análisis y opinión que ofrece tres puntos de vista: debate, editorial y entrevista, donde los invitados expresan sus opiniones de los temas que causan gran impacto a escala tanto nacional como internacional.",
-      "inicio": "2026-12-25T22:00:00",
-      "fin": "2026-12-25T23:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
-    },
-    {
-      "titulo": "Cable noticias - Edición central",
-      "descripcion": "Informativo que presenta los hechos que marcaron durante el día la atención de los televidentes, crónicas en desarrollo y los personajes que generan impacto durante el día.",
-      "inicio": "2026-12-25T23:00:00",
-      "fin": "2026-12-26T00:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cablenoticiasedicioncentral.jpg"
-    },
-    {
-      "titulo": "Deportes Cablenoticias",
-      "descripcion": "Los acontecimientos deportivos más importantes de Colombia y el mundo, solo en Deportes Cablenoticias. Contados desde el lugar de los hechos, con un lenguaje claro y preciso.",
-      "inicio": "2026-12-26T00:00:00",
-      "fin": "2026-12-26T00:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
-    },
-    {
-      "titulo": "La otra cara de la moneda",
-      "descripcion": "Edición de análisis y opinión que ofrece tres puntos de vista: debate, editorial y entrevista, donde los invitados expresan sus opiniones de los temas que causan gran impacto a escala tanto nacional como internacional.",
-      "inicio": "2026-12-26T00:30:00",
-      "fin": "2026-12-26T01:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
-    },
-    {
-      "titulo": "Cable noticias - Edición central",
-      "descripcion": "Informativo que presenta los hechos que marcaron durante el día la atención de los televidentes, crónicas en desarrollo y los personajes que generan impacto durante el día.",
-      "inicio": "2026-12-26T01:30:00",
-      "fin": "2026-12-26T02:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cablenoticiasedicioncentral.jpg"
-    },
-    {
-      "titulo": "Deportes Cablenoticias",
-      "descripcion": "Los acontecimientos deportivos más importantes de Colombia y el mundo, solo en Deportes Cablenoticias. Contados desde el lugar de los hechos, con un lenguaje claro y preciso.",
-      "inicio": "2026-12-26T02:30:00",
-      "fin": "2026-12-26T03:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
-    },
-    {
-      "titulo": "Hoy en el mundo",
-      "descripcion": "Un segmento dedicado a destacar los hechos informativos más destacados que se generan en el ámbito internacional, de una manera ágil, dinámica y elocuente. En cada emisión, Johan Rendón recibe a diversos invitados de todas partes del mundo, quienes expresan sus opiniones y conocimientos.",
-      "inicio": "2026-12-26T03:00:00",
-      "fin": "2026-12-26T04:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hoyenelmundo.jpg"
-    },
-    {
-      "titulo": "Cable noticias - Edición central",
-      "descripcion": "Informativo que presenta los hechos que marcaron durante el día la atención de los televidentes, crónicas en desarrollo y los personajes que generan impacto durante el día.",
-      "inicio": "2026-12-26T04:00:00",
-      "fin": "2026-12-26T05:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cablenoticiasedicioncentral.jpg"
-    },
-    {
-      "titulo": "La otra cara de la moneda",
-      "descripcion": "Edición de análisis y opinión que ofrece tres puntos de vista: debate, editorial y entrevista, donde los invitados expresan sus opiniones de los temas que causan gran impacto a escala tanto nacional como internacional.",
-      "inicio": "2026-12-26T05:00:00",
-      "fin": "2026-12-26T06:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
-    },
-    {
-      "titulo": "Hoy en el mundo",
-      "descripcion": "Un segmento dedicado a destacar los hechos informativos más destacados que se generan en el ámbito internacional, de una manera ágil, dinámica y elocuente. En cada emisión, Johan Rendón recibe a diversos invitados de todas partes del mundo, quienes expresan sus opiniones y conocimientos.",
-      "inicio": "2026-12-26T06:00:00",
-      "fin": "2026-12-26T07:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hoyenelmundo.jpg"
-    },
-    {
-      "titulo": "Cable noticias - Edición central",
-      "descripcion": "Informativo que presenta los hechos que marcaron durante el día la atención de los televidentes, crónicas en desarrollo y los personajes que generan impacto durante el día.",
-      "inicio": "2026-12-26T07:00:00",
-      "fin": "2026-12-26T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cablenoticiasedicioncentral.jpg"
-    },
-    {
-      "titulo": "Deportes Cablenoticias",
-      "descripcion": "Los acontecimientos deportivos más importantes de Colombia y el mundo, solo en Deportes Cablenoticias. Contados desde el lugar de los hechos, con un lenguaje claro y preciso.",
-      "inicio": "2026-12-26T08:00:00",
-      "fin": "2026-12-26T08:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
-    },
-    {
-      "titulo": "Cablenoticias fin de semana",
-      "descripcion": "Un resumen de los acontecimientos nacionales e internacionales más importantes de la semana, cubriendo política, orden público y actualidad con énfasis en análisis y reportajes especiales.",
-      "inicio": "2026-12-26T08:30:00",
-      "fin": "2026-12-26T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
-    },
-    {
-      "titulo": "Enfoque",
-      "descripcion": "Un programa que analiza los hechos políticos que marcaron la agenda nacional durante la semana. A través del espacio, un equipo de expertos debate con voz crítica, los acontecimientos diarios.",
-      "inicio": "2026-12-26T09:00:00",
-      "fin": "2026-12-26T09:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
-    },
-    {
-      "titulo": "Especial de salud",
-      "descripcion": "El organismo es la máquina perfecta, pero que como todo, necesita de cuidados para mantenerlo en buen funcionamiento. Es así, como a través de este espacio se te ofrece detalles sobre cómo mantener tu cuerpo en condiciones óptimas y prevenir futuras enfermedades.",
-      "inicio": "2026-12-26T09:30:00",
-      "fin": "2026-12-26T10:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
-    },
-    {
-      "titulo": "Noticias internacionales",
-      "descripcion": "Con cobertura mundial, este espacio recorre los hechos más resaltantes que han ocurrido hasta el momento. Un resumen detallado que te mantiene al tanto de lo que acontece.",
-      "inicio": "2026-12-26T10:00:00",
-      "fin": "2026-12-26T10:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
-    },
     {
       "titulo": "Especial de salud",
       "descripcion": "El organismo es la máquina perfecta, pero que como todo, necesita de cuidados para mantenerlo en buen funcionamiento. Es así, como a través de este espacio se te ofrece detalles sobre cómo mantener tu cuerpo en condiciones óptimas y prevenir futuras enfermedades.",
@@ -216,6 +27,307 @@
       "inicio": "2026-12-26T11:30:00",
       "fin": "2026-12-26T12:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
+    },
+    {
+      "titulo": "Hechos y Crónicas",
+      "descripcion": "Un Magazine de Casa Sobre La Roca, Iglesia cristiana integral de pastor Darío Silva Silva. El objetivo es llevar el mensaje del evangelio de una manera sencilla y muy profesional, valiéndose de las herramientas de tecnología de información. El magazín presenta variadas secciones, cubrimientos especiales, reportajes, entrevistas con escritores, músicos, y líderes del cristianismo del planeta.",
+      "inicio": "2026-12-26T12:00:00",
+      "fin": "2026-12-26T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
+    },
+    {
+      "titulo": "Pulso económico",
+      "descripcion": "Un espacio periodístico que muestra un contenido detallado de los más importantes movimientos financieros que se presentan en el amplio mundo de los negocios, las industrias y las inversiones.",
+      "inicio": "2026-12-26T13:00:00",
+      "fin": "2026-12-26T13:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
+    },
+    {
+      "titulo": "Especial de salud",
+      "descripcion": "El organismo es la máquina perfecta, pero que como todo, necesita de cuidados para mantenerlo en buen funcionamiento. Es así, como a través de este espacio se te ofrece detalles sobre cómo mantener tu cuerpo en condiciones óptimas y prevenir futuras enfermedades.",
+      "inicio": "2026-12-26T13:30:00",
+      "fin": "2026-12-26T14:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
+    },
+    {
+      "titulo": "Cablenoticias fin de semana",
+      "descripcion": "Un resumen de los acontecimientos nacionales e internacionales más importantes de la semana, cubriendo política, orden público y actualidad con énfasis en análisis y reportajes especiales.",
+      "inicio": "2026-12-26T14:00:00",
+      "fin": "2026-12-26T14:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
+    },
+    {
+      "titulo": "Enfoque",
+      "descripcion": "Un programa que analiza los hechos políticos que marcaron la agenda nacional durante la semana. A través del espacio, un equipo de expertos debate con voz crítica, los acontecimientos diarios.",
+      "inicio": "2026-12-26T14:30:00",
+      "fin": "2026-12-26T15:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
+    },
+    {
+      "titulo": "Economía al día",
+      "descripcion": "Análisis de los hechos más importantes de la economía regional y mundial. El ciclo cuenta con especialistas de este ámbito, quienes darán su valiosa opinión en cuanto al desarrollo de la actividad económica actual.",
+      "inicio": "2026-12-26T15:00:00",
+      "fin": "2026-12-26T15:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
+    },
+    {
+      "titulo": "¿Cómo te afecta?",
+      "descripcion": "El programa para los jóvenes de América Latina\n\nLas nuevas generaciones consumen noticias, sobre todo, en redes sociales. ¿Cómo te afecta? quiere llegar a jóvenes y adolescentes de América Latina con temas de actualidad que les preocupan y afectan.\n\nEl lenguaje visual de ¿Cómo te afecta? es fresco, dinámico, basado en el estilo que impera en YouTube y al que están acostumbrados los jóvenes de hoy en día, alejados de los programas tradicionales de televisión.\n\nErnesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analicen y pongan en contexto temas y noticias de actualidad con voces de  jóvenes afectados por estos problemas, pero también de expertos que ayuden a pensar en soluciones ofreciendo, de este modo, un periodismo constructivo.",
+      "inicio": "2026-12-26T15:30:00",
+      "fin": "2026-12-26T16:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/comoteafecta.jpg"
+    },
+    {
+      "titulo": "La otra cara de la moneda",
+      "descripcion": "Edición de análisis y opinión que ofrece tres puntos de vista: debate, editorial y entrevista, donde los invitados expresan sus opiniones de los temas que causan gran impacto a escala tanto nacional como internacional.",
+      "inicio": "2026-12-26T16:00:00",
+      "fin": "2026-12-26T17:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
+    },
+    {
+      "titulo": "Noticias internacionales",
+      "descripcion": "Con cobertura mundial, este espacio recorre los hechos más resaltantes que han ocurrido hasta el momento. Un resumen detallado que te mantiene al tanto de lo que acontece.",
+      "inicio": "2026-12-26T17:00:00",
+      "fin": "2026-12-26T17:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
+    },
+    {
+      "titulo": "Pulso económico",
+      "descripcion": "Un espacio periodístico que muestra un contenido detallado de los más importantes movimientos financieros que se presentan en el amplio mundo de los negocios, las industrias y las inversiones.",
+      "inicio": "2026-12-26T17:30:00",
+      "fin": "2026-12-26T18:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
+    },
+    {
+      "titulo": "Deportes Cablenoticias",
+      "descripcion": "Los acontecimientos deportivos más importantes de Colombia y el mundo, solo en Deportes Cablenoticias. Contados desde el lugar de los hechos, con un lenguaje claro y preciso.",
+      "inicio": "2026-12-26T18:00:00",
+      "fin": "2026-12-26T18:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
+    },
+    {
+      "titulo": "Primer plano",
+      "descripcion": "La noticia de cerca y con todos sus aspectos. Media hora de información de trasfondo sobre temas de política y actualidad. No nos limitamos a narrar acontecimientos, ahondamos en las causas y la evolución.\n\nPrimer plano: interesante, impactante, informativo.",
+      "inicio": "2026-12-26T18:30:00",
+      "fin": "2026-12-26T19:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/primerplano.jpg"
+    },
+    {
+      "titulo": "La otra cara de la moneda",
+      "descripcion": "Edición de análisis y opinión que ofrece tres puntos de vista: debate, editorial y entrevista, donde los invitados expresan sus opiniones de los temas que causan gran impacto a escala tanto nacional como internacional.",
+      "inicio": "2026-12-26T19:00:00",
+      "fin": "2026-12-26T20:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
+    },
+    {
+      "titulo": "¿Cómo te afecta?",
+      "descripcion": "El programa para los jóvenes de América Latina\n\nLas nuevas generaciones consumen noticias, sobre todo, en redes sociales. ¿Cómo te afecta? quiere llegar a jóvenes y adolescentes de América Latina con temas de actualidad que les preocupan y afectan.\n\nEl lenguaje visual de ¿Cómo te afecta? es fresco, dinámico, basado en el estilo que impera en YouTube y al que están acostumbrados los jóvenes de hoy en día, alejados de los programas tradicionales de televisión.\n\nErnesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analicen y pongan en contexto temas y noticias de actualidad con voces de  jóvenes afectados por estos problemas, pero también de expertos que ayuden a pensar en soluciones ofreciendo, de este modo, un periodismo constructivo.",
+      "inicio": "2026-12-26T20:00:00",
+      "fin": "2026-12-26T20:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/comoteafecta.jpg"
+    },
+    {
+      "titulo": "Economía al día",
+      "descripcion": "Análisis de los hechos más importantes de la economía regional y mundial. El ciclo cuenta con especialistas de este ámbito, quienes darán su valiosa opinión en cuanto al desarrollo de la actividad económica actual.",
+      "inicio": "2026-12-26T20:30:00",
+      "fin": "2026-12-26T21:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
+    },
+    {
+      "titulo": "Actualidad en análisis",
+      "descripcion": "El mundo se enfrenta a una inestabilidad no vista en décadas. Un espacio para comprender el por qué de la actualidad informativa y analizar el acontecer geopolítico y geoeconómico global.",
+      "inicio": "2026-12-26T21:00:00",
+      "fin": "2026-12-26T21:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/actualidadenanalisis.jpg"
+    },
+    {
+      "titulo": "Testigo directo",
+      "descripcion": "Un programa periodístico moderno, con reporteros y periodistas arriesgados que lleva los televidentes reportajes independientes, impactantes y que solo el equipo liderado por Rafael Poveda podía hacer.",
+      "inicio": "2026-12-26T21:30:00",
+      "fin": "2026-12-26T22:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
+    },
+    {
+      "titulo": "Noticias Uno",
+      "descripcion": "Las noticias a nivel nacional e internacional de la mano de los mejores periodistas.",
+      "inicio": "2026-12-26T22:00:00",
+      "fin": "2026-12-26T22:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
+    },
+    {
+      "titulo": "¿Cómo te afecta?",
+      "descripcion": "El programa para los jóvenes de América Latina\n\nLas nuevas generaciones consumen noticias, sobre todo, en redes sociales. ¿Cómo te afecta? quiere llegar a jóvenes y adolescentes de América Latina con temas de actualidad que les preocupan y afectan.\n\nEl lenguaje visual de ¿Cómo te afecta? es fresco, dinámico, basado en el estilo que impera en YouTube y al que están acostumbrados los jóvenes de hoy en día, alejados de los programas tradicionales de televisión.\n\nErnesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analicen y pongan en contexto temas y noticias de actualidad con voces de  jóvenes afectados por estos problemas, pero también de expertos que ayuden a pensar en soluciones ofreciendo, de este modo, un periodismo constructivo.",
+      "inicio": "2026-12-26T22:30:00",
+      "fin": "2026-12-26T23:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/comoteafecta.jpg"
+    },
+    {
+      "titulo": "Al derecho",
+      "descripcion": "Un programa de contenido informativo que brinda consejos para diversas situaciones cotidianas o de índole legal. Una guía paso a paso para saber cómo actuar rápidamente y con cautela, brindada por un grupo de profesionales.",
+      "inicio": "2026-12-26T23:00:00",
+      "fin": "2026-12-26T23:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
+    },
+    {
+      "titulo": "Primer plano",
+      "descripcion": "La noticia de cerca y con todos sus aspectos. Media hora de información de trasfondo sobre temas de política y actualidad. No nos limitamos a narrar acontecimientos, ahondamos en las causas y la evolución.\n\nPrimer plano: interesante, impactante, informativo.",
+      "inicio": "2026-12-26T23:30:00",
+      "fin": "2026-12-27T00:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/primerplano.jpg"
+    },
+    {
+      "titulo": "Actualidad en análisis",
+      "descripcion": "El mundo se enfrenta a una inestabilidad no vista en décadas. Un espacio para comprender el por qué de la actualidad informativa y analizar el acontecer geopolítico y geoeconómico global.",
+      "inicio": "2026-12-27T00:00:00",
+      "fin": "2026-12-27T00:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/actualidadenanalisis.jpg"
+    },
+    {
+      "titulo": "Pulso económico",
+      "descripcion": "Un espacio periodístico que muestra un contenido detallado de los más importantes movimientos financieros que se presentan en el amplio mundo de los negocios, las industrias y las inversiones.",
+      "inicio": "2026-12-27T00:30:00",
+      "fin": "2026-12-27T01:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
+    },
+    {
+      "titulo": "Visión futuro",
+      "descripcion": "Visión futuro es la emisión de DW sobre ciencia. Este magazín va dirigido a todos los que se interesan por la investigación en Alemania y Europa. Con un lenguaje comprensible y una presentación atractiva, sus dinámicos reportajes cubren un amplio espectro de temas cruciales para el futuro: desde la astronáutica hasta la protección medioambiental, pasando por la ingeniería genética, los descubrimientos en la medicina y las propuestas urbanísticas del mañana. Visión futuro transmite las ideas de personas que piensan más allá: científicos destacados, cerebros únicos y visionarios.",
+      "inicio": "2026-12-27T01:00:00",
+      "fin": "2026-12-27T01:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/visionfuturo.jpg"
+    },
+    {
+      "titulo": "Deportes Cablenoticias",
+      "descripcion": "Los acontecimientos deportivos más importantes de Colombia y el mundo, solo en Deportes Cablenoticias. Contados desde el lugar de los hechos, con un lenguaje claro y preciso.",
+      "inicio": "2026-12-27T01:30:00",
+      "fin": "2026-12-27T02:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
+    },
+    {
+      "titulo": "La otra cara de la moneda",
+      "descripcion": "Edición de análisis y opinión que ofrece tres puntos de vista: debate, editorial y entrevista, donde los invitados expresan sus opiniones de los temas que causan gran impacto a escala tanto nacional como internacional.",
+      "inicio": "2026-12-27T02:00:00",
+      "fin": "2026-12-27T03:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
+    },
+    {
+      "titulo": "Testigo directo",
+      "descripcion": "Un programa periodístico moderno, con reporteros y periodistas arriesgados que lleva los televidentes reportajes independientes, impactantes y que solo el equipo liderado por Rafael Poveda podía hacer.",
+      "inicio": "2026-12-27T03:00:00",
+      "fin": "2026-12-27T03:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
+    },
+    {
+      "titulo": "Primer plano",
+      "descripcion": "La noticia de cerca y con todos sus aspectos. Media hora de información de trasfondo sobre temas de política y actualidad. No nos limitamos a narrar acontecimientos, ahondamos en las causas y la evolución.\n\nPrimer plano: interesante, impactante, informativo.",
+      "inicio": "2026-12-27T03:30:00",
+      "fin": "2026-12-27T04:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/primerplano.jpg"
+    },
+    {
+      "titulo": "Al derecho",
+      "descripcion": "Un programa de contenido informativo que brinda consejos para diversas situaciones cotidianas o de índole legal. Una guía paso a paso para saber cómo actuar rápidamente y con cautela, brindada por un grupo de profesionales.",
+      "inicio": "2026-12-27T04:00:00",
+      "fin": "2026-12-27T04:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
+    },
+    {
+      "titulo": "TV agro noticias",
+      "descripcion": "Un recorrido periodístico a profundidad con los protagonistas del campo y con la información más completa de nuevas crisis que atraviesan los productores, el alza histórica de los precios, grandes exportaciones colombianas y muchos temas más. Además el análisis se complementa con la perspectiva de diversos actores del secto y expertos.",
+      "inicio": "2026-12-27T04:30:00",
+      "fin": "2026-12-27T05:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
+    },
+    {
+      "titulo": "Testigo directo",
+      "descripcion": "Un programa periodístico moderno, con reporteros y periodistas arriesgados que lleva los televidentes reportajes independientes, impactantes y que solo el equipo liderado por Rafael Poveda podía hacer.",
+      "inicio": "2026-12-27T05:00:00",
+      "fin": "2026-12-27T05:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
+    },
+    {
+      "titulo": "Pulso económico",
+      "descripcion": "Un espacio periodístico que muestra un contenido detallado de los más importantes movimientos financieros que se presentan en el amplio mundo de los negocios, las industrias y las inversiones.",
+      "inicio": "2026-12-27T05:30:00",
+      "fin": "2026-12-27T06:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
+    },
+    {
+      "titulo": "CCTV China - El frente",
+      "descripcion": "\"El Frente\" es un programa informativo de China Media Group (CCTV) enfocado en América Latina y el Caribe. El objetivo de este espacio es promover el intercambio cultural y mediático.",
+      "inicio": "2026-12-27T06:00:00",
+      "fin": "2026-12-27T06:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
+    },
+    {
+      "titulo": "Deportes Cablenoticias",
+      "descripcion": "Los acontecimientos deportivos más importantes de Colombia y el mundo, solo en Deportes Cablenoticias. Contados desde el lugar de los hechos, con un lenguaje claro y preciso.",
+      "inicio": "2026-12-27T06:30:00",
+      "fin": "2026-12-27T07:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
+    },
+    {
+      "titulo": "Noticias Uno",
+      "descripcion": "Las noticias a nivel nacional e internacional de la mano de los mejores periodistas.",
+      "inicio": "2026-12-27T07:00:00",
+      "fin": "2026-12-27T07:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
+    },
+    {
+      "titulo": "Fuerza latina",
+      "descripcion": "Revista para mujeres que aborda temas relevantes para la región, con presentadoras de Colombia, Venezuela y Bolivia.",
+      "inicio": "2026-12-27T07:30:00",
+      "fin": "2026-12-27T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fuerzalatina.jpg"
+    },
+    {
+      "titulo": "Deportes Cablenoticias",
+      "descripcion": "Los acontecimientos deportivos más importantes de Colombia y el mundo, solo en Deportes Cablenoticias. Contados desde el lugar de los hechos, con un lenguaje claro y preciso.",
+      "inicio": "2026-12-27T08:00:00",
+      "fin": "2026-12-27T08:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
+    },
+    {
+      "titulo": "Cablenoticias fin de semana",
+      "descripcion": "Un resumen de los acontecimientos nacionales e internacionales más importantes de la semana, cubriendo política, orden público y actualidad con énfasis en análisis y reportajes especiales.",
+      "inicio": "2026-12-27T08:30:00",
+      "fin": "2026-12-27T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
+    },
+    {
+      "titulo": "Enfoque",
+      "descripcion": "Un programa que analiza los hechos políticos que marcaron la agenda nacional durante la semana. A través del espacio, un equipo de expertos debate con voz crítica, los acontecimientos diarios.",
+      "inicio": "2026-12-27T09:00:00",
+      "fin": "2026-12-27T09:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
+    },
+    {
+      "titulo": "Enlaces",
+      "descripcion": "Un magacín sobre tecnología digital donde se analizan los temas del momento, se habla con expertos y se proporcionan los principales datos y hechos en la materia.",
+      "inicio": "2026-12-27T09:30:00",
+      "fin": "2026-12-27T10:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enlaces.jpg"
+    },
+    {
+      "titulo": "Noticias internacionales",
+      "descripcion": "Con cobertura mundial, este espacio recorre los hechos más resaltantes que han ocurrido hasta el momento. Un resumen detallado que te mantiene al tanto de lo que acontece.",
+      "inicio": "2026-12-27T10:00:00",
+      "fin": "2026-12-27T10:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
+    },
+    {
+      "titulo": "Especial de salud",
+      "descripcion": "El organismo es la máquina perfecta, pero que como todo, necesita de cuidados para mantenerlo en buen funcionamiento. Es así, como a través de este espacio se te ofrece detalles sobre cómo mantener tu cuerpo en condiciones óptimas y prevenir futuras enfermedades.",
+      "inicio": "2026-12-27T10:30:00",
+      "fin": "2026-12-27T11:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg"
+    },
+    {
+      "titulo": "¿Cómo te afecta?",
+      "descripcion": "El programa para los jóvenes de América Latina\n\nLas nuevas generaciones consumen noticias, sobre todo, en redes sociales. ¿Cómo te afecta? quiere llegar a jóvenes y adolescentes de América Latina con temas de actualidad que les preocupan y afectan.\n\nEl lenguaje visual de ¿Cómo te afecta? es fresco, dinámico, basado en el estilo que impera en YouTube y al que están acostumbrados los jóvenes de hoy en día, alejados de los programas tradicionales de televisión.\n\nErnesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analicen y pongan en contexto temas y noticias de actualidad con voces de  jóvenes afectados por estos problemas, pero también de expertos que ayuden a pensar en soluciones ofreciendo, de este modo, un periodismo constructivo.",
+      "inicio": "2026-12-27T11:00:00",
+      "fin": "2026-12-27T11:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/comoteafecta.jpg"
     }
   ]
 }

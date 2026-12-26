@@ -1,66 +1,171 @@
 {
   "actual": {
-    "titulo": "Repretel (Canal 11)",
+    "titulo": "La hora pico",
     "descripcion": "La información de este programa no se encuentra disponible.",
-    "inicio": "2026-12-25T08:00:00",
-    "fin": "2026-12-25T12:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    "inicio": "2026-12-26T11:00:00",
+    "fin": "2026-12-26T11:45:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lahorapico.jpg"
   },
   "siguiente": {
-    "titulo": "Repretel (Canal 11)",
+    "titulo": "Desiguales",
     "descripcion": "La información de este programa no se encuentra disponible.",
-    "inicio": "2026-12-25T12:00:00",
-    "fin": "2026-12-25T16:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    "inicio": "2026-12-26T11:45:00",
+    "fin": "2026-12-26T12:15:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/desiguales.jpg"
   },
   "lista": [
     {
-      "titulo": "Repretel (Canal 11)",
+      "titulo": "La hora pico",
       "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-25T08:00:00",
-      "fin": "2026-12-25T12:00:00",
+      "inicio": "2026-12-26T11:00:00",
+      "fin": "2026-12-26T11:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lahorapico.jpg"
+    },
+    {
+      "titulo": "Desiguales",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-26T11:45:00",
+      "fin": "2026-12-26T12:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/desiguales.jpg"
+    },
+    {
+      "titulo": "Héroes del norte",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-26T12:15:00",
+      "fin": "2026-12-26T12:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Cero en conducta",
+      "descripcion": "Jorgito es un estudiante rebelde e insolente que no tiene pelos en la lengua a la hora de burlarse de sus maestros. La maestra Canuta y el director Rigoberto Patiño son el blanco de todos sus chistes y no dudan en propinarle fuertes castigos cuando se dan cuenta de que la filosa lengua de Jorgito los está atacando. Este programa de comedia muestra a un grupo de irreverentes alumnos que por medio de sus chistes se burlan de la actualidad política y social mexicana. Nadie se salva de las burlas y de las ocurrencias de estos chicos detrás de su apariencia inofensiva.",
+      "inicio": "2026-12-26T12:45:00",
+      "fin": "2026-12-26T13:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ceroenconducta.jpg"
+    },
+    {
+      "titulo": "Muchachas de Acapulco",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-26T13:15:00",
+      "fin": "2026-12-26T14:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Noticiero Univisión",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-26T14:30:00",
+      "fin": "2026-12-26T14:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticierounivision.jpg"
+    },
+    {
+      "titulo": "Casados con hijos",
+      "descripcion": "La vida de la caótica familia Olivares de clase media que vive en el corazón del barrio de Villa Coapa, en la Ciudad de México.",
+      "inicio": "2026-12-26T14:45:00",
+      "fin": "2026-12-26T15:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/casadosconhijos.jpg"
+    },
+    {
+      "titulo": "Lo mejor de Las historias",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-26T15:00:00",
+      "fin": "2026-12-26T16:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Reino animal",
+      "descripcion": "Serie documental que aborda de manera pedagógica y entretenida diversos temas relacionados con la fauna silvestre.",
+      "inicio": "2026-12-26T16:00:00",
+      "fin": "2026-12-26T17:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/reinoanimal.jpg"
+    },
+    {
+      "titulo": "Vic, el vikingo",
+      "descripcion": "Conoce las aventuras de los habitantes de una pequeña aldea llamada Flake, situada entre Suecia y Noruega. Entre ellos, Vickie, el hijo del jefe del poblado Halvar, es un niño pelirrojo, de poca estatura, enfermizo y miedoso, todo lo contrario de lo que se esperaba de un guerrero vikingo. Sin embargo, destaca por su gran inteligencia e imaginación, y nadie lo aprecia mejor que nadie su madre Ylva, así como su amiguita, Ylvie, con quien siempre resuelve los problemas de la tribu.",
+      "inicio": "2026-12-26T17:00:00",
+      "fin": "2026-12-26T17:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/vicelvikingo.jpg"
+    },
+    {
+      "titulo": "Los padrinos mágicos",
+      "descripcion": "Timmy Turner es un niño de 10 años al que nadie entiende. Sus padres le prestan poca atención, aunque lo quieren mucho, pues es su único hijo, y siempre lo dejan al cuidado de Vicky, la niñera malvada. Es allí donde intervienen Cosmo y Wanda, los recién asignados padrinos mágicos de Timmy.",
+      "inicio": "2026-12-26T17:30:00",
+      "fin": "2026-12-26T17:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lospadrinosmagicos.jpg"
+    },
+    {
+      "titulo": "Pequeñas aventureras",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-26T17:45:00",
+      "fin": "2026-12-26T18:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Plaza Sésamo",
+      "descripcion": "Serie infantil para niños en edad preescolar, donde se combinan la educación y el entretenimiento para que los pequeños puedan desarrollar sus habilidades cognitivas, sociales y emocionales.",
+      "inicio": "2026-12-26T18:00:00",
+      "fin": "2026-12-26T19:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/plazasesamo.jpg"
+    },
+    {
+      "titulo": "Dino Ranch",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-26T19:00:00",
+      "fin": "2026-12-26T19:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/dinoranch.jpg"
+    },
+    {
+      "titulo": "Heidi",
+      "descripcion": "Heidi es una alegre y charlatana huérfana de ocho años que vive con su abuelo en el idílico escenario de los Alpes Suizos. Heidi hace amistades rápidamente, y todo el mundo sabe que puede confiar en ella cuando precisa ayuda.",
+      "inicio": "2026-12-26T19:30:00",
+      "fin": "2026-12-26T20:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heidi.jpg"
+    },
+    {
+      "titulo": "El Chapulín Colorado animado",
+      "descripcion": "La serie tiene técnicamente el mismo argumento de la serie original. Sin embargo, a diferencia de la versión original, aquí se muestra también la vida del Chapulín Colorado fuera del combate contra el mal, así como la base donde se organiza y se asegura de ayudar a la gente correcta. El cuenta con la ayuda del Profesor Inventillo y de sus inventos, así como de la nieta del profesor; Dulce , quien está enamorada del Chapulín en secreto.",
+      "inicio": "2026-12-26T20:00:00",
+      "fin": "2026-12-26T20:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elchapulincoloradoanimado.jpg"
+    },
+    {
+      "titulo": "Beyblade Burst",
+      "descripcion": "Un chico de quinto grado, llamado Valt Aoi, es un apasionado del Beyblade y trabaja duro para participar en el Torneo Nacional.",
+      "inicio": "2026-12-26T20:30:00",
+      "fin": "2026-12-26T21:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/beybladeburst.jpg"
+    },
+    {
+      "titulo": "Desafío Súper Humanos",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-26T21:30:00",
+      "fin": "2026-12-26T22:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Me gustan los valentones",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-26T22:30:00",
+      "fin": "2026-12-27T00:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     },
     {
       "titulo": "Repretel (Canal 11)",
       "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-25T12:00:00",
-      "fin": "2026-12-25T16:00:00",
+      "inicio": "2026-12-27T00:00:00",
+      "fin": "2026-12-27T04:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     },
     {
       "titulo": "Repretel (Canal 11)",
       "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-25T16:00:00",
-      "fin": "2026-12-25T20:00:00",
+      "inicio": "2026-12-27T04:00:00",
+      "fin": "2026-12-27T08:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     },
     {
       "titulo": "Repretel (Canal 11)",
       "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-25T20:00:00",
-      "fin": "2026-12-26T00:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Repretel (Canal 11)",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-26T00:00:00",
-      "fin": "2026-12-26T04:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Repretel (Canal 11)",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-26T04:00:00",
-      "fin": "2026-12-26T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Repretel (Canal 11)",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-26T08:00:00",
-      "fin": "2026-12-26T12:00:00",
+      "inicio": "2026-12-27T08:00:00",
+      "fin": "2026-12-27T12:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     }
   ]

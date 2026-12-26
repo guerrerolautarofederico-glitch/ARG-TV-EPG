@@ -1,180 +1,19 @@
 {
   "actual": {
-    "titulo": "Plaza Sésamo",
-    "descripcion": "Serie infantil para niños en edad preescolar, donde se combinan la educación y el entretenimiento para que los pequeños puedan desarrollar sus habilidades cognitivas, sociales y emocionales.",
-    "inicio": "2026-12-25T11:00:00",
-    "fin": "2026-12-25T12:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/plazasesamo.jpg"
-  },
-  "siguiente": {
-    "titulo": "Ninja Hattori",
-    "descripcion": "Un ninja, Hanzo Hattori, viene de Iga, a la ciudad donde vive Kenichi, un niño que no confiaba en sí mismo. Hattori elige a Kenichi para ser su amo. Junto a Shinzo, su hermano y Shishimaru, su perro ninja, harán cosas maravillosas.",
-    "inicio": "2026-12-25T12:00:00",
-    "fin": "2026-12-25T12:30:00",
+    "titulo": "Doraemon, el gato cósmico",
+    "descripcion": "Es un robot felino travieso que viaja a través del tiempo y del espacio para cumplir con una noble misión: ayudar al chico Nobita a vivir mejor. Dueño de un traje mágico, este gatito cósmico hace realidad los sueños y fantasías de todos sus amigos con quienes comparte miles de aventuras.",
+    "inicio": "2026-12-26T11:00:00",
+    "fin": "2026-12-26T11:30:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
   },
+  "siguiente": {
+    "titulo": "Los Caballeros Del Zodiaco",
+    "descripcion": "Un grupo de jóvenes guerreros denominados «caballeros» (o «santos»), cuyo protagonista es Seiya (caballero que porta la armadura de Pegaso). Estos guerreros luchan del lado de la diosa griega Atena, reencarnada en la humana Saori Kido para proteger a la humanidad de las fuerzas del mal que quieren dominar la Tierra. Para sus batallas, cada caballero utiliza su energía interior ligada al universo «cosmos», sus técnicas especiales de batalla, y sus armaduras, inspiradas en cada una de las 88 constelaciones del cielo.",
+    "inicio": "2026-12-26T11:30:00",
+    "fin": "2026-12-26T12:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/loscaballerosdelzodiaco.jpg"
+  },
   "lista": [
-    {
-      "titulo": "Plaza Sésamo",
-      "descripcion": "Serie infantil para niños en edad preescolar, donde se combinan la educación y el entretenimiento para que los pequeños puedan desarrollar sus habilidades cognitivas, sociales y emocionales.",
-      "inicio": "2026-12-25T11:00:00",
-      "fin": "2026-12-25T12:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/plazasesamo.jpg"
-    },
-    {
-      "titulo": "Ninja Hattori",
-      "descripcion": "Un ninja, Hanzo Hattori, viene de Iga, a la ciudad donde vive Kenichi, un niño que no confiaba en sí mismo. Hattori elige a Kenichi para ser su amo. Junto a Shinzo, su hermano y Shishimaru, su perro ninja, harán cosas maravillosas.",
-      "inicio": "2026-12-25T12:00:00",
-      "fin": "2026-12-25T12:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Betty Toons",
-      "descripcion": "Betty es una niña gentil y soñadora, tanto que a veces por tratar de hacer sus sueños realidad, se encuentra en situaciones no muy agradables. A pesar de sus defectos, tiene una personalidad tierna. Sin embargo, muchos la juzgan por su aspecto físico. Mira cómo Betty trata de ser aceptada por sus compañeros de escuela, y de llamar la atención de su príncipe azul, Armando.",
-      "inicio": "2026-12-25T12:30:00",
-      "fin": "2026-12-25T13:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "A.T.O.M",
-      "descripcion": "Las aventuras de cinco adolescentes.",
-      "inicio": "2026-12-25T13:00:00",
-      "fin": "2026-12-25T13:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/atom.jpg"
-    },
-    {
-      "titulo": "El Chavo animado",
-      "descripcion": "Chavo vive en una vecindad mexicana, junto a sus amigos Popis, Ñoño, Patty y Quico, y vivirá situaciones alocadas en cada episodio.",
-      "inicio": "2026-12-25T13:30:00",
-      "fin": "2026-12-25T14:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elchavoanimado.jpg"
-    },
-    {
-      "titulo": "Lloyd del espacio",
-      "descripcion": "Lloyd es marciano, vive en medio de la galaxia junto a su familia y sus amigos, y está experimentando los típicos dilemas adolescentes. En su intento por encontrar su lugar en el mundo se involucra en divertidas situaciones y en cómicas travesuras.",
-      "inicio": "2026-12-25T14:00:00",
-      "fin": "2026-12-25T14:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Quack Pack",
-      "descripcion": "El multifacético Donald deberá hacer malabares para combinar su carrera profesional, su relación con Daisy, pelear batallas virtuales con extraterrestres, viajar en el tiempo, descubrir civilizaciones perdidas, matar dragones y salvar repetidas veces al mundo de la destrucción mientras trabaja en televisión realizando disparatados reportes. Acompañado por su inseparable novia y los traviesos sobrinos, Donald (o Don como lo llaman últimamente) recorrerá el mundo en busca de las noticias más disparatadas y será la estrella de los sucesos más extraños.",
-      "inicio": "2026-12-25T14:30:00",
-      "fin": "2026-12-25T15:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Rookie Blue: Policías novatos",
-      "descripcion": "Jóvenes policías ambiciosos intentan demostrar su valía en sus carreras de alto riesgo, en las que el más mínimo error puede tener consecuencias mortales. En el núcleo del grupo unido se encuentra el perfeccionista Andy McNally, cuyo padre fue detective de homicidios antes de agotarse en el trabajo. La serie sigue a Andy y sus cuatro colegas, Dov Epstein, Gail Peck, Traci Nash y Chris Diaz, mientras experimentan las pruebas, los triunfos y las tribulaciones del trabajo policial, así como su efecto en sus vidas personales.",
-      "inicio": "2026-12-25T15:00:00",
-      "fin": "2026-12-25T16:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/rookiebluepoliciasnovatos.jpg"
-    },
-    {
-      "titulo": "Survivor",
-      "descripcion": "Un grupo de personas, abandonadas en un lugar remoto, concursan para ganar un millón de dólares. Los participantes deben superar pruebas para obtener recompensas y evitar ser sacados de la competencia. Las eliminaciones se producen por el voto directo de los sobrevivientes.",
-      "inicio": "2026-12-25T16:00:00",
-      "fin": "2026-12-25T17:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/survivor.jpg"
-    },
-    {
-      "titulo": "Ghost Whisperer",
-      "descripcion": "Melinda Gordon es una joven recién casada que posee el don de comunicarse con los espíritus de las personas que han muerto, un talento heredado de su abuela. Los difuntos buscan la habilidad de la chica para poder transmitir mensajes e información relevantes a los vivos. A pesar de su miedo, la compasión la lleva a ayudar a esas almas errantes a completar sus negocios inacabados con los vivos.",
-      "inicio": "2026-12-25T17:00:00",
-      "fin": "2026-12-25T18:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ghostwhisperer.jpg"
-    },
-    {
-      "titulo": "Once Upon a Time",
-      "descripcion": "Mezclando el mundo real y los cuentos de hadas, se narra la historia de Emma Swan, una mujer cuya vida cambia cuando su hijo, al que había dado en adopción diez años antes, la encuentra. Él cree que su madre pertenece a un mundo irreal y que es la hija de Blancanieves.",
-      "inicio": "2026-12-25T18:00:00",
-      "fin": "2026-12-25T19:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/onceuponatime.jpg"
-    },
-    {
-      "titulo": "Supergirl",
-      "descripcion": "Luego de estar once años en la Tierra, Kara Zor-El decide seguir los pasos de su primo y utilizar sus superpoderes para defender a los ciudadanos de National City del ataque de alienígenas que amenazan la paz. Pero, para continuar con su vida humana, primero tendrá que construir una nueva identidad secreta.",
-      "inicio": "2026-12-25T19:00:00",
-      "fin": "2026-12-25T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/supergirl.jpg"
-    },
-    {
-      "titulo": "El novato",
-      "descripcion": "Un policía veterano, Nick Pulovsky, se une a un joven oficial para investigar un robo. Pulovsky, también encargado de reivindicar la muerte de su socio anterior, le enseñará al novato una nueva clase de trabajo policial.",
-      "inicio": "2026-12-25T20:00:00",
-      "fin": "2026-12-25T21:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elnovato.jpg"
-    },
-    {
-      "titulo": "La mujer biónica",
-      "descripcion": "Tras sufrir un accidente que la dejó al borde de la muerte, una tenista profesional recibe implantes biónicos de oído, brazo y piernas que le dan una nueva identidad y profesión.",
-      "inicio": "2026-12-25T21:00:00",
-      "fin": "2026-12-25T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lamujerbionica.jpg"
-    },
-    {
-      "titulo": "El auto fantástico",
-      "descripcion": "El detective Michael Knight es dado por muerto, por lo que la Fundación para la Ley y el Orden decide darle un nuevo rostro, una nueva identidad y reclutarlo. Es así como, junto a un automóvil inteligente casi indestructible con personalidad propia llamado KITT, perseguirá a los más peligrosos criminales y peleará por la justicia.",
-      "inicio": "2026-12-25T22:00:00",
-      "fin": "2026-12-25T23:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elautofantastico.jpg"
-    },
-    {
-      "titulo": "Cinema once",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-25T23:00:00",
-      "fin": "2026-12-26T01:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Área grande",
-      "descripcion": "El mejor programa de deportes, con el mejor análisis y los expertos en la materia.",
-      "inicio": "2026-12-26T01:00:00",
-      "fin": "2026-12-26T02:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Cine",
-      "descripcion": "Selección de las mejores películas del mundo.",
-      "inicio": "2026-12-26T02:00:00",
-      "fin": "2026-12-26T04:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cine.jpg"
-    },
-    {
-      "titulo": "Cierre de transmisiones",
-      "descripcion": "El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.",
-      "inicio": "2026-12-26T04:00:00",
-      "fin": "2026-12-26T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
-    },
-    {
-      "titulo": "Manny a la obra",
-      "descripcion": "Desde cambiar una lámpara hasta arreglar un mueble, no importa cuán difícil resulte la labor a realizar, Manny y sus amigos trabajarán en equipo para llevarla a cabo. Siempre con una gran sonrisa, él brinda su ayuda a todo el pueblo y le enseña a los más pequeños que todo puede lograrse con esfuerzo y voluntad. Además, aprenderás nuevas palabras en inglés junto a sus herramientas.",
-      "inicio": "2026-12-26T09:00:00",
-      "fin": "2026-12-26T09:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "La familia Proud",
-      "descripcion": "Penny, una adolescente de catorce años, tiene grandes ansias de crecer pero al mismo tiempo debe resolver los dilemas típicos del crecimiento, tarea que no le resulta nada fácil con sus adorables pero sobreprotectores padres, sus traviesas hermanitas mellizas Bee Bee y Cee Cee, su peculiar abuela Suga Mama y con amigos como la imprudente Dijonay o la complicada Laciénaga Boulavardez. Las experiencias universales de la adolescencia a través de personajes animados insertos en dinámicas familiares y sociales similares a las de la actualidad.",
-      "inicio": "2026-12-26T09:30:00",
-      "fin": "2026-12-26T10:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Bucky, el increíble Kid",
-      "descripcion": "El Mundo 12 es un lugar en el que la armonía entre humanos, mounstruos y espíritus se ha quebrado, luego de que la protectora de todos ellos, la Princesa de la Torre Needle, en el Mundo Zero, ha sido confinada al sueño profundo. Los Grandes Kids, son los encargados de resolver los problemas entre los mounstruos y son los únicos que pueden restaurar el antiguo equilibrio. Spaak, el mejor de ellos, se entera que el Mundo Zero ha sido invadido. En su camino por la liberación conoce a Bucky, joven fuerte y ambicioso que quiere conquistar el mundo, a quien pretende dejar como su sucesor.",
-      "inicio": "2026-12-26T10:00:00",
-      "fin": "2026-12-26T10:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Miles del mañana",
-      "descripcion": "El pequeño Miles y su familia, formada por la madre Phoebe, el padre Leo, su hermana Loretta y la mascota el avestruz robótico Merc, viven en una estación espacial y desde allí reciben instrucciones sobre la misión encomendada para cada día: explorar algún planeta, recoger muestras de minerales u otros elementos y reparar dispositivos tecnológicos.",
-      "inicio": "2026-12-26T10:30:00",
-      "fin": "2026-12-26T11:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
     {
       "titulo": "Doraemon, el gato cósmico",
       "descripcion": "Es un robot felino travieso que viaja a través del tiempo y del espacio para cumplir con una noble misión: ayudar al chico Nobita a vivir mejor. Dueño de un traje mágico, este gatito cósmico hace realidad los sueños y fantasías de todos sus amigos con quienes comparte miles de aventuras.",
@@ -188,6 +27,153 @@
       "inicio": "2026-12-26T11:30:00",
       "fin": "2026-12-26T12:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/loscaballerosdelzodiaco.jpg"
+    },
+    {
+      "titulo": "Tayo el pequeño autobús",
+      "descripcion": "En una gran ciudad donde varios vehículos viven felices juntos, nuestro pequeño autobús Tayo acaba de comenzar a aprender su ruta en la ciudad. Hay mucho más que aprender de Tayo, que junto a sus amistosos amigos Rogi, Lani y Gani se están ayudando mutuamente para convertirse en grandes autobuses maduros.",
+      "inicio": "2026-12-26T12:00:00",
+      "fin": "2026-12-26T12:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Plaza Sésamo",
+      "descripcion": "Serie infantil para niños en edad preescolar, donde se combinan la educación y el entretenimiento para que los pequeños puedan desarrollar sus habilidades cognitivas, sociales y emocionales.",
+      "inicio": "2026-12-26T12:30:00",
+      "fin": "2026-12-26T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/plazasesamo.jpg"
+    },
+    {
+      "titulo": "Motorcity",
+      "descripcion": "Detroit ha sido adquirida por un malvado multimillonario llamado Abraham Kane, quien mantiene la ciudad bajo una terrible dictadura que prohíbe todo tipo de libertades, inclusive el poder adquisitivo de poseer un automóvil propio. De repente sale a la luz un grupo de anárquicos adolescente que se hacen llamar los Burners, liderados por Mike Chilton, quien ideará planes arriesgados para lograr acabar con el terrible Kane.",
+      "inicio": "2026-12-26T13:00:00",
+      "fin": "2026-12-26T13:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Cuidado con Batman",
+      "descripcion": "En su lucha contra el crimen, Batman se une a Katana y su pistolero, ex agente secreto y mayordomo Alfred Pennyworth para enfrentar el mundo criminal de Ciudad Gótica dirigido por Anarquía, Profesor Pyg, Mister Toad, King Kraken, Humpty Dumpty, Magpie y Ra's al Ghul.",
+      "inicio": "2026-12-26T13:30:00",
+      "fin": "2026-12-26T14:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cuidadoconbatman.jpg"
+    },
+    {
+      "titulo": "Los padrinos mágicos",
+      "descripcion": "Timmy Turner es un niño de diez años que está siempre listo para bromear y divertirse. Astuto, inteligente y travieso, Timmy se encuentra bajo el dominio de los adultos de su vida, incluyendo a Vicky, su malvada niñera de dieciséis años, quien no deja de humillarlo. Por esto, es puesto al cuidado de dos hadas padrinos, quienes pueden concederle casi cualquier deseo.",
+      "inicio": "2026-12-26T14:00:00",
+      "fin": "2026-12-26T14:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lospadrinosmagicos.jpg"
+    },
+    {
+      "titulo": "Generador Rex",
+      "descripcion": "Infectado por nanites microscópicos que alteran las moléculas, Rex, de quince años, posee la habilidad de generar máquinas increíbles en su cuerpo. Al ser reclutado por una organización llamada Providence, Rex viajará por el mundo investigando un receptor de mutaciones biológicas creadas por los mismos nanites que le dieron sus poderes.",
+      "inicio": "2026-12-26T14:30:00",
+      "fin": "2026-12-26T15:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Hombre al agua",
+      "descripcion": "Veinte personas compiten en una carrera de obstáculos que combinará elementos sólo superables por los más rápidos, los más fuertes y los más ágiles. Son tres fases de desafíos eliminatorios que culminarán en la Zona Final Wipeout, donde sólo el mejor de los cuatro últimos participantes obtendrá el premio en metálico.",
+      "inicio": "2026-12-26T15:00:00",
+      "fin": "2026-12-26T16:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hombrealagua.jpg"
+    },
+    {
+      "titulo": "XRC Extreme Reality",
+      "descripcion": "Impactante programa de acción extrema en la vida real. Adrenalina en persecuciones, tiroteos, rescates, incendios interminables y más.",
+      "inicio": "2026-12-26T16:00:00",
+      "fin": "2026-12-26T17:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Zona deportiva",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-26T17:00:00",
+      "fin": "2026-12-26T18:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Lucha Libre TNA",
+      "descripcion": "Vive lo más emocionante de los encuentros de lucha organizados por Total Nonstop Action Wrestling. A través del espacio, el público podrá disfrutar de los combates más emocionantes junto a los luchadores de mayor nivel.",
+      "inicio": "2026-12-26T18:00:00",
+      "fin": "2026-12-26T20:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Once Upon a Time",
+      "descripcion": "Mezclando el mundo real y los cuentos de hadas, se narra la historia de Emma Swan, una mujer cuya vida cambia cuando su hijo, al que había dado en adopción diez años antes, la encuentra. Él cree que su madre pertenece a un mundo irreal y que es la hija de Blancanieves.",
+      "inicio": "2026-12-26T20:00:00",
+      "fin": "2026-12-26T21:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/onceuponatime.jpg"
+    },
+    {
+      "titulo": "Marvel agentes de SHIELD",
+      "descripcion": "Tras el ataque de los Chitauri a la Tierra, los miembros de un equipo de fuerzas especiales del Sistema Homologado de Inteligencia, Espionaje, Logística y Defensa, mejor conocido como S.H.I.E.L.D., cuyo líder es el agente Phill Coulson, lidian con diversas situaciones en un mundo de superhéroes, alienígenas e historias inusuales.",
+      "inicio": "2026-12-26T21:00:00",
+      "fin": "2026-12-26T22:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Línea de 5 - Las Vegas",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-26T22:00:00",
+      "fin": "2026-12-26T23:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Cinema once",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-26T23:00:00",
+      "fin": "2026-12-27T01:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "El comisario Montalbano",
+      "descripcion": "El comisario Montalbano trabaja en Vigata, provincia de Montelusa, junto a sus colaboradores Domenico Augello, los inspectores Fazio y Gallo, el telefonista Catarela y el agente Galluzo. Montalbano es un personaje peculiar que respeta la ley hasta que decide romperla para resolver sus casos.",
+      "inicio": "2026-12-27T01:00:00",
+      "fin": "2026-12-27T03:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elcomisariomontalbano.jpg"
+    },
+    {
+      "titulo": "Cierre de transmisiones",
+      "descripcion": "El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.",
+      "inicio": "2026-12-27T03:00:00",
+      "fin": "2026-12-27T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
+    },
+    {
+      "titulo": "Manny a la obra",
+      "descripcion": "Desde cambiar una lámpara hasta arreglar un mueble, no importa cuán difícil resulte la labor a realizar, Manny y sus amigos trabajarán en equipo para llevarla a cabo. Siempre con una gran sonrisa, él brinda su ayuda a todo el pueblo y le enseña a los más pequeños que todo puede lograrse con esfuerzo y voluntad. Además, aprenderás nuevas palabras en inglés junto a sus herramientas.",
+      "inicio": "2026-12-27T09:00:00",
+      "fin": "2026-12-27T09:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "La familia Proud",
+      "descripcion": "Penny, una adolescente de catorce años, tiene grandes ansias de crecer pero al mismo tiempo debe resolver los dilemas típicos del crecimiento, tarea que no le resulta nada fácil con sus adorables pero sobreprotectores padres, sus traviesas hermanitas mellizas Bee Bee y Cee Cee, su peculiar abuela Suga Mama y con amigos como la imprudente Dijonay o la complicada Laciénaga Boulavardez. Las experiencias universales de la adolescencia a través de personajes animados insertos en dinámicas familiares y sociales similares a las de la actualidad.",
+      "inicio": "2026-12-27T09:30:00",
+      "fin": "2026-12-27T10:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Bucky, el increíble Kid",
+      "descripcion": "El Mundo 12 es un lugar en el que la armonía entre humanos, mounstruos y espíritus se ha quebrado, luego de que la protectora de todos ellos, la Princesa de la Torre Needle, en el Mundo Zero, ha sido confinada al sueño profundo. Los Grandes Kids, son los encargados de resolver los problemas entre los mounstruos y son los únicos que pueden restaurar el antiguo equilibrio. Spaak, el mejor de ellos, se entera que el Mundo Zero ha sido invadido. En su camino por la liberación conoce a Bucky, joven fuerte y ambicioso que quiere conquistar el mundo, a quien pretende dejar como su sucesor.",
+      "inicio": "2026-12-27T10:00:00",
+      "fin": "2026-12-27T10:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Miles del mañana",
+      "descripcion": "El pequeño Miles y su familia, formada por la madre Phoebe, el padre Leo, su hermana Loretta y la mascota el avestruz robótico Merc, viven en una estación espacial y desde allí reciben instrucciones sobre la misión encomendada para cada día: explorar algún planeta, recoger muestras de minerales u otros elementos y reparar dispositivos tecnológicos.",
+      "inicio": "2026-12-27T10:30:00",
+      "fin": "2026-12-27T11:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Doraemon, el gato cósmico",
+      "descripcion": "Es un robot felino travieso que viaja a través del tiempo y del espacio para cumplir con una noble misión: ayudar al chico Nobita a vivir mejor. Dueño de un traje mágico, este gatito cósmico hace realidad los sueños y fantasías de todos sus amigos con quienes comparte miles de aventuras.",
+      "inicio": "2026-12-27T11:00:00",
+      "fin": "2026-12-27T11:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     }
   ]
 }

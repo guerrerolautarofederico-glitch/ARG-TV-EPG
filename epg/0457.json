@@ -1,271 +1,19 @@
 {
   "actual": {
-    "titulo": "Fight Lives",
-    "descripcion": "El estilo de vida de las grandes estrellas de los deportes de combate como el boxeo y las artes marciales mixtas. Más que las peleas, una mirada íntima a sus vidas fuera del ring o la jaula.",
-    "inicio": "2026-12-25T11:30:00",
-    "fin": "2026-12-25T12:00:00",
+    "titulo": "Surfing República",
+    "descripcion": "Un programa que busca dar a conocer lo mejor del surf, las olas y los atletas latinoamericanos, pero sin dejar de lado lo que acontece en el mundo profesional y competitivo.",
+    "inicio": "2026-12-26T11:00:00",
+    "fin": "2026-12-26T11:30:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
   },
   "siguiente": {
-    "titulo": "La hora de la Bestia",
-    "descripcion": "Una cobertura exclusiva de varios eventos y competiciones. El lugar ideal para todos los entusiastas de la adrenalina.",
-    "inicio": "2026-12-25T12:00:00",
-    "fin": "2026-12-25T13:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    "titulo": "Abriendo pista",
+    "descripcion": "Lo mejor del rally y el deporte de motor a lo largo y a lo ancho de la República Argentina. Además, perfiles de corredores de varias provincias del país, así como también una extensa cobertura del Campeonato Argentino de Navegación (CaNav).",
+    "inicio": "2026-12-26T11:30:00",
+    "fin": "2026-12-26T12:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/abriendopista.jpg"
   },
   "lista": [
-    {
-      "titulo": "Fight Lives",
-      "descripcion": "El estilo de vida de las grandes estrellas de los deportes de combate como el boxeo y las artes marciales mixtas. Más que las peleas, una mirada íntima a sus vidas fuera del ring o la jaula.",
-      "inicio": "2026-12-25T11:30:00",
-      "fin": "2026-12-25T12:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "La hora de la Bestia",
-      "descripcion": "Una cobertura exclusiva de varios eventos y competiciones. El lugar ideal para todos los entusiastas de la adrenalina.",
-      "inicio": "2026-12-25T12:00:00",
-      "fin": "2026-12-25T13:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Custom series",
-      "descripcion": "Los mejores eventos de deportes de acción en todo el mundo y las mejores historias directamente desde el corazón de los riders. Custom cubre surf, skate, snowboard, freestyle ski, downhill MTB y BMX.",
-      "inicio": "2026-12-25T13:00:00",
-      "fin": "2026-12-25T13:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "400 Thunder Drag Racing Series",
-      "descripcion": "El programa nacional de carreras de dragsters de Australia reúne a todos los dragsters y corredores profesionales del segundo mayor mercado de carreras del mundo, con una bolsa de premios de casi un millón de dólares.",
-      "inicio": "2026-12-25T13:30:00",
-      "fin": "2026-12-25T14:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Gearing Up",
-      "descripcion": "Gearing Up es la serie que recorre el mundo para seguir la acción de algunas de las competencias más increíbles y únicas.",
-      "inicio": "2026-12-25T14:30:00",
-      "fin": "2026-12-25T15:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "The Outdoor Sports Show",
-      "descripcion": "Un viaje global a través de las mejores carreras del mundo, con atletas de deportes como la escalada, el surf, el esquí y muchos más. Desde las disciplinas profesionales hasta las aventuras extremas, celebra el rendimiento humano.",
-      "inicio": "2026-12-25T15:00:00",
-      "fin": "2026-12-25T15:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "The Sports Rundown",
-      "descripcion": "Las últimas novedades del mundo del deporte, incluyendo las historias personales de los deportistas y sus mejores momentos.",
-      "inicio": "2026-12-25T15:30:00",
-      "fin": "2026-12-25T16:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Sudor y gloria",
-      "descripcion": "Espacio de entretenimiento que te trae entrevistas, polémicas y debates sobre el mundo de los deportes de contacto: lucha libre, boxeo y MMA.",
-      "inicio": "2026-12-25T16:00:00",
-      "fin": "2026-12-25T17:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Black Ferns: A Redemption",
-      "descripcion": "Tras un decepcionante final de temporada, los Black Ferns se preparan para el primer partido de Copa Mundial en casa.",
-      "inicio": "2026-12-25T17:00:00",
-      "fin": "2026-12-25T17:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "PX News",
-      "descripcion": "El primer noticiero de habla hispana sobre deportes extremos, con lo mejor y lo más importante que acontece en los deportes de acción.",
-      "inicio": "2026-12-25T17:30:00",
-      "fin": "2026-12-25T18:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "La hora de la Bestia",
-      "descripcion": "Una cobertura exclusiva de varios eventos y competiciones. El lugar ideal para todos los entusiastas de la adrenalina.",
-      "inicio": "2026-12-25T18:00:00",
-      "fin": "2026-12-25T19:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Gearing Up",
-      "descripcion": "Gearing Up es la serie que recorre el mundo para seguir la acción de algunas de las competencias más increíbles y únicas.",
-      "inicio": "2026-12-25T19:00:00",
-      "fin": "2026-12-25T19:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "The Outdoor Sports Show",
-      "descripcion": "Un viaje global a través de las mejores carreras del mundo, con atletas de deportes como la escalada, el surf, el esquí y muchos más. Desde las disciplinas profesionales hasta las aventuras extremas, celebra el rendimiento humano.",
-      "inicio": "2026-12-25T19:30:00",
-      "fin": "2026-12-25T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Mundo PX sports",
-      "descripcion": "Un show semanal lleno de adrenalina con lo mejor del deporte extremo: surf, BMX, skate, paracaidismo y más. Si te apasiona la acción, este programa es para ti.",
-      "inicio": "2026-12-25T20:00:00",
-      "fin": "2026-12-25T21:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Black Ferns: A Redemption",
-      "descripcion": "Tras un decepcionante final de temporada, los Black Ferns se preparan para el primer partido de Copa Mundial en casa.",
-      "inicio": "2026-12-25T21:00:00",
-      "fin": "2026-12-25T21:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "PX News",
-      "descripcion": "El primer noticiero de habla hispana sobre deportes extremos, con lo mejor y lo más importante que acontece en los deportes de acción.",
-      "inicio": "2026-12-25T21:30:00",
-      "fin": "2026-12-25T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "The Sports Rundown",
-      "descripcion": "Las últimas novedades del mundo del deporte, incluyendo las historias personales de los deportistas y sus mejores momentos.",
-      "inicio": "2026-12-25T22:00:00",
-      "fin": "2026-12-25T22:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Heroines",
-      "descripcion": "Se adentra al mundo del deporte femenino con documentales que abarcan una serie de temas con los cuales las deportistas deben de enfrentarse.",
-      "inicio": "2026-12-25T22:30:00",
-      "fin": "2026-12-25T23:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Fight Lives",
-      "descripcion": "El estilo de vida de las grandes estrellas de los deportes de combate como el boxeo y las artes marciales mixtas. Más que las peleas, una mirada íntima a sus vidas fuera del ring o la jaula.",
-      "inicio": "2026-12-25T23:00:00",
-      "fin": "2026-12-25T23:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Custom series",
-      "descripcion": "Los mejores eventos de deportes de acción en todo el mundo y las mejores historias directamente desde el corazón de los riders. Custom cubre surf, skate, snowboard, freestyle ski, downhill MTB y BMX.",
-      "inicio": "2026-12-25T23:30:00",
-      "fin": "2026-12-26T00:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Sudor y gloria",
-      "descripcion": "Espacio de entretenimiento que te trae entrevistas, polémicas y debates sobre el mundo de los deportes de contacto: lucha libre, boxeo y MMA.",
-      "inicio": "2026-12-26T00:00:00",
-      "fin": "2026-12-26T01:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "400 Thunder Drag Racing Series",
-      "descripcion": "El programa nacional de carreras de dragsters de Australia reúne a todos los dragsters y corredores profesionales del segundo mayor mercado de carreras del mundo, con una bolsa de premios de casi un millón de dólares.",
-      "inicio": "2026-12-26T01:00:00",
-      "fin": "2026-12-26T02:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Conexión surfing",
-      "descripcion": "Magacín deportivo dedicado al mundo del surf, donde se repasa la actualidad deportiva.",
-      "inicio": "2026-12-26T02:00:00",
-      "fin": "2026-12-26T03:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "La hora de la Bestia",
-      "descripcion": "Una cobertura exclusiva de varios eventos y competiciones. El lugar ideal para todos los entusiastas de la adrenalina.",
-      "inicio": "2026-12-26T03:00:00",
-      "fin": "2026-12-26T04:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "The Challenge",
-      "descripcion": "La gente supera sus miedos al practicar deportes al aire libre como escalada, ciclismo, surf y motociclismo.",
-      "inicio": "2026-12-26T04:00:00",
-      "fin": "2026-12-26T04:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "The Greatest of All Time",
-      "descripcion": "Una mirada a los viajes profesionales de los mejores atletas mientras rompen récords, logran lo imposible y crean sus propios legados. En cada capítulo se analizan sus logros, así ofreciendo una visión más profunda de lo que los hace sobresalir.",
-      "inicio": "2026-12-26T04:30:00",
-      "fin": "2026-12-26T05:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "PX News",
-      "descripcion": "El primer noticiero de habla hispana sobre deportes extremos, con lo mejor y lo más importante que acontece en los deportes de acción.",
-      "inicio": "2026-12-26T05:00:00",
-      "fin": "2026-12-26T05:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Abriendo pista",
-      "descripcion": "Lo mejor del rally y el deporte de motor a lo largo y a lo ancho de la República Argentina. Además, perfiles de corredores de varias provincias del país, así como también una extensa cobertura del Campeonato Argentino de Navegación (CaNav).",
-      "inicio": "2026-12-26T05:30:00",
-      "fin": "2026-12-26T06:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/abriendopista.jpg"
-    },
-    {
-      "titulo": "The Iconic",
-      "descripcion": "Una recopilación de las historias que se esconden tras algunos de los momentos más emblemáticos del mundo del deporte, así como de acontecimientos, equipos y jugadores inolvidables.",
-      "inicio": "2026-12-26T06:00:00",
-      "fin": "2026-12-26T06:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Total Combat",
-      "descripcion": "Noticias, previas y perfiles de figuras en el mundo del boxeo, así como eventos recientes.",
-      "inicio": "2026-12-26T06:30:00",
-      "fin": "2026-12-26T07:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Surfing República",
-      "descripcion": "Un programa que busca dar a conocer lo mejor del surf, las olas y los atletas latinoamericanos, pero sin dejar de lado lo que acontece en el mundo profesional y competitivo.",
-      "inicio": "2026-12-26T07:00:00",
-      "fin": "2026-12-26T07:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Sports Stars Uncovered",
-      "descripcion": "Una reveladora mirada hacia las vidas privadas de los nombres más famosos del deporte. Pasiones, controversia, y las esotéricas vidas de la élite deportiva.",
-      "inicio": "2026-12-26T07:30:00",
-      "fin": "2026-12-26T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Mundo PX sports",
-      "descripcion": "Un show semanal lleno de adrenalina con lo mejor del deporte extremo: surf, BMX, skate, paracaidismo y más. Si te apasiona la acción, este programa es para ti.",
-      "inicio": "2026-12-26T08:00:00",
-      "fin": "2026-12-26T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Conexión surfing",
-      "descripcion": "Magacín deportivo dedicado al mundo del surf, donde se repasa la actualidad deportiva.",
-      "inicio": "2026-12-26T09:00:00",
-      "fin": "2026-12-26T10:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Kroon-Oil BRC",
-      "descripcion": "Acción de uno de los campeonatos nacionales de rally más competitivos de Europa.",
-      "inicio": "2026-12-26T10:00:00",
-      "fin": "2026-12-26T10:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Africa Eco Race",
-      "descripcion": "A través de los desiertos y la naturaleza salvaje de África, los aventureros ponen a prueba la resistencia y la navegación en un agotador rally-raid desde Marruecos hasta Dakar.",
-      "inicio": "2026-12-26T10:30:00",
-      "fin": "2026-12-26T11:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
     {
       "titulo": "Surfing República",
       "descripcion": "Un programa que busca dar a conocer lo mejor del surf, las olas y los atletas latinoamericanos, pero sin dejar de lado lo que acontece en el mundo profesional y competitivo.",
@@ -279,6 +27,216 @@
       "inicio": "2026-12-26T11:30:00",
       "fin": "2026-12-26T12:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/abriendopista.jpg"
+    },
+    {
+      "titulo": "Total Combat",
+      "descripcion": "Noticias, previas y perfiles de figuras en el mundo del boxeo, así como eventos recientes.",
+      "inicio": "2026-12-26T12:00:00",
+      "fin": "2026-12-26T12:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "The Challenge",
+      "descripcion": "La gente supera sus miedos al practicar deportes al aire libre como escalada, ciclismo, surf y motociclismo.",
+      "inicio": "2026-12-26T12:30:00",
+      "fin": "2026-12-26T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "The Greatest of All Time",
+      "descripcion": "Una mirada a los viajes profesionales de los mejores atletas mientras rompen récords, logran lo imposible y crean sus propios legados. En cada capítulo se analizan sus logros, así ofreciendo una visión más profunda de lo que los hace sobresalir.",
+      "inicio": "2026-12-26T13:00:00",
+      "fin": "2026-12-26T13:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Dodgeball • Champions Tour 2026: Ciudad de México, día 1",
+      "descripcion": "Champions Tour 2026: Ciudad de México, día 1 | Primer día de actividades del Dodgeball Champions Tour 2026, Ciudad de México. Desde el Salón Villa Flamingos, en Ciudad de México, México.",
+      "inicio": "2026-12-26T13:30:00",
+      "fin": "2026-12-26T16:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "PX News",
+      "descripcion": "El primer noticiero de habla hispana sobre deportes extremos, con lo mejor y lo más importante que acontece en los deportes de acción.",
+      "inicio": "2026-12-26T16:30:00",
+      "fin": "2026-12-26T17:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Sports Stars Uncovered",
+      "descripcion": "Una reveladora mirada hacia las vidas privadas de los nombres más famosos del deporte. Pasiones, controversia, y las esotéricas vidas de la élite deportiva.",
+      "inicio": "2026-12-26T17:00:00",
+      "fin": "2026-12-26T17:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Mundo PX sports",
+      "descripcion": "Un show semanal lleno de adrenalina con lo mejor del deporte extremo: surf, BMX, skate, paracaidismo y más. Si te apasiona la acción, este programa es para ti.",
+      "inicio": "2026-12-26T17:30:00",
+      "fin": "2026-12-26T18:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Kroon-Oil BRC",
+      "descripcion": "Acción de uno de los campeonatos nacionales de rally más competitivos de Europa.",
+      "inicio": "2026-12-26T18:30:00",
+      "fin": "2026-12-26T19:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "The Challenge",
+      "descripcion": "La gente supera sus miedos al practicar deportes al aire libre como escalada, ciclismo, surf y motociclismo.",
+      "inicio": "2026-12-26T19:00:00",
+      "fin": "2026-12-26T19:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "The Greatest of All Time",
+      "descripcion": "Una mirada a los viajes profesionales de los mejores atletas mientras rompen récords, logran lo imposible y crean sus propios legados. En cada capítulo se analizan sus logros, así ofreciendo una visión más profunda de lo que los hace sobresalir.",
+      "inicio": "2026-12-26T19:30:00",
+      "fin": "2026-12-26T20:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Africa Eco Race",
+      "descripcion": "A través de los desiertos y la naturaleza salvaje de África, los aventureros ponen a prueba la resistencia y la navegación en un agotador rally-raid desde Marruecos hasta Dakar.",
+      "inicio": "2026-12-26T20:00:00",
+      "fin": "2026-12-26T20:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "PX News",
+      "descripcion": "El primer noticiero de habla hispana sobre deportes extremos, con lo mejor y lo más importante que acontece en los deportes de acción.",
+      "inicio": "2026-12-26T20:30:00",
+      "fin": "2026-12-26T21:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Sports Stars Uncovered",
+      "descripcion": "Una reveladora mirada hacia las vidas privadas de los nombres más famosos del deporte. Pasiones, controversia, y las esotéricas vidas de la élite deportiva.",
+      "inicio": "2026-12-26T21:00:00",
+      "fin": "2026-12-26T21:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Surfing República",
+      "descripcion": "Un programa que busca dar a conocer lo mejor del surf, las olas y los atletas latinoamericanos, pero sin dejar de lado lo que acontece en el mundo profesional y competitivo.",
+      "inicio": "2026-12-26T21:30:00",
+      "fin": "2026-12-26T22:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Abriendo pista",
+      "descripcion": "Lo mejor del rally y el deporte de motor a lo largo y a lo ancho de la República Argentina. Además, perfiles de corredores de varias provincias del país, así como también una extensa cobertura del Campeonato Argentino de Navegación (CaNav).",
+      "inicio": "2026-12-26T22:00:00",
+      "fin": "2026-12-26T22:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/abriendopista.jpg"
+    },
+    {
+      "titulo": "Total Combat",
+      "descripcion": "Noticias, previas y perfiles de figuras en el mundo del boxeo, así como eventos recientes.",
+      "inicio": "2026-12-26T22:30:00",
+      "fin": "2026-12-26T23:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Mundo PX sports",
+      "descripcion": "Un show semanal lleno de adrenalina con lo mejor del deporte extremo: surf, BMX, skate, paracaidismo y más. Si te apasiona la acción, este programa es para ti.",
+      "inicio": "2026-12-26T23:00:00",
+      "fin": "2026-12-27T00:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "El disaster show",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-27T00:00:00",
+      "fin": "2026-12-27T03:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Sudor y gloria",
+      "descripcion": "Espacio de entretenimiento que te trae entrevistas, polémicas y debates sobre el mundo de los deportes de contacto: lucha libre, boxeo y MMA.",
+      "inicio": "2026-12-27T03:00:00",
+      "fin": "2026-12-27T04:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Heroines",
+      "descripcion": "Se adentra al mundo del deporte femenino con documentales que abarcan una serie de temas con los cuales las deportistas deben de enfrentarse.",
+      "inicio": "2026-12-27T04:00:00",
+      "fin": "2026-12-27T04:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Gearing Up",
+      "descripcion": "Gearing Up es la serie que recorre el mundo para seguir la acción de algunas de las competencias más increíbles y únicas.",
+      "inicio": "2026-12-27T04:30:00",
+      "fin": "2026-12-27T05:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "The Outdoor Sports Show",
+      "descripcion": "Un viaje global a través de las mejores carreras del mundo, con atletas de deportes como la escalada, el surf, el esquí y muchos más. Desde las disciplinas profesionales hasta las aventuras extremas, celebra el rendimiento humano.",
+      "inicio": "2026-12-27T05:00:00",
+      "fin": "2026-12-27T05:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "400 Thunder Drag Racing Series",
+      "descripcion": "El programa nacional de carreras de dragsters de Australia reúne a todos los dragsters y corredores profesionales del segundo mayor mercado de carreras del mundo, con una bolsa de premios de casi un millón de dólares.",
+      "inicio": "2026-12-27T05:30:00",
+      "fin": "2026-12-27T06:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Camino extremo",
+      "descripcion": "Presenta las historias, desafíos y sacrificios de quienes luchan por llegar al Mundial 2026.",
+      "inicio": "2026-12-27T06:30:00",
+      "fin": "2026-12-27T07:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Mediterranean Games",
+      "descripcion": "El espíritu olímpico se enciende en la región mediterránea: talento, competencia y emoción en cada prueba rumbo a la grandeza deportiva.",
+      "inicio": "2026-12-27T07:00:00",
+      "fin": "2026-12-27T07:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mediterraneangames.jpg"
+    },
+    {
+      "titulo": "Fight Lives",
+      "descripcion": "El estilo de vida de las grandes estrellas de los deportes de combate como el boxeo y las artes marciales mixtas. Más que las peleas, una mirada íntima a sus vidas fuera del ring o la jaula.",
+      "inicio": "2026-12-27T07:30:00",
+      "fin": "2026-12-27T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Custom series",
+      "descripcion": "Los mejores eventos de deportes de acción en todo el mundo y las mejores historias directamente desde el corazón de los riders. Custom cubre surf, skate, snowboard, freestyle ski, downhill MTB y BMX.",
+      "inicio": "2026-12-27T08:00:00",
+      "fin": "2026-12-27T08:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "PX News",
+      "descripcion": "El primer noticiero de habla hispana sobre deportes extremos, con lo mejor y lo más importante que acontece en los deportes de acción.",
+      "inicio": "2026-12-27T08:30:00",
+      "fin": "2026-12-27T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Conexión surfing",
+      "descripcion": "Magacín deportivo dedicado al mundo del surf, donde se repasa la actualidad deportiva.",
+      "inicio": "2026-12-27T09:00:00",
+      "fin": "2026-12-27T10:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Carrera de botes",
+      "descripcion": "Cobertura de toda la acción con las mejores competiciones de las carreras de botes alrededor del mundo.",
+      "inicio": "2026-12-27T10:00:00",
+      "fin": "2026-12-27T11:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     }
   ]
 }
