@@ -1,200 +1,193 @@
 {
   "actual": {
-    "titulo": "SportsCenter+",
-    "descripcion": "Programación exclusiva del noticiero deportivo más visto en el mundo.",
-    "inicio": "2026-12-26T11:25:00",
-    "fin": "2026-12-26T11:50:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
-  },
-  "siguiente": {
-    "titulo": "Fútbol Premier League • Everton vs Sunderland",
-    "descripcion": "Everton vs Sunderland | Jornada 17 de la temporada 2026-27 de la Premier League. Everton se enfrenta a Sunderland. Desde el estadio Hill Dickinson.",
-    "inicio": "2026-12-26T11:50:00",
-    "fin": "2026-12-26T13:55:00",
+    "titulo": "Fútbol Premier League • Coventry City vs Chelsea",
+    "descripcion": "Coventry City vs Chelsea | Jornada 17 de la temporada 2026-27 de la Premier League. Coventry City se enfrenta a Chelsea. Desde el Coventry Building Society Arena.",
+    "inicio": "2026-12-27T10:50:00",
+    "fin": "2026-12-27T12:55:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
   },
+  "siguiente": {
+    "titulo": "SportsCenter+",
+    "descripcion": "Programación exclusiva del noticiero deportivo más visto en el mundo.",
+    "inicio": "2026-12-27T12:55:00",
+    "fin": "2026-12-27T13:20:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
+  },
   "lista": [
-    {
-      "titulo": "SportsCenter+",
-      "descripcion": "Programación exclusiva del noticiero deportivo más visto en el mundo.",
-      "inicio": "2026-12-26T11:25:00",
-      "fin": "2026-12-26T11:50:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
-    },
-    {
-      "titulo": "Fútbol Premier League • Everton vs Sunderland",
-      "descripcion": "Everton vs Sunderland | Jornada 17 de la temporada 2026-27 de la Premier League. Everton se enfrenta a Sunderland. Desde el estadio Hill Dickinson.",
-      "inicio": "2026-12-26T11:50:00",
-      "fin": "2026-12-26T13:55:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
-    },
-    {
-      "titulo": "SportsCenter+",
-      "descripcion": "Programación exclusiva del noticiero deportivo más visto en el mundo.",
-      "inicio": "2026-12-26T13:55:00",
-      "fin": "2026-12-26T14:20:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
-    },
-    {
-      "titulo": "Fútbol Premier League • Hull City vs Liverpool",
-      "descripcion": "Hull City vs Liverpool | Jornada 17 de la temporada 2026-27 de la Premier League. Hull City se enfrenta a Liverpool. Desde el estadio MKM Stadium.",
-      "inicio": "2026-12-26T14:20:00",
-      "fin": "2026-12-26T16:25:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
-    },
-    {
-      "titulo": "SportsCenter",
-      "descripcion": "¡Las noticias más destacadas de la región en este momento! Las noticias, los resultados y los análisis característicos de SportsCenter, desde Centroamérica y el mundo.",
-      "inicio": "2026-12-26T16:25:00",
-      "fin": "2026-12-26T16:50:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
-    },
-    {
-      "titulo": "Fútbol Premier League • Newcastle United vs Manchester City",
-      "descripcion": "Newcastle United vs Manchester City | Jornada 17 de la temporada 2026-27 de la Premier League. Newcastle se enfrenta a Manchester City. Desde el estadio St. James' Park.",
-      "inicio": "2026-12-26T16:50:00",
-      "fin": "2026-12-26T19:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
-    },
-    {
-      "titulo": "SportsCenter",
-      "descripcion": "¡Las noticias más destacadas de la región en este momento! Las noticias, los resultados y los análisis característicos de SportsCenter, desde Centroamérica y el mundo.",
-      "inicio": "2026-12-26T19:00:00",
-      "fin": "2026-12-26T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
-    },
-    {
-      "titulo": "El show de la CONMEBOL Sudamericana • Boca Juniors, campeón",
-      "descripcion": "Boca Juniors, campeón | Crónica de la definición en Barranquilla, donde Xeneize obtuvo su tercer trofeo continental al vencer 2-0 al Atlético Mineiro. Un desglose de un encuentro con 57 % de posesión, 423 pases acertados y una efectividad clave en ambas áreas.",
-      "inicio": "2026-12-26T20:00:00",
-      "fin": "2026-12-26T20:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
-    },
-    {
-      "titulo": "F Táctico • El camino de Boca en la Sudamericana",
-      "descripcion": "El camino de Boca en la Sudamericana | Se repasa el camino del Boca Juniors en la Copa CONMEBOL Sudamericana.",
-      "inicio": "2026-12-26T20:30:00",
-      "fin": "2026-12-26T21:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ftactico.jpg"
-    },
-    {
-      "titulo": "El show de la CONMEBOL Sudamericana • Fase de grupos: A, B, C y D",
-      "descripcion": "Fase de grupos: A, B, C y D | Recopilación de los mejores momentos de los partidos de los grupos A, B, C y D de la Copa Sudamericana 2026.",
-      "inicio": "2026-12-26T21:00:00",
-      "fin": "2026-12-26T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
-    },
-    {
-      "titulo": "Soccer ESPN Mundial • Fase de Grupos A, B, C y D",
-      "descripcion": "Fase de Grupos A, B, C y D | La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-26T22:00:00",
-      "fin": "2026-12-26T23:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
-    },
-    {
-      "titulo": "Fútbol Argentino Primera División • Especiales LPF 2026: River Plate Campeón del Torneo Clausura",
-      "descripcion": "Especiales LPF 2026: River Plate Campeón del Torneo Clausura | Programa especial donde se hace un repaso del camino recorrido por River Plate hasta volverse campeón del Torneo Clausura 2026.",
-      "inicio": "2026-12-26T23:00:00",
-      "fin": "2026-12-27T00:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
-    },
-    {
-      "titulo": "F Táctico • PSG bicampeón en la UCL",
-      "descripcion": "PSG bicampeón en la UCL | El camino de Paris Saint-Germain hasta convertirse en bicampeón de la UEFA Champions League.",
-      "inicio": "2026-12-27T00:00:00",
-      "fin": "2026-12-27T00:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ftactico.jpg"
-    },
-    {
-      "titulo": "SportsCenter • Especial Fórmula 1",
-      "descripcion": "Especial Fórmula 1 | La temporada 2026 de Fórmula 1 ha terminado, pero dejó grandes momentos para disfrutar de nuevo en esta recopilación.",
-      "inicio": "2026-12-27T00:30:00",
-      "fin": "2026-12-27T01:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
-    },
-    {
-      "titulo": "SportsCenter",
-      "descripcion": "¡Las noticias más destacadas de la región en este momento! Las noticias, los resultados y los análisis característicos de SportsCenter, desde Centroamérica y el mundo.",
-      "inicio": "2026-12-27T01:00:00",
-      "fin": "2026-12-27T01:55:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
-    },
-    {
-      "titulo": "El show de la Copa Libertadores • Fase de grupos: A, B, C y D",
-      "descripcion": "Fase de grupos: A, B, C y D | Recopilación de los mejores momentos de los partidos de los grupos A, B, C y D de la Copa Libertadores 2026.",
-      "inicio": "2026-12-27T01:55:00",
-      "fin": "2026-12-27T02:55:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elshowdelacopalibertadores.jpg"
-    },
-    {
-      "titulo": "El show de la Copa Libertadores • Fase de grupos: E, F, G y H",
-      "descripcion": "Fase de grupos: E, F, G y H | Recopilación de los mejores momentos de los partidos de los grupos E, F, G y H de la Copa Libertadores 2026.",
-      "inicio": "2026-12-27T02:55:00",
-      "fin": "2026-12-27T03:55:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elshowdelacopalibertadores.jpg"
-    },
-    {
-      "titulo": "Soccer ESPN Mundial • Fase de Grupos A, B, C y D",
-      "descripcion": "Fase de Grupos A, B, C y D | La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-27T03:55:00",
-      "fin": "2026-12-27T04:55:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
-    },
-    {
-      "titulo": "SportsCenter",
-      "descripcion": "¡Las noticias más destacadas de la región en este momento! Las noticias, los resultados y los análisis característicos de SportsCenter, desde Centroamérica y el mundo.",
-      "inicio": "2026-12-27T04:55:00",
-      "fin": "2026-12-27T05:50:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
-    },
-    {
-      "titulo": "Fútbol Argentino Primera División • Especiales LPF 2026: Belgrano, campeón del Torneo Apertura",
-      "descripcion": "Especiales LPF 2026: Belgrano, campeón del Torneo Apertura | Por primera vez en su historia, el Pirata se coronó campeón en Primera División. Venció a River Plate por 3-2 el 24 de mayo de 2026.",
-      "inicio": "2026-12-27T05:50:00",
-      "fin": "2026-12-27T06:50:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
-    },
-    {
-      "titulo": "El show de la CONMEBOL Sudamericana • Fase de grupos: A, B, C y D",
-      "descripcion": "Fase de grupos: A, B, C y D | Recopilación de los mejores momentos de los partidos de los grupos A, B, C y D de la Copa Sudamericana 2026.",
-      "inicio": "2026-12-27T06:50:00",
-      "fin": "2026-12-27T07:50:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
-    },
-    {
-      "titulo": "Soccer ESPN Mundial • Fase de Grupos A, B, C y D",
-      "descripcion": "Fase de Grupos A, B, C y D | La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-27T07:50:00",
-      "fin": "2026-12-27T08:50:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
-    },
-    {
-      "titulo": "Fútbol Argentino Primera División • Especiales LPF 2026: River Plate Campeón del Torneo Clausura",
-      "descripcion": "Especiales LPF 2026: River Plate Campeón del Torneo Clausura | Programa especial donde se hace un repaso del camino recorrido por River Plate hasta volverse campeón del Torneo Clausura 2026.",
-      "inicio": "2026-12-27T08:50:00",
-      "fin": "2026-12-27T09:50:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
-    },
-    {
-      "titulo": "F Táctico • PSG bicampeón en la UCL",
-      "descripcion": "PSG bicampeón en la UCL | El camino de Paris Saint-Germain hasta convertirse en bicampeón de la UEFA Champions League.",
-      "inicio": "2026-12-27T09:50:00",
-      "fin": "2026-12-27T10:20:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ftactico.jpg"
-    },
-    {
-      "titulo": "SportsCenter • Especial Fórmula 1",
-      "descripcion": "Especial Fórmula 1 | La temporada 2026 de Fórmula 1 ha terminado, pero dejó grandes momentos para disfrutar de nuevo en esta recopilación.",
-      "inicio": "2026-12-27T10:20:00",
-      "fin": "2026-12-27T10:50:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
-    },
     {
       "titulo": "Fútbol Premier League • Coventry City vs Chelsea",
       "descripcion": "Coventry City vs Chelsea | Jornada 17 de la temporada 2026-27 de la Premier League. Coventry City se enfrenta a Chelsea. Desde el Coventry Building Society Arena.",
       "inicio": "2026-12-27T10:50:00",
       "fin": "2026-12-27T12:55:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
+    },
+    {
+      "titulo": "SportsCenter+",
+      "descripcion": "Programación exclusiva del noticiero deportivo más visto en el mundo.",
+      "inicio": "2026-12-27T12:55:00",
+      "fin": "2026-12-27T13:20:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
+    },
+    {
+      "titulo": "English Premier League • Manchester United vs Nottingham Forest",
+      "descripcion": "Manchester United vs Nottingham Forest | Jornada 17 de la temporada 2026-27 de la Premier League. Manchester United se enfrenta a Nottingham Forest. Desde el estadio Old Trafford.",
+      "inicio": "2026-12-27T13:20:00",
+      "fin": "2026-12-27T15:25:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
+    },
+    {
+      "titulo": "SportsCenter",
+      "descripcion": "¡Las noticias más destacadas de la región en este momento! Las noticias, los resultados y los análisis característicos de SportsCenter, desde Centroamérica y el mundo.",
+      "inicio": "2026-12-27T15:25:00",
+      "fin": "2026-12-27T15:50:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
+    },
+    {
+      "titulo": "Fútbol Premier League • Crystal Palace vs Arsenal",
+      "descripcion": "Crystal Palace vs Arsenal | Toda la acción de la jornada 38 de la temporada regular 2025-26 de la Premier League. Desde el Selhurst Park, en Londres. El delantero Jean-Philippe Mateta lidera al Crystal Palace frente al delantero Viktor Gyokeres y al Arsenal.",
+      "inicio": "2026-12-27T15:50:00",
+      "fin": "2026-12-27T18:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
+    },
+    {
+      "titulo": "SportsCenter",
+      "descripcion": "¡Las noticias más destacadas de la región en este momento! Las noticias, los resultados y los análisis característicos de SportsCenter, desde Centroamérica y el mundo.",
+      "inicio": "2026-12-27T18:00:00",
+      "fin": "2026-12-27T20:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
+    },
+    {
+      "titulo": "Fútbol Argentino Primera División • Especiales LPF 2026: River Plate Campeón del Torneo Clausura",
+      "descripcion": "Especiales LPF 2026: River Plate Campeón del Torneo Clausura | Programa especial donde se hace un repaso del camino recorrido por River Plate hasta volverse campeón del Torneo Clausura 2026.",
+      "inicio": "2026-12-27T20:00:00",
+      "fin": "2026-12-27T21:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
+    },
+    {
+      "titulo": "El show de la CONMEBOL • Lo mejor de la CONMEBOL Sudamericana 2024: Zona grupos",
+      "descripcion": "Lo mejor de la CONMEBOL Sudamericana 2024: Zona grupos | Lo mejor y los momentos más destacados de la zona de grupos de la CONMEBOL Copa Sudamericana temporada 2024.",
+      "inicio": "2026-12-27T21:00:00",
+      "fin": "2026-12-27T22:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
+    },
+    {
+      "titulo": "El show de la CONMEBOL Sudamericana • Boca Juniors, campeón",
+      "descripcion": "Boca Juniors, campeón | Crónica de la definición en Barranquilla, donde Xeneize obtuvo su tercer trofeo continental al vencer 2-0 al Atlético Mineiro. Un desglose de un encuentro con 57 % de posesión, 423 pases acertados y una efectividad clave en ambas áreas.",
+      "inicio": "2026-12-27T22:00:00",
+      "fin": "2026-12-27T22:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
+    },
+    {
+      "titulo": "F Táctico • El camino de Boca en la Sudamericana",
+      "descripcion": "El camino de Boca en la Sudamericana | Se repasa el camino del Boca Juniors en la Copa CONMEBOL Sudamericana.",
+      "inicio": "2026-12-27T22:30:00",
+      "fin": "2026-12-27T23:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ftactico.jpg"
+    },
+    {
+      "titulo": "Fútbol Argentino Primera División • Especiales LPF 2026: Los Clásicos del Fútbol Argentino en 2026",
+      "descripcion": "Especiales LPF 2026: Los Clásicos del Fútbol Argentino en 2026 | La temporada 2026 de fútbol argentino ha terminado, pero nos dejó grandes clásicos que son recordados y puestos a discusión.",
+      "inicio": "2026-12-27T23:00:00",
+      "fin": "2026-12-28T00:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
+    },
+    {
+      "titulo": "F Táctico • El camino de Boca en la Sudamericana",
+      "descripcion": "El camino de Boca en la Sudamericana | Se repasa el camino del Boca Juniors en la Copa CONMEBOL Sudamericana.",
+      "inicio": "2026-12-28T00:00:00",
+      "fin": "2026-12-28T00:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ftactico.jpg"
+    },
+    {
+      "titulo": "SportsCenter • Non Top Ten 2026",
+      "descripcion": "Non Top Ten 2026 | ¡Las noticias más destacadas de la región en este momento! Las noticias, los resultados y los análisis característicos de SportsCenter, desde Centroamérica y el mundo.",
+      "inicio": "2026-12-28T00:30:00",
+      "fin": "2026-12-28T01:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
+    },
+    {
+      "titulo": "SportsCenter",
+      "descripcion": "¡Las noticias más destacadas de la región en este momento! Las noticias, los resultados y los análisis característicos de SportsCenter, desde Centroamérica y el mundo.",
+      "inicio": "2026-12-28T01:00:00",
+      "fin": "2026-12-28T02:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
+    },
+    {
+      "titulo": "El show de la Copa Libertadores • Octavos de final",
+      "descripcion": "Octavos de final | Recopilación de los mejores momentos de los partidos de los octavos de final de la Copa Libertadores 2026.",
+      "inicio": "2026-12-28T02:00:00",
+      "fin": "2026-12-28T03:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elshowdelacopalibertadores.jpg"
+    },
+    {
+      "titulo": "El show de la Copa Libertadores • Cuartos de Final",
+      "descripcion": "Cuartos de Final | Recopilación de los mejores momentos de los partidos de los cuartos de final de la Copa Libertadores 2026.",
+      "inicio": "2026-12-28T03:00:00",
+      "fin": "2026-12-28T04:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elshowdelacopalibertadores.jpg"
+    },
+    {
+      "titulo": "Soccer ESPN Mundial • Fase de grupos: E, F, G y H",
+      "descripcion": "Fase de grupos: E, F, G y H | La participación de Alemania, Costa de Marfil, Ecuador y Curazao (E). Países Bajos, Japón, Suecia y Túnez (F). Bélgica, Egipto, Irán y Nueva Zelanda (G), y España, Cabo Verde, Uruguay y Arabia Saudita (H) en la Copa Mundial de la FIFA 2026.",
+      "inicio": "2026-12-28T04:00:00",
+      "fin": "2026-12-28T05:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
+    },
+    {
+      "titulo": "SportsCenter",
+      "descripcion": "¡Las noticias más destacadas de la región en este momento! Las noticias, los resultados y los análisis característicos de SportsCenter, desde Centroamérica y el mundo.",
+      "inicio": "2026-12-28T05:00:00",
+      "fin": "2026-12-28T06:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
+    },
+    {
+      "titulo": "Fútbol Argentino Primera División • Especiales LPF 2026: River Plate Campeón del Torneo Clausura",
+      "descripcion": "Especiales LPF 2026: River Plate Campeón del Torneo Clausura | Programa especial donde se hace un repaso del camino recorrido por River Plate hasta volverse campeón del Torneo Clausura 2026.",
+      "inicio": "2026-12-28T06:00:00",
+      "fin": "2026-12-28T07:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
+    },
+    {
+      "titulo": "El show de la CONMEBOL • Lo mejor de la CONMEBOL Sudamericana 2024: Zona grupos",
+      "descripcion": "Lo mejor de la CONMEBOL Sudamericana 2024: Zona grupos | Lo mejor y los momentos más destacados de la zona de grupos de la CONMEBOL Copa Sudamericana temporada 2024.",
+      "inicio": "2026-12-28T07:00:00",
+      "fin": "2026-12-28T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
+    },
+    {
+      "titulo": "Soccer ESPN Mundial • Fase de grupos: E, F, G y H",
+      "descripcion": "Fase de grupos: E, F, G y H | La participación de Alemania, Costa de Marfil, Ecuador y Curazao (E). Países Bajos, Japón, Suecia y Túnez (F). Bélgica, Egipto, Irán y Nueva Zelanda (G), y España, Cabo Verde, Uruguay y Arabia Saudita (H) en la Copa Mundial de la FIFA 2026.",
+      "inicio": "2026-12-28T08:00:00",
+      "fin": "2026-12-28T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
+    },
+    {
+      "titulo": "Fútbol Argentino Primera División • Especiales LPF 2026: Los Clásicos del Fútbol Argentino en 2026",
+      "descripcion": "Especiales LPF 2026: Los Clásicos del Fútbol Argentino en 2026 | La temporada 2026 de fútbol argentino ha terminado, pero nos dejó grandes clásicos que son recordados y puestos a discusión.",
+      "inicio": "2026-12-28T09:00:00",
+      "fin": "2026-12-28T10:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0411_fallback.jpg"
+    },
+    {
+      "titulo": "F Táctico • El camino de Boca en la Sudamericana",
+      "descripcion": "El camino de Boca en la Sudamericana | Se repasa el camino del Boca Juniors en la Copa CONMEBOL Sudamericana.",
+      "inicio": "2026-12-28T10:00:00",
+      "fin": "2026-12-28T10:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ftactico.jpg"
+    },
+    {
+      "titulo": "SportsCenter • Non Top Ten 2026",
+      "descripcion": "Non Top Ten 2026 | ¡Las noticias más destacadas de la región en este momento! Las noticias, los resultados y los análisis característicos de SportsCenter, desde Centroamérica y el mundo.",
+      "inicio": "2026-12-28T10:30:00",
+      "fin": "2026-12-28T11:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
+    },
+    {
+      "titulo": "SportsCenter",
+      "descripcion": "¡Las noticias más destacadas de la región en este momento! Las noticias, los resultados y los análisis característicos de SportsCenter, desde Centroamérica y el mundo.",
+      "inicio": "2026-12-28T11:00:00",
+      "fin": "2026-12-28T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
     }
   ]
 }

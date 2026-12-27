@@ -1,81 +1,130 @@
 {
   "actual": {
-    "titulo": "Clásicos de la TV",
-    "descripcion": "Un viaje al pasado para revivir programas y series icónicas de la televisión.",
-    "inicio": "2026-12-26T09:00:00",
-    "fin": "2026-12-26T13:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/clasicosdelatv.jpg"
+    "titulo": "Programación cultural",
+    "descripcion": "Segmento dedicado a la emisión de contenido cultural.",
+    "inicio": "2026-12-27T09:00:00",
+    "fin": "2026-12-27T12:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0133_fallback.jpg"
   },
   "siguiente": {
-    "titulo": "Cablenoticias",
-    "descripcion": "Informativo central con las noticias de la provincia de San Antonio.",
-    "inicio": "2026-12-26T13:00:00",
-    "fin": "2026-12-26T14:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cablenoticias.jpg"
+    "titulo": "Concierto del domingo",
+    "descripcion": "Espacio para disfrutar de conciertos de diversos géneros musicales.",
+    "inicio": "2026-12-27T12:00:00",
+    "fin": "2026-12-27T13:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conciertodeldomingo.jpg"
   },
   "lista": [
-    {
-      "titulo": "Clásicos de la TV",
-      "descripcion": "Un viaje al pasado para revivir programas y series icónicas de la televisión.",
-      "inicio": "2026-12-26T09:00:00",
-      "fin": "2026-12-26T13:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/clasicosdelatv.jpg"
-    },
-    {
-      "titulo": "Cablenoticias",
-      "descripcion": "Informativo central con las noticias de la provincia de San Antonio.",
-      "inicio": "2026-12-26T13:00:00",
-      "fin": "2026-12-26T14:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cablenoticias.jpg"
-    },
-    {
-      "titulo": "NOVASUR",
-      "descripcion": "Reportajes sobre distintos temas del área de la educación. Un espacio para que familias, infantes y docentes aprendan y se informen.",
-      "inicio": "2026-12-26T14:00:00",
-      "fin": "2026-12-26T15:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/novasur.jpg"
-    },
-    {
-      "titulo": "Programación cultural",
-      "descripcion": "Segmento dedicado a la emisión de contenido cultural.",
-      "inicio": "2026-12-26T15:00:00",
-      "fin": "2026-12-26T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0133_fallback.jpg"
-    },
-    {
-      "titulo": "Cablenoticias",
-      "descripcion": "Informativo central con las noticias de la provincia de San Antonio.",
-      "inicio": "2026-12-26T20:00:00",
-      "fin": "2026-12-26T21:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cablenoticias.jpg"
-    },
-    {
-      "titulo": "Fútbol amateur",
-      "descripcion": "Transmisión de partidos del fútbol local de la provincia de San Antonio.",
-      "inicio": "2026-12-26T21:00:00",
-      "fin": "2026-12-27T03:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolamateur.jpg"
-    },
-    {
-      "titulo": "Fútbol amateur",
-      "descripcion": "Transmisión de partidos del fútbol local de la provincia de San Antonio.",
-      "inicio": "2026-12-27T03:00:00",
-      "fin": "2026-12-27T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolamateur.jpg"
-    },
-    {
-      "titulo": "Cablenoticias - Resumen",
-      "descripcion": "Un repaso semanal de las noticias más importantes de la provincia de San Antonio, en Chile.",
-      "inicio": "2026-12-27T08:00:00",
-      "fin": "2026-12-27T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cablenoticiasresumen.jpg"
-    },
     {
       "titulo": "Programación cultural",
       "descripcion": "Segmento dedicado a la emisión de contenido cultural.",
       "inicio": "2026-12-27T09:00:00",
       "fin": "2026-12-27T12:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0133_fallback.jpg"
+    },
+    {
+      "titulo": "Concierto del domingo",
+      "descripcion": "Espacio para disfrutar de conciertos de diversos géneros musicales.",
+      "inicio": "2026-12-27T12:00:00",
+      "fin": "2026-12-27T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conciertodeldomingo.jpg"
+    },
+    {
+      "titulo": "Cablenoticias - Resumen",
+      "descripcion": "Un repaso semanal de las noticias más importantes de la provincia de San Antonio, en Chile.",
+      "inicio": "2026-12-27T13:00:00",
+      "fin": "2026-12-27T15:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cablenoticiasresumen.jpg"
+    },
+    {
+      "titulo": "Región oculta",
+      "descripcion": "Programa que explora los misterios, mitos y leyendas de la región.",
+      "inicio": "2026-12-27T15:00:00",
+      "fin": "2026-12-27T16:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/regionoculta.jpg"
+    },
+    {
+      "titulo": "Programación cultural",
+      "descripcion": "Segmento dedicado a la emisión de contenido cultural.",
+      "inicio": "2026-12-27T16:00:00",
+      "fin": "2026-12-27T18:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0133_fallback.jpg"
+    },
+    {
+      "titulo": "Fútbol amateur",
+      "descripcion": "Transmisión de partidos del fútbol local de la provincia de San Antonio.",
+      "inicio": "2026-12-27T18:00:00",
+      "fin": "2026-12-27T20:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolamateur.jpg"
+    },
+    {
+      "titulo": "Cablenoticias - Resumen",
+      "descripcion": "Un repaso semanal de las noticias más importantes de la provincia de San Antonio, en Chile.",
+      "inicio": "2026-12-27T20:00:00",
+      "fin": "2026-12-27T21:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cablenoticiasresumen.jpg"
+    },
+    {
+      "titulo": "La hora de Cartagena",
+      "descripcion": "Espacio dedicado a la actualidad, cultura e historia de la comuna de Cartagena.",
+      "inicio": "2026-12-27T21:00:00",
+      "fin": "2026-12-27T22:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lahoradecartagena.jpg"
+    },
+    {
+      "titulo": "Programación cultural",
+      "descripcion": "Segmento dedicado a la emisión de contenido cultural.",
+      "inicio": "2026-12-27T22:00:00",
+      "fin": "2026-12-27T23:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0133_fallback.jpg"
+    },
+    {
+      "titulo": "Arcatel noticias",
+      "descripcion": "Un noticiero de carácter regional y con la información más completa de Chile.",
+      "inicio": "2026-12-27T23:30:00",
+      "fin": "2026-12-28T03:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/arcatelnoticias.jpg"
+    },
+    {
+      "titulo": "Arcatel noticias",
+      "descripcion": "Un noticiero de carácter regional y con la información más completa de Chile.",
+      "inicio": "2026-12-28T03:30:00",
+      "fin": "2026-12-28T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/arcatelnoticias.jpg"
+    },
+    {
+      "titulo": "Cablenoticias - Resumen",
+      "descripcion": "Un repaso semanal de las noticias más importantes de la provincia de San Antonio, en Chile.",
+      "inicio": "2026-12-28T08:00:00",
+      "fin": "2026-12-28T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cablenoticiasresumen.jpg"
+    },
+    {
+      "titulo": "Programa pagado",
+      "descripcion": "Programa que muestra diversos productos para la venta.",
+      "inicio": "2026-12-28T09:00:00",
+      "fin": "2026-12-28T09:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/programapagado.jpg"
+    },
+    {
+      "titulo": "Arcatel noticias",
+      "descripcion": "Un noticiero de carácter regional y con la información más completa de Chile.",
+      "inicio": "2026-12-28T09:30:00",
+      "fin": "2026-12-28T11:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/arcatelnoticias.jpg"
+    },
+    {
+      "titulo": "Bloque animado",
+      "descripcion": "Entretención para los más pequeños con una selección de dibujos animados.",
+      "inicio": "2026-12-28T11:00:00",
+      "fin": "2026-12-28T11:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bloqueanimado.jpg"
+    },
+    {
+      "titulo": "Clásicos de la TV",
+      "descripcion": "Un viaje al pasado para revivir programas y series icónicas de la televisión.",
+      "inicio": "2026-12-28T11:30:00",
+      "fin": "2026-12-28T12:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/clasicosdelatv.jpg"
     }
   ]
 }

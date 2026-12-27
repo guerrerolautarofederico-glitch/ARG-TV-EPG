@@ -1,87 +1,73 @@
 {
   "actual": {
-    "titulo": "En palco",
-    "descripcion": "Breve informativo de estrenos de panoramas, películas y similares en la nación.",
-    "inicio": "2026-12-26T10:30:00",
-    "fin": "2026-12-26T11:30:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enpalco.jpg"
+    "titulo": "Resumen semanal de noticias",
+    "descripcion": "Un espacio que ofrece un resumen de las noticias más importante de la semana.",
+    "inicio": "2026-12-27T09:30:00",
+    "fin": "2026-12-27T15:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0192_fallback.jpg"
   },
   "siguiente": {
-    "titulo": "Matinal",
+    "titulo": "Programación cristiana",
     "descripcion": "La información de este programa no se encuentra disponible.",
-    "inicio": "2026-12-26T11:30:00",
-    "fin": "2026-12-26T12:30:00",
+    "inicio": "2026-12-27T15:00:00",
+    "fin": "2026-12-27T18:00:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0192_fallback.jpg"
   },
   "lista": [
-    {
-      "titulo": "En palco",
-      "descripcion": "Breve informativo de estrenos de panoramas, películas y similares en la nación.",
-      "inicio": "2026-12-26T10:30:00",
-      "fin": "2026-12-26T11:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enpalco.jpg"
-    },
-    {
-      "titulo": "Matinal",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-26T11:30:00",
-      "fin": "2026-12-26T12:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0192_fallback.jpg"
-    },
-    {
-      "titulo": "Música",
-      "descripcion": "El mejor contenido de música.",
-      "inicio": "2026-12-26T12:30:00",
-      "fin": "2026-12-26T13:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/musica.jpg"
-    },
-    {
-      "titulo": "Sur Noticias",
-      "descripcion": "Un programa periodístico que aborda la agenda informativa nacional e internacional. Un equpo de periodistas aborda la información y construye un análisis crítico para el público.",
-      "inicio": "2026-12-26T13:30:00",
-      "fin": "2026-12-26T14:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0192_fallback.jpg"
-    },
-    {
-      "titulo": "En palco",
-      "descripcion": "Breve informativo de estrenos de panoramas, películas y similares en la nación.",
-      "inicio": "2026-12-26T14:00:00",
-      "fin": "2026-12-26T15:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enpalco.jpg"
-    },
-    {
-      "titulo": "Sur noticias - Resumen semanal",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-26T15:00:00",
-      "fin": "2026-12-26T21:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0192_fallback.jpg"
-    },
-    {
-      "titulo": "Portavoz noticias",
-      "descripcion": "Un noticiero nacional accesible, hecho para todas las regiones.",
-      "inicio": "2026-12-26T21:00:00",
-      "fin": "2026-12-26T21:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/portavoznoticias.jpg"
-    },
-    {
-      "titulo": "Sur noticias - Resumen semanal",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-26T21:30:00",
-      "fin": "2026-12-27T00:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0192_fallback.jpg"
-    },
-    {
-      "titulo": "Cierre de transmisiones",
-      "descripcion": "El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.",
-      "inicio": "2026-12-27T00:00:00",
-      "fin": "2026-12-27T09:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
-    },
     {
       "titulo": "Resumen semanal de noticias",
       "descripcion": "Un espacio que ofrece un resumen de las noticias más importante de la semana.",
       "inicio": "2026-12-27T09:30:00",
       "fin": "2026-12-27T15:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0192_fallback.jpg"
+    },
+    {
+      "titulo": "Programación cristiana",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-27T15:00:00",
+      "fin": "2026-12-27T18:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0192_fallback.jpg"
+    },
+    {
+      "titulo": "Resumen semanal de noticias",
+      "descripcion": "Un espacio que ofrece un resumen de las noticias más importante de la semana.",
+      "inicio": "2026-12-27T18:00:00",
+      "fin": "2026-12-27T21:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0192_fallback.jpg"
+    },
+    {
+      "titulo": "Portavoz noticias",
+      "descripcion": "Un noticiero nacional accesible, hecho para todas las regiones.",
+      "inicio": "2026-12-27T21:00:00",
+      "fin": "2026-12-27T21:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/portavoznoticias.jpg"
+    },
+    {
+      "titulo": "Resumen semanal de noticias",
+      "descripcion": "Un espacio que ofrece un resumen de las noticias más importante de la semana.",
+      "inicio": "2026-12-27T21:30:00",
+      "fin": "2026-12-28T00:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0192_fallback.jpg"
+    },
+    {
+      "titulo": "Cierre de transmisiones",
+      "descripcion": "El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.",
+      "inicio": "2026-12-28T00:00:00",
+      "fin": "2026-12-28T09:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
+    },
+    {
+      "titulo": "Resumen semanal - Noticias",
+      "descripcion": "Resumen semanal de noticias tanto del ámbito local como internacional.",
+      "inicio": "2026-12-28T09:30:00",
+      "fin": "2026-12-28T11:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0192_fallback.jpg"
+    },
+    {
+      "titulo": "Matinal",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-28T11:30:00",
+      "fin": "2026-12-28T12:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0192_fallback.jpg"
     }
   ]
