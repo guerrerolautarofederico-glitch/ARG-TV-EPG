@@ -1,137 +1,130 @@
 {
   "actual": {
-    "titulo": "Noticias",
-    "descripcion": "Hugo Machiavelli y Viviana Valles cierran el día informando con responsabilidad sobre los hechos de la jornada.",
-    "inicio": "2026-12-27T11:00:00",
-    "fin": "2026-12-27T12:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
+    "titulo": "Comerciales",
+    "descripcion": "La información de este programa no se encuentra disponible.",
+    "inicio": "2026-12-28T09:00:00",
+    "fin": "2026-12-28T15:15:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/comerciales.jpg"
   },
   "siguiente": {
     "titulo": "Comerciales",
     "descripcion": "La información de este programa no se encuentra disponible.",
-    "inicio": "2026-12-27T12:00:00",
-    "fin": "2026-12-27T14:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    "inicio": "2026-12-28T15:15:00",
+    "fin": "2026-12-28T17:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/comerciales.jpg"
   },
   "lista": [
-    {
-      "titulo": "Noticias",
-      "descripcion": "Hugo Machiavelli y Viviana Valles cierran el día informando con responsabilidad sobre los hechos de la jornada.",
-      "inicio": "2026-12-27T11:00:00",
-      "fin": "2026-12-27T12:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
-    },
-    {
-      "titulo": "Comerciales",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-27T12:00:00",
-      "fin": "2026-12-27T14:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Noticias - Resumen semanal",
-      "descripcion": "El más completo repaso de las principales noticias a nivel nacional e internacional.",
-      "inicio": "2026-12-27T14:00:00",
-      "fin": "2026-12-27T15:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Comerciales",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-27T15:00:00",
-      "fin": "2026-12-27T19:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Noticias",
-      "descripcion": "Hugo Machiavelli y Viviana Valles cierran el día informando con responsabilidad sobre los hechos de la jornada.",
-      "inicio": "2026-12-27T19:00:00",
-      "fin": "2026-12-27T19:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
-    },
-    {
-      "titulo": "Comerciales",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-27T19:30:00",
-      "fin": "2026-12-27T20:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Noticiero - Fin de semana",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-27T20:30:00",
-      "fin": "2026-12-27T21:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Comerciales",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-27T21:30:00",
-      "fin": "2026-12-27T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Noticias y/O comerciales",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-27T22:00:00",
-      "fin": "2026-12-27T22:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Contacto inmobiliario",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-27T22:30:00",
-      "fin": "2026-12-27T23:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Comerciales",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-27T23:00:00",
-      "fin": "2026-12-28T00:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Noticiero - Fin de semana",
-      "descripcion": "Repetición ║ La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-28T00:00:00",
-      "fin": "2026-12-28T01:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Cierre de transmisiones",
-      "descripcion": "El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.",
-      "inicio": "2026-12-28T01:00:00",
-      "fin": "2026-12-28T06:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
-    },
-    {
-      "titulo": "Mundialmente con Quico y Nano",
-      "descripcion": "Repetición ║ La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-28T06:30:00",
-      "fin": "2026-12-28T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Noticiero Gigavisión",
-      "descripcion": "Repetición ║ La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-28T08:00:00",
-      "fin": "2026-12-28T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
     {
       "titulo": "Comerciales",
       "descripcion": "La información de este programa no se encuentra disponible.",
       "inicio": "2026-12-28T09:00:00",
-      "fin": "2026-12-28T11:00:00",
+      "fin": "2026-12-28T15:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/comerciales.jpg"
+    },
+    {
+      "titulo": "Comerciales",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-28T15:15:00",
+      "fin": "2026-12-28T17:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/comerciales.jpg"
+    },
+    {
+      "titulo": "Noticiero Gigavisión II",
+      "descripcion": "Repetición ║ Segunda edición del noticiero de Red Gigavisión con el acontecer nacional e internacional de Bolivia.",
+      "inicio": "2026-12-28T17:00:00",
+      "fin": "2026-12-28T18:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Comerciales",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-28T18:00:00",
+      "fin": "2026-12-28T20:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/comerciales.jpg"
+    },
+    {
+      "titulo": "Noticiero Gigavisión III",
+      "descripcion": "Tercera edición del noticiero de la Red Gigavisión con el acontecer político, económico, social y deportivo de Bolivia y el mundo.",
+      "inicio": "2026-12-28T20:30:00",
+      "fin": "2026-12-28T22:20:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Comerciales / Programa contacto inmobiliario",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-28T22:20:00",
+      "fin": "2026-12-29T00:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Noticiero Gigavisión",
+      "descripcion": "Repetición ║ Noticiero de Red Gigavisión con la actualidad política, económica y social de Bolivia.",
+      "inicio": "2026-12-29T00:00:00",
+      "fin": "2026-12-29T06:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Mundialmente con Quico y Nano",
+      "descripcion": "Repetición ║ La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-29T06:30:00",
+      "fin": "2026-12-29T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Noticiero Gigavisión",
+      "descripcion": "Repetición ║ Noticiero de Red Gigavisión con la actualidad política, económica y social de Bolivia.",
+      "inicio": "2026-12-29T08:00:00",
+      "fin": "2026-12-29T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Noticiero Gigavisión",
+      "descripcion": "Repetición ║ Noticiero de Red Gigavisión con la actualidad política, económica y social de Bolivia.",
+      "inicio": "2026-12-29T08:00:00",
+      "fin": "2026-12-29T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Comerciales",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-29T09:00:00",
+      "fin": "2026-12-29T11:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/comerciales.jpg"
     },
     {
       "titulo": "Noticias",
       "descripcion": "Hugo Machiavelli y Viviana Valles cierran el día informando con responsabilidad sobre los hechos de la jornada.",
-      "inicio": "2026-12-28T11:00:00",
-      "fin": "2026-12-28T12:00:00",
+      "inicio": "2026-12-29T11:00:00",
+      "fin": "2026-12-29T12:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
+    },
+    {
+      "titulo": "Comerciales",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-29T12:00:00",
+      "fin": "2026-12-29T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/comerciales.jpg"
+    },
+    {
+      "titulo": "Reportajes y documentales",
+      "descripcion": "Un espacio con reportajes y/o documentales de Giga TV.",
+      "inicio": "2026-12-29T13:00:00",
+      "fin": "2026-12-29T13:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Noticiero Gigavisión II",
+      "descripcion": "Segunda edición del noticiero de Red Gigavisión con el acontecer nacional e internacional de Bolivia.",
+      "inicio": "2026-12-29T13:30:00",
+      "fin": "2026-12-29T13:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Noticiero Gigavisión II",
+      "descripcion": "Segunda edición del noticiero de Red Gigavisión con el acontecer nacional e internacional de Bolivia.",
+      "inicio": "2026-12-29T13:30:00",
+      "fin": "2026-12-29T15:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     }
   ]
 }

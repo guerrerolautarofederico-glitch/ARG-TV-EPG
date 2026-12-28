@@ -1,200 +1,151 @@
 {
   "actual": {
-    "titulo": "Santa misa",
-    "descripcion": "La celebración de la santa misa desde la Capilla San Juan Pablo II desde Chatsworth, California. Los días 12 de cada mes es transmitida desde la Basílica de Nuestra Señora de Guadalupe en México.",
-    "inicio": "2026-12-27T11:30:00",
-    "fin": "2026-12-27T12:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/santamisa.jpg"
+    "titulo": "🔴 Noticias TN23",
+    "descripcion": "En vivo ║ Informativo de TN23 con la cobertura continua de noticias nacionales e internacionales desde Guatemala.",
+    "inicio": "2026-12-28T12:00:00",
+    "fin": "2026-12-28T15:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
   },
   "siguiente": {
-    "titulo": "Línea de 5",
-    "descripcion": "Manténgase informado de todos los encuentros deportivos.",
-    "inicio": "2026-12-27T12:00:00",
-    "fin": "2026-12-27T13:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    "titulo": "Telediario",
+    "descripcion": "Las noticias de Guatemala y el mundo.",
+    "inicio": "2026-12-28T15:00:00",
+    "fin": "2026-12-28T16:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/telediario.jpg"
   },
   "lista": [
     {
-      "titulo": "Santa misa",
-      "descripcion": "La celebración de la santa misa desde la Capilla San Juan Pablo II desde Chatsworth, California. Los días 12 de cada mes es transmitida desde la Basílica de Nuestra Señora de Guadalupe en México.",
-      "inicio": "2026-12-27T11:30:00",
-      "fin": "2026-12-27T12:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/santamisa.jpg"
-    },
-    {
-      "titulo": "Línea de 5",
-      "descripcion": "Manténgase informado de todos los encuentros deportivos.",
-      "inicio": "2026-12-27T12:00:00",
-      "fin": "2026-12-27T13:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Todo música",
-      "descripcion": "Aventura informativa, llena de música y datos curiosos.",
-      "inicio": "2026-12-27T13:00:00",
-      "fin": "2026-12-27T13:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Explora Guatemala",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-27T13:30:00",
-      "fin": "2026-12-27T14:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Apuntes del mundo",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-27T14:00:00",
-      "fin": "2026-12-27T15:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "CDI Código de investigación",
-      "descripcion": "Una producción dedicada al true crime donde exploramos las historias detrás de los crímenes más impactantes. Ofrecemos investigaciones a fondo, análisis de expertos, testimonios y tecnología de vanguardia para acercarte a la verdad. En cada episodio nos acompaña un equipo de expertos de diversos campos como la crimonología, la salud mental y el área forense, quienes guiarán a los televidentes a través de casos complejos, ofreciendo perspectivas únicas.",
-      "inicio": "2026-12-27T15:00:00",
-      "fin": "2026-12-27T16:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Al sur de la frontera",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-27T16:00:00",
-      "fin": "2026-12-27T17:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Magazine",
-      "descripcion": "Programa variado, musica, noticias, invitados especiales y mucho más.",
-      "inicio": "2026-12-27T17:00:00",
-      "fin": "2026-12-27T18:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/magazine.jpg"
-    },
-    {
-      "titulo": "Una mano por Guate",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-27T18:00:00",
-      "fin": "2026-12-27T18:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Lo más Trending",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-27T18:30:00",
-      "fin": "2026-12-27T19:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Noticias TN23",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-27T19:00:00",
-      "fin": "2026-12-27T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Apuntes del mundo",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-27T22:00:00",
-      "fin": "2026-12-27T23:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Alto al crimen",
-      "descripcion": "Ciclo que emite reportajes de operativos policiales contra la delincuencia, drogas y terrorismo con el fin de mantener informada a la población.",
-      "inicio": "2026-12-27T23:00:00",
-      "fin": "2026-12-28T00:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Moto TV",
-      "descripcion": "Nos especializaremos en el motociclismo, llevándote cobertura de Campeonatos Nacionales de Enduro, Moto velocidad, Motocross, Trial, Moto turismo y Chopper y mucho mas.",
-      "inicio": "2026-12-28T00:00:00",
-      "fin": "2026-12-28T00:10:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Todo música",
-      "descripcion": "Aventura informativa, llena de música y datos curiosos.",
-      "inicio": "2026-12-28T00:10:00",
-      "fin": "2026-12-28T00:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Explora Guatemala",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-28T00:30:00",
-      "fin": "2026-12-28T01:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Expedientes",
-      "descripcion": "Programa de investigación periodística.",
-      "inicio": "2026-12-28T01:00:00",
-      "fin": "2026-12-28T02:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/expedientes.jpg"
-    },
-    {
-      "titulo": "Línea de 5",
-      "descripcion": "Manténgase informado de todos los encuentros deportivos.",
-      "inicio": "2026-12-28T02:00:00",
-      "fin": "2026-12-28T03:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Primero Dios",
-      "descripcion": "Espacio de contenido religioso.",
-      "inicio": "2026-12-28T03:00:00",
-      "fin": "2026-12-28T03:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Una mano por Guate",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-28T03:30:00",
-      "fin": "2026-12-28T04:00:00",
+      "titulo": "🔴 Noticias TN23",
+      "descripcion": "En vivo ║ Informativo de TN23 con la cobertura continua de noticias nacionales e internacionales desde Guatemala.",
+      "inicio": "2026-12-28T12:00:00",
+      "fin": "2026-12-28T15:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     },
     {
       "titulo": "Telediario",
       "descripcion": "Las noticias de Guatemala y el mundo.",
-      "inicio": "2026-12-28T04:00:00",
-      "fin": "2026-12-28T05:00:00",
+      "inicio": "2026-12-28T15:00:00",
+      "fin": "2026-12-28T16:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/telediario.jpg"
     },
     {
       "titulo": "Noti 7",
       "descripcion": "Presentamos la actualidad de Guatemala y el mundo en este espacio informativo. Conoce los sucesos, datos de economía, salud, lo que ocurre en política, lo último en tecnología, cultura, reportajes, cocina y deportes.",
-      "inicio": "2026-12-28T05:00:00",
-      "fin": "2026-12-28T06:00:00",
+      "inicio": "2026-12-28T16:00:00",
+      "fin": "2026-12-28T17:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     },
     {
-      "titulo": "Línea de 5",
-      "descripcion": "Manténgase informado de todos los encuentros deportivos.",
-      "inicio": "2026-12-28T06:00:00",
-      "fin": "2026-12-28T07:00:00",
+      "titulo": "🔴 Noticias TN23",
+      "descripcion": "En vivo ║ Informativo de TN23 con la cobertura continua de noticias nacionales e internacionales desde Guatemala.",
+      "inicio": "2026-12-28T17:00:00",
+      "fin": "2026-12-28T19:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     },
     {
-      "titulo": "Al sur de la frontera",
+      "titulo": "🔴 Noticias TN23",
+      "descripcion": "En vivo ║ Informativo de TN23 con la cobertura continua de noticias nacionales e internacionales desde Guatemala.",
+      "inicio": "2026-12-28T19:00:00",
+      "fin": "2026-12-28T21:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "🔴 Noticias TN23",
+      "descripcion": "En vivo ║ Informativo de TN23 con la cobertura continua de noticias nacionales e internacionales desde Guatemala.",
+      "inicio": "2026-12-28T21:00:00",
+      "fin": "2026-12-28T22:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Resumen TN23",
       "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-28T07:00:00",
-      "fin": "2026-12-28T08:00:00",
+      "inicio": "2026-12-28T22:45:00",
+      "fin": "2026-12-28T23:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     },
     {
-      "titulo": "Apuntes del mundo",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-28T08:00:00",
-      "fin": "2026-12-28T09:00:00",
+      "titulo": "🔴 Noticias TN23",
+      "descripcion": "En vivo ║ Informativo de TN23 con la cobertura continua de noticias nacionales e internacionales desde Guatemala.",
+      "inicio": "2026-12-28T23:00:00",
+      "fin": "2026-12-29T00:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "A la medida",
+      "descripcion": "En cada episodio se sigue a dos personas que han perdido cantidades enormes de peso y que van a someterse a una transformación de cuerpo entero de remoción de exceso de piel.",
+      "inicio": "2026-12-29T00:00:00",
+      "fin": "2026-12-29T01:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/alamedida.jpg"
+    },
+    {
+      "titulo": "Expedientes",
+      "descripcion": "Programa de investigación periodística.",
+      "inicio": "2026-12-29T01:00:00",
+      "fin": "2026-12-29T02:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/expedientes.jpg"
+    },
+    {
+      "titulo": "Noti 7",
+      "descripcion": "Presentamos la actualidad de Guatemala y el mundo en este espacio informativo. Conoce los sucesos, datos de economía, salud, lo que ocurre en política, lo último en tecnología, cultura, reportajes, cocina y deportes.",
+      "inicio": "2026-12-29T02:00:00",
+      "fin": "2026-12-29T03:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Primer impacto",
+      "descripcion": "Es un noticiero donde se muestran contenidos fuertes e imágenes espectaculares, poniendo un énfasis especial en aquellos sucesos de naturaleza cruda, controversial y polémica.",
+      "inicio": "2026-12-29T03:00:00",
+      "fin": "2026-12-29T04:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/primerimpacto.jpg"
+    },
+    {
+      "titulo": "El gordo y la flaca",
+      "descripcion": "Raúl de Molina y Lili Estefan son quienes llevan la batuta en este espacio reservado para los chismes del mundo del espectáculo. Ellos no dejarán de revelar cualquier intimidad relacionada con las estrellas que brillan en la televisión, el cine y la música.",
+      "inicio": "2026-12-29T04:00:00",
+      "fin": "2026-12-29T05:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elgordoylaflaca.jpg"
+    },
+    {
+      "titulo": "Telediario",
+      "descripcion": "Las noticias de Guatemala y el mundo.",
+      "inicio": "2026-12-29T05:00:00",
+      "fin": "2026-12-29T06:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/telediario.jpg"
+    },
+    {
+      "titulo": "A la medida",
+      "descripcion": "En cada episodio se sigue a dos personas que han perdido cantidades enormes de peso y que van a someterse a una transformación de cuerpo entero de remoción de exceso de piel.",
+      "inicio": "2026-12-29T06:00:00",
+      "fin": "2026-12-29T07:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/alamedida.jpg"
+    },
+    {
+      "titulo": "Área grande",
+      "descripcion": "El mejor programa de deportes, con el mejor análisis y los expertos en la materia.",
+      "inicio": "2026-12-29T07:00:00",
+      "fin": "2026-12-29T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "T 13 noticias",
+      "descripcion": "Un noticiero con todo el acontecer nacional e internacional, deportes y farándula.",
+      "inicio": "2026-12-29T08:00:00",
+      "fin": "2026-12-29T09:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     },
     {
       "titulo": "Telediario",
       "descripcion": "Las noticias de Guatemala y el mundo.",
-      "inicio": "2026-12-28T09:00:00",
-      "fin": "2026-12-28T12:00:00",
+      "inicio": "2026-12-29T09:00:00",
+      "fin": "2026-12-29T12:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/telediario.jpg"
+    },
+    {
+      "titulo": "🔴 Noticias TN23",
+      "descripcion": "En vivo ║ Informativo de TN23 con la cobertura continua de noticias nacionales e internacionales desde Guatemala.",
+      "inicio": "2026-12-29T12:00:00",
+      "fin": "2026-12-29T15:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     }
   ]
 }

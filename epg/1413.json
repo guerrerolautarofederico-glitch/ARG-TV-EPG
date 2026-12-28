@@ -1,109 +1,130 @@
 {
   "actual": {
-    "titulo": "SportsCenter",
-    "descripcion": "Ofrece informaciones, análisis y comentarios profundos del deporte internacional, pero con especial énfasis sobre todo lo referente a las disciplinas sudamericanas.",
-    "inicio": "2026-12-27T09:00:00",
-    "fin": "2026-12-27T12:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
+    "titulo": "First Take",
+    "descripcion": "Los analistas y reporteros deportivos con destacada trayectoria Max Kellerman y Stephen A. Smith, junto con otros invitados, realizan una mesa redonda para debatir temas deportivos actuales y de interés para los estadounidenses.",
+    "inicio": "2026-12-28T12:00:00",
+    "fin": "2026-12-28T14:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/firsttake.jpg"
   },
   "siguiente": {
-    "titulo": "Sunday NFL Countdown",
-    "descripcion": "Toda la acción semanal de la NFL en su pantalla.",
-    "inicio": "2026-12-27T12:00:00",
-    "fin": "2026-12-27T15:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sundaynflcountdown.jpg"
+    "titulo": "The Pat McAfee Show",
+    "descripcion": "Pat McAfee aporta su humor y sarcasmo al micrófono para resaltar las principales noticias del día.",
+    "inicio": "2026-12-28T14:00:00",
+    "fin": "2026-12-28T16:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/thepatmcafeeshow.jpg"
   },
   "lista": [
     {
+      "titulo": "First Take",
+      "descripcion": "Los analistas y reporteros deportivos con destacada trayectoria Max Kellerman y Stephen A. Smith, junto con otros invitados, realizan una mesa redonda para debatir temas deportivos actuales y de interés para los estadounidenses.",
+      "inicio": "2026-12-28T12:00:00",
+      "fin": "2026-12-28T14:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/firsttake.jpg"
+    },
+    {
+      "titulo": "The Pat McAfee Show",
+      "descripcion": "Pat McAfee aporta su humor y sarcasmo al micrófono para resaltar las principales noticias del día.",
+      "inicio": "2026-12-28T14:00:00",
+      "fin": "2026-12-28T16:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/thepatmcafeeshow.jpg"
+    },
+    {
+      "titulo": "Fin de año 2026 • Especial de SportsCenter",
+      "descripcion": "Especial de SportsCenter | Un especial en el que podrás ver las mejores jugadas, resultados de los partidos, así como análisis y comentarios de las noticias más relevantes de las diferentes disciplinas competitivas.",
+      "inicio": "2026-12-28T16:00:00",
+      "fin": "2026-12-28T17:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
+    },
+    {
+      "titulo": "Ford Field, Detroit, MI, USA • NFL Live",
+      "descripcion": "NFL Live | Disfrute de lo mejor de la National Football League.",
+      "inicio": "2026-12-28T17:00:00",
+      "fin": "2026-12-28T19:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
+    },
+    {
+      "titulo": "Lo mejor de los Grand Slams • ESPN Tenis",
+      "descripcion": "ESPN Tenis | Todo el tenis en un solo lugar. Informes, historias de vida, actualidad, curiosidades y los mejores puntos. El circuito, con todo lo que lo rodea.",
+      "inicio": "2026-12-28T19:00:00",
+      "fin": "2026-12-28T20:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
+    },
+    {
+      "titulo": "Cameron Indoor Stadium, Durham, NC, USA • Syracuse vs Duke",
+      "descripcion": "Syracuse vs Duke | Vive las emociones del campeonato de básquetbol femenino organizado por la NCAA.",
+      "inicio": "2026-12-28T20:00:00",
+      "fin": "2026-12-28T22:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
+    },
+    {
+      "titulo": "Carmichael Arena, Chapel Hill, NC, USA • UNC Wilmington vs North Carolina",
+      "descripcion": "UNC Wilmington vs North Carolina | Vive las emociones del campeonato de básquetbol femenino organizado por la NCAA.",
+      "inicio": "2026-12-28T22:00:00",
+      "fin": "2026-12-29T00:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
+    },
+    {
+      "titulo": "NTPA Unlimited Pulling Tractors",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2026-12-29T00:00:00",
+      "fin": "2026-12-29T00:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
+    },
+    {
+      "titulo": "Grass Drag Racing Season Opener",
+      "descripcion": "En Oak Street Health, nuestros médicos se toman el tiempo para conocerlo a usted y sus necesidades.",
+      "inicio": "2026-12-29T00:30:00",
+      "fin": "2026-12-29T01:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
+    },
+    {
+      "titulo": "Racing on the Edge • Sitting Still",
+      "descripcion": "Sitting Still | Un acceso sin precedentes a la liga más alta de este deporte para conocer a los mejores atletas y competidores de la disciplina.",
+      "inicio": "2026-12-29T01:30:00",
+      "fin": "2026-12-29T02:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/racingontheedge.jpg"
+    },
+    {
+      "titulo": "Cameron Indoor Stadium, Durham, NC, USA • Syracuse vs Duke",
+      "descripcion": "Syracuse vs Duke | Vive las emociones del campeonato de básquetbol femenino organizado por la NCAA.",
+      "inicio": "2026-12-29T02:00:00",
+      "fin": "2026-12-29T04:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
+    },
+    {
+      "titulo": "Fecha 16, Ford Field • New York Giants vs Detroit Lions",
+      "descripcion": "New York Giants vs Detroit Lions | Vive los partidos de la edición 107º de la NFL. El público podrá disfrutar de los encuentros más emocionantes de la mayor liga de fútbol americano profesional de Estados Unidos.",
+      "inicio": "2026-12-29T04:00:00",
+      "fin": "2026-12-29T07:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
+    },
+    {
+      "titulo": "Carmichael Arena, Chapel Hill, NC, USA • UNC Wilmington vs North Carolina",
+      "descripcion": "UNC Wilmington vs North Carolina | Vive las emociones del campeonato de básquetbol femenino organizado por la NCAA.",
+      "inicio": "2026-12-29T07:00:00",
+      "fin": "2026-12-29T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
+    },
+    {
       "titulo": "SportsCenter",
       "descripcion": "Ofrece informaciones, análisis y comentarios profundos del deporte internacional, pero con especial énfasis sobre todo lo referente a las disciplinas sudamericanas.",
-      "inicio": "2026-12-27T09:00:00",
-      "fin": "2026-12-27T12:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
-    },
-    {
-      "titulo": "Sunday NFL Countdown",
-      "descripcion": "Toda la acción semanal de la NFL en su pantalla.",
-      "inicio": "2026-12-27T12:00:00",
-      "fin": "2026-12-27T15:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sundaynflcountdown.jpg"
-    },
-    {
-      "titulo": "Fenway Park, Boston, MA, USA • James Madison vs Pittsburgh",
-      "descripcion": "James Madison vs Pittsburgh | Cobertura de la acción del fútbol universitario de la NCAA, con equipos que compiten en enfrentamientos clave a lo largo de la temporada.",
-      "inicio": "2026-12-27T15:00:00",
-      "fin": "2026-12-27T17:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
-    },
-    {
-      "titulo": "Bank of America Stadium, Charlotte, NC, USA • Illinois vs North Carolina",
-      "descripcion": "Illinois vs North Carolina | Cobertura de la acción del fútbol universitario de la NCAA, con equipos que compiten en enfrentamientos clave a lo largo de la temporada.",
-      "inicio": "2026-12-27T17:00:00",
-      "fin": "2026-12-27T19:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
-    },
-    {
-      "titulo": "CHI Geneva",
-      "descripcion": "Destacada competición de salto, el CHI Geneva es uno de los cuatro Majors que componen el Rolex Grand Slam of Show Jumping, considerado por este deporte como el reto ecuestre definitivo.",
-      "inicio": "2026-12-27T19:00:00",
-      "fin": "2026-12-27T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
-    },
-    {
-      "titulo": "SportsCenter",
-      "descripcion": "Ofrece informaciones, análisis y comentarios profundos del deporte internacional, pero con especial énfasis sobre todo lo referente a las disciplinas sudamericanas.",
-      "inicio": "2026-12-27T20:00:00",
-      "fin": "2026-12-27T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
-    },
-    {
-      "titulo": "ESPN Knockout • Anthony Cacace vs Nick Ball",
-      "descripcion": "Anthony Cacace vs Nick Ball | Los mejores combates de boxeo y MMA.",
-      "inicio": "2026-12-27T22:00:00",
-      "fin": "2026-12-28T01:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/espnknockout.jpg"
-    },
-    {
-      "titulo": "World Baseball Classic Recap 2026",
-      "descripcion": "Un repaso por lo mejor de la World Baseball Classic 2026, competencia en la que participan 20 equipos nacionales de béisbol.",
-      "inicio": "2026-12-28T01:00:00",
-      "fin": "2026-12-28T02:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
-    },
-    {
-      "titulo": "Liga de Campeones Élite de la AFC • Al Nassr (Ksa) vs Al Wasl FC (UAE)",
-      "descripcion": "Al Nassr (Ksa) vs Al Wasl FC (UAE) | Vive las emociones de los partidos de la edición número 45 del principal campeonato de fútbol de clubes de Asia organizado por la Confederación Asiática de Fútbol (AFC), y la primera bajo su nueva denominación. Participan 32 equipos.",
-      "inicio": "2026-12-28T02:00:00",
-      "fin": "2026-12-28T04:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
-    },
-    {
-      "titulo": "Fecha 16, AT&T Stadium • Jacksonville Jaguars vs Dallas Cowboys",
-      "descripcion": "Jacksonville Jaguars vs Dallas Cowboys | Vive los partidos de la edición 107º de la NFL. El público podrá disfrutar de los encuentros más emocionantes de la mayor liga de fútbol americano profesional de Estados Unidos.",
-      "inicio": "2026-12-28T04:00:00",
-      "fin": "2026-12-28T07:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
-    },
-    {
-      "titulo": "Arena Ciudad de México, Mexico City, Mexico • Valley Suns vs Capitanes de Ciudad de México",
-      "descripcion": "Valley Suns vs Capitanes de Ciudad de México | Liga menor de baloncesto promocionada y organizada por la NBA.",
-      "inicio": "2026-12-28T07:00:00",
-      "fin": "2026-12-28T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0413_fallback.jpg"
-    },
-    {
-      "titulo": "SportsCenter",
-      "descripcion": "Ofrece informaciones, análisis y comentarios profundos del deporte internacional, pero con especial énfasis sobre todo lo referente a las disciplinas sudamericanas.",
-      "inicio": "2026-12-28T09:00:00",
-      "fin": "2026-12-28T10:00:00",
+      "inicio": "2026-12-29T09:00:00",
+      "fin": "2026-12-29T10:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sportscenter.jpg"
     },
     {
       "titulo": "Get Up!",
       "descripcion": "Un segmento matutino presentado por Mike Greenberg junto a Jalen Rose y Michelle Beadle, quienes reciben a un invitado y presentan noticias, opiniones y análisis de los anfitriones y del mundo del deporte.",
-      "inicio": "2026-12-28T10:00:00",
-      "fin": "2026-12-28T12:00:00",
+      "inicio": "2026-12-29T10:00:00",
+      "fin": "2026-12-29T12:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/getup.jpg"
+    },
+    {
+      "titulo": "First Take",
+      "descripcion": "Los analistas y reporteros deportivos con destacada trayectoria Max Kellerman y Stephen A. Smith, junto con otros invitados, realizan una mesa redonda para debatir temas deportivos actuales y de interés para los estadounidenses.",
+      "inicio": "2026-12-29T12:00:00",
+      "fin": "2026-12-29T14:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/firsttake.jpg"
     }
   ]
 }
