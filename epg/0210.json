@@ -1,165 +1,200 @@
 {
   "actual": {
-    "titulo": "🔴 CNN América",
-    "descripcion": "En vivo ║ La periodista Rebeka Kelly conduce un programa informativo acerca de lo más destacado de la agenda. El espacio ofrece reportajes y análisis para ayudar a la audiencia a comprender, con claridad, empatía y profundidad, cómo los acontecimientos globales y regionales se conectan con la vida cotidiana.",
-    "inicio": "2026-12-31T10:00:00",
-    "fin": "2026-12-31T13:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cnnamerica.jpg"
+    "titulo": "Asi lo Vivimos",
+    "descripcion": "Un resumen de los eventos noticiosos más importantes del año en política, economía, deportes, desastres naturales y más.",
+    "inicio": "2027-01-01T13:00:00",
+    "fin": "2027-01-01T14:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/asilovivimos.jpg"
   },
   "siguiente": {
-    "titulo": "Conclusiones",
-    "descripcion": "Un programa de análisis vespertino que monitorea los acontecimientos claves del día, combinando análisis profundos con expertos y los protagonistas de los sucesos más destacados de la jornada. Presentado por Fernando del Rincón, \"Conclusiones\" le ayuda a evaluar el impacto de las noticias del día.",
-    "inicio": "2026-12-31T13:00:00",
-    "fin": "2026-12-31T14:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conclusiones.jpg"
+    "titulo": "Showbiz • La lista",
+    "descripcion": "La lista | Una mesa redonda virtual que informa sobre las historias y noticias de las celebridades del espectáculo, y las analiza en profundidad.",
+    "inicio": "2027-01-01T14:00:00",
+    "fin": "2027-01-01T15:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/showbiz.jpg"
   },
   "lista": [
     {
-      "titulo": "🔴 CNN América",
-      "descripcion": "En vivo ║ La periodista Rebeka Kelly conduce un programa informativo acerca de lo más destacado de la agenda. El espacio ofrece reportajes y análisis para ayudar a la audiencia a comprender, con claridad, empatía y profundidad, cómo los acontecimientos globales y regionales se conectan con la vida cotidiana.",
-      "inicio": "2026-12-31T10:00:00",
-      "fin": "2026-12-31T13:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cnnamerica.jpg"
-    },
-    {
-      "titulo": "Conclusiones",
-      "descripcion": "Un programa de análisis vespertino que monitorea los acontecimientos claves del día, combinando análisis profundos con expertos y los protagonistas de los sucesos más destacados de la jornada. Presentado por Fernando del Rincón, \"Conclusiones\" le ayuda a evaluar el impacto de las noticias del día.",
-      "inicio": "2026-12-31T13:00:00",
-      "fin": "2026-12-31T14:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conclusiones.jpg"
-    },
-    {
-      "titulo": "Globo economía",
-      "descripcion": "\"Globo Economía\" brinda una perspectiva nueva de las tendencias que forjan el mundo financiero. Este programa, producido en Madrid, examina los eventos, anuncios y negociaciones europeas, estadounidenses y asiáticas, y su impacto en las Américas.",
-      "inicio": "2026-12-31T14:00:00",
-      "fin": "2026-12-31T14:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/globoeconomia.jpg"
-    },
-    {
-      "titulo": "Showbiz",
-      "descripcion": "Espacio que informa y analiza los acontecimientos en la vida de las celebridades del mundo del entretenimiento. Desde lo más controversial hasta lo más comentado del día, cautivando la atención del espectador con una mirada reveladora.",
-      "inicio": "2026-12-31T14:30:00",
-      "fin": "2026-12-31T15:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/showbiz.jpg"
-    },
-    {
-      "titulo": "🔴 La redacción",
-      "descripcion": "En vivo ║ Un programa que aborda lo más destacado de la agenda de noticias a nivel nacional e internacional. A través del trabajo de periodistas y expertos, el público podrá informarse al completo sobre la realidad.",
-      "inicio": "2026-12-31T15:00:00",
-      "fin": "2026-12-31T18:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0210_fallback.jpg"
-    },
-    {
-      "titulo": "Deportes CNN",
-      "descripcion": "Experimenta la acción y el dramatismo del mundo de los deportes más populares en la región: los titulares más recientes, las historias, las marcaciones, los resultados acompañados por entrevistas con los atletas, entrenadores y analistas.",
-      "inicio": "2026-12-31T18:00:00",
-      "fin": "2026-12-31T19:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/deportescnn.jpg"
-    },
-    {
-      "titulo": "🔴 Directo USA",
-      "descripcion": "En vivo ║ Directo USA es su conexión directa a las noticias clave relacionadas con Estados Unidos. Conducido desde la sede central de CNN en Atlanta, cubre los aspectos sobresalientes de las noticias que más interés despiertan en Estados Unidos y analiza la manera en que esos sucesos afectarán a la audiencia en América Latina.",
-      "inicio": "2026-12-31T19:00:00",
-      "fin": "2026-12-31T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/directousa.jpg"
-    },
-    {
-      "titulo": "🔴 Perspectivas de México",
-      "descripcion": "En vivo ║ Un programa que aborda los hechos más relevantes de la agenda de noticias de México. El periodista Mario González informa al público sobre los acontecimientos diarios más relevantes y construyue un análisis crítico de los mismos junto a diversos expertos que opinan al respecto.",
-      "inicio": "2026-12-31T20:00:00",
-      "fin": "2026-12-31T21:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0210_fallback.jpg"
-    },
-    {
-      "titulo": "Directo USA",
-      "descripcion": "Directo USA es su conexión directa a las noticias clave relacionadas con Estados Unidos. Conducido desde la sede central de CNN en Atlanta, cubre los aspectos sobresalientes de las noticias que más interés despiertan en Estados Unidos y analiza la manera en que esos sucesos afectarán a la audiencia en América Latina.",
-      "inicio": "2026-12-31T21:00:00",
-      "fin": "2026-12-31T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/directousa.jpg"
-    },
-    {
-      "titulo": "CNN Negocios con Gabi Frias",
-      "descripcion": "Explora cómo las noticias internacionales influyen cada vez más en las decisiones empresariales de la audiencia latina en el continente americano. Analizamos las tendencias del comercio mundial, el impacto de la inteligencia artificial y la tecnología en diversos sectores, así como las transformaciones culturales y sociales que están redefiniendo nuestra forma de vivir y trabajar. A través de análisis de expertos y reportajes, conectamos a la audiencia con oportunidades, perspectivas empresariales y las tendencias económicas que moldean a América Latina y al mercado global.",
-      "inicio": "2026-12-31T22:00:00",
-      "fin": "2026-12-31T23:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0210_fallback.jpg"
-    },
-    {
-      "titulo": "🔴 Conclusiones",
-      "descripcion": "En vivo ║ Un programa de análisis vespertino que monitorea los acontecimientos claves del día, combinando análisis profundos con expertos y los protagonistas de los sucesos más destacados de la jornada. Presentado por Fernando del Rincón, \"Conclusiones\" le ayuda a evaluar el impacto de las noticias del día.",
-      "inicio": "2026-12-31T23:00:00",
-      "fin": "2027-01-01T04:05:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conclusiones.jpg"
-    },
-    {
       "titulo": "Asi lo Vivimos",
       "descripcion": "Un resumen de los eventos noticiosos más importantes del año en política, economía, deportes, desastres naturales y más.",
-      "inicio": "2027-01-01T04:05:00",
-      "fin": "2027-01-01T05:00:00",
+      "inicio": "2027-01-01T13:00:00",
+      "fin": "2027-01-01T14:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/asilovivimos.jpg"
     },
     {
       "titulo": "Showbiz • La lista",
       "descripcion": "La lista | Una mesa redonda virtual que informa sobre las historias y noticias de las celebridades del espectáculo, y las analiza en profundidad.",
-      "inicio": "2027-01-01T05:00:00",
-      "fin": "2027-01-01T06:00:00",
+      "inicio": "2027-01-01T14:00:00",
+      "fin": "2027-01-01T15:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/showbiz.jpg"
     },
     {
-      "titulo": "Showbiz • Ojo crítico: Milo Quifes",
-      "descripcion": "Ojo crítico: Milo Quifes | Una mesa redonda virtual que informa sobre las historias y noticias de las celebridades del espectáculo, y las analiza en profundidad.",
-      "inicio": "2027-01-01T06:00:00",
-      "fin": "2027-01-01T06:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/showbiz.jpg"
-    },
-    {
-      "titulo": "Showbiz • Ojo crítico: 'Timbiriche', la serie",
-      "descripcion": "Ojo crítico: 'Timbiriche', la serie | Una mesa redonda virtual que informa sobre las historias y noticias de las celebridades del espectáculo, y las analiza en profundidad.",
-      "inicio": "2027-01-01T06:30:00",
-      "fin": "2027-01-01T07:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/showbiz.jpg"
-    },
-    {
-      "titulo": "Showbiz • Ojo crítico: Ester Expósito",
-      "descripcion": "Ojo crítico: Ester Expósito | Una mesa redonda virtual que informa sobre las historias y noticias de las celebridades del espectáculo, y las analiza en profundidad.",
-      "inicio": "2027-01-01T07:00:00",
-      "fin": "2027-01-01T07:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/showbiz.jpg"
-    },
-    {
-      "titulo": "Showbiz • Ojo crítico: 'Llueve sobre Babel'",
-      "descripcion": "Ojo crítico: 'Llueve sobre Babel' | Una mesa redonda virtual que informa sobre las historias y noticias de las celebridades del espectáculo, y las analiza en profundidad.",
-      "inicio": "2027-01-01T07:30:00",
-      "fin": "2027-01-01T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/showbiz.jpg"
+      "titulo": "Redacción con Nacho Girón",
+      "descripcion": "Las principales historias de Estados Unidos y el mundo.",
+      "inicio": "2027-01-01T15:00:00",
+      "fin": "2027-01-01T18:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/redaccionconnachogiron.jpg"
     },
     {
       "titulo": "Asi lo Vivimos",
       "descripcion": "Un resumen de los eventos noticiosos más importantes del año en política, economía, deportes, desastres naturales y más.",
-      "inicio": "2027-01-01T08:00:00",
-      "fin": "2027-01-01T09:00:00",
+      "inicio": "2027-01-01T18:00:00",
+      "fin": "2027-01-01T19:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/asilovivimos.jpg"
     },
     {
-      "titulo": "La historia completa con Anderson Cooper • En riesgo: Dentro del mundo de las apariencias",
-      "descripcion": "En riesgo: Dentro del mundo de las apariencias | Una colección de historias impulsadas por personajes, entrevistas especiales, perfiles e inmersiones profundas de investigación de presentadores y corresponsales de CNN que van más allá de los titulares hasta el centro de los sucesos.",
-      "inicio": "2027-01-01T09:00:00",
-      "fin": "2027-01-01T10:00:00",
+      "titulo": "Latinos 2026: Un año en primer plano",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2027-01-01T19:00:00",
+      "fin": "2027-01-01T20:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/latinos2026unanoenprimerplano.jpg"
+    },
+    {
+      "titulo": "Perspectivas con Mario González",
+      "descripcion": "Analizando los temas que más conciernen e impactan al país.",
+      "inicio": "2027-01-01T20:00:00",
+      "fin": "2027-01-01T21:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/perspectivasconmariogonzalez.jpg"
+    },
+    {
+      "titulo": "Deportes CNN • Campeones, records y protagonistas del deporte en 2026",
+      "descripcion": "Campeones, records y protagonistas del deporte en 2026 | La oportunidad de disfrutar de los mayores eventos deportivos del fascinante mundo de los deportes con los titulares más recientes.",
+      "inicio": "2027-01-01T21:00:00",
+      "fin": "2027-01-01T22:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/deportescnn.jpg"
+    },
+    {
+      "titulo": "Especial de Deportes CNN: Messi y Cristiano: Un 2026 de marcas, retiros y polémicas",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2027-01-01T22:00:00",
+      "fin": "2027-01-01T22:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especialdedeportescnnmessiycristianoun2026demarcasretirosypolemicas.jpg"
+    },
+    {
+      "titulo": "El mundo maravilloso de Quest • Santiago, Chile",
+      "descripcion": "Santiago, Chile | Un recorrido por Santiago, una vibrante ciudad capital enclavada en las faldas de la cordillera de los Andes donde se puede esquiar por la mañana e ir a la playa por la tarde.",
+      "inicio": "2027-01-01T22:30:00",
+      "fin": "2027-01-01T23:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elmundomaravillosodequest.jpg"
+    },
+    {
+      "titulo": "Poder que eclipsa: Musk, Bezos y la nueva carrera espacial",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2027-01-01T23:00:00",
+      "fin": "2027-01-02T00:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/poderqueeclipsamuskbezosylanuevacarreraespacial.jpg"
+    },
+    {
+      "titulo": "La historia completa con Anderson Cooper • El fin del mundo tal como lo conocemos",
+      "descripcion": "El fin del mundo tal como lo conocemos | Una colección de historias impulsadas por personajes, entrevistas especiales, perfiles e inmersiones profundas de investigación de presentadores y corresponsales de CNN que van más allá de los titulares hasta el centro de los sucesos.",
+      "inicio": "2027-01-02T00:00:00",
+      "fin": "2027-01-02T01:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lahistoriacompletaconandersoncooper.jpg"
     },
     {
-      "titulo": "CNN América",
+      "titulo": "Perspectivas con Mario González",
+      "descripcion": "Analizando los temas que más conciernen e impactan al país.",
+      "inicio": "2027-01-02T01:00:00",
+      "fin": "2027-01-02T02:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/perspectivasconmariogonzalez.jpg"
+    },
+    {
+      "titulo": "Especial de Deportes CNN: Messi y Cristiano: Un 2026 de marcas, retiros y polémicas",
       "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2027-01-01T10:00:00",
-      "fin": "2027-01-01T12:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cnnamerica.jpg"
+      "inicio": "2027-01-02T02:00:00",
+      "fin": "2027-01-02T02:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especialdedeportescnnmessiycristianoun2026demarcasretirosypolemicas.jpg"
+    },
+    {
+      "titulo": "El mundo maravilloso de Quest • Göbekli Tepe, Turkey",
+      "descripcion": "Göbekli Tepe, Turkey | Richard conoce bien Turquía, pero este país que se extiende entre Europa y Asia aún lo sorprende. En Estambul, descubre todo lo que se puede hacer durante una escala de 48 horas. Pero en este viaje también se aleja de las grandes ciudades.",
+      "inicio": "2027-01-02T02:30:00",
+      "fin": "2027-01-02T03:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elmundomaravillosodequest.jpg"
+    },
+    {
+      "titulo": "El informe del Dr. Sanjay Gupta - Marihuana 8: Las mujeres y la marihuana",
+      "descripcion": "El Dr. Sanjay Gupta analiza cómo las mujeres están liderando una «fiebre verde» y rompiendo el «techo de la marihuana» en el conservador estado de Oklahoma desde que se legalizó la marihuana medicinal en 2018.",
+      "inicio": "2027-01-02T03:00:00",
+      "fin": "2027-01-02T04:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elinformedeldrsanjayguptamarihuana8lasmujeresylamarihuana.jpg"
+    },
+    {
+      "titulo": "La historia completa con Anderson Cooper • 30 días desde adentro: Los hospitales y la fuerza laboral inmigrante",
+      "descripcion": "30 días desde adentro: Los hospitales y la fuerza laboral inmigrante | Ed Lavandera consigue un acceso excepcional a un hospital de Dakota del Norte que atiende a pacientes de una extensa zona rural.",
+      "inicio": "2027-01-02T04:00:00",
+      "fin": "2027-01-02T05:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lahistoriacompletaconandersoncooper.jpg"
+    },
+    {
+      "titulo": "La historia completa con Anderson Cooper • 50 años de Apple",
+      "descripcion": "50 años de Apple | Una colección de historias impulsadas por personajes, entrevistas especiales, perfiles e inmersiones profundas de investigación de presentadores y corresponsales de CNN que van más allá de los titulares hasta el centro de los sucesos.",
+      "inicio": "2027-01-02T05:00:00",
+      "fin": "2027-01-02T06:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lahistoriacompletaconandersoncooper.jpg"
+    },
+    {
+      "titulo": "Zuckerberg: Facebook y el costo de la conexión",
+      "descripcion": "Facebook fue lanzado en 2004 y cambió el mundo, de pronto ya era posible conectar con cualquier persona en cualquier lugar, pero ese poder también trajo noticias falsas, discursos de odio y mucho dolor a adolescentes en todo el mundo.",
+      "inicio": "2027-01-02T06:00:00",
+      "fin": "2027-01-02T07:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/zuckerbergfacebookyelcostodelaconexion.jpg"
+    },
+    {
+      "titulo": "Perspectivas con Mario González",
+      "descripcion": "Analizando los temas que más conciernen e impactan al país.",
+      "inicio": "2027-01-02T07:00:00",
+      "fin": "2027-01-02T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/perspectivasconmariogonzalez.jpg"
     },
     {
       "titulo": "Foro de jóvenes latinos: el poder de su voto",
       "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2027-01-01T12:00:00",
-      "fin": "2027-01-01T13:00:00",
+      "inicio": "2027-01-02T08:00:00",
+      "fin": "2027-01-02T09:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/forodejoveneslatinoselpoderdesuvoto.jpg"
+    },
+    {
+      "titulo": "Especial de Deportes CNN: 2026 y un Mundial de Fútbol tan grande como polémico",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2027-01-02T09:00:00",
+      "fin": "2027-01-02T10:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especialdedeportescnn2026yunmundialdefutboltangrandecomopolemico.jpg"
+    },
+    {
+      "titulo": "En consulta con el Dr. Huerta • Especial de fin de año 2026",
+      "descripcion": "Especial de fin de año 2026 | Las cinco historias más relevantes y de mayor impacto en el campo de la salud a nivel internacional en este 2024.",
+      "inicio": "2027-01-02T10:00:00",
+      "fin": "2027-01-02T10:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0210_fallback.jpg"
+    },
+    {
+      "titulo": "GloboEconomía",
+      "descripcion": "Una perspectiva nueva de las tendencias que forjan el mundo financiero. Los acontecimientos, anuncios y negociaciones que se realizan en Europa, Estados Unidos y Asia, y su impacto en las Américas.",
+      "inicio": "2027-01-02T10:30:00",
+      "fin": "2027-01-02T11:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/globoeconomia.jpg"
+    },
+    {
+      "titulo": "Showbiz • La lista",
+      "descripcion": "La lista | Una mesa redonda virtual que informa sobre las historias y noticias de las celebridades del espectáculo, y las analiza en profundidad.",
+      "inicio": "2027-01-02T11:00:00",
+      "fin": "2027-01-02T12:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/showbiz.jpg"
+    },
+    {
+      "titulo": "Oppenheimer presenta",
+      "descripcion": "Un análisis de las principales tendencias mundiales y cómo afecta a los televidentes.",
+      "inicio": "2027-01-02T12:00:00",
+      "fin": "2027-01-02T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/oppenheimerpresenta.jpg"
+    },
+    {
+      "titulo": "Perspectivas con Mario González",
+      "descripcion": "Analizando los temas que más conciernen e impactan al país.",
+      "inicio": "2027-01-02T13:00:00",
+      "fin": "2027-01-02T14:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/perspectivasconmariogonzalez.jpg"
     }
   ]
 }

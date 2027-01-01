@@ -1,130 +1,116 @@
 {
   "actual": {
-    "titulo": "Tu día",
-    "descripcion": "En este matinal encuentra información, servicios y entretenimiento, bajo una mirada amena y cercana para transmitir las últimas noticias a todos los espectadores.",
-    "inicio": "2026-12-31T07:50:00",
-    "fin": "2026-12-31T13:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tudia.jpg"
-  },
-  "siguiente": {
     "titulo": "Teletrece tarde",
     "descripcion": "Cuando ya ha terminado la mañana, este informativo presenta las informaciones más importantes que están en desarrollo, con móviles en directo y comentarios que dan más contexto a la jornada.",
-    "inicio": "2026-12-31T13:00:00",
-    "fin": "2026-12-31T15:20:00",
+    "inicio": "2027-01-01T13:00:00",
+    "fin": "2027-01-01T14:20:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/teletrecetarde.jpg"
+  },
+  "siguiente": {
+    "titulo": "El tiempo",
+    "descripcion": "Espacio que trae información meteorológica nacional e internacional, para que te mantengas actualizado del estado del clima en las próximas horas.",
+    "inicio": "2027-01-01T14:20:00",
+    "fin": "2027-01-01T14:30:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0107_eltiempo.jpg"
   },
   "lista": [
     {
-      "titulo": "Tu día",
-      "descripcion": "En este matinal encuentra información, servicios y entretenimiento, bajo una mirada amena y cercana para transmitir las últimas noticias a todos los espectadores.",
-      "inicio": "2026-12-31T07:50:00",
-      "fin": "2026-12-31T13:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tudia.jpg"
-    },
-    {
       "titulo": "Teletrece tarde",
       "descripcion": "Cuando ya ha terminado la mañana, este informativo presenta las informaciones más importantes que están en desarrollo, con móviles en directo y comentarios que dan más contexto a la jornada.",
-      "inicio": "2026-12-31T13:00:00",
-      "fin": "2026-12-31T15:20:00",
+      "inicio": "2027-01-01T13:00:00",
+      "fin": "2027-01-01T14:20:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/teletrecetarde.jpg"
     },
     {
       "titulo": "El tiempo",
       "descripcion": "Espacio que trae información meteorológica nacional e internacional, para que te mantengas actualizado del estado del clima en las próximas horas.",
-      "inicio": "2026-12-31T15:20:00",
-      "fin": "2026-12-31T15:30:00",
+      "inicio": "2027-01-01T14:20:00",
+      "fin": "2027-01-01T14:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0107_eltiempo.jpg"
     },
     {
-      "titulo": "Búsqueda implacable 3",
-      "descripcion": "La esperada reconciliación del ex agente encubierto Bryan Mills con su ex esposa se ve trágicamente truncada por su brutal asesinato. Consumido por la ira, y culpado por el crimen, Mills se da a la fuga para evadir la implacable persecución de la CIA, el FBI y la policía. Por última vez, deberá hacer uso de su particular conjunto de habilidades para localizar a los verdaderos asesinos, impartir su característica justicia, y proteger lo único que le importa ahora: su hija.",
-      "inicio": "2026-12-31T15:30:00",
-      "fin": "2026-12-31T17:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/busquedaimplacable3.jpg"
+      "titulo": "Fukushima: Amenaza nuclear",
+      "descripcion": "Un equipo de trabajadores arriesga todo para estabilizar el desastre nuclear de Fukushima.",
+      "inicio": "2027-01-01T14:30:00",
+      "fin": "2027-01-01T16:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fukushimaamenazanuclear.jpg"
     },
     {
-      "titulo": "Alfombra Roja",
-      "descripcion": "Un espacio para estar al día con todas las noticias y las novedades de la farándula. Liderado por Ignacio Gutiérrez y Millaray Viera, cuenta con un panel de siete expertos para analizar la contingencia de las celebridades locales e internacionales.",
-      "inicio": "2026-12-31T17:30:00",
-      "fin": "2026-12-31T19:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/alfombraroja.jpg"
+      "titulo": "2012",
+      "descripcion": "El Dr. Adrian Helmsley forma parte de un equipo geofísico internacional que investiga los efectos sobre la Tierra de la radiación procedente de las tormentas solares sin precedentes y descubre que el centro de la Tierra se está calentando. Advierte al presidente estadounidense, Thomas Wilson, que la corteza terrestre se ha vuelto inestable y que, si no se adoptan las medidas necesarias para salvar una porción de la población mundial, la raza humana está destinada a desaparecer. Entretanto, el escritor Jackson Curtis se topa con la misma información. Mientras que los líderes mundiales se apresuran a construir 'arcas' para escapar del inminente cataclismo, Curtis lucha para encontrar una forma para salvar a su familia. Simultáneamente, las erupciones volcánicas y terremotos de intensidades nunca antes vistas siembran el caos en todo el mundo.",
+      "inicio": "2027-01-01T16:30:00",
+      "fin": "2027-01-01T19:05:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/2012.jpg"
     },
     {
-      "titulo": "¡Qué dice Chile!",
-      "descripcion": "Dos grupos compiten entre sí para nombrar las respuestas más populares de una encuesta con el fin de ganar un premio en dinero. Además, el público participa en vivo y enviando preguntas. Las personas que participan también pueden ganar premios así qe tanto participantes como público lo darán todo.",
-      "inicio": "2026-12-31T19:30:00",
-      "fin": "2026-12-31T21:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/quedicechile.jpg"
+      "titulo": "Lugares que hablan",
+      "descripcion": "Repetición ║ Lugares que hablan es un programa de televisión chileno conducido por Francisco Saavedra, que es emitido desde el 24 de agosto de 2013 hasta la actualidad por Canal 13, donde forma parte del segmento Sábado de reportajes prime.3​ El programa consiste en mostrar diferentes lugares, generalmente poco conocidos, y sus costumbres locales como la gastronomía, música y creencias, entre otras.4​",
+      "inicio": "2027-01-01T19:05:00",
+      "fin": "2027-01-01T21:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lugaresquehablan.jpg"
     },
     {
       "titulo": "Teletrece",
       "descripcion": "El informativo central de Canal 13 entrega cada noche una mirada panorámica de la actualidad noticiosa de Chile y el mundo, con notas en profundidad y reportajes que dan cuenta del amplio despliegue informativo.",
-      "inicio": "2026-12-31T21:00:00",
-      "fin": "2026-12-31T22:05:00",
+      "inicio": "2027-01-01T21:00:00",
+      "fin": "2027-01-01T22:10:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/teletrece.jpg"
     },
     {
       "titulo": "El tiempo",
       "descripcion": "Espacio que trae información meteorológica nacional e internacional, para que te mantengas actualizado del estado del clima en las próximas horas.",
-      "inicio": "2026-12-31T22:05:00",
-      "fin": "2026-12-31T22:15:00",
+      "inicio": "2027-01-01T22:10:00",
+      "fin": "2027-01-01T22:20:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0107_eltiempo.jpg"
-    },
-    {
-      "titulo": "Especial Año Nuevo",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-31T22:15:00",
-      "fin": "2027-01-01T00:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0107_fallback.jpg"
-    },
-    {
-      "titulo": "Especial - Humor",
-      "descripcion": "Especial con las mejores rutinas humoristicas.",
-      "inicio": "2027-01-01T00:15:00",
-      "fin": "2027-01-01T01:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0107_fallback.jpg"
-    },
-    {
-      "titulo": "Mi abuelo es un peligro",
-      "descripcion": "Dick Kelly es un hombre que, a pesar de haber quedado viudo recientemente, tiene muchas ganas de vivir. Por ello convence a su nieto Jason Kelly, que está a punto de casarse con la controladora Meredith, de llevar a cabo un viaje por las carreteras de Florida. Todo acabará convirtiéndose en una gran aventura entre abuelo y nieto.",
-      "inicio": "2027-01-01T01:30:00",
-      "fin": "2027-01-01T03:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/miabueloesunpeligro.jpg"
-    },
-    {
-      "titulo": "Lo mejor de Alfombra roja",
-      "descripcion": "Un espacio para estar al día con todas las noticias y las novedades de la farándula. Liderado por Ignacio Gutiérrez y Millaray Viera, cuenta con un panel de siete expertos para analizar la contingencia de las celebridades locales e internacionales.",
-      "inicio": "2027-01-01T03:30:00",
-      "fin": "2027-01-01T05:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/alfombraroja.jpg"
-    },
-    {
-      "titulo": "T13 en vivo",
-      "descripcion": "Ponte al día con las noticias más relevantes de la actualidad.",
-      "inicio": "2027-01-01T05:30:00",
-      "fin": "2027-01-01T07:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/t13envivo.jpg"
-    },
-    {
-      "titulo": "Travesía 13C",
-      "descripcion": "Disfruta de un interesante recorrido donde conocerás a gente especial y verás las costumbres de nuestro país desde otra mirada. Aprendamos de la cultura y sus mejores programas por las pantallas del 13.",
-      "inicio": "2027-01-01T07:00:00",
-      "fin": "2027-01-01T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/travesia13c.jpg"
-    },
-    {
-      "titulo": "Maravillas del mundo",
-      "descripcion": "Repetición ║ Claudio Iturra recorre lugares del planeta que sorprenden por su belleza natural o la obra humana. Cada episodio conecta con una maravilla del mundo distinta, para descubrir sus caminos, su gente, su cultura, su identidad y su historia.",
-      "inicio": "2027-01-01T08:00:00",
-      "fin": "2027-01-01T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/maravillasdelmundo.jpg"
     },
     {
       "titulo": "Lugares que hablan",
       "descripcion": "Repetición ║ Lugares que hablan es un programa de televisión chileno conducido por Francisco Saavedra, que es emitido desde el 24 de agosto de 2013 hasta la actualidad por Canal 13, donde forma parte del segmento Sábado de reportajes prime.3​ El programa consiste en mostrar diferentes lugares, generalmente poco conocidos, y sus costumbres locales como la gastronomía, música y creencias, entre otras.4​",
-      "inicio": "2027-01-01T09:00:00",
-      "fin": "2027-01-01T13:00:00",
+      "inicio": "2027-01-01T22:20:00",
+      "fin": "2027-01-02T00:05:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lugaresquehablan.jpg"
+    },
+    {
+      "titulo": "El clan",
+      "descripcion": "Repetición ║ Las cenas clandestinas se están haciendo cada vez más populares en Chile, donde básicamente diferentes cocineros profesionales, o amateurs, realizan una cena informal para mostrar su propuesta gastronómica a un grupo reducido de personas. En este espacio haremos un recorrido por las mejores cenas clandestinas que se están realizando en la ciudad, para mostrar un ambiente poco conocido por algunos, pero muy valorado por otros.",
+      "inicio": "2027-01-02T00:05:00",
+      "fin": "2027-01-02T02:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elclan.jpg"
+    },
+    {
+      "titulo": "T13 en vivo",
+      "descripcion": "Ponte al día con las noticias más relevantes de la actualidad.",
+      "inicio": "2027-01-02T02:30:00",
+      "fin": "2027-01-02T06:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/t13envivo.jpg"
+    },
+    {
+      "titulo": "La gracia de viajar",
+      "descripcion": "Repetición ║ Se viaja junto a la fotógrafa María Gracia Subercaseaux a los destinos más exóticos, descubriendo los rincones del mundo, su cultura, su gente, música y gastronomía, y explorando el mundo desde otra perspectiva.",
+      "inicio": "2027-01-02T06:30:00",
+      "fin": "2027-01-02T07:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lagraciadeviajar.jpg"
+    },
+    {
+      "titulo": "El crucero",
+      "descripcion": "Repetición ║ Los destinos más asombrosos del mundo en una travesía apasionante a bordo de un crucero. Diferentes expediciones darán vida a esta maravillosa aventura.",
+      "inicio": "2027-01-02T07:00:00",
+      "fin": "2027-01-02T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elcrucero.jpg"
+    },
+    {
+      "titulo": "T13 finde",
+      "descripcion": "Álvaro Paci y Chantal Aguilar conversan sobre contingencia, música, panoramas y todos los temas que a la audiencia le importan. Todo ello sin dejar de lado las diversas opiniones en un lenguaje simple y en un estilo más relajado que un noticiero tradicional.",
+      "inicio": "2027-01-02T08:00:00",
+      "fin": "2027-01-02T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/t13finde.jpg"
+    },
+    {
+      "titulo": "Teletrece tarde",
+      "descripcion": "Cuando ya ha terminado la mañana, este informativo presenta las informaciones más importantes que están en desarrollo, con móviles en directo y comentarios que dan más contexto a la jornada.",
+      "inicio": "2027-01-02T13:00:00",
+      "fin": "2027-01-02T14:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/teletrecetarde.jpg"
     }
   ]
 }

@@ -1,151 +1,172 @@
 {
   "actual": {
-    "titulo": "🔴 La mañana",
-    "descripcion": "En vivo ║ Un resumen periodístico de las últimas noticias que tienen lugar en Colombia y el mundo. Además, en cada edición, se desarrolla un análisis de los hechos que marcan la agenda noticiosa desde primera hora del día.",
-    "inicio": "2026-12-31T12:00:00",
-    "fin": "2026-12-31T14:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lamanana.jpg"
+    "titulo": "El punto clave de la noticia",
+    "descripcion": "Espacio de análisis en el que se repasan los temas más relevantes de la agenda internacional y regional latinoamericana.",
+    "inicio": "2027-01-01T12:30:00",
+    "fin": "2027-01-01T14:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elpuntoclavedelanoticia.jpg"
   },
   "siguiente": {
-    "titulo": "🔴 El informativo 1",
-    "descripcion": "En vivo ║ Un programa que aborda los hechos más destacados respecto del acontecer nacional e internacional. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.",
-    "inicio": "2026-12-31T14:00:00",
-    "fin": "2026-12-31T16:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0212_fallback.jpg"
+    "titulo": "El informativo",
+    "descripcion": "Información inmediata, actual, oportuna y veráz de todo lo que acontece en América Latina, Estados Unidos y el mundo.\n\nDirige: Jason Calderón\n\nPresenta:\n\nClaudia Gurisatti - Jefferson Beltrán - Jason Calderón",
+    "inicio": "2027-01-01T14:00:00",
+    "fin": "2027-01-01T15:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elinformativo.jpg"
   },
   "lista": [
-    {
-      "titulo": "🔴 La mañana",
-      "descripcion": "En vivo ║ Un resumen periodístico de las últimas noticias que tienen lugar en Colombia y el mundo. Además, en cada edición, se desarrolla un análisis de los hechos que marcan la agenda noticiosa desde primera hora del día.",
-      "inicio": "2026-12-31T12:00:00",
-      "fin": "2026-12-31T14:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lamanana.jpg"
-    },
-    {
-      "titulo": "🔴 El informativo 1",
-      "descripcion": "En vivo ║ Un programa que aborda los hechos más destacados respecto del acontecer nacional e internacional. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.",
-      "inicio": "2026-12-31T14:00:00",
-      "fin": "2026-12-31T16:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0212_fallback.jpg"
-    },
-    {
-      "titulo": "🔴 Club de prensa",
-      "descripcion": "En vivo ║ Bajo la dirección de Juan Carlos Iragorri, desde Washington se reúnen en la mesa los más reconocidos periodistas y corresponsales internacionales acreditados en la capital política de EE.UU para discutir sobre los eventos noticiosos más actuales y polémicos.",
-      "inicio": "2026-12-31T16:00:00",
-      "fin": "2026-12-31T18:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/clubdeprensa.jpg"
-    },
-    {
-      "titulo": "🔴 La tarde",
-      "descripcion": "En vivo ║ La franja de actualidad que revisa la agenda informativa de la región y el mundo, destacando las noticias relevantes junto con los personajes más influyentes.",
-      "inicio": "2026-12-31T18:00:00",
-      "fin": "2026-12-31T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/latarde.jpg"
-    },
-    {
-      "titulo": "🔴 La noche",
-      "descripcion": "En vivo ║ El segmento investigativo de opinión y debate que durante diez años ha acompañado a los televidentes de América Latina. Únete a los protagonistas de los sucesos más importantes del día.",
-      "inicio": "2026-12-31T20:00:00",
-      "fin": "2026-12-31T21:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lanoche.jpg"
-    },
-    {
-      "titulo": "🔴 El informativo 2",
-      "descripcion": "En vivo ║ Un programa que aborda lo más destacado de la agenda de noticias nacional e internacional. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.",
-      "inicio": "2026-12-31T21:00:00",
-      "fin": "2026-12-31T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0212_fallback.jpg"
-    },
-    {
-      "titulo": "El informativo USA",
-      "descripcion": "Un espacio enfocado en la actualidad política, económica y social de los Estados Unidos con una perspectiva dirigida a la audiencia hispanohablante.",
-      "inicio": "2026-12-31T22:00:00",
-      "fin": "2026-12-31T23:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0212_fallback.jpg"
-    },
-    {
-      "titulo": "El punto clave de la noticia",
-      "descripcion": "Un programa que repasa los hechos más destacados de la agenda de noticias nacional e internacional.",
-      "inicio": "2026-12-31T23:00:00",
-      "fin": "2027-01-01T00:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elpuntoclavedelanoticia.jpg"
-    },
-    {
-      "titulo": "El informativo",
-      "descripcion": "Información inmediata, actual, oportuna y veráz de todo lo que acontece en América Latina, Estados Unidos y el mundo.\n\nDirige: Jason Calderón\n\nPresenta:\n\nClaudia Gurisatti - Jefferson Beltrán - Jason Calderón",
-      "inicio": "2027-01-01T00:00:00",
-      "fin": "2027-01-01T01:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elinformativo.jpg"
-    },
-    {
-      "titulo": "La noche",
-      "descripcion": "Un espacio en el que el periodismo serio, responsable y honesto, presenta debates sobre los temas más importantes del país y del mundo desde diferentes puntos de vista, así el televidente podrá sacar sus propias conclusiones.",
-      "inicio": "2027-01-01T01:00:00",
-      "fin": "2027-01-01T02:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lanoche.jpg"
-    },
-    {
-      "titulo": "El informativo",
-      "descripcion": "Información inmediata, actual, oportuna y veráz de todo lo que acontece en América Latina, Estados Unidos y el mundo.\n\nDirige: Jason Calderón\n\nPresenta:\n\nClaudia Gurisatti - Jefferson Beltrán - Jason Calderón",
-      "inicio": "2027-01-01T02:00:00",
-      "fin": "2027-01-01T03:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elinformativo.jpg"
-    },
-    {
-      "titulo": "Club de prensa",
-      "descripcion": "Periodistas y analistas internacionales comentan las noticias más importantes del mundo. En directo desde Washington.",
-      "inicio": "2027-01-01T03:00:00",
-      "fin": "2027-01-01T05:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/clubdeprensa.jpg"
-    },
-    {
-      "titulo": "El informativo",
-      "descripcion": "Información inmediata, actual, oportuna y veráz de todo lo que acontece en América Latina, Estados Unidos y el mundo.\n\nDirige: Jason Calderón\n\nPresenta:\n\nClaudia Gurisatti - Jefferson Beltrán - Jason Calderón",
-      "inicio": "2027-01-01T05:00:00",
-      "fin": "2027-01-01T07:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elinformativo.jpg"
-    },
-    {
-      "titulo": "El punto clave de la noticia",
-      "descripcion": "Espacio de análisis en el que se repasan los temas más relevantes de la agenda internacional y regional latinoamericana.",
-      "inicio": "2027-01-01T07:00:00",
-      "fin": "2027-01-01T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elpuntoclavedelanoticia.jpg"
-    },
-    {
-      "titulo": "El informativo",
-      "descripcion": "Información inmediata, actual, oportuna y veráz de todo lo que acontece en América Latina, Estados Unidos y el mundo.\n\nDirige: Jason Calderón\n\nPresenta:\n\nClaudia Gurisatti - Jefferson Beltrán - Jason Calderón",
-      "inicio": "2027-01-01T08:00:00",
-      "fin": "2027-01-01T10:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elinformativo.jpg"
-    },
-    {
-      "titulo": "El punto clave de la noticia",
-      "descripcion": "Espacio de análisis en el que se repasan los temas más relevantes de la agenda internacional y regional latinoamericana.",
-      "inicio": "2027-01-01T10:00:00",
-      "fin": "2027-01-01T11:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elpuntoclavedelanoticia.jpg"
-    },
-    {
-      "titulo": "El informativo",
-      "descripcion": "Información inmediata, actual, oportuna y veráz de todo lo que acontece en América Latina, Estados Unidos y el mundo.\n\nDirige: Jason Calderón\n\nPresenta:\n\nClaudia Gurisatti - Jefferson Beltrán - Jason Calderón",
-      "inicio": "2027-01-01T11:00:00",
-      "fin": "2027-01-01T12:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elinformativo.jpg"
-    },
-    {
-      "titulo": "¿Cómo están?",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2027-01-01T12:00:00",
-      "fin": "2027-01-01T12:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/comoestan.jpg"
-    },
     {
       "titulo": "El punto clave de la noticia",
       "descripcion": "Espacio de análisis en el que se repasan los temas más relevantes de la agenda internacional y regional latinoamericana.",
       "inicio": "2027-01-01T12:30:00",
       "fin": "2027-01-01T14:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elpuntoclavedelanoticia.jpg"
+    },
+    {
+      "titulo": "El informativo",
+      "descripcion": "Información inmediata, actual, oportuna y veráz de todo lo que acontece en América Latina, Estados Unidos y el mundo.\n\nDirige: Jason Calderón\n\nPresenta:\n\nClaudia Gurisatti - Jefferson Beltrán - Jason Calderón",
+      "inicio": "2027-01-01T14:00:00",
+      "fin": "2027-01-01T15:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elinformativo.jpg"
+    },
+    {
+      "titulo": "La noche",
+      "descripcion": "Un camino vertiginoso, infinito y único por todos los reveses nocturnos. Sexo, drogas y bebidas se alternan entre encuentro y encuentro, creando un continuado sin tapujos, frente a una cámara tan curiosa como audaz, que se atreve a recorrerlo todo.",
+      "inicio": "2027-01-01T15:00:00",
+      "fin": "2027-01-01T16:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lanoche.jpg"
+    },
+    {
+      "titulo": "Club de prensa",
+      "descripcion": "Periodistas y analistas internacionales comentan las noticias más importantes del mundo. En directo desde Washington.",
+      "inicio": "2027-01-01T16:00:00",
+      "fin": "2027-01-01T18:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/clubdeprensa.jpg"
+    },
+    {
+      "titulo": "La tarde",
+      "descripcion": "Análisis y debate sobre las noticias más relevantes de la región y el mundo.",
+      "inicio": "2027-01-01T18:00:00",
+      "fin": "2027-01-01T20:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/latarde.jpg"
+    },
+    {
+      "titulo": "La noche",
+      "descripcion": "Un camino vertiginoso, infinito y único por todos los reveses nocturnos. Sexo, drogas y bebidas se alternan entre encuentro y encuentro, creando un continuado sin tapujos, frente a una cámara tan curiosa como audaz, que se atreve a recorrerlo todo.",
+      "inicio": "2027-01-01T20:00:00",
+      "fin": "2027-01-01T21:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lanoche.jpg"
+    },
+    {
+      "titulo": "El informativo",
+      "descripcion": "Información inmediata, actual, oportuna y veráz de todo lo que acontece en América Latina, Estados Unidos y el mundo.\n\nDirige: Jason Calderón\n\nPresenta:\n\nClaudia Gurisatti - Jefferson Beltrán - Jason Calderón",
+      "inicio": "2027-01-01T21:00:00",
+      "fin": "2027-01-01T22:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elinformativo.jpg"
+    },
+    {
+      "titulo": "¿Cómo están?",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2027-01-01T22:00:00",
+      "fin": "2027-01-01T22:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/comoestan.jpg"
+    },
+    {
+      "titulo": "El punto clave de la noticia",
+      "descripcion": "Espacio de análisis en el que se repasan los temas más relevantes de la agenda internacional y regional latinoamericana.",
+      "inicio": "2027-01-01T22:30:00",
+      "fin": "2027-01-02T00:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elpuntoclavedelanoticia.jpg"
+    },
+    {
+      "titulo": "El informativo",
+      "descripcion": "Información inmediata, actual, oportuna y veráz de todo lo que acontece en América Latina, Estados Unidos y el mundo.\n\nDirige: Jason Calderón\n\nPresenta:\n\nClaudia Gurisatti - Jefferson Beltrán - Jason Calderón",
+      "inicio": "2027-01-02T00:00:00",
+      "fin": "2027-01-02T01:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elinformativo.jpg"
+    },
+    {
+      "titulo": "La noche",
+      "descripcion": "Un camino vertiginoso, infinito y único por todos los reveses nocturnos. Sexo, drogas y bebidas se alternan entre encuentro y encuentro, creando un continuado sin tapujos, frente a una cámara tan curiosa como audaz, que se atreve a recorrerlo todo.",
+      "inicio": "2027-01-02T01:00:00",
+      "fin": "2027-01-02T02:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lanoche.jpg"
+    },
+    {
+      "titulo": "El informativo",
+      "descripcion": "Información inmediata, actual, oportuna y veráz de todo lo que acontece en América Latina, Estados Unidos y el mundo.\n\nDirige: Jason Calderón\n\nPresenta:\n\nClaudia Gurisatti - Jefferson Beltrán - Jason Calderón",
+      "inicio": "2027-01-02T02:00:00",
+      "fin": "2027-01-02T03:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elinformativo.jpg"
+    },
+    {
+      "titulo": "Club de prensa",
+      "descripcion": "Periodistas y analistas internacionales comentan las noticias más importantes del mundo. En directo desde Washington.",
+      "inicio": "2027-01-02T03:00:00",
+      "fin": "2027-01-02T05:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/clubdeprensa.jpg"
+    },
+    {
+      "titulo": "La noche",
+      "descripcion": "Un camino vertiginoso, infinito y único por todos los reveses nocturnos. Sexo, drogas y bebidas se alternan entre encuentro y encuentro, creando un continuado sin tapujos, frente a una cámara tan curiosa como audaz, que se atreve a recorrerlo todo.",
+      "inicio": "2027-01-02T05:00:00",
+      "fin": "2027-01-02T06:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lanoche.jpg"
+    },
+    {
+      "titulo": "El informativo",
+      "descripcion": "Información inmediata, actual, oportuna y veráz de todo lo que acontece en América Latina, Estados Unidos y el mundo.\n\nDirige: Jason Calderón\n\nPresenta:\n\nClaudia Gurisatti - Jefferson Beltrán - Jason Calderón",
+      "inicio": "2027-01-02T06:00:00",
+      "fin": "2027-01-02T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elinformativo.jpg"
+    },
+    {
+      "titulo": "El punto clave de la noticia",
+      "descripcion": "Espacio de análisis en el que se repasan los temas más relevantes de la agenda internacional y regional latinoamericana.",
+      "inicio": "2027-01-02T08:00:00",
+      "fin": "2027-01-02T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elpuntoclavedelanoticia.jpg"
+    },
+    {
+      "titulo": "El informativo",
+      "descripcion": "Información inmediata, actual, oportuna y veráz de todo lo que acontece en América Latina, Estados Unidos y el mundo.\n\nDirige: Jason Calderón\n\nPresenta:\n\nClaudia Gurisatti - Jefferson Beltrán - Jason Calderón",
+      "inicio": "2027-01-02T09:00:00",
+      "fin": "2027-01-02T10:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elinformativo.jpg"
+    },
+    {
+      "titulo": "Mujeres de ataque",
+      "descripcion": "Se presentan historias de mujeres de Colombia y América que marcaron la diferencia. Entrevistas íntimas que sirven de inspiración y permiten comprender el potencial de la acción solidaria.",
+      "inicio": "2027-01-02T10:00:00",
+      "fin": "2027-01-02T10:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mujeresdeataque.jpg"
+    },
+    {
+      "titulo": "Click verde",
+      "descripcion": "Noticias, análisis y entrevistas de expertos sobre el medio ambiente y las consecuencias del cambio climático.\n\nDirige: Harriet Hidalgo\n\nPresenta:\n\nHarriet Hidalgo",
+      "inicio": "2027-01-02T10:30:00",
+      "fin": "2027-01-02T11:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/clickverde.jpg"
+    },
+    {
+      "titulo": "El informativo",
+      "descripcion": "Información inmediata, actual, oportuna y veráz de todo lo que acontece en América Latina, Estados Unidos y el mundo.\n\nDirige: Jason Calderón\n\nPresenta:\n\nClaudia Gurisatti - Jefferson Beltrán - Jason Calderón",
+      "inicio": "2027-01-02T11:00:00",
+      "fin": "2027-01-02T12:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elinformativo.jpg"
+    },
+    {
+      "titulo": "La noche",
+      "descripcion": "Un camino vertiginoso, infinito y único por todos los reveses nocturnos. Sexo, drogas y bebidas se alternan entre encuentro y encuentro, creando un continuado sin tapujos, frente a una cámara tan curiosa como audaz, que se atreve a recorrerlo todo.",
+      "inicio": "2027-01-02T12:00:00",
+      "fin": "2027-01-02T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lanoche.jpg"
+    },
+    {
+      "titulo": "Lo mejor de efecto Naím",
+      "descripcion": "El más original análisis y las entrevistas con los protagonistas más influyentes del acontecer internacional se combinan para ofrecer una visión única sobre la manera como cambia el mundo.",
+      "inicio": "2027-01-02T13:00:00",
+      "fin": "2027-01-02T13:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/efectonaim.jpg"
     }
   ]
 }

@@ -1,108 +1,52 @@
 {
   "actual": {
-    "titulo": "Espejo público",
-    "descripcion": "Espejo público es un programa de televisión español presentado por Susanna Griso y producido por Antena 3 Noticias para su emisión en las mañanas de Antena 3.",
-    "inicio": "2026-12-31T11:45:00",
-    "fin": "2026-12-31T14:45:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/espejopublico.jpg"
+    "titulo": "N/A",
+    "descripcion": "N/A",
+    "inicio": "2027-01-01T09:00:00",
+    "fin": "2027-01-01T15:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0856_fallback.jpg"
   },
   "siguiente": {
-    "titulo": "Tu Tiempo con Roberto Brasero",
-    "descripcion": "Una nueva manera de ver la información meteorológica. Previsiones del tiempo de una forma sencilla y amena.",
-    "inicio": "2026-12-31T14:45:00",
-    "fin": "2026-12-31T15:15:00",
+    "titulo": "N/A",
+    "descripcion": "N/A",
+    "inicio": "2027-01-01T15:00:00",
+    "fin": "2027-01-01T21:00:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0856_fallback.jpg"
   },
   "lista": [
     {
-      "titulo": "Espejo público",
-      "descripcion": "Espejo público es un programa de televisión español presentado por Susanna Griso y producido por Antena 3 Noticias para su emisión en las mañanas de Antena 3.",
-      "inicio": "2026-12-31T11:45:00",
-      "fin": "2026-12-31T14:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/espejopublico.jpg"
-    },
-    {
-      "titulo": "Tu Tiempo con Roberto Brasero",
-      "descripcion": "Una nueva manera de ver la información meteorológica. Previsiones del tiempo de una forma sencilla y amena.",
-      "inicio": "2026-12-31T14:45:00",
-      "fin": "2026-12-31T15:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0856_fallback.jpg"
-    },
-    {
-      "titulo": "Cocina abierta",
-      "descripcion": "Karlos Arguiñano ofrece diversión e innovación para que comer cada día no sea una tarea monótona. Los niños son los que dan más guerra a la hora de comer, por eso Arguiñano no se olvidará de ellos y propondrá platos divertidos para sus paladares.",
-      "inicio": "2026-12-31T15:15:00",
-      "fin": "2026-12-31T15:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0856_fallback.jpg"
-    },
-    {
-      "titulo": "Pasapalabra",
-      "descripcion": "El mítico concurso regresa, renovado de la mano de Roberto Leal. Uno de los puntos fuertes del concurso son los invitados, que ayudan a los concursantes a conseguir el mayor número de segundos posible para la prueba final.",
-      "inicio": "2026-12-31T15:45:00",
-      "fin": "2026-12-31T17:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pasapalabra.jpg"
-    },
-    {
-      "titulo": "Noticias",
-      "descripcion": "Hugo Machiavelli y Viviana Valles cierran el día informando con responsabilidad sobre los hechos de la jornada.",
-      "inicio": "2026-12-31T17:00:00",
-      "fin": "2026-12-31T17:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticias.jpg"
-    },
-    {
-      "titulo": "Y ahora Sonsoles",
-      "descripcion": "Se aborda la crónica social y toda la actualidad del día con un grupo de colaboradores de diversos ámbitos. El espacio se divide en diferentes secciones y cuenta con un equipo de reporteros que salen a la calle.",
-      "inicio": "2026-12-31T17:45:00",
-      "fin": "2026-12-31T19:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0856_fallback.jpg"
-    },
-    {
-      "titulo": "Sueños de libertad",
-      "descripcion": "Begoña es la nueva esposa de Jesús de la Reina, el viudo de oro de la comarca, dueño de una importante empresa de productos de tocador. Sin embargo, vive atrapada en un matrimonio tóxico y busca la ansiada libertad en la España de 1958. Amor, rivalidad, familia, amistad, duelos de clases y, una historia optimista y esperanzadora se conjugan en el relato y en las vivencias de los personajes.",
-      "inicio": "2026-12-31T19:15:00",
-      "fin": "2026-12-31T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/suenosdelibertad.jpg"
-    },
-    {
-      "titulo": "Campanadas",
-      "descripcion": "La llegada de un nuevo año, en vivo desde la Puerta del Sol en Madrid, España. Cristina Pedroche y Alberto Chicote vuelven a vestir sus mejores galas para recibir al 2024.",
-      "inicio": "2026-12-31T20:00:00",
-      "fin": "2026-12-31T20:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0856_fallback.jpg"
-    },
-    {
-      "titulo": "La ruleta de la suerte",
-      "descripcion": "La ruleta de la suerte es un concurso de televisión español emitido por Antena 3 y presentado por Jorge Fernández junto a Laura Moure.",
-      "inicio": "2026-12-31T20:30:00",
-      "fin": "2026-12-31T21:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/laruletadelasuerte.jpg"
-    },
-    {
-      "titulo": "Antena 3 Internacional",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2026-12-31T21:00:00",
-      "fin": "2027-01-01T01:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0856_fallback.jpg"
-    },
-    {
-      "titulo": "Antena 3 Internacional",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2027-01-01T01:00:00",
-      "fin": "2027-01-01T05:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0856_fallback.jpg"
-    },
-    {
-      "titulo": "Antena 3 Internacional",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2027-01-01T05:00:00",
-      "fin": "2027-01-01T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0856_fallback.jpg"
-    },
-    {
-      "titulo": "Antena 3 Internacional",
-      "descripcion": "La información de este programa no se encuentra disponible.",
+      "titulo": "N/A",
+      "descripcion": "N/A",
       "inicio": "2027-01-01T09:00:00",
-      "fin": "2027-01-01T13:00:00",
+      "fin": "2027-01-01T15:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0856_fallback.jpg"
+    },
+    {
+      "titulo": "N/A",
+      "descripcion": "N/A",
+      "inicio": "2027-01-01T15:00:00",
+      "fin": "2027-01-01T21:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0856_fallback.jpg"
+    },
+    {
+      "titulo": "N/A",
+      "descripcion": "N/A",
+      "inicio": "2027-01-01T21:00:00",
+      "fin": "2027-01-02T03:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0856_fallback.jpg"
+    },
+    {
+      "titulo": "N/A",
+      "descripcion": "N/A",
+      "inicio": "2027-01-02T03:00:00",
+      "fin": "2027-01-02T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0856_fallback.jpg"
+    },
+    {
+      "titulo": "N/A",
+      "descripcion": "N/A",
+      "inicio": "2027-01-02T09:00:00",
+      "fin": "2027-01-02T15:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0856_fallback.jpg"
     }
   ]
