@@ -1,138 +1,19 @@
 {
   "actual": {
-    "titulo": "🔴 CHV noticias tarde",
-    "descripcion": "En vivo ║ La más completa información de los principales acontecimientos que están marcando la jornada, con despachos y móviles en directo desde el lugar de los hechos.",
-    "inicio": "2027-01-01T13:00:00",
-    "fin": "2027-01-01T15:30:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chvnoticiastarde.jpg"
+    "titulo": "🔴 Siete días",
+    "descripcion": "En vivo ║ Matilde Burgos y Mauricio Bustamante hacen un repaso con todas las informaciones de la semana, de manera entretenida y con información en vivo. El programa combinará la actualidad de la calle con una mirada analítica sobre tendencias, salud, consumo e internacional.",
+    "inicio": "2027-01-02T08:30:00",
+    "fin": "2027-01-02T13:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sietedias.jpg"
   },
   "siguiente": {
-    "titulo": "CHV futuro",
-    "descripcion": "Noticias e historias de ciencia, tecnología y combate a la crisis climática. Datos de salud, calidad de vida y mucho más.",
-    "inicio": "2027-01-01T15:30:00",
-    "fin": "2027-01-01T16:30:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chvfuturo.jpg"
+    "titulo": "🔴 CHV noticias tarde",
+    "descripcion": "En vivo ║ La más completa información de los principales acontecimientos que están marcando la jornada, con despachos y móviles en directo desde el lugar de los hechos.",
+    "inicio": "2027-01-02T13:00:00",
+    "fin": "2027-01-02T15:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chvnoticiastarde.jpg"
   },
   "lista": [
-    {
-      "titulo": "🔴 CHV noticias tarde",
-      "descripcion": "En vivo ║ La más completa información de los principales acontecimientos que están marcando la jornada, con despachos y móviles en directo desde el lugar de los hechos.",
-      "inicio": "2027-01-01T13:00:00",
-      "fin": "2027-01-01T15:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chvnoticiastarde.jpg"
-    },
-    {
-      "titulo": "CHV futuro",
-      "descripcion": "Noticias e historias de ciencia, tecnología y combate a la crisis climática. Datos de salud, calidad de vida y mucho más.",
-      "inicio": "2027-01-01T15:30:00",
-      "fin": "2027-01-01T16:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chvfuturo.jpg"
-    },
-    {
-      "titulo": "El año en una semana",
-      "descripcion": "Humberto Sichel y Patricia Venegas revisan las siete noticias que marcaron el 2024. Cada capítulo cuenta con la presencia de un periodista que cubrió o fue parte de aquellos procesos, como Javiera Naranjo, Alejandra González y Carlos Grage.",
-      "inicio": "2027-01-01T16:30:00",
-      "fin": "2027-01-01T17:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elanoenunasemana.jpg"
-    },
-    {
-      "titulo": "Bolsillo - CHV Noticias",
-      "descripcion": "Un programa de contenido informativo con un resumen económico semanal, para entender cómo gastar y en qué gastar en el que se desarrollan notas de consumo y consejos prácticos para ayudar a la economía del individual y, también, del hogar.",
-      "inicio": "2027-01-01T17:00:00",
-      "fin": "2027-01-01T18:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bolsillochvnoticias.jpg"
-    },
-    {
-      "titulo": "CHV Noticias te ayuda",
-      "descripcion": "Repetición ║ Segmento informativo para orientar a la ciudadanía en trámites, derechos, economía doméstica y servicios.",
-      "inicio": "2027-01-01T18:00:00",
-      "fin": "2027-01-01T18:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chvnoticiasteayuda.jpg"
-    },
-    {
-      "titulo": "Hoy en el mundo - Resumen semanal",
-      "descripcion": "Sofía Norman acerca el resumen semanal con los más importante del acontecer internacional.",
-      "inicio": "2027-01-01T18:30:00",
-      "fin": "2027-01-01T19:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hoyenelmundoresumensemanal.jpg"
-    },
-    {
-      "titulo": "CHV futuro",
-      "descripcion": "Noticias e historias de ciencia, tecnología y combate a la crisis climática. Datos de salud, calidad de vida y mucho más.",
-      "inicio": "2027-01-01T19:00:00",
-      "fin": "2027-01-01T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chvfuturo.jpg"
-    },
-    {
-      "titulo": "🔴 CHV noticias central",
-      "descripcion": "En vivo ║ Todas las noticias de Chile y el mundo tratadas con seriedad, rigurosidad, profundidad y objetividad, con los temas que de verdad le interesan a la gente y un punto de vista crítico e independiente.",
-      "inicio": "2027-01-01T20:00:00",
-      "fin": "2027-01-01T22:20:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chvnoticiascentral.jpg"
-    },
-    {
-      "titulo": "La entrevista de Daniel Matamala",
-      "descripcion": "Repetición ║ Daniel Matamala conversa con diversas figuras destacadas en ámbitos como la política, la cultura, la ciencia y el medio ambiente.",
-      "inicio": "2027-01-01T22:20:00",
-      "fin": "2027-01-01T23:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/laentrevistadedanielmatamala.jpg"
-    },
-    {
-      "titulo": "Reportajes CHV Noticias",
-      "descripcion": "Un espacio que presenta los reportajes que han marcardo la agenda de noticias en las últimas semanas. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.",
-      "inicio": "2027-01-01T23:00:00",
-      "fin": "2027-01-02T00:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/reportajeschvnoticias.jpg"
-    },
-    {
-      "titulo": "El año en una semana",
-      "descripcion": "Humberto Sichel y Patricia Venegas revisan las siete noticias que marcaron el 2024. Cada capítulo cuenta con la presencia de un periodista que cubrió o fue parte de aquellos procesos, como Javiera Naranjo, Alejandra González y Carlos Grage.",
-      "inicio": "2027-01-02T00:00:00",
-      "fin": "2027-01-02T04:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elanoenunasemana.jpg"
-    },
-    {
-      "titulo": "Bolsillo - CHV Noticias",
-      "descripcion": "Un programa de contenido informativo con un resumen económico semanal, para entender cómo gastar y en qué gastar en el que se desarrollan notas de consumo y consejos prácticos para ayudar a la economía del individual y, también, del hogar.",
-      "inicio": "2027-01-02T04:00:00",
-      "fin": "2027-01-02T05:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bolsillochvnoticias.jpg"
-    },
-    {
-      "titulo": "Reportajes CHV Noticias",
-      "descripcion": "Un espacio que presenta los reportajes que han marcardo la agenda de noticias en las últimas semanas. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.",
-      "inicio": "2027-01-02T05:00:00",
-      "fin": "2027-01-02T06:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/reportajeschvnoticias.jpg"
-    },
-    {
-      "titulo": "La entrevista de Macarena Pizarro",
-      "descripcion": "Repetición ║ Macarena Pizarro entrevista a diversas personalidades.",
-      "inicio": "2027-01-02T06:00:00",
-      "fin": "2027-01-02T06:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/laentrevistademacarenapizarro.jpg"
-    },
-    {
-      "titulo": "La entrevista de Daniel Matamala",
-      "descripcion": "Repetición ║ Daniel Matamala conversa con diversas figuras destacadas en ámbitos como la política, la cultura, la ciencia y el medio ambiente.",
-      "inicio": "2027-01-02T06:30:00",
-      "fin": "2027-01-02T07:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/laentrevistadedanielmatamala.jpg"
-    },
-    {
-      "titulo": "Bolsillo - CHV Noticias",
-      "descripcion": "Un programa de contenido informativo con un resumen económico semanal, para entender cómo gastar y en qué gastar en el que se desarrollan notas de consumo y consejos prácticos para ayudar a la economía del individual y, también, del hogar.",
-      "inicio": "2027-01-02T07:00:00",
-      "fin": "2027-01-02T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bolsillochvnoticias.jpg"
-    },
-    {
-      "titulo": "🔴 Primera página",
-      "descripcion": "En vivo ║ Espacio que cuenta con la información más importante de las primeras horas del día.",
-      "inicio": "2027-01-02T08:00:00",
-      "fin": "2027-01-02T08:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/primerapagina.jpg"
-    },
     {
       "titulo": "🔴 Siete días",
       "descripcion": "En vivo ║ Matilde Burgos y Mauricio Bustamante hacen un repaso con todas las informaciones de la semana, de manera entretenida y con información en vivo. El programa combinará la actualidad de la calle con una mirada analítica sobre tendencias, salud, consumo e internacional.",
@@ -146,6 +27,139 @@
       "inicio": "2027-01-02T13:00:00",
       "fin": "2027-01-02T15:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chvnoticiastarde.jpg"
+    },
+    {
+      "titulo": "Reportajes CHV Noticias",
+      "descripcion": "Un espacio que presenta los reportajes que han marcardo la agenda de noticias en las últimas semanas. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.",
+      "inicio": "2027-01-02T15:00:00",
+      "fin": "2027-01-02T15:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/reportajeschvnoticias.jpg"
+    },
+    {
+      "titulo": "CHV futuro",
+      "descripcion": "Un programa de contenido informativo que comparte diversas noticias e historias vinculadas a la ciencia, la tecnología y la importancia de combatir a la crisis climática. Además, se exponen datos sobre salud, calidad de vida y mucho más.",
+      "inicio": "2027-01-02T15:30:00",
+      "fin": "2027-01-02T16:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chvfuturo.jpg"
+    },
+    {
+      "titulo": "El año en una semana",
+      "descripcion": "Humberto Sichel y Patricia Venegas revisan las siete noticias que marcaron el 2024. Cada capítulo cuenta con la presencia de un periodista que cubrió o fue parte de aquellos procesos, como Javiera Naranjo, Alejandra González y Carlos Grage.",
+      "inicio": "2027-01-02T16:30:00",
+      "fin": "2027-01-02T17:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elanoenunasemana.jpg"
+    },
+    {
+      "titulo": "Bolsillo - CHV Noticias",
+      "descripcion": "Un programa de contenido informativo con un resumen económico semanal, para entender cómo gastar y en qué gastar en el que se desarrollan notas de consumo y consejos prácticos para ayudar a la economía del individual y, también, del hogar.",
+      "inicio": "2027-01-02T17:00:00",
+      "fin": "2027-01-02T18:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bolsillochvnoticias.jpg"
+    },
+    {
+      "titulo": "CHV Noticias te ayuda",
+      "descripcion": "Repetición ║ Segmento informativo para orientar a la ciudadanía en trámites, derechos, economía doméstica y servicios.",
+      "inicio": "2027-01-02T18:00:00",
+      "fin": "2027-01-02T18:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chvnoticiasteayuda.jpg"
+    },
+    {
+      "titulo": "Hoy en el mundo - Resumen semanal",
+      "descripcion": "Sofía Norman acerca el resumen semanal con los más importante del acontecer internacional.",
+      "inicio": "2027-01-02T18:30:00",
+      "fin": "2027-01-02T19:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hoyenelmundoresumensemanal.jpg"
+    },
+    {
+      "titulo": "Pelota al piso",
+      "descripcion": "Un pódcast de conversación para conocer en profundidad a los protagonistas del deporte nacional.",
+      "inicio": "2027-01-02T19:00:00",
+      "fin": "2027-01-02T19:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pelotaalpiso.jpg"
+    },
+    {
+      "titulo": "CHV futuro",
+      "descripcion": "Un programa de contenido informativo que comparte diversas noticias e historias vinculadas a la ciencia, la tecnología y la importancia de combatir a la crisis climática. Además, se exponen datos sobre salud, calidad de vida y mucho más.",
+      "inicio": "2027-01-02T19:30:00",
+      "fin": "2027-01-02T20:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chvfuturo.jpg"
+    },
+    {
+      "titulo": "🔴 CHV noticias central",
+      "descripcion": "En vivo ║ Todas las noticias de Chile y el mundo tratadas con seriedad, rigurosidad, profundidad y objetividad, con los temas que de verdad le interesan a la gente y un punto de vista crítico e independiente.",
+      "inicio": "2027-01-02T20:30:00",
+      "fin": "2027-01-02T22:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chvnoticiascentral.jpg"
+    },
+    {
+      "titulo": "La entrevista de Daniel Matamala",
+      "descripcion": "Repetición ║ Daniel Matamala conversa con diversas figuras destacadas en ámbitos como la política, la cultura, la ciencia y el medio ambiente.",
+      "inicio": "2027-01-02T22:30:00",
+      "fin": "2027-01-02T23:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/laentrevistadedanielmatamala.jpg"
+    },
+    {
+      "titulo": "Reportajes CHV Noticias",
+      "descripcion": "Repetición ║ Un espacio que presenta los reportajes que han marcardo la agenda de noticias en las últimas semanas. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.",
+      "inicio": "2027-01-02T23:00:00",
+      "fin": "2027-01-03T00:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/reportajeschvnoticias.jpg"
+    },
+    {
+      "titulo": "El año en una semana",
+      "descripcion": "Humberto Sichel y Patricia Venegas revisan las siete noticias que marcaron el 2024. Cada capítulo cuenta con la presencia de un periodista que cubrió o fue parte de aquellos procesos, como Javiera Naranjo, Alejandra González y Carlos Grage.",
+      "inicio": "2027-01-03T00:00:00",
+      "fin": "2027-01-03T04:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elanoenunasemana.jpg"
+    },
+    {
+      "titulo": "Bolsillo - CHV Noticias",
+      "descripcion": "Un programa de contenido informativo con un resumen económico semanal, para entender cómo gastar y en qué gastar en el que se desarrollan notas de consumo y consejos prácticos para ayudar a la economía del individual y, también, del hogar.",
+      "inicio": "2027-01-03T04:00:00",
+      "fin": "2027-01-03T05:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bolsillochvnoticias.jpg"
+    },
+    {
+      "titulo": "Reportajes CHV Noticias",
+      "descripcion": "Un espacio que presenta los reportajes que han marcardo la agenda de noticias en las últimas semanas. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.",
+      "inicio": "2027-01-03T05:00:00",
+      "fin": "2027-01-03T06:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/reportajeschvnoticias.jpg"
+    },
+    {
+      "titulo": "La entrevista de Macarena Pizarro",
+      "descripcion": "Repetición ║ Macarena Pizarro entrevista a diversas personalidades.",
+      "inicio": "2027-01-03T06:00:00",
+      "fin": "2027-01-03T06:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/laentrevistademacarenapizarro.jpg"
+    },
+    {
+      "titulo": "La entrevista de Daniel Matamala",
+      "descripcion": "Repetición ║ Daniel Matamala conversa con diversas figuras destacadas en ámbitos como la política, la cultura, la ciencia y el medio ambiente.",
+      "inicio": "2027-01-03T06:30:00",
+      "fin": "2027-01-03T07:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/laentrevistadedanielmatamala.jpg"
+    },
+    {
+      "titulo": "Bolsillo - CHV Noticias",
+      "descripcion": "Un programa de contenido informativo con un resumen económico semanal, para entender cómo gastar y en qué gastar en el que se desarrollan notas de consumo y consejos prácticos para ayudar a la economía del individual y, también, del hogar.",
+      "inicio": "2027-01-03T07:00:00",
+      "fin": "2027-01-03T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bolsillochvnoticias.jpg"
+    },
+    {
+      "titulo": "🔴 Primera página",
+      "descripcion": "En vivo ║ Espacio que cuenta con la información más importante de las primeras horas del día.",
+      "inicio": "2027-01-03T08:00:00",
+      "fin": "2027-01-03T08:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/primerapagina.jpg"
+    },
+    {
+      "titulo": "🔴 Siete días",
+      "descripcion": "En vivo ║ Matilde Burgos y Mauricio Bustamante hacen un repaso con todas las informaciones de la semana, de manera entretenida y con información en vivo. El programa combinará la actualidad de la calle con una mirada analítica sobre tendencias, salud, consumo e internacional.",
+      "inicio": "2027-01-03T08:30:00",
+      "fin": "2027-01-03T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sietedias.jpg"
     }
   ]
 }

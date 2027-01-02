@@ -1,235 +1,214 @@
 {
   "actual": {
-    "titulo": "Historias de peso: clínica de obesidad • Lillino",
-    "descripcion": "Lillino | Lillino, un hombre de 21 años, empezó a comer en exceso tras separarse de su mujer. Pesa 250 kilogramos y su intervención es muy delicada.",
-    "inicio": "2027-01-01T13:02:00",
-    "fin": "2027-01-01T13:51:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg"
+    "titulo": "Cirugías: al borde de la vida • Nada liberado al azar",
+    "descripcion": "Nada liberado al azar | Los cirujanos del NHS Lothian realizan cirugías de alto riesgo para salvar la vista de su paciente, y tres especialidades se combinan para tratar un caso complejo de cáncer de ovario avanzado.",
+    "inicio": "2027-01-02T11:07:00",
+    "fin": "2027-01-02T12:11:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cirugiasalbordedelavida.jpg"
   },
   "siguiente": {
-    "titulo": "Casados con secretos • Ella ya no me ama",
-    "descripcion": "Ella ya no me ama | Un comandante de las Fuerzas Especiales recibe un disparo mortal en su casa. Tras una profunda investigación, los oficiales revelan inesperados secretos acerca de la víctima.",
-    "inicio": "2027-01-01T13:51:00",
-    "fin": "2027-01-01T14:40:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/casadosconsecretos.jpg"
+    "titulo": "Vender para comprar • Danielle y Steve",
+    "descripcion": "Danielle y Steve | A Danielle y Steve les encantó su casa cuando la compraron, pero ahora buscan una casa más amplia y alejada de la ciudad.",
+    "inicio": "2027-01-02T12:11:00",
+    "fin": "2027-01-02T12:59:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/venderparacomprar.jpg"
   },
   "lista": [
     {
-      "titulo": "Historias de peso: clínica de obesidad • Lillino",
-      "descripcion": "Lillino | Lillino, un hombre de 21 años, empezó a comer en exceso tras separarse de su mujer. Pesa 250 kilogramos y su intervención es muy delicada.",
-      "inicio": "2027-01-01T13:02:00",
-      "fin": "2027-01-01T13:51:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg"
-    },
-    {
-      "titulo": "Casados con secretos • Ella ya no me ama",
-      "descripcion": "Ella ya no me ama | Un comandante de las Fuerzas Especiales recibe un disparo mortal en su casa. Tras una profunda investigación, los oficiales revelan inesperados secretos acerca de la víctima.",
-      "inicio": "2027-01-01T13:51:00",
-      "fin": "2027-01-01T14:40:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/casadosconsecretos.jpg"
-    },
-    {
-      "titulo": "Casados con secretos • Juego con la muerte",
-      "descripcion": "Juego con la muerte | La policía cree que el desenlace fatal de una pareja de Carolina del Norte está relacionado con un robo, hasta que los investigadores profundizan en los motivos y aprenden sobre la retorcida doble vida del asesino.",
-      "inicio": "2027-01-01T14:40:00",
-      "fin": "2027-01-01T15:29:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/casadosconsecretos.jpg"
-    },
-    {
-      "titulo": "Pesadilla en la cocina de Ramsay • Pizza Borelli",
-      "descripcion": "Pizza Borelli | El chef Ramsay se enfrenta a Borelli's Pizzeria en Chicago con el objetivo de revitalizar el negocio familiar renovando el menú y la imagen del local.",
-      "inicio": "2027-01-01T15:29:00",
-      "fin": "2027-01-01T16:18:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg"
-    },
-    {
-      "titulo": "Competencia de horneado: Edición navideña",
-      "descripcion": "Cinco pasteleros caseros viajan a Waco, Texas, para competir por la oportunidad de ganar 25 000 dólares y presentar su galleta navideña en la pastelería de los Gaines.",
-      "inicio": "2027-01-01T16:18:00",
-      "fin": "2027-01-01T17:07:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg"
-    },
-    {
-      "titulo": "Hermanos Scott: al rescate • Un gran evento",
-      "descripcion": "Un gran evento | La teoría de que Jonathan y Drew reconocen un caballo ganador cuando lo ven se pone a prueba cuando deciden entre una inversión inmobiliaria histórica y una casa nueva de dos pisos. Ambas son igualmente prometedoras, pero ninguna oferta es fácil.",
-      "inicio": "2027-01-01T17:07:00",
-      "fin": "2027-01-01T17:55:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hermanosscottalrescate.jpg"
-    },
-    {
-      "titulo": "Hermanos Scott: al rescate • Duplicando",
-      "descripcion": "Duplicando | Los hermanos consideran dos propuestas muy interesantes. Una involucra a un par de renovadores con un presupuesto bajo y planes de renovación inusuales, y la otra es una familia que descubrió un hallazgo raro en Los Ángeles con potencial de ingresos.",
-      "inicio": "2027-01-01T17:55:00",
-      "fin": "2027-01-01T18:43:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hermanosscottalrescate.jpg"
-    },
-    {
-      "titulo": "La peor pesadilla • Un último adiós",
-      "descripcion": "Un último adiós | Tanya Petro, una madre soltera, termina con su esposo controlador y se enamora de Ron Gibson. Unos meses después, desaparece.",
-      "inicio": "2027-01-01T18:43:00",
-      "fin": "2027-01-01T19:32:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lapeorpesadilla.jpg"
-    },
-    {
-      "titulo": "La peor pesadilla • Corre por tu vida",
-      "descripcion": "Corre por tu vida | A pesar de que su familia no está de acuerdo, Micah Rine, una joven de 19 años, se casa con Thomas Pate y se muda con él. Un buen día, Thomas informa que Micah no ha vuelto a casa y los expertos comienzan a investigar cómo era su vida en Tennessee.",
-      "inicio": "2027-01-01T19:32:00",
-      "fin": "2027-01-01T20:22:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lapeorpesadilla.jpg"
-    },
-    {
-      "titulo": "Rescata mi restaurante • Perdidos en el bayou",
-      "descripcion": "Perdidos en el bayou | Robert Irvine ayuda a Therese, la propietaria del restaurante Lil G's Kajun Restaurant, localizado en Luisiana. Therese se hizo cargo del negocio hace 12 años, a pesar de que no tenía experiencia en el sector. Aunque su hija colabora, pierden dinero.",
-      "inicio": "2027-01-01T20:22:00",
-      "fin": "2027-01-01T21:12:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/rescatamirestaurante.jpg"
-    },
-    {
-      "titulo": "Hermanos a la obra: Bajo presión • Raíces contra espacio",
-      "descripcion": "Raíces contra espacio | Una pareja está criando a sus dos hijos en la casa que ella heredó de su abuela. Es rica en historia, pero limitada en espacio, así que recurren a Jonathan y Drew para decidir si deben transformar esta vivienda heredada que ya no funciona o mudarse.",
-      "inicio": "2027-01-01T21:12:00",
-      "fin": "2027-01-01T22:01:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hermanosalaobrabajopresion.jpg"
-    },
-    {
-      "titulo": "Hermanos a la obra: Bajo presión • El precio de las dudas",
-      "descripcion": "El precio de las dudas | Una pareja cree haber encontrado la casa ideal, pero al vivir en ella descubren un diseño que dificulta recibir visitas, guardar cosas y convivir. Recurren a Jonathan y Drew para decidir si quedarse o empezar de cero en un nuevo hogar.",
-      "inicio": "2027-01-01T22:01:00",
-      "fin": "2027-01-01T22:51:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hermanosalaobrabajopresion.jpg"
-    },
-    {
-      "titulo": "Hermanos a la obra: Bajo presión • Todo por ella",
-      "descripcion": "Todo por ella | Una pareja está lista para echar raíces en Los Ángeles, y buscan encontrar el mejor acceso posible para el cuidado de su hija.",
-      "inicio": "2027-01-01T22:51:00",
-      "fin": "2027-01-01T23:40:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hermanosalaobrabajopresion.jpg"
-    },
-    {
-      "titulo": "Hermanos a la obra: Bajo presión • Firmado, sellado y estresado",
-      "descripcion": "Firmado, sellado y estresado | Una pareja da el paso de comprar su primera casa, pero su presupuesto de remodelación ha llegado al límite, al igual que sus estilos enfrentados. Ahora, Jonathan y Drew intervienen para ayudarlos.",
-      "inicio": "2027-01-01T23:40:00",
-      "fin": "2027-01-02T00:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hermanosalaobrabajopresion.jpg"
-    },
-    {
-      "titulo": "Hermanos a la obra: Bajo presión • La vida después del incendio",
-      "descripcion": "La vida después del incendio | Después de perder su casa en Los Ángeles durante los incendios de Eaton, una pareja ha pasado casi un año mudándose entre viviendas temporales. Ahora recurren a Jonathan y Drew para encontrar un lugar donde su familia finalmente pueda reconstruirse.",
-      "inicio": "2027-01-02T00:30:00",
-      "fin": "2027-01-02T01:19:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hermanosalaobrabajopresion.jpg"
-    },
-    {
-      "titulo": "Hermanos a la obra: Bajo presión • Su pasado, su futuro",
-      "descripcion": "Su pasado, su futuro | Una pareja de Los Ángeles hereda una casa que podría resolver sus problemas de vivienda, pero es donde él crió a sus hijos con su exesposa. Recurren a Jonathan y Drew para decidir si hacerla funcionar o buscar un hogar nuevo juntos.",
-      "inicio": "2027-01-02T01:19:00",
-      "fin": "2027-01-02T02:07:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hermanosalaobrabajopresion.jpg"
-    },
-    {
-      "titulo": "Hermanos a la obra: Bajo presión • Apostando por el vecindario",
-      "descripcion": "Apostando por el vecindario | Después de vender su casa, una pareja tiene poco tiempo para encontrar un nuevo hogar. Después, cuando surge una oportunidad inesperada, recurren a Jonathan y Drew.",
-      "inicio": "2027-01-02T02:07:00",
-      "fin": "2027-01-02T02:56:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hermanosalaobrabajopresion.jpg"
-    },
-    {
-      "titulo": "Hermanos a la obra: Bajo presión • Un día para decidir",
-      "descripcion": "Un día para decidir | Tras años de cuidar a su madre, una mujer está lista para reiniciar su vida en Los Ángeles. Por ello, recurre a Jonathan y Drew para aprovechar cada dólar y encontrar un lugar que apoye su nueva etapa.",
-      "inicio": "2027-01-02T02:56:00",
-      "fin": "2027-01-02T03:44:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hermanosalaobrabajopresion.jpg"
-    },
-    {
-      "titulo": "Rescatando propiedades • El tiempo es dinero",
-      "descripcion": "El tiempo es dinero | Para aprovechar el mercado, Tarek y Christina planean una reforma rápida para una casa pequeña. Si bien sus movimientos rápidos podrían generar una buena ganancia, corren el riesgo de apresurar los detalles importantes.",
-      "inicio": "2027-01-02T03:44:00",
-      "fin": "2027-01-02T04:08:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/rescatandopropiedades.jpg"
-    },
-    {
-      "titulo": "Rescatando propiedades • Renovación histórica",
-      "descripcion": "Renovación histórica | Tarek y Christina renuevan una casa de 100 años de antigüedad en un vecindario histórico de Santa Ana, California, donde enfrentan los desafíos de preservar el encanto original de la vivienda y modernizarla para adaptarla a los estándares actuales.",
-      "inicio": "2027-01-02T04:08:00",
-      "fin": "2027-01-02T04:32:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/rescatandopropiedades.jpg"
-    },
-    {
-      "titulo": "Hermanos a la obra: Bajo presión • Todo por ella",
-      "descripcion": "Todo por ella | Una pareja está lista para echar raíces en Los Ángeles, y buscan encontrar el mejor acceso posible para el cuidado de su hija.",
-      "inicio": "2027-01-02T04:32:00",
-      "fin": "2027-01-02T05:20:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hermanosalaobrabajopresion.jpg"
-    },
-    {
-      "titulo": "Hermanos a la obra: Bajo presión • Firmado, sellado y estresado",
-      "descripcion": "Firmado, sellado y estresado | Una pareja da el paso de comprar su primera casa, pero su presupuesto de remodelación ha llegado al límite, al igual que sus estilos enfrentados. Ahora, Jonathan y Drew intervienen para ayudarlos.",
-      "inicio": "2027-01-02T05:20:00",
-      "fin": "2027-01-02T06:08:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hermanosalaobrabajopresion.jpg"
-    },
-    {
-      "titulo": "Hermanos a la obra: Bajo presión • La vida después del incendio",
-      "descripcion": "La vida después del incendio | Después de perder su casa en Los Ángeles durante los incendios de Eaton, una pareja ha pasado casi un año mudándose entre viviendas temporales. Ahora recurren a Jonathan y Drew para encontrar un lugar donde su familia finalmente pueda reconstruirse.",
-      "inicio": "2027-01-02T06:08:00",
-      "fin": "2027-01-02T06:56:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hermanosalaobrabajopresion.jpg"
-    },
-    {
-      "titulo": "Hermanos a la obra: Bajo presión • Su pasado, su futuro",
-      "descripcion": "Su pasado, su futuro | Una pareja de Los Ángeles hereda una casa que podría resolver sus problemas de vivienda, pero es donde él crió a sus hijos con su exesposa. Recurren a Jonathan y Drew para decidir si hacerla funcionar o buscar un hogar nuevo juntos.",
-      "inicio": "2027-01-02T06:56:00",
-      "fin": "2027-01-02T07:44:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hermanosalaobrabajopresion.jpg"
-    },
-    {
-      "titulo": "Hermanos a la obra: Bajo presión • Apostando por el vecindario",
-      "descripcion": "Apostando por el vecindario | Después de vender su casa, una pareja tiene poco tiempo para encontrar un nuevo hogar. Después, cuando surge una oportunidad inesperada, recurren a Jonathan y Drew.",
-      "inicio": "2027-01-02T07:44:00",
-      "fin": "2027-01-02T08:32:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hermanosalaobrabajopresion.jpg"
-    },
-    {
-      "titulo": "Cake Boss • Dragones y gatos",
-      "descripcion": "Dragones y gatos | Una torta que representa a un dragón para un caballero medieval contemporáneo. Una cafetería para gatos pretende que Mary prepare una torta para una boda felina, y que además oficie la ceremonia.",
-      "inicio": "2027-01-02T08:32:00",
-      "fin": "2027-01-02T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cakeboss.jpg"
-    },
-    {
-      "titulo": "Cirugías: al borde de la vida • Reconstruir y renovar",
-      "descripcion": "Reconstruir y renovar | Los cirujanos intentan salvar la vida de una paciente y su capacidad de sonreír extirpando un tumor en su mejilla y reconstruyendo su nervio facial.",
-      "inicio": "2027-01-02T09:00:00",
-      "fin": "2027-01-02T10:04:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cirugiasalbordedelavida.jpg"
-    },
-    {
-      "titulo": "Cirugías: al borde de la vida • Los márgenes más finos",
-      "descripcion": "Los márgenes más finos | Los cirujanos del NHS Lothian extirpan un tumor cerebral recurrente de un paciente de 25 años e intentan un raro procedimiento cardíaco en un hombre con enfermedad coronaria grave.",
-      "inicio": "2027-01-02T10:04:00",
-      "fin": "2027-01-02T11:09:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cirugiasalbordedelavida.jpg"
-    },
-    {
       "titulo": "Cirugías: al borde de la vida • Nada liberado al azar",
       "descripcion": "Nada liberado al azar | Los cirujanos del NHS Lothian realizan cirugías de alto riesgo para salvar la vista de su paciente, y tres especialidades se combinan para tratar un caso complejo de cáncer de ovario avanzado.",
-      "inicio": "2027-01-02T11:09:00",
-      "fin": "2027-01-02T12:14:00",
+      "inicio": "2027-01-02T11:07:00",
+      "fin": "2027-01-02T12:11:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cirugiasalbordedelavida.jpg"
     },
     {
       "titulo": "Vender para comprar • Danielle y Steve",
       "descripcion": "Danielle y Steve | A Danielle y Steve les encantó su casa cuando la compraron, pero ahora buscan una casa más amplia y alejada de la ciudad.",
-      "inicio": "2027-01-02T12:14:00",
-      "fin": "2027-01-02T13:02:00",
+      "inicio": "2027-01-02T12:11:00",
+      "fin": "2027-01-02T12:59:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/venderparacomprar.jpg"
     },
     {
       "titulo": "Vender para comprar • Blanca y Teddy",
       "descripcion": "Blanca y Teddy | La casa de Blanca y Teddy es demasiado pequeña para su familia y quieren mudarse a una más grande, pero que no sea demasiado cara.",
-      "inicio": "2027-01-02T13:02:00",
-      "fin": "2027-01-02T13:51:00",
+      "inicio": "2027-01-02T12:59:00",
+      "fin": "2027-01-02T13:48:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/venderparacomprar.jpg"
+    },
+    {
+      "titulo": "Vender para comprar • Paul y Julie",
+      "descripcion": "Paul y Julie | Una pareja con un nuevo bebé necesita una casa más grande, pero no quieren quedarse ensilladas con una fuerte hipoteca; Jonathan decide transformar el interior de su casa actual, mientras que Drew se hace cargo de la ambiciosa búsqueda de la casa.",
+      "inicio": "2027-01-02T13:48:00",
+      "fin": "2027-01-02T14:38:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/venderparacomprar.jpg"
+    },
+    {
+      "titulo": "Vender para comprar • David y Siobhan",
+      "descripcion": "David y Siobhan | David y Siobhan buscan desesperadamente una vivienda en el complicado mercado inmobiliario de su ciudad. Drew realiza la búsqueda en uno de los barrios más caros de la ciudad, mientras Jonathan y David discuten por cuestiones estéticas.",
+      "inicio": "2027-01-02T14:38:00",
+      "fin": "2027-01-02T15:27:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/venderparacomprar.jpg"
+    },
+    {
+      "titulo": "Desafío de galletas navideñas • Bueno o malo",
+      "descripcion": "Bueno o malo | Los pasteleros compiten por crear la obra de arte definitiva de pan de jengibre. A mitad del desafío reciben otra asignación que los obliga a cambiar de marcha y pasar de montar un pan de jengibre a crear golosinas navideñas.",
+      "inicio": "2027-01-02T15:27:00",
+      "fin": "2027-01-02T16:13:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg"
+    },
+    {
+      "titulo": "Desafío de galletas navideñas • El increíble taller de Santa",
+      "descripcion": "El increíble taller de Santa | Tres panaderos compiten para crear su propia casita de jengibre del Polo Norte. Los jueces deberán decidir quién estará un paso más cerca de la gran final.",
+      "inicio": "2027-01-02T16:13:00",
+      "fin": "2027-01-02T16:59:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg"
+    },
+    {
+      "titulo": "Desafío de galletas navideñas • Elf",
+      "descripcion": "Elf | Tres pasteleros toman la película navideña \"Elf\" como fuente de inspiración. Marcela Valladolid desafía a los participantes a crear bocadillos navideños.",
+      "inicio": "2027-01-02T16:59:00",
+      "fin": "2027-01-02T17:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg"
+    },
+    {
+      "titulo": "Desafío de galletas navideñas • La gran celebración de las fiestas",
+      "descripcion": "La gran celebración de las fiestas | Tres finalistas crean las mejores propuestas para celebrar las fiestas. Quien logre maravillar a los jueces se coronará como gran campeón y aparecerá en la revista Food Network.",
+      "inicio": "2027-01-02T17:45:00",
+      "fin": "2027-01-02T18:32:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg"
+    },
+    {
+      "titulo": "Pesadilla en la cocina de Ramsay • Restaurante alemán de Renate",
+      "descripcion": "Restaurante alemán de Renate | Con pocos clientes y constantes quejas sobre la comida fría y poco apetitosa, Gordon debe convencer a la propietaria de un restaurante en crisis para que modere su estilo de liderazgo antes de que el negocio quiebre.",
+      "inicio": "2027-01-02T18:32:00",
+      "fin": "2027-01-02T19:18:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg"
+    },
+    {
+      "titulo": "Pesadilla en la cocina de Ramsay • Restaurante Boodles",
+      "descripcion": "Restaurante Boodles | Gordon Ramsay busca ayudar al restaurante Boodles, un negocio familiar que enfrenta dificultades determinantes.",
+      "inicio": "2027-01-02T19:18:00",
+      "fin": "2027-01-02T20:03:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg"
+    },
+    {
+      "titulo": "Pesadilla en la cocina de Ramsay • Restaurante familiar de Lyla",
+      "descripcion": "Restaurante familiar de Lyla | Gordon Ramsay pone su granito de arena para ayudar a revitalizar el restaurante Lyla's Family Restaurant con una transformación impresionante y una cocina totalmente renovada.",
+      "inicio": "2027-01-02T20:03:00",
+      "fin": "2027-01-02T20:50:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg"
+    },
+    {
+      "titulo": "Pesadilla en la cocina México",
+      "descripcion": "S01E05 | El chef Gordon Ramsay va en busca de los restaurantes en crisis alrededor del país, en donde él toma las riendas y señala algunos de los aspectos más estresantes de manejar un negocio de un establecimiento de comidas exitoso. Ramsay y su equipo redecoran cada restaurante para darle un ambiente fresco, con la esperanza de atraer una mayor clientela. El objetivo principal de Ramsay es hacer que los restaurantes se vuelvan lucrativos para los propietarios, que están enfrentando dificultades financieras y algunas veces rencillas con los socios y el personal si existen.",
+      "inicio": "2027-01-02T20:50:00",
+      "fin": "2027-01-02T23:29:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg"
+    },
+    {
+      "titulo": "Pesadilla en la cocina México • Bigfoot. Un restaurante partido en dos",
+      "descripcion": "Bigfoot. Un restaurante partido en dos | Bigfoot creció hasta tener dos locales, pero la expansión trajo caos y un equipo dividido. Cuando Benito llega, descubre una operación fuera de control, por lo que busca retomar las riendas del negocio.",
+      "inicio": "2027-01-02T23:29:00",
+      "fin": "2027-01-03T00:21:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg"
+    },
+    {
+      "titulo": "Pesadilla en la cocina México • Taquería la Furia: Entre pleitos y tacos",
+      "descripcion": "Taquería la Furia: Entre pleitos y tacos | El Chef Benito visita La Furia, una taquería al borde de la quiebra, donde las peleas entre sus dueños, la falta de liderazgo y los problemas en la cocina amenazan el negocio. ¿Logrará ayudarlos?",
+      "inicio": "2027-01-03T00:21:00",
+      "fin": "2027-01-03T01:13:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg"
+    },
+    {
+      "titulo": "Pesadilla en la cocina México • Pulpo Macho. Un nuevo comienzo",
+      "descripcion": "Pulpo Macho. Un nuevo comienzo | Cristian apostó todo por Pulpo Macho, pero la desorganización y las largas esperas amenazan su viabilidad a futuro.",
+      "inicio": "2027-01-03T01:13:00",
+      "fin": "2027-01-03T02:05:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg"
+    },
+    {
+      "titulo": "Pesadilla en la cocina México",
+      "descripcion": "S01E10 | El chef Gordon Ramsay va en busca de los restaurantes en crisis alrededor del país, en donde él toma las riendas y señala algunos de los aspectos más estresantes de manejar un negocio de un establecimiento de comidas exitoso. Ramsay y su equipo redecoran cada restaurante para darle un ambiente fresco, con la esperanza de atraer una mayor clientela. El objetivo principal de Ramsay es hacer que los restaurantes se vuelvan lucrativos para los propietarios, que están enfrentando dificultades financieras y algunas veces rencillas con los socios y el personal si existen.",
+      "inicio": "2027-01-03T02:05:00",
+      "fin": "2027-01-03T02:57:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg"
+    },
+    {
+      "titulo": "Pesadilla en la cocina México • Don Totopo: El chilaquil de la discordia",
+      "descripcion": "Don Totopo: El chilaquil de la discordia | Don Totopo apostó por los chilaquiles rellenos para salvar el negocio, pero César, su dueño, se niega a reconocer los problemas. Benito llega para poner orden. ¿Logrará César dejar atrás su terquedad y rescatar su sueño?",
+      "inicio": "2027-01-03T02:57:00",
+      "fin": "2027-01-03T03:46:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg"
+    },
+    {
+      "titulo": "Competencia de horneado • Sabores Inspirados",
+      "descripcion": "Sabores Inspirados | Los primeros cinco pasteleros compiten para avanzar a la ronda final con sus mejores recetas. Joanna Gaines, junto con el chef Andrew Zimmern y Becki Shepherd, juzgan las delicias según su sabor, presentación y creatividad.",
+      "inicio": "2027-01-03T03:46:00",
+      "fin": "2027-01-03T04:34:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg"
+    },
+    {
+      "titulo": "Pesadilla en la cocina México",
+      "descripcion": "S01E07 | El chef Gordon Ramsay va en busca de los restaurantes en crisis alrededor del país, en donde él toma las riendas y señala algunos de los aspectos más estresantes de manejar un negocio de un establecimiento de comidas exitoso. Ramsay y su equipo redecoran cada restaurante para darle un ambiente fresco, con la esperanza de atraer una mayor clientela. El objetivo principal de Ramsay es hacer que los restaurantes se vuelvan lucrativos para los propietarios, que están enfrentando dificultades financieras y algunas veces rencillas con los socios y el personal si existen.",
+      "inicio": "2027-01-03T04:34:00",
+      "fin": "2027-01-03T05:25:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg"
+    },
+    {
+      "titulo": "Pesadilla en la cocina México • Taquería la Furia: Entre pleitos y tacos",
+      "descripcion": "Taquería la Furia: Entre pleitos y tacos | El Chef Benito visita La Furia, una taquería al borde de la quiebra, donde las peleas entre sus dueños, la falta de liderazgo y los problemas en la cocina amenazan el negocio. ¿Logrará ayudarlos?",
+      "inicio": "2027-01-03T05:25:00",
+      "fin": "2027-01-03T06:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg"
+    },
+    {
+      "titulo": "Pesadilla en la cocina México • Bigfoot. Un restaurante partido en dos",
+      "descripcion": "Bigfoot. Un restaurante partido en dos | Bigfoot creció hasta tener dos locales, pero la expansión trajo caos y un equipo dividido. Cuando Benito llega, descubre una operación fuera de control, por lo que busca retomar las riendas del negocio.",
+      "inicio": "2027-01-03T06:15:00",
+      "fin": "2027-01-03T07:04:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg"
+    },
+    {
+      "titulo": "Pesadilla en la cocina México • Pulpo Macho. Un nuevo comienzo",
+      "descripcion": "Pulpo Macho. Un nuevo comienzo | Cristian apostó todo por Pulpo Macho, pero la desorganización y las largas esperas amenazan su viabilidad a futuro.",
+      "inicio": "2027-01-03T07:04:00",
+      "fin": "2027-01-03T07:51:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg"
+    },
+    {
+      "titulo": "Pesadilla en la cocina México",
+      "descripcion": "S01E10 | El chef Gordon Ramsay va en busca de los restaurantes en crisis alrededor del país, en donde él toma las riendas y señala algunos de los aspectos más estresantes de manejar un negocio de un establecimiento de comidas exitoso. Ramsay y su equipo redecoran cada restaurante para darle un ambiente fresco, con la esperanza de atraer una mayor clientela. El objetivo principal de Ramsay es hacer que los restaurantes se vuelvan lucrativos para los propietarios, que están enfrentando dificultades financieras y algunas veces rencillas con los socios y el personal si existen.",
+      "inicio": "2027-01-03T07:51:00",
+      "fin": "2027-01-03T08:40:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg"
+    },
+    {
+      "titulo": "Primos al rescate: cocinas asombrosas • Sorpresa toscana",
+      "descripcion": "Sorpresa toscana | Un hombre quiere celebrar los recuerdos de su esposa, que cocinaba con su padre, construyendo una cocina al estilo toscano.",
+      "inicio": "2027-01-03T08:40:00",
+      "fin": "2027-01-03T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg"
+    },
+    {
+      "titulo": "Ace of Cakes • Perdidos en Hawái",
+      "descripcion": "Perdidos en Hawái | El equipo va a Hawái para crear un pastel con el que festejar el episodio número 100 de la serie \"Lost\".",
+      "inicio": "2027-01-03T09:00:00",
+      "fin": "2027-01-03T09:47:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/aceofcakes.jpg"
+    },
+    {
+      "titulo": "Guerra de pasteles • Los Simpsons",
+      "descripcion": "Los Simpsons | La creación que resulte vencedora se usará como plato principal en una fiesta de la conocida familia de dibujos animados, los Simpson.",
+      "inicio": "2027-01-03T09:47:00",
+      "fin": "2027-01-03T10:34:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg"
+    },
+    {
+      "titulo": "Campeonato de reposteros: Fiestas • Fiesta de casa de jengibre",
+      "descripcion": "Fiesta de casa de jengibre | Los panaderos crean postres que imitan dulces, decoraciones tradicionales de dulces que en realidad son postres por dentro. Se elaboran pasteles de casitas de jengibre con estilos arquitectónicos únicos.",
+      "inicio": "2027-01-03T10:34:00",
+      "fin": "2027-01-03T12:10:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg"
     }
   ]
 }

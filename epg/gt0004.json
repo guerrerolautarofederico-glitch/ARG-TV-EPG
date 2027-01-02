@@ -1,166 +1,19 @@
 {
   "actual": {
-    "titulo": "Despierta América",
-    "descripcion": "Bienvenidos a la casa más feliz de la televisión hispana, con más servicio, más información para tu beneficio y con un estudio lleno de tecnología.",
-    "inicio": "2027-01-01T12:00:00",
-    "fin": "2027-01-01T16:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/despiertaamerica.jpg"
-  },
-  "siguiente": {
-    "titulo": "Ben Omnivers",
-    "descripcion": "Esta entrada en el popular Ben 10 de Cartoon Network se centra en el superhéroe explorando el peculiar ultra mundo alienígena en una secreta ciudad alienígena.",
-    "inicio": "2027-01-01T16:00:00",
-    "fin": "2027-01-01T16:30:00",
+    "titulo": "Desafío Extremo",
+    "descripcion": "Reality show de supervivencia que enfrenta a famosos y aficionados en diversas pruebas físicas y mentales en un entorno natural.",
+    "inicio": "2027-01-02T11:00:00",
+    "fin": "2027-01-02T12:00:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
   },
+  "siguiente": {
+    "titulo": "Dino Ranch",
+    "descripcion": "Dino Ranch",
+    "inicio": "2027-01-02T12:00:00",
+    "fin": "2027-01-02T12:30:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/dinoranch.jpg"
+  },
   "lista": [
-    {
-      "titulo": "Despierta América",
-      "descripcion": "Bienvenidos a la casa más feliz de la televisión hispana, con más servicio, más información para tu beneficio y con un estudio lleno de tecnología.",
-      "inicio": "2027-01-01T12:00:00",
-      "fin": "2027-01-01T16:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/despiertaamerica.jpg"
-    },
-    {
-      "titulo": "Ben Omnivers",
-      "descripcion": "Esta entrada en el popular Ben 10 de Cartoon Network se centra en el superhéroe explorando el peculiar ultra mundo alienígena en una secreta ciudad alienígena.",
-      "inicio": "2027-01-01T16:00:00",
-      "fin": "2027-01-01T16:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Jake And The Neverland And Pirates",
-      "descripcion": "Jake es un niño pirata que junto a sus amigos Izzy y Cubby tienen un escondite en una isla cerca de El país de Nunca Jamás.",
-      "inicio": "2027-01-01T16:30:00",
-      "fin": "2027-01-01T17:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Sofia The First",
-      "descripcion": "Sofia, una niña pobre se convierte del día a la mañana en una princesa después de que su madre Miranda se case con el Rey Roland II.",
-      "inicio": "2027-01-01T17:00:00",
-      "fin": "2027-01-01T17:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sofiathefirst.jpg"
-    },
-    {
-      "titulo": "Lego Stars Wars: The Freemaker",
-      "descripcion": "Serie animada de aventuras ambientada en el universo de Star Wars. Sigue a los hermanos Freemaker, una familia de recolectores que construye y repara naves espaciales con piezas recuperadas.",
-      "inicio": "2027-01-01T17:30:00",
-      "fin": "2027-01-01T18:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Ultimate Spiderman",
-      "descripcion": "Serie animada que sigue las aventuras de Peter Parker como Spider-Man, un joven héroe que aún está aprendiendo a dominar sus poderes y a equilibrar su vida como estudiante y como superhéroe.",
-      "inicio": "2027-01-01T18:00:00",
-      "fin": "2027-01-01T18:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ultimatespiderman.jpg"
-    },
-    {
-      "titulo": "Beyblade Burst",
-      "descripcion": "Sigue la historia de Valt Aoi, un estudiante de primaria apasionado por los Beyblade, una especie de peonza metálica.",
-      "inicio": "2027-01-01T18:30:00",
-      "fin": "2027-01-01T19:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/beybladeburst.jpg"
-    },
-    {
-      "titulo": "Avengers Ultron Revolution",
-      "descripcion": "Los Vengadores se enfrentan a la amenaza de Ultrón, quien, después de absorber la tecnología del Super-Adaptoide de A.I.M., regresa para llevar a cabo sus planes de dominación mundial.",
-      "inicio": "2027-01-01T19:00:00",
-      "fin": "2027-01-01T19:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Bugs Bunny show",
-      "descripcion": "Bugs Bunny es un icónico conejo antropomórfico (técnicamente una liebre) de color gris, famoso por su personalidad astuta, despreocupada y carismática. Creado por Warner Bros, destaca por su inteligencia, el uso de disfraces, romper la cuarta pared y su frase \"¡¿Qué hay de nuevo, viejo?!\" mientras come una zanahoria",
-      "inicio": "2027-01-01T19:30:00",
-      "fin": "2027-01-01T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsbunnyshow.jpg"
-    },
-    {
-      "titulo": "Tazmania",
-      "descripcion": "Narra las aventuras de Taz, un demonio de Tasmania antropomórfico, en la isla de Tasmania.",
-      "inicio": "2027-01-01T20:00:00",
-      "fin": "2027-01-01T20:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tazmania.jpg"
-    },
-    {
-      "titulo": "Porky",
-      "descripcion": "Programa animado protagonizado por Porky Pig, el simpático cerdito de los Looney Tunes. Presenta aventuras y situaciones cómicas en las que Porky interactúa con otros personajes clásicos de Warner Bros., como Bugs Bunny, el Pato Lucas y otros divertidos protagonistas.",
-      "inicio": "2027-01-01T20:30:00",
-      "fin": "2027-01-01T21:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Dastarly And Muttey Show",
-      "descripcion": "Sigue a Pierre Nodoyuna y a su perro Patán, quienes lideran un escuadrón de aviación ambientado en la Primera Guerra Mundial.",
-      "inicio": "2027-01-01T21:00:00",
-      "fin": "2027-01-01T21:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "The Jeatson",
-      "descripcion": "Las aventuras de la familia Sónico, que vive en el futuro.",
-      "inicio": "2027-01-01T21:30:00",
-      "fin": "2027-01-01T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Tom And Jerry Theatricals",
-      "descripcion": "Serie animada que sigue las aventuras de un gato llamado Tom y un ratón llamado Jerry, quienes están atrapados en una eterna rivalidad. Tom, un gato doméstico, intenta atrapar y comerse a Jerry, pero Jerry siempre logra burlar sus intentos con ingenio y astucia.",
-      "inicio": "2027-01-01T22:00:00",
-      "fin": "2027-01-01T22:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Los Picapiedras",
-      "descripcion": "Únete a la diversión en el pueblo de Piedradura con esta familia fabulosamente famosa y moderna de la Edad de Piedra.",
-      "inicio": "2027-01-01T22:30:00",
-      "fin": "2027-01-01T23:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Scorpion",
-      "descripcion": "Scorpion",
-      "inicio": "2027-01-01T23:30:00",
-      "fin": "2027-01-02T00:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/scorpion.jpg"
-    },
-    {
-      "titulo": "América Deportes",
-      "descripcion": "Encargado de narrar los acontecimientos más importantes en el mundo del deporte.",
-      "inicio": "2027-01-02T00:30:00",
-      "fin": "2027-01-02T01:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/americadeportes.jpg"
-    },
-    {
-      "titulo": "Law And Order Criminal Intent",
-      "descripcion": "Serie de televisión que sigue las investigaciones de la Brigada de Casos Mayores del Departamento de Policía de Nueva York.",
-      "inicio": "2027-01-02T01:30:00",
-      "fin": "2027-01-02T03:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Cierre Transmisión",
-      "descripcion": "Cierre Transmisión",
-      "inicio": "2027-01-02T03:00:00",
-      "fin": "2027-01-02T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Cámara Loca",
-      "descripcion": "Es un programa de corte familiar que busca entretener al público con situaciones cómicas protagonizadas por animales, tanto domésticos como salvajes.",
-      "inicio": "2027-01-02T09:00:00",
-      "fin": "2027-01-02T10:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Amazing Race",
-      "descripcion": "Varios equipos corren alrededor del mundo hasta ubicaciones 'increíbles', para ganar el premio de un millón de dólares.",
-      "inicio": "2027-01-02T10:00:00",
-      "fin": "2027-01-02T11:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/amazingrace.jpg"
-    },
     {
       "titulo": "Desafío Extremo",
       "descripcion": "Reality show de supervivencia que enfrenta a famosos y aficionados en diversas pruebas físicas y mentales en un entorno natural.",
@@ -188,6 +41,153 @@
       "inicio": "2027-01-02T13:00:00",
       "fin": "2027-01-02T14:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/saberyganar.jpg"
+    },
+    {
+      "titulo": "Escape perfecto",
+      "descripcion": "Es el nuevo programa concurso de Teleamazonas que lleva la emoción del entretenimiento familiar al prime time ecuatoriano. Conducido por Alfonso Laso y Mara Topic, el formato enfrenta a parejas en una emocionante prueba de destreza, cultura y velocidad. Mientras un participante responde preguntas bajo presión para ganar valiosos segundos en el cronómetro, su compañero debe ingresar contra reloj a una jaula llena de fabulosos premios para rescatar la mayor cantidad de artículos posibles antes de que las puertas se cierren definitivamente.",
+      "inicio": "2027-01-02T14:00:00",
+      "fin": "2027-01-02T14:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/escapeperfecto.jpg"
+    },
+    {
+      "titulo": "Good Luck Charlie",
+      "descripcion": "Los adolescentes PJ y Teddy y su hermano mellizo Gabe son unos niños típicos, hasta que su madre tiene otro bebé.",
+      "inicio": "2027-01-02T14:30:00",
+      "fin": "2027-01-02T15:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Lab Rats",
+      "descripcion": "Cuando Leo se muda a la casa de última generación que comparte con su padrastro inventor, Donald Davenport, su madre, Tasha, y Eddy, el ordenador inteligente de la casa, descubre un laboratorio secreto bajo tierra con tres adolescentes sobrehumanos: Adam, el fuerte, Bree, la rápida y Chase, el listo.",
+      "inicio": "2027-01-02T15:00:00",
+      "fin": "2027-01-02T16:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Austin And Ally",
+      "descripcion": "Narra la historia de dos adolescentes con personalidades muy diferentes que unen sus talentos para triunfar en el mundo de la música.",
+      "inicio": "2027-01-02T16:00:00",
+      "fin": "2027-01-02T16:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Kickinit",
+      "descripcion": "Sigue a un grupo de amigos en la Academia de Artes Marciales Bobby Wasabi, dirigida por el Sensei Rudy. La academia está en riesgo de cierre hasta que Jack, un nuevo estudiante con habilidades excepcionales en artes marciales, se une al dojo y forma un equipo con Jerry, Milton y Kim.",
+      "inicio": "2027-01-02T16:30:00",
+      "fin": "2027-01-02T17:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Zeke y Luther",
+      "descripcion": "Zeke And Luther",
+      "inicio": "2027-01-02T17:00:00",
+      "fin": "2027-01-02T17:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "New Adventures Old Christine",
+      "descripcion": "Serie de comedia que sigue a Christine Campbell, una madre divorciada y dueña de un gimnasio para mujeres, mientras intenta navegar por las complejidades de la vida familiar, las relaciones y el trabajo.",
+      "inicio": "2027-01-02T17:30:00",
+      "fin": "2027-01-02T18:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Supernatural",
+      "descripcion": "Sigue las aventuras de los hermanos Sam y Dean Winchester mientras viajan por Estados Unidos en su Chevy Impala de 1967, investigando y combatiendo sucesos paranormales y criaturas sobrenaturales como fantasmas, demonios y monstruos.",
+      "inicio": "2027-01-02T18:00:00",
+      "fin": "2027-01-02T19:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/supernatural.jpg"
+    },
+    {
+      "titulo": "Two And A Half Men",
+      "descripcion": "La vida de un escritor da un vuelco cuando su hermano y su hijo de 10 años se mudan a su casa en la playa.",
+      "inicio": "2027-01-02T19:00:00",
+      "fin": "2027-01-02T20:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/twoandahalfmen.jpg"
+    },
+    {
+      "titulo": "Grimm",
+      "descripcion": "El detective de homicidios, Nick Burkhardt, recibe la visita de su tía enferma y ella le informa que ambos son Grimms, cazadores encargados de protegera la humanidad de criaturas sobrenaturales.",
+      "inicio": "2027-01-02T20:00:00",
+      "fin": "2027-01-02T21:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Supernatural",
+      "descripcion": "Sigue las aventuras de los hermanos Sam y Dean Winchester mientras viajan por Estados Unidos en su Chevy Impala de 1967, investigando y combatiendo sucesos paranormales y criaturas sobrenaturales como fantasmas, demonios y monstruos.",
+      "inicio": "2027-01-02T21:00:00",
+      "fin": "2027-01-02T22:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/supernatural.jpg"
+    },
+    {
+      "titulo": "The Vampires Diaries",
+      "descripcion": "Dos hermanos vampiros y una joven quedan atrapados en una historia de amor, misterio y fuerzas sobrenaturales.",
+      "inicio": "2027-01-02T22:00:00",
+      "fin": "2027-01-02T23:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Hawaii 5-0",
+      "descripcion": "Narra la historia de un escuadrón especializado creado por la oficina del Gobernador Estatal, su misión detener a los criminales que llegan a la isla desde diversas partes del continente.",
+      "inicio": "2027-01-02T23:00:00",
+      "fin": "2027-01-03T00:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Flash",
+      "descripcion": "Un investigador de escenas del crimen que, tras ser alcanzado por un rayo, obtiene la habilidad de moverse a súper velocidad, convirtiéndose en el superhéroe Flash.",
+      "inicio": "2027-01-03T00:00:00",
+      "fin": "2027-01-03T01:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "The White Queen",
+      "descripcion": "Miniserie británica de drama histórico 2013 basada en las novelas de Philippa Gregory y ambientada en Inglaterra durante la Guerra de las Dos Rosas en el siglo XV.",
+      "inicio": "2027-01-03T01:00:00",
+      "fin": "2027-01-03T02:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "El Pantera",
+      "descripcion": "El Pantera",
+      "inicio": "2027-01-03T02:00:00",
+      "fin": "2027-01-03T03:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elpantera.jpg"
+    },
+    {
+      "titulo": "Cierre Transmisión",
+      "descripcion": "Cierre Transmisión",
+      "inicio": "2027-01-03T03:00:00",
+      "fin": "2027-01-03T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Cámara Loca",
+      "descripcion": "Es un programa de corte familiar que busca entretener al público con situaciones cómicas protagonizadas por animales, tanto domésticos como salvajes.",
+      "inicio": "2027-01-03T09:00:00",
+      "fin": "2027-01-03T10:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Santa misa",
+      "descripcion": "La celebración de la santa misa desde la Capilla San Juan Pablo II desde Chatsworth, California. Los días 12 de cada mes es transmitida desde la Basílica de Nuestra Señora de Guadalupe en México.",
+      "inicio": "2027-01-03T10:00:00",
+      "fin": "2027-01-03T10:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/santamisa.jpg"
+    },
+    {
+      "titulo": "Listos a Jugar",
+      "descripcion": "Iniciativa educativa y de comunicación que busca promover hábitos de vida saludables en niños y niñas de 3 a 6 años a través de contenido entretenido y basado en evidencia transmitido en video.",
+      "inicio": "2027-01-03T10:30:00",
+      "fin": "2027-01-03T11:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Desafío Extremo",
+      "descripcion": "Reality show de supervivencia que enfrenta a famosos y aficionados en diversas pruebas físicas y mentales en un entorno natural.",
+      "inicio": "2027-01-03T11:00:00",
+      "fin": "2027-01-03T12:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
     }
   ]
 }

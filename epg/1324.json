@@ -1,865 +1,753 @@
 {
   "actual": {
-    "titulo": "Hey Fuzzy Yellow • Beach Vacuum Wheel",
-    "descripcion": "Beach Vacuum Wheel | Mientras Fuzzy Yellow y sus amigos juegan en la playa, el molesto Caviar ensucia por todas partes. Moon inventa una solución para limpiar el desorden.",
-    "inicio": "2027-01-01T13:15:00",
-    "fin": "2027-01-01T13:26:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyfuzzyyellow.jpg"
+    "titulo": "Hey, Duggee",
+    "descripcion": "El perro Duggee es el líder de un club de niños que viven aventuras increíbles y descubren los secretos del mundo mientras colaboran como un auténtico equipo.",
+    "inicio": "2027-01-02T11:00:00",
+    "fin": "2027-01-02T11:58:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyduggee.jpg"
   },
   "siguiente": {
-    "titulo": "Pocoyó",
-    "descripcion": "Pocoyó, un niño curioso vestido de azul, se une a Pato, Elly, Loula, Pajaroto y muchos otros para aprender cosas nuevas y divertirse.",
-    "inicio": "2027-01-01T13:26:00",
-    "fin": "2027-01-01T13:40:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pocoyo.jpg"
+    "titulo": "Bugs y sus amigos a la obra • ¡Almacenando!",
+    "descripcion": "¡Almacenando! | Los Constructores Looney construyen a la ardilla Tibs un armario en su árbol, pero no caben todas las cosas de Tibs en este y él no quiere deshacerse de nada.",
+    "inicio": "2027-01-02T11:58:00",
+    "fin": "2027-01-02T12:10:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
   },
   "lista": [
     {
-      "titulo": "Hey Fuzzy Yellow • Beach Vacuum Wheel",
-      "descripcion": "Beach Vacuum Wheel | Mientras Fuzzy Yellow y sus amigos juegan en la playa, el molesto Caviar ensucia por todas partes. Moon inventa una solución para limpiar el desorden.",
-      "inicio": "2027-01-01T13:15:00",
-      "fin": "2027-01-01T13:26:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyfuzzyyellow.jpg"
-    },
-    {
-      "titulo": "Pocoyó",
-      "descripcion": "Pocoyó, un niño curioso vestido de azul, se une a Pato, Elly, Loula, Pajaroto y muchos otros para aprender cosas nuevas y divertirse.",
-      "inicio": "2027-01-01T13:26:00",
-      "fin": "2027-01-01T13:40:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pocoyo.jpg"
-    },
-    {
-      "titulo": "Pocoyó • Pequeñeces",
-      "descripcion": "Pequeñeces | Unas migajas provocan una pelea entre Sonequita y Valentina. Pocoyó y sus amigos intentan ayudar, pero el problema no es tan pequeño como pensaban.",
-      "inicio": "2027-01-01T13:40:00",
-      "fin": "2027-01-01T13:47:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pocoyo.jpg"
-    },
-    {
-      "titulo": "Pocoyó • ¡Achís!",
-      "descripcion": "¡Achís! | El narrador contrae una enfermedad llamada 'narradoritis' y Pocoyó y sus amigos intentan encontrar una cura.",
-      "inicio": "2027-01-01T13:47:00",
-      "fin": "2027-01-01T13:55:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pocoyo.jpg"
-    },
-    {
-      "titulo": "Pocoyó: Canciones infantiles",
-      "descripcion": "Canta con Pocoyó las canciones para chicos más divertidas.",
-      "inicio": "2027-01-01T13:55:00",
-      "fin": "2027-01-01T13:58:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pocoyocancionesinfantiles.jpg"
-    },
-    {
-      "titulo": "Pocoyó",
-      "descripcion": "Pocoyó, un niño curioso vestido de azul, se une a Pato, Elly, Loula, Pajaroto y muchos otros para aprender cosas nuevas y divertirse.",
-      "inicio": "2027-01-01T13:58:00",
-      "fin": "2027-01-01T14:27:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pocoyo.jpg"
-    },
-    {
-      "titulo": "Cuquin",
-      "descripcion": "Cuquín, Cyan y Clementina son tres niños traviesos y llenos de imaginación. Siempre en busca de nuevas aventuras, encontrarán tesoros piratas, volarán a la luna y mucho más.",
-      "inicio": "2027-01-01T14:27:00",
-      "fin": "2027-01-01T14:33:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cuquin.jpg"
-    },
-    {
-      "titulo": "Cuquin • Mundo submarino",
-      "descripcion": "Mundo submarino | Todos tocan instrumentos, pero Cian solo quiere paz y tranquilidad para tomar su siesta. Se imagina a sí mismo en medio del océano y se topa con una fiesta organizada por el rey del océano, Trex.",
-      "inicio": "2027-01-01T14:33:00",
-      "fin": "2027-01-01T14:40:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cuquin.jpg"
-    },
-    {
-      "titulo": "Cuquin",
-      "descripcion": "Cuquín, Cyan y Clementina son tres niños traviesos y llenos de imaginación. Siempre en busca de nuevas aventuras, encontrarán tesoros piratas, volarán a la luna y mucho más.",
-      "inicio": "2027-01-01T14:40:00",
-      "fin": "2027-01-01T14:47:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cuquin.jpg"
-    },
-    {
-      "titulo": "Cuquin • Máscara",
-      "descripcion": "Máscara | Clementina no sabe cómo adornar su máscara de Halloween, por lo que sus amigos la ayudan a probar diferentes combinaciones. Nada le convence hasta que las ve todas juntas, ¡y encuentra la respuesta perfecta!",
-      "inicio": "2027-01-01T14:47:00",
-      "fin": "2027-01-01T14:53:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cuquin.jpg"
-    },
-    {
-      "titulo": "Cuquin",
-      "descripcion": "T2 E14 | Clementina pierde su tetera y no quiere ordenar para encontrarla. Se imagina estar en el Mundo Desordenado donde crea más desorden, hasta que descubre que ordenar es divertido y eso la ayuda a encontrar la tetera.",
-      "inicio": "2027-01-01T14:53:00",
-      "fin": "2027-01-01T14:59:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cuquin.jpg"
-    },
-    {
-      "titulo": "Numberblocks",
-      "descripcion": "Las aventuras de diez amigos en Numberland que siempre pueden contar entre ellos. Cada amigo tiene una habilidad diferente que les ayuda en sus aventuras.",
-      "inicio": "2027-01-01T14:59:00",
-      "fin": "2027-01-01T15:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/numberblocks.jpg"
-    },
-    {
-      "titulo": "Booba",
-      "descripcion": "El mundo es un misterio para el pequeño Booba, pero se acerca a las curiosidades que lo rodean con asombro y se sumerge en aventuras.",
-      "inicio": "2027-01-01T15:30:00",
-      "fin": "2027-01-01T15:37:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/booba.jpg"
-    },
-    {
-      "titulo": "Booba • Round Worlds",
-      "descripcion": "Round Worlds | Booba y Twinkle se encuentran dentro de unas bolas de nieve mágicas, pero sus aventuras se descontrolan cuando Noodle y Spike ponen su mundo patas arriba.",
-      "inicio": "2027-01-01T15:37:00",
-      "fin": "2027-01-01T15:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/booba.jpg"
-    },
-    {
-      "titulo": "Booba • Virtual Reality",
-      "descripcion": "Virtual Reality | Future Booba se pone unas gafas de realidad virtual y viaja por los mundos, como si estuviera en un divertido videojuego.",
-      "inicio": "2027-01-01T15:45:00",
-      "fin": "2027-01-01T15:52:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/booba.jpg"
-    },
-    {
-      "titulo": "Booba",
-      "descripcion": "El mundo es un misterio para el pequeño Booba, pero se acerca a las curiosidades que lo rodean con asombro y se sumerge en aventuras.",
-      "inicio": "2027-01-01T15:52:00",
-      "fin": "2027-01-01T15:59:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/booba.jpg"
-    },
-    {
-      "titulo": "Mundo Bita Imagine-se • Olhar o Passado, Entender o Presente",
-      "descripcion": "Olhar o Passado, Entender o Presente | Pepe y Pipa aprenden de la Abuela Parcela sobre una parcela ancestral. En el Planeta Tierra, el abuelo Afonso habla a los niños sobre la importancia de la influencia de los antepasados. Los niños visitan el árbol genealógico de Tina y Dan.",
-      "inicio": "2027-01-01T15:59:00",
-      "fin": "2027-01-01T16:06:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundobitaimaginese.jpg"
-    },
-    {
-      "titulo": "Mundo Bita Imagine-se",
-      "descripcion": "Se presentan aventuras con mucho aprendizaje y música increíble junto a Bita, Lila, Dan, Tito, Flora, Pipa, Pepe y más.",
-      "inicio": "2027-01-01T16:06:00",
-      "fin": "2027-01-01T16:21:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundobitaimaginese.jpg"
-    },
-    {
-      "titulo": "Mundo Bita Imagine-se • Pedir Desculpas",
-      "descripcion": "Pedir Desculpas | En el Mundo de Bita, Pepe molesta a Pipa con sus travesuras; en el Planeta Tierra, Lila y Tito se pelean por el muñeco Billy; en el Mundo de la Imaginación, Bita ayuda a Tito a reflexionar y a encontrar una solución a un problema.",
-      "inicio": "2027-01-01T16:21:00",
-      "fin": "2027-01-01T16:28:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundobitaimaginese.jpg"
-    },
-    {
-      "titulo": "Mundo Bita Imagine-se",
-      "descripcion": "Se presentan aventuras con mucho aprendizaje y música increíble junto a Bita, Lila, Dan, Tito, Flora, Pipa, Pepe y más.",
-      "inicio": "2027-01-01T16:28:00",
-      "fin": "2027-01-01T16:35:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundobitaimaginese.jpg"
-    },
-    {
-      "titulo": "Bugs y sus amigos a la obra • Pauleen's Pins",
-      "descripcion": "Pauleen's Pins | Pauleen Penguin contrata a los Looney Builders para que construyan un centro de boliche en Looneyburg.",
-      "inicio": "2027-01-01T16:35:00",
-      "fin": "2027-01-01T16:47:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
-    },
-    {
-      "titulo": "Bugs y sus amigos a la obra",
-      "descripcion": "La pandilla utiliza sus increíbles vehículos para enfrentarse a las construcciones más locas mientras aprenden lecciones valiosas. Ellos nunca se darán por vencidos.",
-      "inicio": "2027-01-01T16:47:00",
-      "fin": "2027-01-01T16:58:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
-    },
-    {
-      "titulo": "Batwheels",
-      "descripcion": "Bam, Redbird, Bibi, Batwing y Buff aprenden lecciones importantes sobre el trabajo en equipo y la amistad mientras ayudan a Batman, Robin y Batichica a defender Ciudad Gótica.",
-      "inicio": "2027-01-01T16:58:00",
-      "fin": "2027-01-01T17:21:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
-    },
-    {
-      "titulo": "Batwheels • Dynamic Du-Oh-No",
-      "descripcion": "Dynamic Du-Oh-No | Nevado y Bufona se alían para ejecutar un misterioso plan, pero Batinave y Buff se unen para enfrentarse al vil dúo.",
-      "inicio": "2027-01-01T17:21:00",
-      "fin": "2027-01-01T17:33:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
-    },
-    {
-      "titulo": "Batwheels • Razzle Dazzle Frazzle",
-      "descripcion": "Razzle Dazzle Frazzle | Moe crea una pintura nueva muy brillante para los vehículos, por lo que los Batwheels deciden organizar un concurso de talentos para ver quién consigue un nuevo y brillante cambio de imagen.",
-      "inicio": "2027-01-01T17:33:00",
-      "fin": "2027-01-01T17:44:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
-    },
-    {
-      "titulo": "Batwheels",
-      "descripcion": "Bam, Redbird, Bibi, Batwing y Buff aprenden lecciones importantes sobre el trabajo en equipo y la amistad mientras ayudan a Batman, Robin y Batichica a defender Ciudad Gótica.",
-      "inicio": "2027-01-01T17:44:00",
-      "fin": "2027-01-01T17:56:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
-    },
-    {
-      "titulo": "Grizzy y los Lemmings • Crab Crush",
-      "descripcion": "Crab Crush | Los Lemmings se encariñan con un cangrejo en peligro de extinción en la playa y deciden darle cobijo. Se lo llevan a casa a un descontento Grizzy, que quiere ver la tele en paz.",
-      "inicio": "2027-01-01T17:56:00",
-      "fin": "2027-01-01T18:03:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
-    },
-    {
-      "titulo": "Grizzy y los Lemmings",
-      "descripcion": "Una familia de lemmings llega al parque para alterar y fastidiar la tranquila existencia del oso Grizzy, quien vivía hasta entonces siendo el rey del lugar y ocupando la cabaña del guardabosques cuando este estaba fuera.",
-      "inicio": "2027-01-01T18:03:00",
-      "fin": "2027-01-01T18:32:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
-    },
-    {
-      "titulo": "Blippi • El día imaginativo de Blippi en Imaginology",
-      "descripcion": "El día imaginativo de Blippi en Imaginology | Blippi descubre las maravillas de la ciencia en Imaginology Kids con la ayuda de unos amigos.",
-      "inicio": "2027-01-01T18:32:00",
-      "fin": "2027-01-01T18:47:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/blippi.jpg"
-    },
-    {
-      "titulo": "Blippi",
-      "descripcion": "Blippi explora y aprende sobre los camiones de bomberos, los zoológicos, los camiones de basura, el espacio y tractores, mientras enseña a los niños sobre números, colores, formas, palabras y más.",
-      "inicio": "2027-01-01T18:47:00",
-      "fin": "2027-01-01T18:59:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/blippi.jpg"
-    },
-    {
-      "titulo": "Blippi Wonders • Sandcastle",
-      "descripcion": "Sandcastle | Blippi y TABBS van a la playa y conocen a Crabby el Cangrejo. Un experto local en castillos de arena, Crabby les enseña cómo construir un castillo que no pueda ser arrastrado por el agua.",
-      "inicio": "2027-01-01T18:59:00",
-      "fin": "2027-01-01T19:03:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/blippiwonders.jpg"
-    },
-    {
-      "titulo": "Oddbods",
-      "descripcion": "Las aventuras y travesuras de los Oddbods, unos pequeños personajes coloridos que se toman la vida con mucho humor.",
-      "inicio": "2027-01-01T19:03:00",
-      "fin": "2027-01-01T19:36:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0324_fallback.jpg"
-    },
-    {
-      "titulo": "Pocoyó",
-      "descripcion": "Pocoyó, un niño curioso vestido de azul, se une a Pato, Elly, Loula, Pajaroto y muchos otros para aprender cosas nuevas y divertirse.",
-      "inicio": "2027-01-01T19:36:00",
-      "fin": "2027-01-01T20:06:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pocoyo.jpg"
-    },
-    {
-      "titulo": "Hey Fuzzy Yellow • Raindrops Hero Rules",
-      "descripcion": "Raindrops Hero Rules | Fuzzy Yellow y sus amigos van a la playa, pero la lluvia cambia sus planes así que mejor organizan un luau en el interior.",
-      "inicio": "2027-01-01T20:06:00",
-      "fin": "2027-01-01T20:18:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyfuzzyyellow.jpg"
-    },
-    {
-      "titulo": "Hey Fuzzy Yellow • Sneezy Book Rescue",
-      "descripcion": "Sneezy Book Rescue | Fuzzy Yellow necesita rescatar a Bao Bao de un árbol, por lo que XYZ le proporciona un noble corcel para ayudarle, pero no es un corcel fácil de controlar.",
-      "inicio": "2027-01-01T20:18:00",
-      "fin": "2027-01-01T20:29:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyfuzzyyellow.jpg"
-    },
-    {
-      "titulo": "Mundo Bita Imagine-se",
-      "descripcion": "Se presentan aventuras con mucho aprendizaje y música increíble junto a Bita, Lila, Dan, Tito, Flora, Pipa, Pepe y más.",
-      "inicio": "2027-01-01T20:29:00",
-      "fin": "2027-01-01T20:43:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundobitaimaginese.jpg"
-    },
-    {
-      "titulo": "Creciendo con la Gallina Pintadita • Una nueva amistad",
-      "descripcion": "Una nueva amistad | La Gallina Pintadita y su familia van al parque, donde Pollito Amarillito hace una nueva amiga. Además, se aprende todo sobre la maravillosa letra 'M'.",
-      "inicio": "2027-01-01T20:43:00",
-      "fin": "2027-01-01T20:56:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/creciendoconlagallinapintadita.jpg"
-    },
-    {
       "titulo": "Hey, Duggee",
       "descripcion": "El perro Duggee es el líder de un club de niños que viven aventuras increíbles y descubren los secretos del mundo mientras colaboran como un auténtico equipo.",
-      "inicio": "2027-01-01T20:56:00",
-      "fin": "2027-01-01T21:17:00",
+      "inicio": "2027-01-02T11:00:00",
+      "fin": "2027-01-02T11:58:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyduggee.jpg"
-    },
-    {
-      "titulo": "Hey, Duggee • The Listening Badge",
-      "descripcion": "The Listening Badge | Las ardillas oyen un sonido extraño que no habían oído antes, así que piden ayuda a Duggee para identificarlo. Aprenden que los sonidos forman ondas sonoras, y así es como se escucha el ruido. Por turnos, practican la identificación de sonidos.",
-      "inicio": "2027-01-01T21:17:00",
-      "fin": "2027-01-01T21:25:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyduggee.jpg"
-    },
-    {
-      "titulo": "Hey, Duggee",
-      "descripcion": "El perro Duggee es el líder de un club de niños que viven aventuras increíbles y descubren los secretos del mundo mientras colaboran como un auténtico equipo.",
-      "inicio": "2027-01-01T21:25:00",
-      "fin": "2027-01-01T22:02:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyduggee.jpg"
-    },
-    {
-      "titulo": "Bugs y sus amigos a la obra • Pan con queso",
-      "descripcion": "Pan con queso | Las Hermanas Ratón contratan a los Constructores Looney para construir un puente sobre un vertido de macarrones con queso. Lola convierte el trabajo en un juego que hace que el equipo pierda de vista el objetivo mayor.",
-      "inicio": "2027-01-01T22:02:00",
-      "fin": "2027-01-01T22:13:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
-    },
-    {
-      "titulo": "Bugs y sus amigos a la obra",
-      "descripcion": "La pandilla utiliza sus increíbles vehículos para enfrentarse a las construcciones más locas mientras aprenden lecciones valiosas. Ellos nunca se darán por vencidos.",
-      "inicio": "2027-01-01T22:13:00",
-      "fin": "2027-01-01T22:24:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
     },
     {
       "titulo": "Bugs y sus amigos a la obra • ¡Almacenando!",
       "descripcion": "¡Almacenando! | Los Constructores Looney construyen a la ardilla Tibs un armario en su árbol, pero no caben todas las cosas de Tibs en este y él no quiere deshacerse de nada.",
-      "inicio": "2027-01-01T22:24:00",
-      "fin": "2027-01-01T22:36:00",
+      "inicio": "2027-01-02T11:58:00",
+      "fin": "2027-01-02T12:10:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
     },
     {
-      "titulo": "Bugs y sus amigos a la obra • Batalla en la playa",
-      "descripcion": "Batalla en la playa | Los Constructores Looney se presentan a un concurso de construcción de castillos de arena, pero Piolín ve la competencia y pierde la confianza en su idea.",
-      "inicio": "2027-01-01T22:36:00",
-      "fin": "2027-01-01T22:48:00",
+      "titulo": "Bugs Bunny Builders",
+      "descripcion": "La pandilla utiliza sus increíbles vehículos para enfrentarse a las construcciones más locas mientras aprenden lecciones valiosas. Ellos nunca se darán por vencidos.",
+      "inicio": "2027-01-02T12:10:00",
+      "fin": "2027-01-02T12:22:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsbunnybuilders.jpg"
+    },
+    {
+      "titulo": "Bugs y sus amigos a la obra",
+      "descripcion": "T2 E14 | Marvin el marciano quiere una cancha de baloncesto en el espacio exterior y contrata a los Looney Builders para construirla.",
+      "inicio": "2027-01-02T12:22:00",
+      "fin": "2027-01-02T12:33:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
     },
     {
-      "titulo": "Bugs y sus amigos a la obra • Dinomiedo",
-      "descripcion": "Dinomiedo | George P. Mandrake contrata a los Looney para que construyan un fósil de T. Rex. La labor de Piolín consiste en colocar los huesos con su grúa, pero su miedo al gran dinosaurio afecta a su capacidad para hacer el trabajo.",
-      "inicio": "2027-01-01T22:48:00",
-      "fin": "2027-01-01T22:59:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
-    },
-    {
-      "titulo": "Batwheels • The Holographic Heist",
-      "descripcion": "The Holographic Heist | Miss Kitka roba un diamante de valor incalculable, y Bam, Kitty y Ace la persiguen a través de la ciudad holográfica de la zona de entrenamiento.",
-      "inicio": "2027-01-01T22:59:00",
-      "fin": "2027-01-01T23:10:00",
+      "titulo": "Batwheels • It's My Bat Birthday Too, Yeah",
+      "descripcion": "It's My Bat Birthday Too, Yeah | Los Batwheels celebran sus cumpleaños juntos en el parque hasta que los juegos de fiesta que tanto les divierten empiezan a salir misteriosamente mal.",
+      "inicio": "2027-01-02T12:33:00",
+      "fin": "2027-01-02T12:46:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
     },
     {
       "titulo": "Batwheels",
       "descripcion": "Bam, Redbird, Bibi, Batwing y Buff aprenden lecciones importantes sobre el trabajo en equipo y la amistad mientras ayudan a Batman, Robin y Batichica a defender Ciudad Gótica.",
-      "inicio": "2027-01-01T23:10:00",
-      "fin": "2027-01-01T23:33:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
-    },
-    {
-      "titulo": "Batwheels • Como jet fuera del agua",
-      "descripcion": "Como jet fuera del agua | Batwing no puede salvar a Batman de la trampa del barco hundido del Pingüino.",
-      "inicio": "2027-01-01T23:33:00",
-      "fin": "2027-01-01T23:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
-    },
-    {
-      "titulo": "Batwheels • Air-Show, Don't Tell",
-      "descripcion": "Air-Show, Don't Tell | Batwing y Goldie deciden participar en secreto en el Gotham Air-Show, pero cuando Batman necesita su ayuda, deben elegir entre ganar el concurso y sus responsabilidades en la lucha contra el crimen.",
-      "inicio": "2027-01-01T23:45:00",
-      "fin": "2027-01-01T23:56:00",
+      "inicio": "2027-01-02T12:46:00",
+      "fin": "2027-01-02T12:57:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
     },
     {
       "titulo": "Grizzy y los Lemmings",
       "descripcion": "Una familia de lemmings llega al parque para alterar y fastidiar la tranquila existencia del oso Grizzy, quien vivía hasta entonces siendo el rey del lugar y ocupando la cabaña del guardabosques cuando este estaba fuera.",
-      "inicio": "2027-01-01T23:56:00",
-      "fin": "2027-01-02T00:03:00",
+      "inicio": "2027-01-02T12:57:00",
+      "fin": "2027-01-02T13:26:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
     },
     {
-      "titulo": "Grizzy y los Lemmings • Yeti Cabin",
-      "descripcion": "Yeti Cabin | Grizzly utiliza un extintor para echar a los Lemmings del salón y poder echarse una siesta, pero el artilugio sale volando accidentalmente por la ventana.",
-      "inicio": "2027-01-02T00:03:00",
-      "fin": "2027-01-02T00:10:00",
+      "titulo": "Grizzy y los Lemmings • Cabin In The Moon",
+      "descripcion": "Cabin In The Moon | Después de una pelea, los Lemmings aterrizan en un templo maya dedicado a la Luna. Allí juegan con una consola y desatan un fenómeno cósmico que trae y encoge la luna.",
+      "inicio": "2027-01-02T13:26:00",
+      "fin": "2027-01-02T13:33:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
     },
     {
-      "titulo": "Grizzy y los Lemmings • Evil Spirit",
-      "descripcion": "Evil Spirit | Grizzly descubre que su televisor ha sido reemplazado. Grizzly saca a los Lemmings de su escondite.",
-      "inicio": "2027-01-02T00:10:00",
-      "fin": "2027-01-02T00:18:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
+      "titulo": "Blippi Wonders • Bats",
+      "descripcion": "Bats | Blippi y Fetch vuelven en la oscuridad en compañía de Matt, el murciélago, quien les enseña cómo utiliza la ecolocalización para ver y oír en la oscuridad.",
+      "inicio": "2027-01-02T13:33:00",
+      "fin": "2027-01-02T13:37:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/blippiwonders.jpg"
     },
     {
-      "titulo": "Grizzy y los Lemmings",
-      "descripcion": "Una familia de lemmings llega al parque para alterar y fastidiar la tranquila existencia del oso Grizzy, quien vivía hasta entonces siendo el rey del lugar y ocupando la cabaña del guardabosques cuando este estaba fuera.",
-      "inicio": "2027-01-02T00:18:00",
-      "fin": "2027-01-02T00:25:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
+      "titulo": "Blippi Wonders • Chocolate Factory",
+      "descripcion": "Chocolate Factory | Blippi y sus amigos se dirigen a una fábrica de chocolate para descubrir cómo se fabrican las tabletas de chocolate, reciben una visita guiada de Bard El Chocolate, y Fetch ve de cerca el proceso de fabricación del chocolate.",
+      "inicio": "2027-01-02T13:37:00",
+      "fin": "2027-01-02T13:40:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/blippiwonders.jpg"
     },
     {
-      "titulo": "Grizzy y los Lemmings • Crab Basket",
-      "descripcion": "Crab Basket | Grizzly zarpa con su equipo de pesca, pero no tiene intención de pescar, es un plan para disfrutar de un frasco de deliciosa crema de chocolate en paz. Los Lemmings perciben el subterfugio y hunden su bote para obtener el premio.",
-      "inicio": "2027-01-02T00:25:00",
-      "fin": "2027-01-02T00:32:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
+      "titulo": "Blippi • Creation Station",
+      "descripcion": "Creation Station | Blippi visita el estudio de arte para aprender conocimientos con los que construir un cohete. Allí, ¡incluso se convierte en rey!",
+      "inicio": "2027-01-02T13:40:00",
+      "fin": "2027-01-02T14:09:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/blippi.jpg"
     },
     {
-      "titulo": "Creciendo con la Gallina Pintadita • Una nueva amistad",
-      "descripcion": "Una nueva amistad | La Gallina Pintadita y su familia van al parque, donde Pollito Amarillito hace una nueva amiga. Además, se aprende todo sobre la maravillosa letra 'M'.",
-      "inicio": "2027-01-02T00:32:00",
-      "fin": "2027-01-02T00:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/creciendoconlagallinapintadita.jpg"
+      "titulo": "Blippi Wonders • Sneeze",
+      "descripcion": "Sneeze | Blippi mueve la nariz para averiguar por qué la gente estornuda. Un poco de polen le enseña cómo funcionan los estornudos.",
+      "inicio": "2027-01-02T14:09:00",
+      "fin": "2027-01-02T14:12:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/blippiwonders.jpg"
+    },
+    {
+      "titulo": "Blippi • conduce camiones en Monster Jam",
+      "descripcion": "conduce camiones en Monster Jam | El piloto profesional Bari Musawwir le muestra a Blippi su camión Monster Jam y da una vuelta en el Blippi Mobile.",
+      "inicio": "2027-01-02T14:12:00",
+      "fin": "2027-01-02T14:27:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/blippi.jpg"
+    },
+    {
+      "titulo": "Blippi Wonders",
+      "descripcion": "Blippi responde preguntas relacionadas con los niños, y fomenta la risa, la diversión y la aventura.",
+      "inicio": "2027-01-02T14:27:00",
+      "fin": "2027-01-02T14:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/blippiwonders.jpg"
+    },
+    {
+      "titulo": "Blippi Wonders • Rainbow Colors",
+      "descripcion": "Rainbow Colors | Blippi y su compinche TABBS descubren la ciencia detrás de los arcoíris.",
+      "inicio": "2027-01-02T14:30:00",
+      "fin": "2027-01-02T14:33:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/blippiwonders.jpg"
     },
     {
       "titulo": "Mundo Bita Imagine-se",
       "descripcion": "Se presentan aventuras con mucho aprendizaje y música increíble junto a Bita, Lila, Dan, Tito, Flora, Pipa, Pepe y más.",
-      "inicio": "2027-01-02T00:45:00",
-      "fin": "2027-01-02T00:59:00",
+      "inicio": "2027-01-02T14:33:00",
+      "fin": "2027-01-02T14:55:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundobitaimaginese.jpg"
     },
     {
-      "titulo": "Hey Fuzzy Yellow • Jungle Feet Deliver",
-      "descripcion": "Jungle Feet Deliver | Fuzzy Yellow y Patoto le entregan un par de calcetines tejidos nuevos a Bennu, quien se encuentra en medio de una rápida aventura en la jungla.",
-      "inicio": "2027-01-02T00:59:00",
-      "fin": "2027-01-02T01:10:00",
+      "titulo": "Mundo Bita Imagine-se • Olhar o Passado, Entender o Presente",
+      "descripcion": "Olhar o Passado, Entender o Presente | Pepe y Pipa aprenden de la Abuela Parcela sobre una parcela ancestral. En el Planeta Tierra, el abuelo Afonso habla a los niños sobre la importancia de la influencia de los antepasados. Los niños visitan el árbol genealógico de Tina y Dan.",
+      "inicio": "2027-01-02T14:55:00",
+      "fin": "2027-01-02T15:02:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundobitaimaginese.jpg"
+    },
+    {
+      "titulo": "Creciendo con la Gallina Pintadita • The Great Treasure",
+      "descripcion": "The Great Treasure | La familia encuentra un mapa y va en busca del tesoro. También preparan un pastel de cumpleaños superespecial, hacen un cuadro mágico y buscan escarabajos en el jardín.",
+      "inicio": "2027-01-02T15:02:00",
+      "fin": "2027-01-02T15:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/creciendoconlagallinapintadita.jpg"
+    },
+    {
+      "titulo": "Mundo Bita Imagine-se • Pedir Desculpas",
+      "descripcion": "Pedir Desculpas | En el Mundo de Bita, Pepe molesta a Pipa con sus travesuras; en el Planeta Tierra, Lila y Tito se pelean por el muñeco Billy; en el Mundo de la Imaginación, Bita ayuda a Tito a reflexionar y a encontrar una solución a un problema.",
+      "inicio": "2027-01-02T15:15:00",
+      "fin": "2027-01-02T15:22:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundobitaimaginese.jpg"
+    },
+    {
+      "titulo": "Mundo Bita Imagine-se",
+      "descripcion": "Se presentan aventuras con mucho aprendizaje y música increíble junto a Bita, Lila, Dan, Tito, Flora, Pipa, Pepe y más.",
+      "inicio": "2027-01-02T15:22:00",
+      "fin": "2027-01-02T15:29:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundobitaimaginese.jpg"
+    },
+    {
+      "titulo": "Pocoyó",
+      "descripcion": "Pocoyó, un niño curioso vestido de azul, se une a Pato, Elly, Loula, Pajaroto y muchos otros para aprender cosas nuevas y divertirse.",
+      "inicio": "2027-01-02T15:29:00",
+      "fin": "2027-01-02T16:34:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pocoyo.jpg"
+    },
+    {
+      "titulo": "Hey Fuzzy Yellow",
+      "descripcion": "Se muestra que cada niño tiene el derecho a aprender a expresarse de una manera que le resulte natural.",
+      "inicio": "2027-01-02T16:34:00",
+      "fin": "2027-01-02T16:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyfuzzyyellow.jpg"
+    },
+    {
+      "titulo": "Hey Fuzzy Yellow • World Elevator Hike",
+      "descripcion": "World Elevator Hike | Potato y Moon hacen senderismo en las montañas, mientras que Fuzzy Yellow, Bennu y Marzipan notan un pequeño planeta flotando sobre la casa de Marzipan y toman un viaje a este nuevo mundo para explorarlo.",
+      "inicio": "2027-01-02T16:45:00",
+      "fin": "2027-01-02T16:56:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyfuzzyyellow.jpg"
     },
     {
       "titulo": "Hey Fuzzy Yellow",
       "descripcion": "Se muestra que cada niño tiene el derecho a aprender a expresarse de una manera que le resulte natural.",
-      "inicio": "2027-01-02T01:10:00",
-      "fin": "2027-01-02T01:22:00",
+      "inicio": "2027-01-02T16:56:00",
+      "fin": "2027-01-02T17:08:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyfuzzyyellow.jpg"
     },
     {
-      "titulo": "Hey Fuzzy Yellow • Beach Vacuum Wheel",
-      "descripcion": "Beach Vacuum Wheel | Mientras Fuzzy Yellow y sus amigos juegan en la playa, el molesto Caviar ensucia por todas partes. Moon inventa una solución para limpiar el desorden.",
-      "inicio": "2027-01-02T01:22:00",
-      "fin": "2027-01-02T01:33:00",
+      "titulo": "Hey Fuzzy Yellow • Startle Brush Color",
+      "descripcion": "Startle Brush Color | Fuzzy Yellow asusta a Bao Bao, haciéndolo blanco. Bao Bao se ofrece como lienzo para que sus amigos pinten.",
+      "inicio": "2027-01-02T17:08:00",
+      "fin": "2027-01-02T17:19:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyfuzzyyellow.jpg"
     },
     {
-      "titulo": "Pocoyó",
-      "descripcion": "Pocoyó, un niño curioso vestido de azul, se une a Pato, Elly, Loula, Pajaroto y muchos otros para aprender cosas nuevas y divertirse.",
-      "inicio": "2027-01-02T01:33:00",
-      "fin": "2027-01-02T01:48:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pocoyo.jpg"
-    },
-    {
-      "titulo": "Pocoyó • Pequeñeces",
-      "descripcion": "Pequeñeces | Unas migajas provocan una pelea entre Sonequita y Valentina. Pocoyó y sus amigos intentan ayudar, pero el problema no es tan pequeño como pensaban.",
-      "inicio": "2027-01-02T01:48:00",
-      "fin": "2027-01-02T01:55:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pocoyo.jpg"
-    },
-    {
-      "titulo": "Pocoyó • ¡Achís!",
-      "descripcion": "¡Achís! | El narrador contrae una enfermedad llamada 'narradoritis' y Pocoyó y sus amigos intentan encontrar una cura.",
-      "inicio": "2027-01-02T01:55:00",
-      "fin": "2027-01-02T02:03:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pocoyo.jpg"
-    },
-    {
-      "titulo": "Pocoyó",
-      "descripcion": "Pocoyó, un niño curioso vestido de azul, se une a Pato, Elly, Loula, Pajaroto y muchos otros para aprender cosas nuevas y divertirse.",
-      "inicio": "2027-01-02T02:03:00",
-      "fin": "2027-01-02T02:32:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pocoyo.jpg"
-    },
-    {
-      "titulo": "Cuquin",
-      "descripcion": "Cuquín, Cyan y Clementina son tres niños traviesos y llenos de imaginación. Siempre en busca de nuevas aventuras, encontrarán tesoros piratas, volarán a la luna y mucho más.",
-      "inicio": "2027-01-02T02:32:00",
-      "fin": "2027-01-02T02:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cuquin.jpg"
-    },
-    {
-      "titulo": "Cuquin • Máscara",
-      "descripcion": "Máscara | Clementina no sabe cómo adornar su máscara de Halloween, por lo que sus amigos la ayudan a probar diferentes combinaciones. Nada le convence hasta que las ve todas juntas, ¡y encuentra la respuesta perfecta!",
-      "inicio": "2027-01-02T02:45:00",
-      "fin": "2027-01-02T02:52:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cuquin.jpg"
-    },
-    {
-      "titulo": "Cuquin • Demolición",
-      "descripcion": "Demolición | Cuquín quiere derribar la fila de fichas de dominó, pero sus amigos aún no han terminado de montarlas. Se imagina que controla una auténtica bola de demolición, pero primero debe rescatar a una princesa antes de derribar la torre.",
-      "inicio": "2027-01-02T02:52:00",
-      "fin": "2027-01-02T02:58:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cuquin.jpg"
-    },
-    {
-      "titulo": "Cuquin",
-      "descripcion": "T2 E14 | Clementina pierde su tetera y no quiere ordenar para encontrarla. Se imagina estar en el Mundo Desordenado donde crea más desorden, hasta que descubre que ordenar es divertido y eso la ayuda a encontrar la tetera.",
-      "inicio": "2027-01-02T02:58:00",
-      "fin": "2027-01-02T03:04:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cuquin.jpg"
-    },
-    {
-      "titulo": "Numberblocks",
-      "descripcion": "Las aventuras de diez amigos en Numberland que siempre pueden contar entre ellos. Cada amigo tiene una habilidad diferente que les ayuda en sus aventuras.",
-      "inicio": "2027-01-02T03:04:00",
-      "fin": "2027-01-02T03:35:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/numberblocks.jpg"
+      "titulo": "Hey Fuzzy Yellow",
+      "descripcion": "Se muestra que cada niño tiene el derecho a aprender a expresarse de una manera que le resulte natural.",
+      "inicio": "2027-01-02T17:19:00",
+      "fin": "2027-01-02T17:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyfuzzyyellow.jpg"
     },
     {
       "titulo": "Booba",
       "descripcion": "El mundo es un misterio para el pequeño Booba, pero se acerca a las curiosidades que lo rodean con asombro y se sumerge en aventuras.",
-      "inicio": "2027-01-02T03:35:00",
-      "fin": "2027-01-02T03:50:00",
+      "inicio": "2027-01-02T17:30:00",
+      "fin": "2027-01-02T17:59:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/booba.jpg"
     },
     {
-      "titulo": "Booba • Round Worlds",
-      "descripcion": "Round Worlds | Booba y Twinkle se encuentran dentro de unas bolas de nieve mágicas, pero sus aventuras se descontrolan cuando Noodle y Spike ponen su mundo patas arriba.",
-      "inicio": "2027-01-02T03:50:00",
-      "fin": "2027-01-02T03:57:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/booba.jpg"
+      "titulo": "Bugs y sus amigos a la obra",
+      "descripcion": "La pandilla utiliza sus increíbles vehículos para enfrentarse a las construcciones más locas mientras aprenden lecciones valiosas. Ellos nunca se darán por vencidos.",
+      "inicio": "2027-01-02T17:59:00",
+      "fin": "2027-01-02T18:21:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
     },
     {
-      "titulo": "Booba • Virtual Reality",
-      "descripcion": "Virtual Reality | Future Booba se pone unas gafas de realidad virtual y viaja por los mundos, como si estuviera en un divertido videojuego.",
-      "inicio": "2027-01-02T03:57:00",
-      "fin": "2027-01-02T04:04:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/booba.jpg"
+      "titulo": "Bugs y sus amigos a la obra • The Snuffles",
+      "descripcion": "The Snuffles | Los Looney Builders son contratados para construir un cine al aire libre en el parque. Lola está enferma, pero no quiere admitirlo y perderse toda la diversión.",
+      "inicio": "2027-01-02T18:21:00",
+      "fin": "2027-01-02T18:34:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
     },
     {
-      "titulo": "Mundo Bita Imagine-se • Olhar o Passado, Entender o Presente",
-      "descripcion": "Olhar o Passado, Entender o Presente | Pepe y Pipa aprenden de la Abuela Parcela sobre una parcela ancestral. En el Planeta Tierra, el abuelo Afonso habla a los niños sobre la importancia de la influencia de los antepasados. Los niños visitan el árbol genealógico de Tina y Dan.",
-      "inicio": "2027-01-02T04:04:00",
-      "fin": "2027-01-02T04:11:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundobitaimaginese.jpg"
-    },
-    {
-      "titulo": "Mundo Bita Imagine-se",
-      "descripcion": "Se presentan aventuras con mucho aprendizaje y música increíble junto a Bita, Lila, Dan, Tito, Flora, Pipa, Pepe y más.",
-      "inicio": "2027-01-02T04:11:00",
-      "fin": "2027-01-02T04:26:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundobitaimaginese.jpg"
-    },
-    {
-      "titulo": "Mundo Bita Imagine-se • Pedir Desculpas",
-      "descripcion": "Pedir Desculpas | En el Mundo de Bita, Pepe molesta a Pipa con sus travesuras; en el Planeta Tierra, Lila y Tito se pelean por el muñeco Billy; en el Mundo de la Imaginación, Bita ayuda a Tito a reflexionar y a encontrar una solución a un problema.",
-      "inicio": "2027-01-02T04:26:00",
-      "fin": "2027-01-02T04:33:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundobitaimaginese.jpg"
-    },
-    {
-      "titulo": "Bugs y sus amigos a la obra • Pauleen's Pins",
-      "descripcion": "Pauleen's Pins | Pauleen Penguin contrata a los Looney Builders para que construyan un centro de boliche en Looneyburg.",
-      "inicio": "2027-01-02T04:33:00",
-      "fin": "2027-01-02T04:45:00",
+      "titulo": "Bugs y sus amigos a la obra • Mini Golf",
+      "descripcion": "Mini Golf | Los Looney Builders vuelven a diseñar el hoyo final del campo de minigolf de Ciudad ACME, y Porky está decidido a hacerlo bien para los niños.",
+      "inicio": "2027-01-02T18:34:00",
+      "fin": "2027-01-02T18:45:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
     },
     {
       "titulo": "Bugs y sus amigos a la obra",
       "descripcion": "La pandilla utiliza sus increíbles vehículos para enfrentarse a las construcciones más locas mientras aprenden lecciones valiosas. Ellos nunca se darán por vencidos.",
-      "inicio": "2027-01-02T04:45:00",
-      "fin": "2027-01-02T04:57:00",
+      "inicio": "2027-01-02T18:45:00",
+      "fin": "2027-01-02T18:57:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
     },
     {
       "titulo": "Batwheels",
       "descripcion": "Bam, Redbird, Bibi, Batwing y Buff aprenden lecciones importantes sobre el trabajo en equipo y la amistad mientras ayudan a Batman, Robin y Batichica a defender Ciudad Gótica.",
-      "inicio": "2027-01-02T04:57:00",
-      "fin": "2027-01-02T05:31:00",
+      "inicio": "2027-01-02T18:57:00",
+      "fin": "2027-01-02T19:08:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
     },
     {
-      "titulo": "Batwheels • Dynamic Du-Oh-No",
-      "descripcion": "Dynamic Du-Oh-No | Nevado y Bufona se alían para ejecutar un misterioso plan, pero Batinave y Buff se unen para enfrentarse al vil dúo.",
-      "inicio": "2027-01-02T05:31:00",
-      "fin": "2027-01-02T05:42:00",
+      "titulo": "Batwheels • The Wizard of Bats",
+      "descripcion": "The Wizard of Bats | Bibi entra al mundo del Mago de Oz, donde se encuentra con amigos y emprende un viaje para ver al mago.",
+      "inicio": "2027-01-02T19:08:00",
+      "fin": "2027-01-02T19:31:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
     },
     {
-      "titulo": "Batwheels • Razzle Dazzle Frazzle",
-      "descripcion": "Razzle Dazzle Frazzle | Moe crea una pintura nueva muy brillante para los vehículos, por lo que los Batwheels deciden organizar un concurso de talentos para ver quién consigue un nuevo y brillante cambio de imagen.",
-      "inicio": "2027-01-02T05:42:00",
-      "fin": "2027-01-02T05:54:00",
+      "titulo": "Batwheels • Cambio de bati-cuerpo",
+      "descripcion": "Cambio de bati-cuerpo | Después de que Batwheels intercambien placas base y cambien de cuerpo, deben aprender cómo detener a la Legión de Zoom.",
+      "inicio": "2027-01-02T19:31:00",
+      "fin": "2027-01-02T19:42:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
     },
     {
       "titulo": "Batwheels",
       "descripcion": "Bam, Redbird, Bibi, Batwing y Buff aprenden lecciones importantes sobre el trabajo en equipo y la amistad mientras ayudan a Batman, Robin y Batichica a defender Ciudad Gótica.",
-      "inicio": "2027-01-02T05:54:00",
-      "fin": "2027-01-02T06:06:00",
+      "inicio": "2027-01-02T19:42:00",
+      "fin": "2027-01-02T20:05:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
     },
     {
-      "titulo": "Grizzy y los Lemmings • Crab Crush",
-      "descripcion": "Crab Crush | Los Lemmings se encariñan con un cangrejo en peligro de extinción en la playa y deciden darle cobijo. Se lo llevan a casa a un descontento Grizzy, que quiere ver la tele en paz.",
-      "inicio": "2027-01-02T06:06:00",
-      "fin": "2027-01-02T06:13:00",
+      "titulo": "Grizzy y los Lemmings",
+      "descripcion": "Una familia de lemmings llega al parque para alterar y fastidiar la tranquila existencia del oso Grizzy, quien vivía hasta entonces siendo el rey del lugar y ocupando la cabaña del guardabosques cuando este estaba fuera.",
+      "inicio": "2027-01-02T20:05:00",
+      "fin": "2027-01-02T20:12:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
+    },
+    {
+      "titulo": "Grizzy y los Lemmings • Digital Taming",
+      "descripcion": "Digital Taming | Los Lemmings pasean por la cabaña de madera en busca de animales virtuales para capturar con su juego de tableta. Grizzy expulsa a los Lemmings.",
+      "inicio": "2027-01-02T20:12:00",
+      "fin": "2027-01-02T20:19:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
     },
     {
       "titulo": "Grizzy y los Lemmings",
       "descripcion": "Una familia de lemmings llega al parque para alterar y fastidiar la tranquila existencia del oso Grizzy, quien vivía hasta entonces siendo el rey del lugar y ocupando la cabaña del guardabosques cuando este estaba fuera.",
-      "inicio": "2027-01-02T06:13:00",
-      "fin": "2027-01-02T06:28:00",
+      "inicio": "2027-01-02T20:19:00",
+      "fin": "2027-01-02T20:34:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
     },
     {
-      "titulo": "Blippi • El día imaginativo de Blippi en Imaginology",
-      "descripcion": "El día imaginativo de Blippi en Imaginology | Blippi descubre las maravillas de la ciencia en Imaginology Kids con la ayuda de unos amigos.",
-      "inicio": "2027-01-02T06:28:00",
-      "fin": "2027-01-02T06:43:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/blippi.jpg"
+      "titulo": "Grizzy y los Lemmings • Diabolical Labyrinth",
+      "descripcion": "Diabolical Labyrinth | Después de perder su tarro de Yummy en un Templo laberíntico, Grizzy y los Lemmings se pelean, pero acaban perdiéndose. Grizzy decide encontrar algo para hacer agujeros en las paredes y hacer trampa.",
+      "inicio": "2027-01-02T20:34:00",
+      "fin": "2027-01-02T20:41:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
     },
     {
-      "titulo": "Blippi",
-      "descripcion": "Blippi explora y aprende sobre los camiones de bomberos, los zoológicos, los camiones de basura, el espacio y tractores, mientras enseña a los niños sobre números, colores, formas, palabras y más.",
-      "inicio": "2027-01-02T06:43:00",
-      "fin": "2027-01-02T06:55:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/blippi.jpg"
+      "titulo": "Grizzy y los Lemmings",
+      "descripcion": "Una familia de lemmings llega al parque para alterar y fastidiar la tranquila existencia del oso Grizzy, quien vivía hasta entonces siendo el rey del lugar y ocupando la cabaña del guardabosques cuando este estaba fuera.",
+      "inicio": "2027-01-02T20:41:00",
+      "fin": "2027-01-02T20:48:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
     },
     {
-      "titulo": "Blippi Wonders • Sandcastle",
-      "descripcion": "Sandcastle | Blippi y TABBS van a la playa y conocen a Crabby el Cangrejo. Un experto local en castillos de arena, Crabby les enseña cómo construir un castillo que no pueda ser arrastrado por el agua.",
-      "inicio": "2027-01-02T06:55:00",
-      "fin": "2027-01-02T06:59:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/blippiwonders.jpg"
+      "titulo": "Grizzy y los Lemmings • Ready, Set, Bam!",
+      "descripcion": "Ready, Set, Bam! | Los Lemmings inventan un juego de raquetas donde el premio aumenta cuando la pelota no toca el suelo.",
+      "inicio": "2027-01-02T20:48:00",
+      "fin": "2027-01-02T20:55:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
     },
     {
-      "titulo": "Oddbods",
-      "descripcion": "Las aventuras y travesuras de los Oddbods, unos pequeños personajes coloridos que se toman la vida con mucho humor.",
-      "inicio": "2027-01-02T06:59:00",
-      "fin": "2027-01-02T07:24:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0324_fallback.jpg"
-    },
-    {
-      "titulo": "Pocoyó",
-      "descripcion": "Pocoyó, un niño curioso vestido de azul, se une a Pato, Elly, Loula, Pajaroto y muchos otros para aprender cosas nuevas y divertirse.",
-      "inicio": "2027-01-02T07:24:00",
-      "fin": "2027-01-02T07:38:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pocoyo.jpg"
-    },
-    {
-      "titulo": "Pocoyó • Amigas hormigas",
-      "descripcion": "Amigas hormigas | Pocoyó ayuda a una hormiga a cruzar un río y todo el hormiguero se lo agradece. A partir de entonces, las hormigas quieren llevarle café a la cama, lavarle los dientes o ver la televisión con él.",
-      "inicio": "2027-01-02T07:38:00",
-      "fin": "2027-01-02T07:46:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pocoyo.jpg"
-    },
-    {
-      "titulo": "Pocoyó",
-      "descripcion": "Pocoyó, un niño curioso vestido de azul, se une a Pato, Elly, Loula, Pajaroto y muchos otros para aprender cosas nuevas y divertirse.",
-      "inicio": "2027-01-02T07:46:00",
-      "fin": "2027-01-02T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pocoyo.jpg"
-    },
-    {
-      "titulo": "Hey Fuzzy Yellow • Carpet Honey Swamp",
-      "descripcion": "Carpet Honey Swamp | La mañana de Fuzzy Yellow se ve interrumpida por un enjambre de moscas y Moon pasea sobre su innovadora Alfombra Voladora FLY, impulsada por moscas entrenadas. Mientras Fuzzy Yellow da una vuelta en la alfombra mágica, ocurre un contratiempo.",
-      "inicio": "2027-01-02T08:00:00",
-      "fin": "2027-01-02T08:13:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyfuzzyyellow.jpg"
-    },
-    {
-      "titulo": "Hey Fuzzy Yellow • Sneezy Book Rescue",
-      "descripcion": "Sneezy Book Rescue | Fuzzy Yellow necesita rescatar a Bao Bao de un árbol, por lo que XYZ le proporciona un noble corcel para ayudarle, pero no es un corcel fácil de controlar.",
-      "inicio": "2027-01-02T08:13:00",
-      "fin": "2027-01-02T08:24:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyfuzzyyellow.jpg"
-    },
-    {
-      "titulo": "Mundo Bita Imagine-se",
-      "descripcion": "Se presentan aventuras con mucho aprendizaje y música increíble junto a Bita, Lila, Dan, Tito, Flora, Pipa, Pepe y más.",
-      "inicio": "2027-01-02T08:24:00",
-      "fin": "2027-01-02T08:46:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundobitaimaginese.jpg"
-    },
-    {
-      "titulo": "Creciendo con la Gallina Pintadita • Una nueva amistad",
-      "descripcion": "Una nueva amistad | La Gallina Pintadita y su familia van al parque, donde Pollito Amarillito hace una nueva amiga. Además, se aprende todo sobre la maravillosa letra 'M'.",
-      "inicio": "2027-01-02T08:46:00",
-      "fin": "2027-01-02T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/creciendoconlagallinapintadita.jpg"
-    },
-    {
-      "titulo": "Minibods • Bubbles' Bouncy Blob",
-      "descripcion": "Bubbles' Bouncy Blob | Bubbles inventa una burbuja saltarina que causa caos en el Bodpod.",
-      "inicio": "2027-01-02T09:00:00",
-      "fin": "2027-01-02T09:07:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0324_fallback.jpg"
+      "titulo": "Grizzy y los Lemmings • Lost Object",
+      "descripcion": "Lost Object | Los Lemmings usan todas las latas que pueden conseguir para construir un tobogán de playa, lo cual molesta a Grizzly.",
+      "inicio": "2027-01-02T20:55:00",
+      "fin": "2027-01-02T21:02:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
     },
     {
       "titulo": "Minibods • Pedal Power",
       "descripcion": "Pedal Power | Newt va en bicicleta a buscar un Flutterbug con Pogo y Bubbles, pero sus estabilizadores se caen.",
-      "inicio": "2027-01-02T09:07:00",
-      "fin": "2027-01-02T09:16:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0324_fallback.jpg"
-    },
-    {
-      "titulo": "Minibods • Too Shy for Showtime",
-      "descripcion": "Too Shy for Showtime | Bubbles y Lulu presentan un espectáculo. ¿Podrá Bubbles superar su pánico escénico y actuar para sus amigos?",
-      "inicio": "2027-01-02T09:16:00",
-      "fin": "2027-01-02T09:24:00",
+      "inicio": "2027-01-02T21:02:00",
+      "fin": "2027-01-02T21:10:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0324_fallback.jpg"
     },
     {
       "titulo": "Minibods",
       "descripcion": "Seis pequeños amigos peludos quedan atrapados en un caos hilarante, convirtiendo situaciones cotidianas en eventos inesperados y divertidos, superando obstáculos de forma poco convencional y entendiendo el mundo que los rodea.",
-      "inicio": "2027-01-02T09:24:00",
-      "fin": "2027-01-02T09:30:00",
+      "inicio": "2027-01-02T21:10:00",
+      "fin": "2027-01-02T21:18:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0324_fallback.jpg"
     },
     {
-      "titulo": "Numberblocks • Five's Super Sorter",
-      "descripcion": "Five's Super Sorter | Los Numberblocks Cinco y Dos están en su ludoteca, pero todos sus juguetes favoritos están desordenados. ¿Podrá su nuevo amigo Sorty, el superclasificador, ayudarlos a resolver su problema?",
-      "inicio": "2027-01-02T09:30:00",
-      "fin": "2027-01-02T09:35:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/numberblocks.jpg"
+      "titulo": "Minibods • Shoo Fly, Don't Bother Pogo!",
+      "descripcion": "Shoo Fly, Don't Bother Pogo! | Pogo no puede dormir a la hora de acostarse porque solo quiere jugar, así que vuela por el cielo nocturno.",
+      "inicio": "2027-01-02T21:18:00",
+      "fin": "2027-01-02T21:26:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0324_fallback.jpg"
     },
     {
       "titulo": "Numberblocks",
       "descripcion": "Las aventuras de diez amigos en Numberland que siempre pueden contar entre ellos. Cada amigo tiene una habilidad diferente que les ayuda en sus aventuras.",
-      "inicio": "2027-01-02T09:35:00",
-      "fin": "2027-01-02T09:45:00",
+      "inicio": "2027-01-02T21:26:00",
+      "fin": "2027-01-02T22:28:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/numberblocks.jpg"
     },
     {
-      "titulo": "Numberblocks • The Best House Band in Numberland",
-      "descripcion": "The Best House Band in Numberland | Seis, Siete, Ocho, Nueve y Diez cantan sobre las partes y el todo, y los números que contienen en su interior.",
-      "inicio": "2027-01-02T09:45:00",
-      "fin": "2027-01-02T09:50:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/numberblocks.jpg"
-    },
-    {
-      "titulo": "Numberblocks • The Third Button",
-      "descripcion": "The Third Button | El Numberblock Tres perdió uno de sus botones, así que el Numberblock Uno se convierte en detective para ayudarle a Tres a encontrarlo y a ver la hora.",
-      "inicio": "2027-01-02T09:50:00",
-      "fin": "2027-01-02T09:55:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/numberblocks.jpg"
-    },
-    {
-      "titulo": "Numberblocks",
-      "descripcion": "Las aventuras de diez amigos en Numberland que siempre pueden contar entre ellos. Cada amigo tiene una habilidad diferente que les ayuda en sus aventuras.",
-      "inicio": "2027-01-02T09:55:00",
-      "fin": "2027-01-02T10:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/numberblocks.jpg"
-    },
-    {
-      "titulo": "Numberblocks • The Forest of Tens",
-      "descripcion": "The Forest of Tens | ¡Treinta y seis y Cuarenta y cinco están explorando el Bosque de los Dieces en una aventura!",
-      "inicio": "2027-01-02T10:00:00",
-      "fin": "2027-01-02T10:05:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/numberblocks.jpg"
-    },
-    {
-      "titulo": "Numberblocks",
-      "descripcion": "Las aventuras de diez amigos en Numberland que siempre pueden contar entre ellos. Cada amigo tiene una habilidad diferente que les ayuda en sus aventuras.",
-      "inicio": "2027-01-02T10:05:00",
-      "fin": "2027-01-02T10:20:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/numberblocks.jpg"
-    },
-    {
-      "titulo": "Numberblocks • Back in the Box!",
-      "descripcion": "Back in the Box! | Resulta complicado contar muchas cosas a la vez, pero una puerta de cinco barras tiene la respuesta.",
-      "inicio": "2027-01-02T10:20:00",
-      "fin": "2027-01-02T10:25:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/numberblocks.jpg"
-    },
-    {
-      "titulo": "Numberblocks • Double Doors, Double Locked",
-      "descripcion": "Double Doors, Double Locked | Los Numberblocks del uno al cinco aceptan el reto de Quince de abrir todas las puertas, pero necesitan la ayuda del Escuadrón Superespecial Secreto de los Pasos.",
-      "inicio": "2027-01-02T10:25:00",
-      "fin": "2027-01-02T10:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/numberblocks.jpg"
-    },
-    {
-      "titulo": "Cuquin • Arte en el parque",
-      "descripcion": "Arte en el parque | Clementina tiene hambre y quiere una manzana roja brillante, pero no es la hora de la merienda. Se imagina la manzana en el podio de una galería de arte. Pero cuando ella y sus amigos intentan tomarla, el guardia de seguridad Robi se lo impide.",
-      "inicio": "2027-01-02T10:30:00",
-      "fin": "2027-01-02T10:36:00",
+      "titulo": "Cuquin",
+      "descripcion": "Cuquín, Cyan y Clementina son tres niños traviesos y llenos de imaginación. Siempre en busca de nuevas aventuras, encontrarán tesoros piratas, volarán a la luna y mucho más.",
+      "inicio": "2027-01-02T22:28:00",
+      "fin": "2027-01-02T22:34:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cuquin.jpg"
     },
     {
       "titulo": "Cuquin • Máscara",
       "descripcion": "Máscara | Clementina no sabe cómo adornar su máscara de Halloween, por lo que sus amigos la ayudan a probar diferentes combinaciones. Nada le convence hasta que las ve todas juntas, ¡y encuentra la respuesta perfecta!",
-      "inicio": "2027-01-02T10:36:00",
-      "fin": "2027-01-02T10:42:00",
+      "inicio": "2027-01-02T22:34:00",
+      "fin": "2027-01-02T22:40:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cuquin.jpg"
     },
     {
       "titulo": "Cuquin • Tesoro",
       "descripcion": "Tesoro | Cuquín quiere cavar, pero está lloviendo. Entonces se imagina en una isla desierta en busca de una pala de oro. Los piratas Trex y Robi también quieren el tesoro. Todos van tras el mapa, en una carrera por el premio.",
-      "inicio": "2027-01-02T10:42:00",
-      "fin": "2027-01-02T10:49:00",
+      "inicio": "2027-01-02T22:40:00",
+      "fin": "2027-01-02T22:48:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cuquin.jpg"
     },
     {
       "titulo": "Cuquin",
       "descripcion": "T2 E1 | Cuquín quiere una espada, ¡pero no sale de la caja! Se imagina compitiendo con el príncipe Robi por una espada gigante en la piedra, pero ninguno la consigue. Hasta que Cuquín se da cuenta de que la bondad es más poderosa que la fuerza.",
-      "inicio": "2027-01-02T10:49:00",
-      "fin": "2027-01-02T11:00:00",
+      "inicio": "2027-01-02T22:48:00",
+      "fin": "2027-01-02T23:01:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cuquin.jpg"
     },
     {
       "titulo": "Hey, Duggee",
       "descripcion": "El perro Duggee es el líder de un club de niños que viven aventuras increíbles y descubren los secretos del mundo mientras colaboran como un auténtico equipo.",
-      "inicio": "2027-01-02T11:00:00",
-      "fin": "2027-01-02T11:03:00",
+      "inicio": "2027-01-02T23:01:00",
+      "fin": "2027-01-03T00:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyduggee.jpg"
     },
     {
-      "titulo": "Cuquin",
-      "descripcion": "Cuquín, Cyan y Clementina son tres niños traviesos y llenos de imaginación. Siempre en busca de nuevas aventuras, encontrarán tesoros piratas, volarán a la luna y mucho más.",
-      "inicio": "2027-01-02T11:03:00",
-      "fin": "2027-01-02T11:07:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cuquin.jpg"
+      "titulo": "Bugs y sus amigos a la obra • ¡Almacenando!",
+      "descripcion": "¡Almacenando! | Los Constructores Looney construyen a la ardilla Tibs un armario en su árbol, pero no caben todas las cosas de Tibs en este y él no quiere deshacerse de nada.",
+      "inicio": "2027-01-03T00:00:00",
+      "fin": "2027-01-03T00:11:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
     },
     {
-      "titulo": "Hey, Duggee",
-      "descripcion": "El perro Duggee es el líder de un club de niños que viven aventuras increíbles y descubren los secretos del mundo mientras colaboran como un auténtico equipo.",
-      "inicio": "2027-01-02T11:07:00",
-      "fin": "2027-01-02T11:57:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyduggee.jpg"
-    },
-    {
-      "titulo": "Hey, Duggee • La insignia del escondite",
-      "descripcion": "La insignia del escondite | Duggee juega a las escondidas con las ardillas. Duggee cuenta hasta diez mientras ellas ocultan, pero él logra encontrarlas a todas, menos a Roly.",
-      "inicio": "2027-01-02T11:57:00",
-      "fin": "2027-01-02T12:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyduggee.jpg"
-    },
-    {
-      "titulo": "Bugs Bunny Builders • Squirreled Away",
-      "descripcion": "Squirreled Away | Los Constructores Looney construyen a la ardilla Tibs un armario en su árbol, pero no caben todas las cosas de Tibs en este y él no quiere deshacerse de nada.",
-      "inicio": "2027-01-02T12:00:00",
-      "fin": "2027-01-02T12:11:00",
+      "titulo": "Bugs Bunny Builders",
+      "descripcion": "La pandilla utiliza sus increíbles vehículos para enfrentarse a las construcciones más locas mientras aprenden lecciones valiosas. Ellos nunca se darán por vencidos.",
+      "inicio": "2027-01-03T00:11:00",
+      "fin": "2027-01-03T00:23:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsbunnybuilders.jpg"
     },
     {
-      "titulo": "Bugs Bunny Builders • Fire Fighters",
-      "descripcion": "Fire Fighters | Petunia y Gossamer están abrumados con su trabajo como bomberos voluntarios. Looney Construcción ofrece su ayuda para facilitar sus intervenciones.",
-      "inicio": "2027-01-02T12:11:00",
-      "fin": "2027-01-02T12:22:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsbunnybuilders.jpg"
-    },
-    {
-      "titulo": "Bugs Bunny Builders • Prizeworthy Birdie",
-      "descripcion": "Prizeworthy Birdie | Sunny Gaviota contrata a la cuadrilla Looney para que monte una feria en el muelle, pero todos se obsesionan tanto con ganar en los juegos que olvidan lo verdaderamente importante.",
-      "inicio": "2027-01-02T12:22:00",
-      "fin": "2027-01-02T12:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsbunnybuilders.jpg"
+      "titulo": "Bugs y sus amigos a la obra",
+      "descripcion": "T2 E14 | Marvin el marciano quiere una cancha de baloncesto en el espacio exterior y contrata a los Looney Builders para construirla.",
+      "inicio": "2027-01-03T00:23:00",
+      "fin": "2027-01-03T00:34:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
     },
     {
       "titulo": "Batwheels • It's My Bat Birthday Too, Yeah",
       "descripcion": "It's My Bat Birthday Too, Yeah | Los Batwheels celebran sus cumpleaños juntos en el parque hasta que los juegos de fiesta que tanto les divierten empiezan a salir misteriosamente mal.",
-      "inicio": "2027-01-02T12:30:00",
-      "fin": "2027-01-02T12:41:00",
+      "inicio": "2027-01-03T00:34:00",
+      "fin": "2027-01-03T00:47:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
     },
     {
-      "titulo": "Batwheels • Stop That Ducky!",
-      "descripcion": "Stop That Ducky! | El Ducky Boat obtiene una actualización con combustible ultra que lo convierte en el vehículo más rápido en Gotham. Bam debe reunir a las Batwheels y actuar como su líder para detener al turbo-Ducky.",
-      "inicio": "2027-01-02T12:41:00",
-      "fin": "2027-01-02T12:52:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
-    },
-    {
-      "titulo": "Batwheels • Spiffledipped",
-      "descripcion": "Spiffledipped | Mientras la nave espacial de Linterna Verde se repara en la Baticueva, los Batwheels quieren jugar con su mascota alienígena. Descubren algo sobre ella.",
-      "inicio": "2027-01-02T12:52:00",
-      "fin": "2027-01-02T13:00:00",
+      "titulo": "Batwheels",
+      "descripcion": "Bam, Redbird, Bibi, Batwing y Buff aprenden lecciones importantes sobre el trabajo en equipo y la amistad mientras ayudan a Batman, Robin y Batichica a defender Ciudad Gótica.",
+      "inicio": "2027-01-03T00:47:00",
+      "fin": "2027-01-03T00:58:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
     },
     {
       "titulo": "Grizzy y los Lemmings",
       "descripcion": "Una familia de lemmings llega al parque para alterar y fastidiar la tranquila existencia del oso Grizzy, quien vivía hasta entonces siendo el rey del lugar y ocupando la cabaña del guardabosques cuando este estaba fuera.",
-      "inicio": "2027-01-02T13:00:00",
-      "fin": "2027-01-02T13:30:00",
+      "inicio": "2027-01-03T00:58:00",
+      "fin": "2027-01-03T01:27:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
+    },
+    {
+      "titulo": "Blippi Wonders • Bats",
+      "descripcion": "Bats | Blippi y Fetch vuelven en la oscuridad en compañía de Matt, el murciélago, quien les enseña cómo utiliza la ecolocalización para ver y oír en la oscuridad.",
+      "inicio": "2027-01-03T01:27:00",
+      "fin": "2027-01-03T01:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/blippiwonders.jpg"
+    },
+    {
+      "titulo": "Blippi Wonders • Chocolate Factory",
+      "descripcion": "Chocolate Factory | Blippi y sus amigos se dirigen a una fábrica de chocolate para descubrir cómo se fabrican las tabletas de chocolate, reciben una visita guiada de Bard El Chocolate, y Fetch ve de cerca el proceso de fabricación del chocolate.",
+      "inicio": "2027-01-03T01:30:00",
+      "fin": "2027-01-03T01:34:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/blippiwonders.jpg"
+    },
+    {
+      "titulo": "Blippi Wonders • Sandcastle",
+      "descripcion": "Sandcastle | Blippi y TABBS van a la playa y conocen a Crabby el Cangrejo. Un experto local en castillos de arena, Crabby les enseña cómo construir un castillo que no pueda ser arrastrado por el agua.",
+      "inicio": "2027-01-03T01:34:00",
+      "fin": "2027-01-03T01:37:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/blippiwonders.jpg"
+    },
+    {
+      "titulo": "Blippi • Creation Station",
+      "descripcion": "Creation Station | Blippi visita el estudio de arte para aprender conocimientos con los que construir un cohete. Allí, ¡incluso se convierte en rey!",
+      "inicio": "2027-01-03T01:37:00",
+      "fin": "2027-01-03T02:06:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/blippi.jpg"
+    },
+    {
+      "titulo": "Blippi Wonders • Sneeze",
+      "descripcion": "Sneeze | Blippi mueve la nariz para averiguar por qué la gente estornuda. Un poco de polen le enseña cómo funcionan los estornudos.",
+      "inicio": "2027-01-03T02:06:00",
+      "fin": "2027-01-03T02:10:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/blippiwonders.jpg"
+    },
+    {
+      "titulo": "Blippi • conduce camiones en Monster Jam",
+      "descripcion": "conduce camiones en Monster Jam | El piloto profesional Bari Musawwir le muestra a Blippi su camión Monster Jam y da una vuelta en el Blippi Mobile.",
+      "inicio": "2027-01-03T02:10:00",
+      "fin": "2027-01-03T02:24:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/blippi.jpg"
+    },
+    {
+      "titulo": "Blippi Wonders",
+      "descripcion": "Blippi responde preguntas relacionadas con los niños, y fomenta la risa, la diversión y la aventura.",
+      "inicio": "2027-01-03T02:24:00",
+      "fin": "2027-01-03T02:27:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/blippiwonders.jpg"
+    },
+    {
+      "titulo": "Blippi Wonders • Rainbow Colors",
+      "descripcion": "Rainbow Colors | Blippi y su compinche TABBS descubren la ciencia detrás de los arcoíris.",
+      "inicio": "2027-01-03T02:27:00",
+      "fin": "2027-01-03T02:31:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/blippiwonders.jpg"
+    },
+    {
+      "titulo": "Mundo Bita Imagine-se",
+      "descripcion": "Se presentan aventuras con mucho aprendizaje y música increíble junto a Bita, Lila, Dan, Tito, Flora, Pipa, Pepe y más.",
+      "inicio": "2027-01-03T02:31:00",
+      "fin": "2027-01-03T02:53:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundobitaimaginese.jpg"
+    },
+    {
+      "titulo": "Mundo Bita Imagine-se • Olhar o Passado, Entender o Presente",
+      "descripcion": "Olhar o Passado, Entender o Presente | Pepe y Pipa aprenden de la Abuela Parcela sobre una parcela ancestral. En el Planeta Tierra, el abuelo Afonso habla a los niños sobre la importancia de la influencia de los antepasados. Los niños visitan el árbol genealógico de Tina y Dan.",
+      "inicio": "2027-01-03T02:53:00",
+      "fin": "2027-01-03T03:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundobitaimaginese.jpg"
+    },
+    {
+      "titulo": "Mundo Bita Imagine-se",
+      "descripcion": "Se presentan aventuras con mucho aprendizaje y música increíble junto a Bita, Lila, Dan, Tito, Flora, Pipa, Pepe y más.",
+      "inicio": "2027-01-03T03:00:00",
+      "fin": "2027-01-03T03:07:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundobitaimaginese.jpg"
+    },
+    {
+      "titulo": "Creciendo con la Gallina Pintadita • The Great Treasure",
+      "descripcion": "The Great Treasure | La familia encuentra un mapa y va en busca del tesoro. También preparan un pastel de cumpleaños superespecial, hacen un cuadro mágico y buscan escarabajos en el jardín.",
+      "inicio": "2027-01-03T03:07:00",
+      "fin": "2027-01-03T03:19:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/creciendoconlagallinapintadita.jpg"
+    },
+    {
+      "titulo": "Mundo Bita Imagine-se • Pedir Desculpas",
+      "descripcion": "Pedir Desculpas | En el Mundo de Bita, Pepe molesta a Pipa con sus travesuras; en el Planeta Tierra, Lila y Tito se pelean por el muñeco Billy; en el Mundo de la Imaginación, Bita ayuda a Tito a reflexionar y a encontrar una solución a un problema.",
+      "inicio": "2027-01-03T03:19:00",
+      "fin": "2027-01-03T03:26:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundobitaimaginese.jpg"
+    },
+    {
+      "titulo": "Mundo Bita Imagine-se • Olhar o Passado, Entender o Presente",
+      "descripcion": "Olhar o Passado, Entender o Presente | Pepe y Pipa aprenden de la Abuela Parcela sobre una parcela ancestral. En el Planeta Tierra, el abuelo Afonso habla a los niños sobre la importancia de la influencia de los antepasados. Los niños visitan el árbol genealógico de Tina y Dan.",
+      "inicio": "2027-01-03T03:26:00",
+      "fin": "2027-01-03T03:33:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mundobitaimaginese.jpg"
+    },
+    {
+      "titulo": "Pocoyó",
+      "descripcion": "Pocoyó, un niño curioso vestido de azul, se une a Pato, Elly, Loula, Pajaroto y muchos otros para aprender cosas nuevas y divertirse.",
+      "inicio": "2027-01-03T03:33:00",
+      "fin": "2027-01-03T04:31:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pocoyo.jpg"
+    },
+    {
+      "titulo": "Hey Fuzzy Yellow",
+      "descripcion": "Se muestra que cada niño tiene el derecho a aprender a expresarse de una manera que le resulte natural.",
+      "inicio": "2027-01-03T04:31:00",
+      "fin": "2027-01-03T04:53:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyfuzzyyellow.jpg"
+    },
+    {
+      "titulo": "Hey Fuzzy Yellow • Startle Brush Color",
+      "descripcion": "Startle Brush Color | Fuzzy Yellow asusta a Bao Bao, haciéndolo blanco. Bao Bao se ofrece como lienzo para que sus amigos pinten.",
+      "inicio": "2027-01-03T04:53:00",
+      "fin": "2027-01-03T05:05:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyfuzzyyellow.jpg"
+    },
+    {
+      "titulo": "Hey Fuzzy Yellow • Sneezy Book Rescue",
+      "descripcion": "Sneezy Book Rescue | Fuzzy Yellow necesita rescatar a Bao Bao de un árbol, por lo que XYZ le proporciona un noble corcel para ayudarle, pero no es un corcel fácil de controlar.",
+      "inicio": "2027-01-03T05:05:00",
+      "fin": "2027-01-03T05:16:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyfuzzyyellow.jpg"
+    },
+    {
+      "titulo": "Hey Fuzzy Yellow",
+      "descripcion": "Se muestra que cada niño tiene el derecho a aprender a expresarse de una manera que le resulte natural.",
+      "inicio": "2027-01-03T05:16:00",
+      "fin": "2027-01-03T05:27:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyfuzzyyellow.jpg"
+    },
+    {
+      "titulo": "Booba",
+      "descripcion": "El mundo es un misterio para el pequeño Booba, pero se acerca a las curiosidades que lo rodean con asombro y se sumerge en aventuras.",
+      "inicio": "2027-01-03T05:27:00",
+      "fin": "2027-01-03T05:34:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/booba.jpg"
+    },
+    {
+      "titulo": "Booba • The Builder",
+      "descripcion": "The Builder | Booba se propone arreglar y mejorar todo lo que ve, pero los resultados son totalmente inesperados.",
+      "inicio": "2027-01-03T05:34:00",
+      "fin": "2027-01-03T05:41:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/booba.jpg"
+    },
+    {
+      "titulo": "Booba",
+      "descripcion": "El mundo es un misterio para el pequeño Booba, pero se acerca a las curiosidades que lo rodean con asombro y se sumerge en aventuras.",
+      "inicio": "2027-01-03T05:41:00",
+      "fin": "2027-01-03T06:03:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/booba.jpg"
+    },
+    {
+      "titulo": "Bugs y sus amigos a la obra",
+      "descripcion": "La pandilla utiliza sus increíbles vehículos para enfrentarse a las construcciones más locas mientras aprenden lecciones valiosas. Ellos nunca se darán por vencidos.",
+      "inicio": "2027-01-03T06:03:00",
+      "fin": "2027-01-03T06:25:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
+    },
+    {
+      "titulo": "Bugs y sus amigos a la obra • The Snuffles",
+      "descripcion": "The Snuffles | Los Looney Builders son contratados para construir un cine al aire libre en el parque. Lola está enferma, pero no quiere admitirlo y perderse toda la diversión.",
+      "inicio": "2027-01-03T06:25:00",
+      "fin": "2027-01-03T06:38:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
+    },
+    {
+      "titulo": "Bugs y sus amigos a la obra • Mini Golf",
+      "descripcion": "Mini Golf | Los Looney Builders vuelven a diseñar el hoyo final del campo de minigolf de Ciudad ACME, y Porky está decidido a hacerlo bien para los niños.",
+      "inicio": "2027-01-03T06:38:00",
+      "fin": "2027-01-03T06:49:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
+    },
+    {
+      "titulo": "Bugs y sus amigos a la obra",
+      "descripcion": "La pandilla utiliza sus increíbles vehículos para enfrentarse a las construcciones más locas mientras aprenden lecciones valiosas. Ellos nunca se darán por vencidos.",
+      "inicio": "2027-01-03T06:49:00",
+      "fin": "2027-01-03T07:01:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/bugsysusamigosalaobra.jpg"
+    },
+    {
+      "titulo": "Batwheels",
+      "descripcion": "Bam, Redbird, Bibi, Batwing y Buff aprenden lecciones importantes sobre el trabajo en equipo y la amistad mientras ayudan a Batman, Robin y Batichica a defender Ciudad Gótica.",
+      "inicio": "2027-01-03T07:01:00",
+      "fin": "2027-01-03T07:12:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
+    },
+    {
+      "titulo": "Batwheels • Batwing and the Nets",
+      "descripcion": "Batwing and the Nets | El Acertijo llega a Ciudad Gótica y roba el tablero del estadio. Batman y Batwing intentan atraparlo, pero una de las armas que utilizan falla y debe ser sustituida.",
+      "inicio": "2027-01-03T07:12:00",
+      "fin": "2027-01-03T07:24:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
+    },
+    {
+      "titulo": "Batwheels • Cambio de bati-cuerpo",
+      "descripcion": "Cambio de bati-cuerpo | Después de que Batwheels intercambien placas base y cambien de cuerpo, deben aprender cómo detener a la Legión de Zoom.",
+      "inicio": "2027-01-03T07:24:00",
+      "fin": "2027-01-03T07:36:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
+    },
+    {
+      "titulo": "Batwheels",
+      "descripcion": "Bam, Redbird, Bibi, Batwing y Buff aprenden lecciones importantes sobre el trabajo en equipo y la amistad mientras ayudan a Batman, Robin y Batichica a defender Ciudad Gótica.",
+      "inicio": "2027-01-03T07:36:00",
+      "fin": "2027-01-03T07:59:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/batwheels.jpg"
+    },
+    {
+      "titulo": "Grizzy y los Lemmings",
+      "descripcion": "Una familia de lemmings llega al parque para alterar y fastidiar la tranquila existencia del oso Grizzy, quien vivía hasta entonces siendo el rey del lugar y ocupando la cabaña del guardabosques cuando este estaba fuera.",
+      "inicio": "2027-01-03T07:59:00",
+      "fin": "2027-01-03T08:20:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
+    },
+    {
+      "titulo": "Grizzy y los Lemmings • Evil Spirit",
+      "descripcion": "Evil Spirit | Grizzly descubre que su televisor ha sido reemplazado. Grizzly saca a los Lemmings de su escondite.",
+      "inicio": "2027-01-03T08:20:00",
+      "fin": "2027-01-03T08:27:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
+    },
+    {
+      "titulo": "Pocoyó: Canciones infantiles",
+      "descripcion": "Canta con Pocoyó las canciones para chicos más divertidas.",
+      "inicio": "2027-01-03T08:27:00",
+      "fin": "2027-01-03T08:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pocoyocancionesinfantiles.jpg"
+    },
+    {
+      "titulo": "Grizzy y los Lemmings • Diabolical Labyrinth",
+      "descripcion": "Diabolical Labyrinth | Después de perder su tarro de Yummy en un Templo laberíntico, Grizzy y los Lemmings se pelean, pero acaban perdiéndose. Grizzy decide encontrar algo para hacer agujeros en las paredes y hacer trampa.",
+      "inicio": "2027-01-03T08:30:00",
+      "fin": "2027-01-03T08:37:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
+    },
+    {
+      "titulo": "Grizzy y los Lemmings",
+      "descripcion": "Una familia de lemmings llega al parque para alterar y fastidiar la tranquila existencia del oso Grizzy, quien vivía hasta entonces siendo el rey del lugar y ocupando la cabaña del guardabosques cuando este estaba fuera.",
+      "inicio": "2027-01-03T08:37:00",
+      "fin": "2027-01-03T08:44:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
+    },
+    {
+      "titulo": "Grizzy y los Lemmings • Ready, Set, Bam!",
+      "descripcion": "Ready, Set, Bam! | Los Lemmings inventan un juego de raquetas donde el premio aumenta cuando la pelota no toca el suelo.",
+      "inicio": "2027-01-03T08:44:00",
+      "fin": "2027-01-03T08:51:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
+    },
+    {
+      "titulo": "Grizzy y los Lemmings • Lost Object",
+      "descripcion": "Lost Object | Los Lemmings usan todas las latas que pueden conseguir para construir un tobogán de playa, lo cual molesta a Grizzly.",
+      "inicio": "2027-01-03T08:51:00",
+      "fin": "2027-01-03T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/grizzyyloslemmings.jpg"
+    },
+    {
+      "titulo": "Minibods • Winner",
+      "descripcion": "Winner | Newt está desesperado por ganar una estrella dorada en el desafío de gimnasio de Fuse.",
+      "inicio": "2027-01-03T09:00:00",
+      "fin": "2027-01-03T09:07:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0324_fallback.jpg"
+    },
+    {
+      "titulo": "Minibods • One, Two, Three, Boo!",
+      "descripcion": "One, Two, Three, Boo! | Jeff quiere asustar a sus amigos para Halloween y hace un disfraz conjunto con Lulú y Fuse. ¡Luchan por asustar juntos al mismo tiempo!",
+      "inicio": "2027-01-03T09:07:00",
+      "fin": "2027-01-03T09:16:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0324_fallback.jpg"
+    },
+    {
+      "titulo": "Minibods",
+      "descripcion": "Seis pequeños amigos peludos quedan atrapados en un caos hilarante, convirtiendo situaciones cotidianas en eventos inesperados y divertidos, superando obstáculos de forma poco convencional y entendiendo el mundo que los rodea.",
+      "inicio": "2027-01-03T09:16:00",
+      "fin": "2027-01-03T09:23:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0324_fallback.jpg"
+    },
+    {
+      "titulo": "Minibods • Paint Mix Fix",
+      "descripcion": "Paint Mix Fix | Bubbles arregla el dispensador de libros de Jeff, pero daña el techo de su biblioteca. Ahora, ella está decidida a arreglarlo.",
+      "inicio": "2027-01-03T09:23:00",
+      "fin": "2027-01-03T09:31:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0324_fallback.jpg"
+    },
+    {
+      "titulo": "Numberblocks",
+      "descripcion": "Las aventuras de diez amigos en Numberland que siempre pueden contar entre ellos. Cada amigo tiene una habilidad diferente que les ayuda en sus aventuras.",
+      "inicio": "2027-01-03T09:31:00",
+      "fin": "2027-01-03T10:33:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/numberblocks.jpg"
+    },
+    {
+      "titulo": "Cuquin",
+      "descripcion": "T2 E13 | Cuquín, Cyan y Clementina son tres niños traviesos y llenos de imaginación. Siempre en busca de nuevas aventuras, encontrarán tesoros piratas, volarán a la luna y mucho más.",
+      "inicio": "2027-01-03T10:33:00",
+      "fin": "2027-01-03T10:59:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cuquin.jpg"
+    },
+    {
+      "titulo": "Hey, Duggee",
+      "descripcion": "El perro Duggee es el líder de un club de niños que viven aventuras increíbles y descubren los secretos del mundo mientras colaboran como un auténtico equipo.",
+      "inicio": "2027-01-03T10:59:00",
+      "fin": "2027-01-03T11:06:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyduggee.jpg"
+    },
+    {
+      "titulo": "Hey, Duggee • La insignia de las diferencias",
+      "descripcion": "La insignia de las diferencias | Las ardillas no están seguras de por qué Duggee tiene un aspecto diferente, así que juegan a algunos juegos para aprender a detectar las diferencias.",
+      "inicio": "2027-01-03T11:06:00",
+      "fin": "2027-01-03T11:13:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyduggee.jpg"
+    },
+    {
+      "titulo": "Hey, Duggee",
+      "descripcion": "El perro Duggee es el líder de un club de niños que viven aventuras increíbles y descubren los secretos del mundo mientras colaboran como un auténtico equipo.",
+      "inicio": "2027-01-03T11:13:00",
+      "fin": "2027-01-03T11:28:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyduggee.jpg"
+    },
+    {
+      "titulo": "Hey, Duggee • The Wisdom Badge and Other Stories",
+      "descripcion": "The Wisdom Badge and Other Stories | Duggee está leyendo 'El gran libro de las fábulas', que trata sobre maravillosas historias de animales sabios. Las ardillas quieren saber más sobre lo que significa ser sabio. Descubren que la sabiduría no se basa solo en hechos y cifras.",
+      "inicio": "2027-01-03T11:28:00",
+      "fin": "2027-01-03T11:36:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyduggee.jpg"
+    },
+    {
+      "titulo": "Hey, Duggee",
+      "descripcion": "El perro Duggee es el líder de un club de niños que viven aventuras increíbles y descubren los secretos del mundo mientras colaboran como un auténtico equipo.",
+      "inicio": "2027-01-03T11:36:00",
+      "fin": "2027-01-03T12:05:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heyduggee.jpg"
     }
   ]
 }

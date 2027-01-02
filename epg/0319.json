@@ -1,446 +1,19 @@
 {
   "actual": {
-    "titulo": "Zoboomafoo",
-    "descripcion": "El programa comienza con los hermanos Kratt en Animal Junction donde Chris y Martin le dan una fruta a Zoboomafoo y este comienza a hablar, y después, tanto los hermanos Kratt como \"Zoboo\" interactúan con los animales, describen cómo son y muestran sus características más detalladas a través de diferentes segmentos musicalizados.",
-    "inicio": "2027-01-01T13:00:00",
-    "fin": "2027-01-01T13:30:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/zoboomafoo.jpg"
+    "titulo": "Carmen Sandiego",
+    "descripcion": "Carmen Sandiego se escabulle por el mundo con sus secuaces para frustrar los planes malvados de V.I.L.E. Es una ladrona experta, y está del lado de los buenos.",
+    "inicio": "2027-01-02T11:30:00",
+    "fin": "2027-01-02T12:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/carmensandiego.jpg"
   },
   "siguiente": {
-    "titulo": "Bo en acción",
-    "descripcion": "Por medio de la danza y divertidas actividades, Bo promueve la actividad física y diferentes formas de movimiento. Los chicos amarán a Bo dado que inspira, motiva y enseña cómo mantenerse sano y activo. Bo es una pequeña heroína, súper enérgica y curiosa, quien junto a su joven amigo Dezadore el dragón, o Dezzy como a ella le gusta llamarlo, motiva a los chicos a unírsele activamente en una variedad de movimientos que la ayudarán a experimentar asombrosas aventuras.",
-    "inicio": "2027-01-01T13:30:00",
-    "fin": "2027-01-01T14:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/boenaccion.jpg"
+    "titulo": "Las historias de la señorita Booksy",
+    "descripcion": "Conoce las increíbles historias clásicas para niños, pero ahora contadas de una manera ingeniosa y divertida por la fabulosa Srta. Booksy.",
+    "inicio": "2027-01-02T12:00:00",
+    "fin": "2027-01-02T12:10:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
   },
   "lista": [
-    {
-      "titulo": "Zoboomafoo",
-      "descripcion": "El programa comienza con los hermanos Kratt en Animal Junction donde Chris y Martin le dan una fruta a Zoboomafoo y este comienza a hablar, y después, tanto los hermanos Kratt como \"Zoboo\" interactúan con los animales, describen cómo son y muestran sus características más detalladas a través de diferentes segmentos musicalizados.",
-      "inicio": "2027-01-01T13:00:00",
-      "fin": "2027-01-01T13:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/zoboomafoo.jpg"
-    },
-    {
-      "titulo": "Bo en acción",
-      "descripcion": "Por medio de la danza y divertidas actividades, Bo promueve la actividad física y diferentes formas de movimiento. Los chicos amarán a Bo dado que inspira, motiva y enseña cómo mantenerse sano y activo. Bo es una pequeña heroína, súper enérgica y curiosa, quien junto a su joven amigo Dezadore el dragón, o Dezzy como a ella le gusta llamarlo, motiva a los chicos a unírsele activamente en una variedad de movimientos que la ayudarán a experimentar asombrosas aventuras.",
-      "inicio": "2027-01-01T13:30:00",
-      "fin": "2027-01-01T14:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/boenaccion.jpg"
-    },
-    {
-      "titulo": "Little People",
-      "descripcion": "Narra las aventuras de cinco pequeños amigos y las exploraciones que realizan constantemente a nuevos lugares, donde conocen a personas, culturas y objetos en general, con los cuales realizan diversas dinámicas.",
-      "inicio": "2027-01-01T14:00:00",
-      "fin": "2027-01-01T14:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/littlepeople.jpg"
-    },
-    {
-      "titulo": "Poko",
-      "descripcion": "Poko es un niño alegre en edad preescolar que ama la diversión. Explora y descubre el mundo a su alrededor acompañado por su amigo, su perro y su peluche.",
-      "inicio": "2027-01-01T14:30:00",
-      "fin": "2027-01-01T15:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/poko.jpg"
-    },
-    {
-      "titulo": "Dr. Pantástico",
-      "descripcion": "El superhéroe, Dr. Pantástico, defiende a su vecindario de unos villanos interdimensionales.",
-      "inicio": "2027-01-01T15:00:00",
-      "fin": "2027-01-01T15:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/drpantastico.jpg"
-    },
-    {
-      "titulo": "Chuck's Choice",
-      "descripcion": "Para Chuck, la vida se trata de tomar decisiones. Sin embargo, y a diferencia de los demás, él tiene la suerte de contar con opciones un poco más impresionantes e increíbles que el resto y, aún más, ¡él toma la decisión de cuál vivir!",
-      "inicio": "2027-01-01T15:30:00",
-      "fin": "2027-01-01T16:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chuckschoice.jpg"
-    },
-    {
-      "titulo": "Inspector Gadget",
-      "descripcion": "John Brown es un inocente guardia de seguridad que sueña con ser el mejor agente de policía del mundo. Cuando accidentalmente su camino se cruce con el malvado Sanford Scolex será dado por muerto. En el hospital, Brenda Bradford le implantará en el cuerpo 14.000 dispositivos fáciles de utilizar. Cuando Brown despierte, se habrá transformado en el Inspector Gadget, una máquina perfectamente preparada para luchar contra el crimen. Basada en la serie de dibujos animados de TV de los años ochenta. Efectos especiales de Stan Winston.",
-      "inicio": "2027-01-01T16:00:00",
-      "fin": "2027-01-01T16:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/inspectorgadget.jpg"
-    },
-    {
-      "titulo": "Carmen Sandiego",
-      "descripcion": "Carmen Sandiego se escabulle por el mundo con sus secuaces para frustrar los planes malvados de V.I.L.E. Es una ladrona experta, y está del lado de los buenos.",
-      "inicio": "2027-01-01T16:30:00",
-      "fin": "2027-01-01T17:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/carmensandiego.jpg"
-    },
-    {
-      "titulo": "Las historias de la señorita Booksy",
-      "descripcion": "Conoce las increíbles historias clásicas para niños, pero ahora contadas de una manera ingeniosa y divertida por la fabulosa Srta. Booksy.",
-      "inicio": "2027-01-01T17:00:00",
-      "fin": "2027-01-01T17:10:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
-    },
-    {
-      "titulo": "El Polluelo",
-      "descripcion": "En la sabana africana vive una familia de aves que no pueden volar. Acompaña a los cuatro hermanos, Bea, Teena, Benji y Mo, en sus divertidas aventuras y travesuras mientras exploran y descubren el mundo que los rodea. ¡La diversión y el aprendizaje están a flor de pluma!",
-      "inicio": "2027-01-01T17:10:00",
-      "fin": "2027-01-01T17:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
-    },
-    {
-      "titulo": "Storyzoo",
-      "descripcion": "Aprende y conoce sobre naturaleza y animales. Viaja a un parque de diversiones y un entretenido zoológico donde conocerás a muchos animales, príncipes, dinosaurios y piratas. Con Story Zoo disfrutarás de aprender interactivamente junto a muchos amigos con entretenidas aventuras.",
-      "inicio": "2027-01-01T17:15:00",
-      "fin": "2027-01-01T17:25:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/storyzoo.jpg"
-    },
-    {
-      "titulo": "Las hadas de Fia",
-      "descripcion": "Fia y sus amigos viajan a la Isla de las Hadas para descubrir la magia del lenguaje y aprender valiosas lecciones sobre amabilidad, aceptación y valentía. ¡Únete a la diversión y descubre el mundo mágico de Fia y sus amigos! ¡La magia está en cada palabra!",
-      "inicio": "2027-01-01T17:25:00",
-      "fin": "2027-01-01T17:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
-    },
-    {
-      "titulo": "Isla Rocka-bye",
-      "descripcion": "Todos los días, Sean, Roisin y sus amigos se suben al barco escolar pilotado por el capitán Seamus, la foca, que los lleva a la isla de Inis Spraoi. Allí, los recibe su maestro de preescolar, el Sr. O'Dear, quien los lleva a una aventura diaria llena de acción, diversión, aprendizaje y canciones.",
-      "inicio": "2027-01-01T17:30:00",
-      "fin": "2027-01-01T17:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
-    },
-    {
-      "titulo": "Zizi y Hannibal",
-      "descripcion": "Zizi, una niña aventurera y curiosa, y su mejor amigo Hannibal, un divertido hipopótamo, exploran África.",
-      "inicio": "2027-01-01T17:45:00",
-      "fin": "2027-01-01T18:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
-    },
-    {
-      "titulo": "Zoboomafoo",
-      "descripcion": "El programa comienza con los hermanos Kratt en Animal Junction donde Chris y Martin le dan una fruta a Zoboomafoo y este comienza a hablar, y después, tanto los hermanos Kratt como \"Zoboo\" interactúan con los animales, describen cómo son y muestran sus características más detalladas a través de diferentes segmentos musicalizados.",
-      "inicio": "2027-01-01T18:00:00",
-      "fin": "2027-01-01T18:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/zoboomafoo.jpg"
-    },
-    {
-      "titulo": "Bo en acción",
-      "descripcion": "Por medio de la danza y divertidas actividades, Bo promueve la actividad física y diferentes formas de movimiento. Los chicos amarán a Bo dado que inspira, motiva y enseña cómo mantenerse sano y activo. Bo es una pequeña heroína, súper enérgica y curiosa, quien junto a su joven amigo Dezadore el dragón, o Dezzy como a ella le gusta llamarlo, motiva a los chicos a unírsele activamente en una variedad de movimientos que la ayudarán a experimentar asombrosas aventuras.",
-      "inicio": "2027-01-01T18:30:00",
-      "fin": "2027-01-01T19:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/boenaccion.jpg"
-    },
-    {
-      "titulo": "Little People",
-      "descripcion": "Narra las aventuras de cinco pequeños amigos y las exploraciones que realizan constantemente a nuevos lugares, donde conocen a personas, culturas y objetos en general, con los cuales realizan diversas dinámicas.",
-      "inicio": "2027-01-01T19:00:00",
-      "fin": "2027-01-01T19:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/littlepeople.jpg"
-    },
-    {
-      "titulo": "Poko",
-      "descripcion": "Poko es un niño alegre en edad preescolar que ama la diversión. Explora y descubre el mundo a su alrededor acompañado por su amigo, su perro y su peluche.",
-      "inicio": "2027-01-01T19:30:00",
-      "fin": "2027-01-01T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/poko.jpg"
-    },
-    {
-      "titulo": "Dr. Pantástico",
-      "descripcion": "El superhéroe, Dr. Pantástico, defiende a su vecindario de unos villanos interdimensionales.",
-      "inicio": "2027-01-01T20:00:00",
-      "fin": "2027-01-01T20:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/drpantastico.jpg"
-    },
-    {
-      "titulo": "Chuck's Choice",
-      "descripcion": "Para Chuck, la vida se trata de tomar decisiones. Sin embargo, y a diferencia de los demás, él tiene la suerte de contar con opciones un poco más impresionantes e increíbles que el resto y, aún más, ¡él toma la decisión de cuál vivir!",
-      "inicio": "2027-01-01T20:30:00",
-      "fin": "2027-01-01T21:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chuckschoice.jpg"
-    },
-    {
-      "titulo": "Inspector Gadget",
-      "descripcion": "John Brown es un inocente guardia de seguridad que sueña con ser el mejor agente de policía del mundo. Cuando accidentalmente su camino se cruce con el malvado Sanford Scolex será dado por muerto. En el hospital, Brenda Bradford le implantará en el cuerpo 14.000 dispositivos fáciles de utilizar. Cuando Brown despierte, se habrá transformado en el Inspector Gadget, una máquina perfectamente preparada para luchar contra el crimen. Basada en la serie de dibujos animados de TV de los años ochenta. Efectos especiales de Stan Winston.",
-      "inicio": "2027-01-01T21:00:00",
-      "fin": "2027-01-01T21:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/inspectorgadget.jpg"
-    },
-    {
-      "titulo": "Carmen Sandiego",
-      "descripcion": "Carmen Sandiego se escabulle por el mundo con sus secuaces para frustrar los planes malvados de V.I.L.E. Es una ladrona experta, y está del lado de los buenos.",
-      "inicio": "2027-01-01T21:30:00",
-      "fin": "2027-01-01T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/carmensandiego.jpg"
-    },
-    {
-      "titulo": "Las historias de la señorita Booksy",
-      "descripcion": "Conoce las increíbles historias clásicas para niños, pero ahora contadas de una manera ingeniosa y divertida por la fabulosa Srta. Booksy.",
-      "inicio": "2027-01-01T22:00:00",
-      "fin": "2027-01-01T22:10:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
-    },
-    {
-      "titulo": "El Polluelo",
-      "descripcion": "En la sabana africana vive una familia de aves que no pueden volar. Acompaña a los cuatro hermanos, Bea, Teena, Benji y Mo, en sus divertidas aventuras y travesuras mientras exploran y descubren el mundo que los rodea. ¡La diversión y el aprendizaje están a flor de pluma!",
-      "inicio": "2027-01-01T22:10:00",
-      "fin": "2027-01-01T22:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
-    },
-    {
-      "titulo": "Storyzoo",
-      "descripcion": "Aprende y conoce sobre naturaleza y animales. Viaja a un parque de diversiones y un entretenido zoológico donde conocerás a muchos animales, príncipes, dinosaurios y piratas. Con Story Zoo disfrutarás de aprender interactivamente junto a muchos amigos con entretenidas aventuras.",
-      "inicio": "2027-01-01T22:15:00",
-      "fin": "2027-01-01T22:25:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/storyzoo.jpg"
-    },
-    {
-      "titulo": "Las hadas de Fia",
-      "descripcion": "Fia y sus amigos viajan a la Isla de las Hadas para descubrir la magia del lenguaje y aprender valiosas lecciones sobre amabilidad, aceptación y valentía. ¡Únete a la diversión y descubre el mundo mágico de Fia y sus amigos! ¡La magia está en cada palabra!",
-      "inicio": "2027-01-01T22:25:00",
-      "fin": "2027-01-01T22:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
-    },
-    {
-      "titulo": "Isla Rocka-bye",
-      "descripcion": "Todos los días, Sean, Roisin y sus amigos se suben al barco escolar pilotado por el capitán Seamus, la foca, que los lleva a la isla de Inis Spraoi. Allí, los recibe su maestro de preescolar, el Sr. O'Dear, quien los lleva a una aventura diaria llena de acción, diversión, aprendizaje y canciones.",
-      "inicio": "2027-01-01T22:30:00",
-      "fin": "2027-01-01T22:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
-    },
-    {
-      "titulo": "Zizi y Hannibal",
-      "descripcion": "Zizi, una niña aventurera y curiosa, y su mejor amigo Hannibal, un divertido hipopótamo, exploran África.",
-      "inicio": "2027-01-01T22:45:00",
-      "fin": "2027-01-01T23:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
-    },
-    {
-      "titulo": "Zoboomafoo",
-      "descripcion": "El programa comienza con los hermanos Kratt en Animal Junction donde Chris y Martin le dan una fruta a Zoboomafoo y este comienza a hablar, y después, tanto los hermanos Kratt como \"Zoboo\" interactúan con los animales, describen cómo son y muestran sus características más detalladas a través de diferentes segmentos musicalizados.",
-      "inicio": "2027-01-01T23:00:00",
-      "fin": "2027-01-01T23:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/zoboomafoo.jpg"
-    },
-    {
-      "titulo": "Bo en acción",
-      "descripcion": "Por medio de la danza y divertidas actividades, Bo promueve la actividad física y diferentes formas de movimiento. Los chicos amarán a Bo dado que inspira, motiva y enseña cómo mantenerse sano y activo. Bo es una pequeña heroína, súper enérgica y curiosa, quien junto a su joven amigo Dezadore el dragón, o Dezzy como a ella le gusta llamarlo, motiva a los chicos a unírsele activamente en una variedad de movimientos que la ayudarán a experimentar asombrosas aventuras.",
-      "inicio": "2027-01-01T23:30:00",
-      "fin": "2027-01-02T00:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/boenaccion.jpg"
-    },
-    {
-      "titulo": "Little People",
-      "descripcion": "Narra las aventuras de cinco pequeños amigos y las exploraciones que realizan constantemente a nuevos lugares, donde conocen a personas, culturas y objetos en general, con los cuales realizan diversas dinámicas.",
-      "inicio": "2027-01-02T00:00:00",
-      "fin": "2027-01-02T00:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/littlepeople.jpg"
-    },
-    {
-      "titulo": "Poko",
-      "descripcion": "Poko es un niño alegre en edad preescolar que ama la diversión. Explora y descubre el mundo a su alrededor acompañado por su amigo, su perro y su peluche.",
-      "inicio": "2027-01-02T00:30:00",
-      "fin": "2027-01-02T01:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/poko.jpg"
-    },
-    {
-      "titulo": "Dr. Pantástico",
-      "descripcion": "El superhéroe, Dr. Pantástico, defiende a su vecindario de unos villanos interdimensionales.",
-      "inicio": "2027-01-02T01:00:00",
-      "fin": "2027-01-02T01:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/drpantastico.jpg"
-    },
-    {
-      "titulo": "Chuck's Choice",
-      "descripcion": "Para Chuck, la vida se trata de tomar decisiones. Sin embargo, y a diferencia de los demás, él tiene la suerte de contar con opciones un poco más impresionantes e increíbles que el resto y, aún más, ¡él toma la decisión de cuál vivir!",
-      "inicio": "2027-01-02T01:30:00",
-      "fin": "2027-01-02T02:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chuckschoice.jpg"
-    },
-    {
-      "titulo": "El Inspector Gadget",
-      "descripcion": "Serie de dibujos animados protagonizada por un detective torpe y despistado, el Inspector Gadget, que es además un cyborg equipado con varios artilugios (gadgets) colocados por todo su cuerpo. Su principal enemigo es el Dr. Gang, líder de la malvada organización MAD.",
-      "inicio": "2027-01-02T02:00:00",
-      "fin": "2027-01-02T02:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elinspectorgadget.jpg"
-    },
-    {
-      "titulo": "Carmen Sandiego",
-      "descripcion": "Carmen Sandiego se escabulle por el mundo con sus secuaces para frustrar los planes malvados de V.I.L.E. Es una ladrona experta, y está del lado de los buenos.",
-      "inicio": "2027-01-02T02:30:00",
-      "fin": "2027-01-02T03:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/carmensandiego.jpg"
-    },
-    {
-      "titulo": "Las historias de la señorita Booksy",
-      "descripcion": "Conoce las increíbles historias clásicas para niños, pero ahora contadas de una manera ingeniosa y divertida por la fabulosa Srta. Booksy.",
-      "inicio": "2027-01-02T03:00:00",
-      "fin": "2027-01-02T03:10:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
-    },
-    {
-      "titulo": "El Polluelo",
-      "descripcion": "En la sabana africana vive una familia de aves que no pueden volar. Acompaña a los cuatro hermanos, Bea, Teena, Benji y Mo, en sus divertidas aventuras y travesuras mientras exploran y descubren el mundo que los rodea. ¡La diversión y el aprendizaje están a flor de pluma!",
-      "inicio": "2027-01-02T03:10:00",
-      "fin": "2027-01-02T03:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
-    },
-    {
-      "titulo": "Storyzoo",
-      "descripcion": "Aprende y conoce sobre naturaleza y animales. Viaja a un parque de diversiones y un entretenido zoológico donde conocerás a muchos animales, príncipes, dinosaurios y piratas. Con Story Zoo disfrutarás de aprender interactivamente junto a muchos amigos con entretenidas aventuras.",
-      "inicio": "2027-01-02T03:15:00",
-      "fin": "2027-01-02T03:25:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/storyzoo.jpg"
-    },
-    {
-      "titulo": "Las hadas de Fia",
-      "descripcion": "Fia y sus amigos viajan a la Isla de las Hadas para descubrir la magia del lenguaje y aprender valiosas lecciones sobre amabilidad, aceptación y valentía. ¡Únete a la diversión y descubre el mundo mágico de Fia y sus amigos! ¡La magia está en cada palabra!",
-      "inicio": "2027-01-02T03:25:00",
-      "fin": "2027-01-02T03:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
-    },
-    {
-      "titulo": "Isla Rocka-bye",
-      "descripcion": "Todos los días, Sean, Roisin y sus amigos se suben al barco escolar pilotado por el capitán Seamus, la foca, que los lleva a la isla de Inis Spraoi. Allí, los recibe su maestro de preescolar, el Sr. O'Dear, quien los lleva a una aventura diaria llena de acción, diversión, aprendizaje y canciones.",
-      "inicio": "2027-01-02T03:30:00",
-      "fin": "2027-01-02T03:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
-    },
-    {
-      "titulo": "Zizi y Hannibal",
-      "descripcion": "Zizi, una niña aventurera y curiosa, y su mejor amigo Hannibal, un divertido hipopótamo, exploran África.",
-      "inicio": "2027-01-02T03:45:00",
-      "fin": "2027-01-02T04:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
-    },
-    {
-      "titulo": "Zoboomafoo",
-      "descripcion": "El programa comienza con los hermanos Kratt en Animal Junction donde Chris y Martin le dan una fruta a Zoboomafoo y este comienza a hablar, y después, tanto los hermanos Kratt como \"Zoboo\" interactúan con los animales, describen cómo son y muestran sus características más detalladas a través de diferentes segmentos musicalizados.",
-      "inicio": "2027-01-02T04:00:00",
-      "fin": "2027-01-02T04:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/zoboomafoo.jpg"
-    },
-    {
-      "titulo": "Bo en acción",
-      "descripcion": "Por medio de la danza y divertidas actividades, Bo promueve la actividad física y diferentes formas de movimiento. Los chicos amarán a Bo dado que inspira, motiva y enseña cómo mantenerse sano y activo. Bo es una pequeña heroína, súper enérgica y curiosa, quien junto a su joven amigo Dezadore el dragón, o Dezzy como a ella le gusta llamarlo, motiva a los chicos a unírsele activamente en una variedad de movimientos que la ayudarán a experimentar asombrosas aventuras.",
-      "inicio": "2027-01-02T04:30:00",
-      "fin": "2027-01-02T05:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/boenaccion.jpg"
-    },
-    {
-      "titulo": "Little People",
-      "descripcion": "Narra las aventuras de cinco pequeños amigos y las exploraciones que realizan constantemente a nuevos lugares, donde conocen a personas, culturas y objetos en general, con los cuales realizan diversas dinámicas.",
-      "inicio": "2027-01-02T05:00:00",
-      "fin": "2027-01-02T05:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/littlepeople.jpg"
-    },
-    {
-      "titulo": "Poko",
-      "descripcion": "Poko es un niño alegre en edad preescolar que ama la diversión. Explora y descubre el mundo a su alrededor acompañado por su amigo, su perro y su peluche.",
-      "inicio": "2027-01-02T05:30:00",
-      "fin": "2027-01-02T06:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/poko.jpg"
-    },
-    {
-      "titulo": "Dr. Pantástico",
-      "descripcion": "El superhéroe, Dr. Pantástico, defiende a su vecindario de unos villanos interdimensionales.",
-      "inicio": "2027-01-02T06:00:00",
-      "fin": "2027-01-02T06:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/drpantastico.jpg"
-    },
-    {
-      "titulo": "Chuck's Choice",
-      "descripcion": "Para Chuck, la vida se trata de tomar decisiones. Sin embargo, y a diferencia de los demás, él tiene la suerte de contar con opciones un poco más impresionantes e increíbles que el resto y, aún más, ¡él toma la decisión de cuál vivir!",
-      "inicio": "2027-01-02T06:30:00",
-      "fin": "2027-01-02T07:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chuckschoice.jpg"
-    },
-    {
-      "titulo": "Las historias de la señorita Booksy",
-      "descripcion": "Conoce las increíbles historias clásicas para niños, pero ahora contadas de una manera ingeniosa y divertida por la fabulosa Srta. Booksy.",
-      "inicio": "2027-01-02T07:00:00",
-      "fin": "2027-01-02T07:10:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
-    },
-    {
-      "titulo": "El Polluelo",
-      "descripcion": "En la sabana africana vive una familia de aves que no pueden volar. Acompaña a los cuatro hermanos, Bea, Teena, Benji y Mo, en sus divertidas aventuras y travesuras mientras exploran y descubren el mundo que los rodea. ¡La diversión y el aprendizaje están a flor de pluma!",
-      "inicio": "2027-01-02T07:10:00",
-      "fin": "2027-01-02T07:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
-    },
-    {
-      "titulo": "Storyzoo",
-      "descripcion": "Aprende y conoce sobre naturaleza y animales. Viaja a un parque de diversiones y un entretenido zoológico donde conocerás a muchos animales, príncipes, dinosaurios y piratas. Con Story Zoo disfrutarás de aprender interactivamente junto a muchos amigos con entretenidas aventuras.",
-      "inicio": "2027-01-02T07:15:00",
-      "fin": "2027-01-02T07:25:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/storyzoo.jpg"
-    },
-    {
-      "titulo": "Las hadas de Fia",
-      "descripcion": "Fia y sus amigos viajan a la Isla de las Hadas para descubrir la magia del lenguaje y aprender valiosas lecciones sobre amabilidad, aceptación y valentía. ¡Únete a la diversión y descubre el mundo mágico de Fia y sus amigos! ¡La magia está en cada palabra!",
-      "inicio": "2027-01-02T07:25:00",
-      "fin": "2027-01-02T07:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
-    },
-    {
-      "titulo": "Isla Rocka-bye",
-      "descripcion": "Todos los días, Sean, Roisin y sus amigos se suben al barco escolar pilotado por el capitán Seamus, la foca, que los lleva a la isla de Inis Spraoi. Allí, los recibe su maestro de preescolar, el Sr. O'Dear, quien los lleva a una aventura diaria llena de acción, diversión, aprendizaje y canciones.",
-      "inicio": "2027-01-02T07:30:00",
-      "fin": "2027-01-02T07:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
-    },
-    {
-      "titulo": "Zizi y Hannibal",
-      "descripcion": "Zizi, una niña aventurera y curiosa, y su mejor amigo Hannibal, un divertido hipopótamo, exploran África.",
-      "inicio": "2027-01-02T07:45:00",
-      "fin": "2027-01-02T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
-    },
-    {
-      "titulo": "Zoboomafoo",
-      "descripcion": "El programa comienza con los hermanos Kratt en Animal Junction donde Chris y Martin le dan una fruta a Zoboomafoo y este comienza a hablar, y después, tanto los hermanos Kratt como \"Zoboo\" interactúan con los animales, describen cómo son y muestran sus características más detalladas a través de diferentes segmentos musicalizados.",
-      "inicio": "2027-01-02T08:00:00",
-      "fin": "2027-01-02T08:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/zoboomafoo.jpg"
-    },
-    {
-      "titulo": "Bo en acción",
-      "descripcion": "Por medio de la danza y divertidas actividades, Bo promueve la actividad física y diferentes formas de movimiento. Los chicos amarán a Bo dado que inspira, motiva y enseña cómo mantenerse sano y activo. Bo es una pequeña heroína, súper enérgica y curiosa, quien junto a su joven amigo Dezadore el dragón, o Dezzy como a ella le gusta llamarlo, motiva a los chicos a unírsele activamente en una variedad de movimientos que la ayudarán a experimentar asombrosas aventuras.",
-      "inicio": "2027-01-02T08:30:00",
-      "fin": "2027-01-02T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/boenaccion.jpg"
-    },
-    {
-      "titulo": "Little People",
-      "descripcion": "Narra las aventuras de cinco pequeños amigos y las exploraciones que realizan constantemente a nuevos lugares, donde conocen a personas, culturas y objetos en general, con los cuales realizan diversas dinámicas.",
-      "inicio": "2027-01-02T09:00:00",
-      "fin": "2027-01-02T09:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/littlepeople.jpg"
-    },
-    {
-      "titulo": "Poko",
-      "descripcion": "Poko es un niño alegre en edad preescolar que ama la diversión. Explora y descubre el mundo a su alrededor acompañado por su amigo, su perro y su peluche.",
-      "inicio": "2027-01-02T09:30:00",
-      "fin": "2027-01-02T10:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/poko.jpg"
-    },
-    {
-      "titulo": "Dr. Pantástico",
-      "descripcion": "El superhéroe, Dr. Pantástico, defiende a su vecindario de unos villanos interdimensionales.",
-      "inicio": "2027-01-02T10:00:00",
-      "fin": "2027-01-02T10:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/drpantastico.jpg"
-    },
-    {
-      "titulo": "Chuck's Choice",
-      "descripcion": "Para Chuck, la vida se trata de tomar decisiones. Sin embargo, y a diferencia de los demás, él tiene la suerte de contar con opciones un poco más impresionantes e increíbles que el resto y, aún más, ¡él toma la decisión de cuál vivir!",
-      "inicio": "2027-01-02T10:30:00",
-      "fin": "2027-01-02T11:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chuckschoice.jpg"
-    },
-    {
-      "titulo": "Inspector Gadget",
-      "descripcion": "John Brown es un inocente guardia de seguridad que sueña con ser el mejor agente de policía del mundo. Cuando accidentalmente su camino se cruce con el malvado Sanford Scolex será dado por muerto. En el hospital, Brenda Bradford le implantará en el cuerpo 14.000 dispositivos fáciles de utilizar. Cuando Brown despierte, se habrá transformado en el Inspector Gadget, una máquina perfectamente preparada para luchar contra el crimen. Basada en la serie de dibujos animados de TV de los años ochenta. Efectos especiales de Stan Winston.",
-      "inicio": "2027-01-02T11:00:00",
-      "fin": "2027-01-02T11:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/inspectorgadget.jpg"
-    },
     {
       "titulo": "Carmen Sandiego",
       "descripcion": "Carmen Sandiego se escabulle por el mundo con sus secuaces para frustrar los planes malvados de V.I.L.E. Es una ladrona experta, y está del lado de los buenos.",
@@ -496,6 +69,433 @@
       "inicio": "2027-01-02T13:00:00",
       "fin": "2027-01-02T13:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/zoboomafoo.jpg"
+    },
+    {
+      "titulo": "Bo en acción",
+      "descripcion": "Por medio de la danza y divertidas actividades, Bo promueve la actividad física y diferentes formas de movimiento. Los chicos amarán a Bo dado que inspira, motiva y enseña cómo mantenerse sano y activo. Bo es una pequeña heroína, súper enérgica y curiosa, quien junto a su joven amigo Dezadore el dragón, o Dezzy como a ella le gusta llamarlo, motiva a los chicos a unírsele activamente en una variedad de movimientos que la ayudarán a experimentar asombrosas aventuras.",
+      "inicio": "2027-01-02T13:30:00",
+      "fin": "2027-01-02T14:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/boenaccion.jpg"
+    },
+    {
+      "titulo": "Little People",
+      "descripcion": "Narra las aventuras de cinco pequeños amigos y las exploraciones que realizan constantemente a nuevos lugares, donde conocen a personas, culturas y objetos en general, con los cuales realizan diversas dinámicas.",
+      "inicio": "2027-01-02T14:00:00",
+      "fin": "2027-01-02T14:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/littlepeople.jpg"
+    },
+    {
+      "titulo": "Poko",
+      "descripcion": "Poko es un niño alegre en edad preescolar que ama la diversión. Explora y descubre el mundo a su alrededor acompañado por su amigo, su perro y su peluche.",
+      "inicio": "2027-01-02T14:30:00",
+      "fin": "2027-01-02T15:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/poko.jpg"
+    },
+    {
+      "titulo": "Dr. Pantástico",
+      "descripcion": "El superhéroe, Dr. Pantástico, defiende a su vecindario de unos villanos interdimensionales.",
+      "inicio": "2027-01-02T15:00:00",
+      "fin": "2027-01-02T15:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/drpantastico.jpg"
+    },
+    {
+      "titulo": "Chuck's Choice",
+      "descripcion": "Para Chuck, la vida se trata de tomar decisiones. Sin embargo, y a diferencia de los demás, él tiene la suerte de contar con opciones un poco más impresionantes e increíbles que el resto y, aún más, ¡él toma la decisión de cuál vivir!",
+      "inicio": "2027-01-02T15:30:00",
+      "fin": "2027-01-02T16:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chuckschoice.jpg"
+    },
+    {
+      "titulo": "Inspector Gadget",
+      "descripcion": "John Brown es un inocente guardia de seguridad que sueña con ser el mejor agente de policía del mundo. Cuando accidentalmente su camino se cruce con el malvado Sanford Scolex será dado por muerto. En el hospital, Brenda Bradford le implantará en el cuerpo 14.000 dispositivos fáciles de utilizar. Cuando Brown despierte, se habrá transformado en el Inspector Gadget, una máquina perfectamente preparada para luchar contra el crimen. Basada en la serie de dibujos animados de TV de los años ochenta. Efectos especiales de Stan Winston.",
+      "inicio": "2027-01-02T16:00:00",
+      "fin": "2027-01-02T16:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/inspectorgadget.jpg"
+    },
+    {
+      "titulo": "Carmen Sandiego",
+      "descripcion": "Carmen Sandiego se escabulle por el mundo con sus secuaces para frustrar los planes malvados de V.I.L.E. Es una ladrona experta, y está del lado de los buenos.",
+      "inicio": "2027-01-02T16:30:00",
+      "fin": "2027-01-02T17:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/carmensandiego.jpg"
+    },
+    {
+      "titulo": "Las historias de la señorita Booksy",
+      "descripcion": "Conoce las increíbles historias clásicas para niños, pero ahora contadas de una manera ingeniosa y divertida por la fabulosa Srta. Booksy.",
+      "inicio": "2027-01-02T17:00:00",
+      "fin": "2027-01-02T17:10:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
+    },
+    {
+      "titulo": "El Polluelo",
+      "descripcion": "En la sabana africana vive una familia de aves que no pueden volar. Acompaña a los cuatro hermanos, Bea, Teena, Benji y Mo, en sus divertidas aventuras y travesuras mientras exploran y descubren el mundo que los rodea. ¡La diversión y el aprendizaje están a flor de pluma!",
+      "inicio": "2027-01-02T17:10:00",
+      "fin": "2027-01-02T17:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
+    },
+    {
+      "titulo": "Storyzoo",
+      "descripcion": "Aprende y conoce sobre naturaleza y animales. Viaja a un parque de diversiones y un entretenido zoológico donde conocerás a muchos animales, príncipes, dinosaurios y piratas. Con Story Zoo disfrutarás de aprender interactivamente junto a muchos amigos con entretenidas aventuras.",
+      "inicio": "2027-01-02T17:15:00",
+      "fin": "2027-01-02T17:25:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/storyzoo.jpg"
+    },
+    {
+      "titulo": "Las hadas de Fia",
+      "descripcion": "Fia y sus amigos viajan a la Isla de las Hadas para descubrir la magia del lenguaje y aprender valiosas lecciones sobre amabilidad, aceptación y valentía. ¡Únete a la diversión y descubre el mundo mágico de Fia y sus amigos! ¡La magia está en cada palabra!",
+      "inicio": "2027-01-02T17:25:00",
+      "fin": "2027-01-02T17:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
+    },
+    {
+      "titulo": "Isla Rocka-bye",
+      "descripcion": "Todos los días, Sean, Roisin y sus amigos se suben al barco escolar pilotado por el capitán Seamus, la foca, que los lleva a la isla de Inis Spraoi. Allí, los recibe su maestro de preescolar, el Sr. O'Dear, quien los lleva a una aventura diaria llena de acción, diversión, aprendizaje y canciones.",
+      "inicio": "2027-01-02T17:30:00",
+      "fin": "2027-01-02T17:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
+    },
+    {
+      "titulo": "Zizi y Hannibal",
+      "descripcion": "Zizi, una niña aventurera y curiosa, y su mejor amigo Hannibal, un divertido hipopótamo, exploran África.",
+      "inicio": "2027-01-02T17:45:00",
+      "fin": "2027-01-02T18:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
+    },
+    {
+      "titulo": "Zoboomafoo",
+      "descripcion": "El programa comienza con los hermanos Kratt en Animal Junction donde Chris y Martin le dan una fruta a Zoboomafoo y este comienza a hablar, y después, tanto los hermanos Kratt como \"Zoboo\" interactúan con los animales, describen cómo son y muestran sus características más detalladas a través de diferentes segmentos musicalizados.",
+      "inicio": "2027-01-02T18:00:00",
+      "fin": "2027-01-02T18:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/zoboomafoo.jpg"
+    },
+    {
+      "titulo": "Bo en acción",
+      "descripcion": "Por medio de la danza y divertidas actividades, Bo promueve la actividad física y diferentes formas de movimiento. Los chicos amarán a Bo dado que inspira, motiva y enseña cómo mantenerse sano y activo. Bo es una pequeña heroína, súper enérgica y curiosa, quien junto a su joven amigo Dezadore el dragón, o Dezzy como a ella le gusta llamarlo, motiva a los chicos a unírsele activamente en una variedad de movimientos que la ayudarán a experimentar asombrosas aventuras.",
+      "inicio": "2027-01-02T18:30:00",
+      "fin": "2027-01-02T19:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/boenaccion.jpg"
+    },
+    {
+      "titulo": "Little People",
+      "descripcion": "Narra las aventuras de cinco pequeños amigos y las exploraciones que realizan constantemente a nuevos lugares, donde conocen a personas, culturas y objetos en general, con los cuales realizan diversas dinámicas.",
+      "inicio": "2027-01-02T19:00:00",
+      "fin": "2027-01-02T19:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/littlepeople.jpg"
+    },
+    {
+      "titulo": "Poko",
+      "descripcion": "Poko es un niño alegre en edad preescolar que ama la diversión. Explora y descubre el mundo a su alrededor acompañado por su amigo, su perro y su peluche.",
+      "inicio": "2027-01-02T19:30:00",
+      "fin": "2027-01-02T20:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/poko.jpg"
+    },
+    {
+      "titulo": "Dr. Pantástico",
+      "descripcion": "El superhéroe, Dr. Pantástico, defiende a su vecindario de unos villanos interdimensionales.",
+      "inicio": "2027-01-02T20:00:00",
+      "fin": "2027-01-02T20:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/drpantastico.jpg"
+    },
+    {
+      "titulo": "Chuck's Choice",
+      "descripcion": "Para Chuck, la vida se trata de tomar decisiones. Sin embargo, y a diferencia de los demás, él tiene la suerte de contar con opciones un poco más impresionantes e increíbles que el resto y, aún más, ¡él toma la decisión de cuál vivir!",
+      "inicio": "2027-01-02T20:30:00",
+      "fin": "2027-01-02T21:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chuckschoice.jpg"
+    },
+    {
+      "titulo": "Inspector Gadget",
+      "descripcion": "John Brown es un inocente guardia de seguridad que sueña con ser el mejor agente de policía del mundo. Cuando accidentalmente su camino se cruce con el malvado Sanford Scolex será dado por muerto. En el hospital, Brenda Bradford le implantará en el cuerpo 14.000 dispositivos fáciles de utilizar. Cuando Brown despierte, se habrá transformado en el Inspector Gadget, una máquina perfectamente preparada para luchar contra el crimen. Basada en la serie de dibujos animados de TV de los años ochenta. Efectos especiales de Stan Winston.",
+      "inicio": "2027-01-02T21:00:00",
+      "fin": "2027-01-02T21:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/inspectorgadget.jpg"
+    },
+    {
+      "titulo": "Carmen Sandiego",
+      "descripcion": "Carmen Sandiego se escabulle por el mundo con sus secuaces para frustrar los planes malvados de V.I.L.E. Es una ladrona experta, y está del lado de los buenos.",
+      "inicio": "2027-01-02T21:30:00",
+      "fin": "2027-01-02T22:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/carmensandiego.jpg"
+    },
+    {
+      "titulo": "Las historias de la señorita Booksy",
+      "descripcion": "Conoce las increíbles historias clásicas para niños, pero ahora contadas de una manera ingeniosa y divertida por la fabulosa Srta. Booksy.",
+      "inicio": "2027-01-02T22:00:00",
+      "fin": "2027-01-02T22:10:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
+    },
+    {
+      "titulo": "El Polluelo",
+      "descripcion": "En la sabana africana vive una familia de aves que no pueden volar. Acompaña a los cuatro hermanos, Bea, Teena, Benji y Mo, en sus divertidas aventuras y travesuras mientras exploran y descubren el mundo que los rodea. ¡La diversión y el aprendizaje están a flor de pluma!",
+      "inicio": "2027-01-02T22:10:00",
+      "fin": "2027-01-02T22:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
+    },
+    {
+      "titulo": "Storyzoo",
+      "descripcion": "Aprende y conoce sobre naturaleza y animales. Viaja a un parque de diversiones y un entretenido zoológico donde conocerás a muchos animales, príncipes, dinosaurios y piratas. Con Story Zoo disfrutarás de aprender interactivamente junto a muchos amigos con entretenidas aventuras.",
+      "inicio": "2027-01-02T22:15:00",
+      "fin": "2027-01-02T22:25:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/storyzoo.jpg"
+    },
+    {
+      "titulo": "Las hadas de Fia",
+      "descripcion": "Fia y sus amigos viajan a la Isla de las Hadas para descubrir la magia del lenguaje y aprender valiosas lecciones sobre amabilidad, aceptación y valentía. ¡Únete a la diversión y descubre el mundo mágico de Fia y sus amigos! ¡La magia está en cada palabra!",
+      "inicio": "2027-01-02T22:25:00",
+      "fin": "2027-01-02T22:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
+    },
+    {
+      "titulo": "Isla Rocka-bye",
+      "descripcion": "Todos los días, Sean, Roisin y sus amigos se suben al barco escolar pilotado por el capitán Seamus, la foca, que los lleva a la isla de Inis Spraoi. Allí, los recibe su maestro de preescolar, el Sr. O'Dear, quien los lleva a una aventura diaria llena de acción, diversión, aprendizaje y canciones.",
+      "inicio": "2027-01-02T22:30:00",
+      "fin": "2027-01-02T22:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
+    },
+    {
+      "titulo": "Zizi y Hannibal",
+      "descripcion": "Zizi, una niña aventurera y curiosa, y su mejor amigo Hannibal, un divertido hipopótamo, exploran África.",
+      "inicio": "2027-01-02T22:45:00",
+      "fin": "2027-01-02T23:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
+    },
+    {
+      "titulo": "Zoboomafoo",
+      "descripcion": "El programa comienza con los hermanos Kratt en Animal Junction donde Chris y Martin le dan una fruta a Zoboomafoo y este comienza a hablar, y después, tanto los hermanos Kratt como \"Zoboo\" interactúan con los animales, describen cómo son y muestran sus características más detalladas a través de diferentes segmentos musicalizados.",
+      "inicio": "2027-01-02T23:00:00",
+      "fin": "2027-01-02T23:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/zoboomafoo.jpg"
+    },
+    {
+      "titulo": "Bo en acción",
+      "descripcion": "Por medio de la danza y divertidas actividades, Bo promueve la actividad física y diferentes formas de movimiento. Los chicos amarán a Bo dado que inspira, motiva y enseña cómo mantenerse sano y activo. Bo es una pequeña heroína, súper enérgica y curiosa, quien junto a su joven amigo Dezadore el dragón, o Dezzy como a ella le gusta llamarlo, motiva a los chicos a unírsele activamente en una variedad de movimientos que la ayudarán a experimentar asombrosas aventuras.",
+      "inicio": "2027-01-02T23:30:00",
+      "fin": "2027-01-03T00:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/boenaccion.jpg"
+    },
+    {
+      "titulo": "Little People",
+      "descripcion": "Narra las aventuras de cinco pequeños amigos y las exploraciones que realizan constantemente a nuevos lugares, donde conocen a personas, culturas y objetos en general, con los cuales realizan diversas dinámicas.",
+      "inicio": "2027-01-03T00:00:00",
+      "fin": "2027-01-03T00:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/littlepeople.jpg"
+    },
+    {
+      "titulo": "Poko",
+      "descripcion": "Poko es un niño alegre en edad preescolar que ama la diversión. Explora y descubre el mundo a su alrededor acompañado por su amigo, su perro y su peluche.",
+      "inicio": "2027-01-03T00:30:00",
+      "fin": "2027-01-03T01:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/poko.jpg"
+    },
+    {
+      "titulo": "Dr. Pantástico",
+      "descripcion": "El superhéroe, Dr. Pantástico, defiende a su vecindario de unos villanos interdimensionales.",
+      "inicio": "2027-01-03T01:00:00",
+      "fin": "2027-01-03T01:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/drpantastico.jpg"
+    },
+    {
+      "titulo": "Chuck's Choice",
+      "descripcion": "Para Chuck, la vida se trata de tomar decisiones. Sin embargo, y a diferencia de los demás, él tiene la suerte de contar con opciones un poco más impresionantes e increíbles que el resto y, aún más, ¡él toma la decisión de cuál vivir!",
+      "inicio": "2027-01-03T01:30:00",
+      "fin": "2027-01-03T02:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chuckschoice.jpg"
+    },
+    {
+      "titulo": "El Inspector Gadget",
+      "descripcion": "Serie de dibujos animados protagonizada por un detective torpe y despistado, el Inspector Gadget, que es además un cyborg equipado con varios artilugios (gadgets) colocados por todo su cuerpo. Su principal enemigo es el Dr. Gang, líder de la malvada organización MAD.",
+      "inicio": "2027-01-03T02:00:00",
+      "fin": "2027-01-03T02:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elinspectorgadget.jpg"
+    },
+    {
+      "titulo": "Carmen Sandiego",
+      "descripcion": "Carmen Sandiego se escabulle por el mundo con sus secuaces para frustrar los planes malvados de V.I.L.E. Es una ladrona experta, y está del lado de los buenos.",
+      "inicio": "2027-01-03T02:30:00",
+      "fin": "2027-01-03T03:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/carmensandiego.jpg"
+    },
+    {
+      "titulo": "Las historias de la señorita Booksy",
+      "descripcion": "Conoce las increíbles historias clásicas para niños, pero ahora contadas de una manera ingeniosa y divertida por la fabulosa Srta. Booksy.",
+      "inicio": "2027-01-03T03:00:00",
+      "fin": "2027-01-03T03:10:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
+    },
+    {
+      "titulo": "El Polluelo",
+      "descripcion": "En la sabana africana vive una familia de aves que no pueden volar. Acompaña a los cuatro hermanos, Bea, Teena, Benji y Mo, en sus divertidas aventuras y travesuras mientras exploran y descubren el mundo que los rodea. ¡La diversión y el aprendizaje están a flor de pluma!",
+      "inicio": "2027-01-03T03:10:00",
+      "fin": "2027-01-03T03:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
+    },
+    {
+      "titulo": "Storyzoo",
+      "descripcion": "Aprende y conoce sobre naturaleza y animales. Viaja a un parque de diversiones y un entretenido zoológico donde conocerás a muchos animales, príncipes, dinosaurios y piratas. Con Story Zoo disfrutarás de aprender interactivamente junto a muchos amigos con entretenidas aventuras.",
+      "inicio": "2027-01-03T03:15:00",
+      "fin": "2027-01-03T03:25:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/storyzoo.jpg"
+    },
+    {
+      "titulo": "Las hadas de Fia",
+      "descripcion": "Fia y sus amigos viajan a la Isla de las Hadas para descubrir la magia del lenguaje y aprender valiosas lecciones sobre amabilidad, aceptación y valentía. ¡Únete a la diversión y descubre el mundo mágico de Fia y sus amigos! ¡La magia está en cada palabra!",
+      "inicio": "2027-01-03T03:25:00",
+      "fin": "2027-01-03T03:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
+    },
+    {
+      "titulo": "Isla Rocka-bye",
+      "descripcion": "Todos los días, Sean, Roisin y sus amigos se suben al barco escolar pilotado por el capitán Seamus, la foca, que los lleva a la isla de Inis Spraoi. Allí, los recibe su maestro de preescolar, el Sr. O'Dear, quien los lleva a una aventura diaria llena de acción, diversión, aprendizaje y canciones.",
+      "inicio": "2027-01-03T03:30:00",
+      "fin": "2027-01-03T03:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
+    },
+    {
+      "titulo": "Zizi y Hannibal",
+      "descripcion": "Zizi, una niña aventurera y curiosa, y su mejor amigo Hannibal, un divertido hipopótamo, exploran África.",
+      "inicio": "2027-01-03T03:45:00",
+      "fin": "2027-01-03T04:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
+    },
+    {
+      "titulo": "Zoboomafoo",
+      "descripcion": "El programa comienza con los hermanos Kratt en Animal Junction donde Chris y Martin le dan una fruta a Zoboomafoo y este comienza a hablar, y después, tanto los hermanos Kratt como \"Zoboo\" interactúan con los animales, describen cómo son y muestran sus características más detalladas a través de diferentes segmentos musicalizados.",
+      "inicio": "2027-01-03T04:00:00",
+      "fin": "2027-01-03T04:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/zoboomafoo.jpg"
+    },
+    {
+      "titulo": "Bo en acción",
+      "descripcion": "Por medio de la danza y divertidas actividades, Bo promueve la actividad física y diferentes formas de movimiento. Los chicos amarán a Bo dado que inspira, motiva y enseña cómo mantenerse sano y activo. Bo es una pequeña heroína, súper enérgica y curiosa, quien junto a su joven amigo Dezadore el dragón, o Dezzy como a ella le gusta llamarlo, motiva a los chicos a unírsele activamente en una variedad de movimientos que la ayudarán a experimentar asombrosas aventuras.",
+      "inicio": "2027-01-03T04:30:00",
+      "fin": "2027-01-03T05:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/boenaccion.jpg"
+    },
+    {
+      "titulo": "Little People",
+      "descripcion": "Narra las aventuras de cinco pequeños amigos y las exploraciones que realizan constantemente a nuevos lugares, donde conocen a personas, culturas y objetos en general, con los cuales realizan diversas dinámicas.",
+      "inicio": "2027-01-03T05:00:00",
+      "fin": "2027-01-03T05:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/littlepeople.jpg"
+    },
+    {
+      "titulo": "Poko",
+      "descripcion": "Poko es un niño alegre en edad preescolar que ama la diversión. Explora y descubre el mundo a su alrededor acompañado por su amigo, su perro y su peluche.",
+      "inicio": "2027-01-03T05:30:00",
+      "fin": "2027-01-03T06:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/poko.jpg"
+    },
+    {
+      "titulo": "Dr. Pantástico",
+      "descripcion": "El superhéroe, Dr. Pantástico, defiende a su vecindario de unos villanos interdimensionales.",
+      "inicio": "2027-01-03T06:00:00",
+      "fin": "2027-01-03T06:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/drpantastico.jpg"
+    },
+    {
+      "titulo": "Chuck's Choice",
+      "descripcion": "Para Chuck, la vida se trata de tomar decisiones. Sin embargo, y a diferencia de los demás, él tiene la suerte de contar con opciones un poco más impresionantes e increíbles que el resto y, aún más, ¡él toma la decisión de cuál vivir!",
+      "inicio": "2027-01-03T06:30:00",
+      "fin": "2027-01-03T07:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chuckschoice.jpg"
+    },
+    {
+      "titulo": "Las historias de la señorita Booksy",
+      "descripcion": "Conoce las increíbles historias clásicas para niños, pero ahora contadas de una manera ingeniosa y divertida por la fabulosa Srta. Booksy.",
+      "inicio": "2027-01-03T07:00:00",
+      "fin": "2027-01-03T07:10:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
+    },
+    {
+      "titulo": "El Polluelo",
+      "descripcion": "En la sabana africana vive una familia de aves que no pueden volar. Acompaña a los cuatro hermanos, Bea, Teena, Benji y Mo, en sus divertidas aventuras y travesuras mientras exploran y descubren el mundo que los rodea. ¡La diversión y el aprendizaje están a flor de pluma!",
+      "inicio": "2027-01-03T07:10:00",
+      "fin": "2027-01-03T07:15:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
+    },
+    {
+      "titulo": "Storyzoo",
+      "descripcion": "Aprende y conoce sobre naturaleza y animales. Viaja a un parque de diversiones y un entretenido zoológico donde conocerás a muchos animales, príncipes, dinosaurios y piratas. Con Story Zoo disfrutarás de aprender interactivamente junto a muchos amigos con entretenidas aventuras.",
+      "inicio": "2027-01-03T07:15:00",
+      "fin": "2027-01-03T07:25:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/storyzoo.jpg"
+    },
+    {
+      "titulo": "Las hadas de Fia",
+      "descripcion": "Fia y sus amigos viajan a la Isla de las Hadas para descubrir la magia del lenguaje y aprender valiosas lecciones sobre amabilidad, aceptación y valentía. ¡Únete a la diversión y descubre el mundo mágico de Fia y sus amigos! ¡La magia está en cada palabra!",
+      "inicio": "2027-01-03T07:25:00",
+      "fin": "2027-01-03T07:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
+    },
+    {
+      "titulo": "Isla Rocka-bye",
+      "descripcion": "Todos los días, Sean, Roisin y sus amigos se suben al barco escolar pilotado por el capitán Seamus, la foca, que los lleva a la isla de Inis Spraoi. Allí, los recibe su maestro de preescolar, el Sr. O'Dear, quien los lleva a una aventura diaria llena de acción, diversión, aprendizaje y canciones.",
+      "inicio": "2027-01-03T07:30:00",
+      "fin": "2027-01-03T07:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
+    },
+    {
+      "titulo": "Zizi y Hannibal",
+      "descripcion": "Zizi, una niña aventurera y curiosa, y su mejor amigo Hannibal, un divertido hipopótamo, exploran África.",
+      "inicio": "2027-01-03T07:45:00",
+      "fin": "2027-01-03T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0319_fallback.jpg"
+    },
+    {
+      "titulo": "Zoboomafoo",
+      "descripcion": "El programa comienza con los hermanos Kratt en Animal Junction donde Chris y Martin le dan una fruta a Zoboomafoo y este comienza a hablar, y después, tanto los hermanos Kratt como \"Zoboo\" interactúan con los animales, describen cómo son y muestran sus características más detalladas a través de diferentes segmentos musicalizados.",
+      "inicio": "2027-01-03T08:00:00",
+      "fin": "2027-01-03T08:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/zoboomafoo.jpg"
+    },
+    {
+      "titulo": "Bo en acción",
+      "descripcion": "Por medio de la danza y divertidas actividades, Bo promueve la actividad física y diferentes formas de movimiento. Los chicos amarán a Bo dado que inspira, motiva y enseña cómo mantenerse sano y activo. Bo es una pequeña heroína, súper enérgica y curiosa, quien junto a su joven amigo Dezadore el dragón, o Dezzy como a ella le gusta llamarlo, motiva a los chicos a unírsele activamente en una variedad de movimientos que la ayudarán a experimentar asombrosas aventuras.",
+      "inicio": "2027-01-03T08:30:00",
+      "fin": "2027-01-03T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/boenaccion.jpg"
+    },
+    {
+      "titulo": "Little People",
+      "descripcion": "Narra las aventuras de cinco pequeños amigos y las exploraciones que realizan constantemente a nuevos lugares, donde conocen a personas, culturas y objetos en general, con los cuales realizan diversas dinámicas.",
+      "inicio": "2027-01-03T09:00:00",
+      "fin": "2027-01-03T09:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/littlepeople.jpg"
+    },
+    {
+      "titulo": "Poko",
+      "descripcion": "Poko es un niño alegre en edad preescolar que ama la diversión. Explora y descubre el mundo a su alrededor acompañado por su amigo, su perro y su peluche.",
+      "inicio": "2027-01-03T09:30:00",
+      "fin": "2027-01-03T10:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/poko.jpg"
+    },
+    {
+      "titulo": "Dr. Pantástico",
+      "descripcion": "El superhéroe, Dr. Pantástico, defiende a su vecindario de unos villanos interdimensionales.",
+      "inicio": "2027-01-03T10:00:00",
+      "fin": "2027-01-03T10:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/drpantastico.jpg"
+    },
+    {
+      "titulo": "Chuck's Choice",
+      "descripcion": "Para Chuck, la vida se trata de tomar decisiones. Sin embargo, y a diferencia de los demás, él tiene la suerte de contar con opciones un poco más impresionantes e increíbles que el resto y, aún más, ¡él toma la decisión de cuál vivir!",
+      "inicio": "2027-01-03T10:30:00",
+      "fin": "2027-01-03T11:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chuckschoice.jpg"
+    },
+    {
+      "titulo": "Inspector Gadget",
+      "descripcion": "John Brown es un inocente guardia de seguridad que sueña con ser el mejor agente de policía del mundo. Cuando accidentalmente su camino se cruce con el malvado Sanford Scolex será dado por muerto. En el hospital, Brenda Bradford le implantará en el cuerpo 14.000 dispositivos fáciles de utilizar. Cuando Brown despierte, se habrá transformado en el Inspector Gadget, una máquina perfectamente preparada para luchar contra el crimen. Basada en la serie de dibujos animados de TV de los años ochenta. Efectos especiales de Stan Winston.",
+      "inicio": "2027-01-03T11:00:00",
+      "fin": "2027-01-03T11:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/inspectorgadget.jpg"
+    },
+    {
+      "titulo": "Carmen Sandiego",
+      "descripcion": "Carmen Sandiego se escabulle por el mundo con sus secuaces para frustrar los planes malvados de V.I.L.E. Es una ladrona experta, y está del lado de los buenos.",
+      "inicio": "2027-01-03T11:30:00",
+      "fin": "2027-01-03T12:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/carmensandiego.jpg"
     }
   ]
 }

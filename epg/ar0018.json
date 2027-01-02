@@ -1,108 +1,157 @@
 {
   "actual": {
-    "titulo": "Multivisión noticias - Mediodía",
-    "descripcion": "Todo lo que paso en la mañana, móviles en vivo en las provincias, deportes y mucho más.Un equipo de periodistas, reporteros y expertos analiza los acontecimientos a nivel nacional e internacional para que nadie quede desinformado.",
-    "inicio": "2027-01-01T13:00:00",
-    "fin": "2027-01-01T14:30:00",
+    "titulo": "Zona Pública",
+    "descripcion": "La primera revista especializada en periodismo de espectáculo y farándula nacional a la que no se le escapa ningún detalle y cuenta siempre con la última primicia del momento. Diversión, participación en vivo, premios y mucho más.",
+    "inicio": "2027-01-02T10:00:00",
+    "fin": "2027-01-02T12:00:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0018_fallback.jpg"
   },
   "siguiente": {
-    "titulo": "Música popular Argentina",
-    "descripcion": "El único espacio del país que ofrece las novedades del folclore argentino y sus artistas. En Música Popular Argentina están siempre los cantores consagrados y los nuevos valores que ya cautivan a público.",
-    "inicio": "2027-01-01T14:30:00",
-    "fin": "2027-01-01T16:30:00",
+    "titulo": "Fábrica de historias",
+    "descripcion": "Historias emocionantes de superación personal en las primeras fábricas de acceso gratuito.",
+    "inicio": "2027-01-02T12:00:00",
+    "fin": "2027-01-02T12:30:00",
     "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0018_fallback.jpg"
   },
   "lista": [
     {
-      "titulo": "Multivisión noticias - Mediodía",
-      "descripcion": "Todo lo que paso en la mañana, móviles en vivo en las provincias, deportes y mucho más.Un equipo de periodistas, reporteros y expertos analiza los acontecimientos a nivel nacional e internacional para que nadie quede desinformado.",
-      "inicio": "2027-01-01T13:00:00",
-      "fin": "2027-01-01T14:30:00",
+      "titulo": "Zona Pública",
+      "descripcion": "La primera revista especializada en periodismo de espectáculo y farándula nacional a la que no se le escapa ningún detalle y cuenta siempre con la última primicia del momento. Diversión, participación en vivo, premios y mucho más.",
+      "inicio": "2027-01-02T10:00:00",
+      "fin": "2027-01-02T12:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0018_fallback.jpg"
     },
     {
-      "titulo": "Música popular Argentina",
-      "descripcion": "El único espacio del país que ofrece las novedades del folclore argentino y sus artistas. En Música Popular Argentina están siempre los cantores consagrados y los nuevos valores que ya cautivan a público.",
-      "inicio": "2027-01-01T14:30:00",
-      "fin": "2027-01-01T16:30:00",
+      "titulo": "Fábrica de historias",
+      "descripcion": "Historias emocionantes de superación personal en las primeras fábricas de acceso gratuito.",
+      "inicio": "2027-01-02T12:00:00",
+      "fin": "2027-01-02T12:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0018_fallback.jpg"
+    },
+    {
+      "titulo": "Resumen Multivisión",
+      "descripcion": "Un programa que acerca las noticias de la semana a través de un formato dinámico.",
+      "inicio": "2027-01-02T12:30:00",
+      "fin": "2027-01-02T13:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0018_fallback.jpg"
+    },
+    {
+      "titulo": "Diseño y algo más",
+      "descripcion": "Un programa con contenidos exclusivos de diseño y decoración del norte argentino. El público podrá aprender a transformar sus espacios con especialistas en arquitectura y decoración.",
+      "inicio": "2027-01-02T13:30:00",
+      "fin": "2027-01-02T14:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0018_fallback.jpg"
+    },
+    {
+      "titulo": "Travesías fotográficas",
+      "descripcion": "Ossian Lindholm conduce un viaje fotográfico por Argentina y otros países de Sudamérica. El espacio le permite al público descubrir paisajes, cultura, fauna y flora.",
+      "inicio": "2027-01-02T14:00:00",
+      "fin": "2027-01-02T14:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0018_fallback.jpg"
+    },
+    {
+      "titulo": "La movida streaming",
+      "descripcion": "Un espacio que presenta lo mejor de la cumbia y la movida tropical junto a diversos artistas invitados. Benjamin Batista recibe a músicos y cantantes para descubrir su talento y lograr que el público baile y cante con cada tema.",
+      "inicio": "2027-01-02T14:30:00",
+      "fin": "2027-01-02T16:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0018_fallback.jpg"
+    },
+    {
+      "titulo": "Policial acción",
+      "descripcion": "Muestra intervenciones, operativos y tareas preventivas de la policía en la provincia de Salta, como patrullajes y procedimientos en distintos puntos.",
+      "inicio": "2027-01-02T16:00:00",
+      "fin": "2027-01-02T16:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0018_fallback.jpg"
+    },
+    {
+      "titulo": "City tour",
+      "descripcion": "Un recorrido por distintas calles de Chile para enseñar a apreciar la arquitectura patrimonial, el diseño, urbanismo y cultura popular, en forma amena y coloquial.",
+      "inicio": "2027-01-02T16:30:00",
+      "fin": "2027-01-02T17:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/citytour.jpg"
+    },
+    {
+      "titulo": "Historias reales",
+      "descripcion": "Segmento que se caracteriza por visibilizar relatos de vida, reencuentros y problemáticas sociales profundas en Argentina.",
+      "inicio": "2027-01-02T17:00:00",
+      "fin": "2027-01-02T18:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0018_fallback.jpg"
+    },
+    {
+      "titulo": "Playlist",
+      "descripcion": "100% de música, 100% de vídeoclipes.",
+      "inicio": "2027-01-02T18:30:00",
+      "fin": "2027-01-02T19:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/playlist.jpg"
+    },
+    {
+      "titulo": "Vino a las 7",
+      "descripcion": "Un programa donde la vitivinicultura es la anfitriona a través de charlas y recorridos por el país. Conoceremos el fascinante mundo del vino a través de entrevistas. gastronomía y turismo.",
+      "inicio": "2027-01-02T19:00:00",
+      "fin": "2027-01-02T19:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0018_fallback.jpg"
+    },
+    {
+      "titulo": "Silvestre en la noche",
+      "descripcion": "El reconocido actor y cantante en un espacio retro.",
+      "inicio": "2027-01-02T19:30:00",
+      "fin": "2027-01-02T20:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0018_fallback.jpg"
+    },
+    {
+      "titulo": "Escenario país",
+      "descripcion": "Recitales en vivo para disfrutar de la música y el talento de nuestra región.",
+      "inicio": "2027-01-02T20:00:00",
+      "fin": "2027-01-02T20:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0018_fallback.jpg"
+    },
+    {
+      "titulo": "Playlist",
+      "descripcion": "100% de música, 100% de vídeoclipes.",
+      "inicio": "2027-01-02T20:30:00",
+      "fin": "2027-01-02T21:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/playlist.jpg"
+    },
+    {
+      "titulo": "Previa del Bingo",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2027-01-02T21:00:00",
+      "fin": "2027-01-03T00:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0018_fallback.jpg"
     },
     {
       "titulo": "Dante Gebel",
       "descripcion": "Presentaciones en vivo del orador motivacional y pastor Dante Gebel, quien se dirige a la juventud con mensajes de aliento que les puedan servir para sobrellevar cualquier situación que se les presente.",
-      "inicio": "2027-01-01T16:30:00",
-      "fin": "2027-01-01T17:00:00",
+      "inicio": "2027-01-03T00:00:00",
+      "fin": "2027-01-03T07:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0018_fallback.jpg"
     },
     {
-      "titulo": "Más que tarde",
-      "descripcion": "Todos los escándalos del mundo de la farándula. Los famosos y todo lo que pasa en los programas de espectáculos.",
-      "inicio": "2027-01-01T17:00:00",
-      "fin": "2027-01-01T18:30:00",
+      "titulo": "Dante Gebel",
+      "descripcion": "Presentaciones en vivo del orador motivacional y pastor Dante Gebel, quien se dirige a la juventud con mensajes de aliento que les puedan servir para sobrellevar cualquier situación que se les presente.",
+      "inicio": "2027-01-03T07:30:00",
+      "fin": "2027-01-03T08:30:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0018_fallback.jpg"
     },
     {
-      "titulo": "Revolución deportiva",
-      "descripcion": "Toda la información del futbol internacional y el de nuestro país. Fórmula 1, tenis y lo más importante de la actualidad deportiva.",
-      "inicio": "2027-01-01T18:30:00",
-      "fin": "2027-01-01T19:00:00",
+      "titulo": "Policial institucional",
+      "descripcion": "Un espacio que presenta información institucional de la Policía.",
+      "inicio": "2027-01-03T08:30:00",
+      "fin": "2027-01-03T09:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0018_fallback.jpg"
     },
     {
-      "titulo": "Multivisión noticias - Noche",
-      "descripcion": "El resumen de las noticias más importantes del día, lo que esta pasando con móviles en vivo, el pronóstico del tiempo, el deporte, y tu opinión y mensajes.",
-      "inicio": "2027-01-01T19:00:00",
-      "fin": "2027-01-01T21:00:00",
+      "titulo": "Festivales por Multivisión",
+      "descripcion": "Los artistas más destacados del Folclore nacional en vivo.",
+      "inicio": "2027-01-03T09:00:00",
+      "fin": "2027-01-03T10:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0018_fallback.jpg"
     },
     {
-      "titulo": "Uh",
-      "descripcion": "Una hora que te atrapa con los virales más divertidos y mucha buena onda.",
-      "inicio": "2027-01-01T21:00:00",
-      "fin": "2027-01-01T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0018_fallback.jpg"
-    },
-    {
-      "titulo": "Cara a cara",
-      "descripcion": "Un espacio político y periodístico que cuenta con información del mundo de la actualidad, debates y entrevistas a los principales exponentes de la política salteña.",
-      "inicio": "2027-01-01T22:00:00",
-      "fin": "2027-01-01T23:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/caraacara.jpg"
-    },
-    {
-      "titulo": "Que pasa a la noche",
-      "descripcion": "Un resumen de las noticias más destacadas de la jornada con humor y buena onda al finalizar el día.",
-      "inicio": "2027-01-01T23:00:00",
-      "fin": "2027-01-02T00:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0018_fallback.jpg"
-    },
-    {
-      "titulo": "Multivisión Federal",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2027-01-02T00:00:00",
-      "fin": "2027-01-02T04:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0018_fallback.jpg"
-    },
-    {
-      "titulo": "Multivisión Federal",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2027-01-02T04:00:00",
-      "fin": "2027-01-02T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0018_fallback.jpg"
-    },
-    {
-      "titulo": "Multivisión Federal",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2027-01-02T08:00:00",
-      "fin": "2027-01-02T12:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0018_fallback.jpg"
-    },
-    {
-      "titulo": "Multivisión Federal",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2027-01-02T12:00:00",
-      "fin": "2027-01-02T16:00:00",
+      "titulo": "Zona Pública",
+      "descripcion": "La primera revista especializada en periodismo de espectáculo y farándula nacional a la que no se le escapa ningún detalle y cuenta siempre con la última primicia del momento. Diversión, participación en vivo, premios y mucho más.",
+      "inicio": "2027-01-03T10:00:00",
+      "fin": "2027-01-03T12:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0018_fallback.jpg"
     }
   ]

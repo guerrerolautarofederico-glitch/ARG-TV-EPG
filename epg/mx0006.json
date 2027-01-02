@@ -1,159 +1,19 @@
 {
   "actual": {
-    "titulo": "Vivalavi",
-    "descripcion": "Programa matutino con entrevistas, música, belleza.",
-    "inicio": "2027-01-01T13:00:00",
-    "fin": "2027-01-01T14:00:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/vivalavi.jpg"
+    "titulo": "Telediario matutino: Fin de semana",
+    "descripcion": "Un espacio para la actualidad y todas las noticias internacionales y de la región.",
+    "inicio": "2027-01-02T09:00:00",
+    "fin": "2027-01-02T13:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/telediariomatutinofindesemana.jpg"
   },
   "siguiente": {
-    "titulo": "Telediario al momento",
+    "titulo": "Vivalavi de Sábado",
     "descripcion": "La información de este programa no se encuentra disponible.",
-    "inicio": "2027-01-01T14:00:00",
-    "fin": "2027-01-01T14:03:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    "inicio": "2027-01-02T13:00:00",
+    "fin": "2027-01-02T15:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/vivalavidesabado.jpg"
   },
   "lista": [
-    {
-      "titulo": "Vivalavi",
-      "descripcion": "Programa matutino con entrevistas, música, belleza.",
-      "inicio": "2027-01-01T13:00:00",
-      "fin": "2027-01-01T14:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/vivalavi.jpg"
-    },
-    {
-      "titulo": "Telediario al momento",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2027-01-01T14:00:00",
-      "fin": "2027-01-01T14:03:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Vivalavi",
-      "descripcion": "Programa matutino con entrevistas, música, belleza.",
-      "inicio": "2027-01-01T14:03:00",
-      "fin": "2027-01-01T15:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/vivalavi.jpg"
-    },
-    {
-      "titulo": "Telediario vespertino",
-      "descripcion": "Información sobre los acontecimientos más relevantes de la actualidad.",
-      "inicio": "2027-01-01T15:00:00",
-      "fin": "2027-01-01T18:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/telediariovespertino.jpg"
-    },
-    {
-      "titulo": "Futbol al Día",
-      "descripcion": "La experiencia y el punto de vista de los conductores, así como la opinión y los comentarios del público a través del teléfono abierto.",
-      "inicio": "2027-01-01T18:00:00",
-      "fin": "2027-01-01T19:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolaldia.jpg"
-    },
-    {
-      "titulo": "Telediario al momento",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2027-01-01T19:00:00",
-      "fin": "2027-01-01T19:03:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Tocando al corazón",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2027-01-01T19:03:00",
-      "fin": "2027-01-01T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tocandoalcorazon.jpg"
-    },
-    {
-      "titulo": "Telediario al momento",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2027-01-01T20:00:00",
-      "fin": "2027-01-01T20:03:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "De 5 a 7",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2027-01-01T20:03:00",
-      "fin": "2027-01-01T21:20:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Telediario al momento",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2027-01-01T21:20:00",
-      "fin": "2027-01-01T21:22:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "De 5 a 7",
-      "descripcion": "La información de este programa no se encuentra disponible.",
-      "inicio": "2027-01-01T21:22:00",
-      "fin": "2027-01-01T22:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
-    },
-    {
-      "titulo": "Telediario nocturno Monterrey",
-      "descripcion": "Las últimas novedades y la información más destacada del día en Monterrey.",
-      "inicio": "2027-01-01T22:00:00",
-      "fin": "2027-01-02T00:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/telediarionocturnomonterrey.jpg"
-    },
-    {
-      "titulo": "Cuando los ángeles caen",
-      "descripcion": "Historias de ángeles terrenales que impactan la vida de las personas.",
-      "inicio": "2027-01-02T00:00:00",
-      "fin": "2027-01-02T01:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cuandolosangelescaen.jpg"
-    },
-    {
-      "titulo": "Es show",
-      "descripcion": "El conductor se encarga de desvelar a todos con sus ocurrencias. Un programa lleno de música y diversión, junto a sus coconductores y las bellas chicas que lo acompañan.",
-      "inicio": "2027-01-02T01:00:00",
-      "fin": "2027-01-02T03:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/esshow.jpg"
-    },
-    {
-      "titulo": "Orbital",
-      "descripcion": "Un programa sobre espectáculos, estrenos del cine, tatuajes, manejo extremo de patineta y más.",
-      "inicio": "2027-01-02T03:00:00",
-      "fin": "2027-01-02T04:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/orbital.jpg"
-    },
-    {
-      "titulo": "Programa pagado",
-      "descripcion": "Programa que muestra diversos productos para la venta.",
-      "inicio": "2027-01-02T04:00:00",
-      "fin": "2027-01-02T05:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/programapagado.jpg"
-    },
-    {
-      "titulo": "Buenas noches Don Fematt",
-      "descripcion": "Iván Fematt \"La Mole\" da entrevistas con un sentido del humor diferente y diversas dinámicas.",
-      "inicio": "2027-01-02T05:00:00",
-      "fin": "2027-01-02T06:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/buenasnochesdonfematt.jpg"
-    },
-    {
-      "titulo": "Inaudito",
-      "descripcion": "Se hablan de casos extraordinarios, hechos insólitos y avances de la ciencia.",
-      "inicio": "2027-01-02T06:00:00",
-      "fin": "2027-01-02T07:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/inaudito.jpg"
-    },
-    {
-      "titulo": "C4 en alerta",
-      "descripcion": "Información exclusiva, las imágenes y los rostros de los protagonistas de la noticia.",
-      "inicio": "2027-01-02T07:00:00",
-      "fin": "2027-01-02T08:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/c4enalerta.jpg"
-    },
-    {
-      "titulo": "Cuando los ángeles caen",
-      "descripcion": "Historias de ángeles terrenales que impactan la vida de las personas.",
-      "inicio": "2027-01-02T08:00:00",
-      "fin": "2027-01-02T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cuandolosangelescaen.jpg"
-    },
     {
       "titulo": "Telediario matutino: Fin de semana",
       "descripcion": "Un espacio para la actualidad y todas las noticias internacionales y de la región.",
@@ -167,6 +27,104 @@
       "inicio": "2027-01-02T13:00:00",
       "fin": "2027-01-02T15:00:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/vivalavidesabado.jpg"
+    },
+    {
+      "titulo": "Cambios Saltillo",
+      "descripcion": "La información de este programa no se encuentra disponible.",
+      "inicio": "2027-01-02T15:00:00",
+      "fin": "2027-01-02T18:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Futbol al Día",
+      "descripcion": "Las noticias y las últimas novedades del deporte local, nacional e internacional.",
+      "inicio": "2027-01-02T18:00:00",
+      "fin": "2027-01-02T19:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolaldia.jpg"
+    },
+    {
+      "titulo": "Se armó la reta",
+      "descripcion": "Un evento especial de fútbol de exhibición organizado por Multimedios Deportes, cuyo primer partido enfrentó a los Amigos de André-Pierre Gignac contra los Amigos de Willie González.",
+      "inicio": "2027-01-02T19:00:00",
+      "fin": "2027-01-02T20:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Homenajes",
+      "descripcion": "El recordado director del largometraje te llevará a conocer la vida detrás de cámaras, a los protagonistas tras bambalinas que han aportado a construir la identidad del cine colombiano.",
+      "inicio": "2027-01-02T20:00:00",
+      "fin": "2027-01-02T21:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/homenajes.jpg"
+    },
+    {
+      "titulo": "C4 en alerta",
+      "descripcion": "Información exclusiva, las imágenes y los rostros de los protagonistas de la noticia.",
+      "inicio": "2027-01-02T21:00:00",
+      "fin": "2027-01-02T22:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/c4enalerta.jpg"
+    },
+    {
+      "titulo": "Telediario nocturno: Fin de semana",
+      "descripcion": "La información más destacada y las últimas noticias del fin de semana.",
+      "inicio": "2027-01-02T22:00:00",
+      "fin": "2027-01-03T00:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/telediarionocturnofindesemana.jpg"
+    },
+    {
+      "titulo": "Multimedios Deportes",
+      "descripcion": "Noticiero Deportivo.",
+      "inicio": "2027-01-03T00:00:00",
+      "fin": "2027-01-03T01:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/multimediosdeportes.jpg"
+    },
+    {
+      "titulo": "Gruperísimo",
+      "descripcion": "Con Ivonne Álvarez.",
+      "inicio": "2027-01-03T01:00:00",
+      "fin": "2027-01-03T03:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/gruperisimo.jpg"
+    },
+    {
+      "titulo": "Fuera de control",
+      "descripcion": "Espacio con reseñas y recomendaciones de videojuegos, películas, cómics y mucho más.",
+      "inicio": "2027-01-03T03:00:00",
+      "fin": "2027-01-03T04:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg"
+    },
+    {
+      "titulo": "Orbital",
+      "descripcion": "Un programa sobre espectáculos, estrenos del cine, tatuajes, manejo extremo de patineta y más.",
+      "inicio": "2027-01-03T04:00:00",
+      "fin": "2027-01-03T05:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/orbital.jpg"
+    },
+    {
+      "titulo": "Es show",
+      "descripcion": "El conductor se encarga de desvelar a todos con sus ocurrencias. Un programa lleno de música y diversión, junto a sus coconductores y las bellas chicas que lo acompañan.",
+      "inicio": "2027-01-03T05:00:00",
+      "fin": "2027-01-03T07:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/esshow.jpg"
+    },
+    {
+      "titulo": "C4 en alerta",
+      "descripcion": "Información exclusiva, las imágenes y los rostros de los protagonistas de la noticia.",
+      "inicio": "2027-01-03T07:00:00",
+      "fin": "2027-01-03T08:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/c4enalerta.jpg"
+    },
+    {
+      "titulo": "Cuando los ángeles caen",
+      "descripcion": "Historias de ángeles terrenales que impactan la vida de las personas.",
+      "inicio": "2027-01-03T08:00:00",
+      "fin": "2027-01-03T09:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cuandolosangelescaen.jpg"
+    },
+    {
+      "titulo": "Telediario matutino: Fin de semana",
+      "descripcion": "Un espacio para la actualidad y todas las noticias internacionales y de la región.",
+      "inicio": "2027-01-03T09:00:00",
+      "fin": "2027-01-03T13:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/telediariomatutinofindesemana.jpg"
     }
   ]
 }

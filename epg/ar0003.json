@@ -1,122 +1,101 @@
 {
   "actual": {
-    "titulo": "Mediodía noticias",
-    "descripcion": "Toda la información sobre la actualidad nacional e internacional, y diversos temas de interés del público.",
-    "inicio": "2027-01-01T13:00:00",
-    "fin": "2027-01-01T14:30:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0003_fallback.jpg"
+    "titulo": "La familia Ingalls",
+    "descripcion": "Basada en las novelas infantiles de Laura Ingalls Wilder, fue una popular serie de televisión de los años setenta que narraba las aventuras y desventuras de los Ingalls, una ejemplar, bondadosa y cristiana familia establecida en un pueblo fronterizo del Oeste americano hacia 1870.",
+    "inicio": "2027-01-02T11:00:00",
+    "fin": "2027-01-02T18:00:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lafamiliaingalls.jpg"
   },
   "siguiente": {
-    "titulo": "La cocina rebelde",
-    "descripcion": "Con humor, recetas fáciles, consejos de nutrición e invitados especiales, el programa promete romper con el formato tradicional de cocina.",
-    "inicio": "2027-01-01T14:30:00",
-    "fin": "2027-01-01T16:15:00",
-    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0003_fallback.jpg"
+    "titulo": "Falsa influencer",
+    "descripcion": "Una joven ambiciosa (Zoey Deutch) encuentra seguidores y fama cuando se hace pasar por la sobreviviente de un ataque mortal, pero pronto descubre que la notoriedad en línea tiene un precio terrible.",
+    "inicio": "2027-01-02T18:00:00",
+    "fin": "2027-01-02T19:30:00",
+    "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/falsainfluencer.jpg"
   },
   "lista": [
-    {
-      "titulo": "Mediodía noticias",
-      "descripcion": "Toda la información sobre la actualidad nacional e internacional, y diversos temas de interés del público.",
-      "inicio": "2027-01-01T13:00:00",
-      "fin": "2027-01-01T14:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0003_fallback.jpg"
-    },
-    {
-      "titulo": "La cocina rebelde",
-      "descripcion": "Con humor, recetas fáciles, consejos de nutrición e invitados especiales, el programa promete romper con el formato tradicional de cocina.",
-      "inicio": "2027-01-01T14:30:00",
-      "fin": "2027-01-01T16:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0003_fallback.jpg"
-    },
-    {
-      "titulo": "Cuestión de peso",
-      "descripcion": "Personas con sobrepeso reciben ayuda para mejorar su calidad de vida.",
-      "inicio": "2027-01-01T16:15:00",
-      "fin": "2027-01-01T18:15:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0003_fallback.jpg"
-    },
-    {
-      "titulo": "¡Ahora caigo!",
-      "descripcion": "Un concurso de agilidad mental, conocimientos de cultura general y rapidez en dónde los concursantes competirán para convertirse en el líder y conseguir el gran premio final.",
-      "inicio": "2027-01-01T18:15:00",
-      "fin": "2027-01-01T20:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ahoracaigo.jpg"
-    },
-    {
-      "titulo": "Telenoche",
-      "descripcion": "El mejor equipo de profesionales, primero estás vos.",
-      "inicio": "2027-01-01T20:00:00",
-      "fin": "2027-01-01T21:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/telenoche.jpg"
-    },
-    {
-      "titulo": "Es mi sueño",
-      "descripcion": "En busca de la nueva estrella que brille en todo el país y que, con su talento e historia, conmueva a todos los argentinos. El objetivo es descubrir esa voz, esa presencia, ese artista capaz de trascender la pantalla y conquistar corazones.",
-      "inicio": "2027-01-01T21:00:00",
-      "fin": "2027-01-01T22:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0003_fallback.jpg"
-    },
-    {
-      "titulo": "Otro día perdido",
-      "descripcion": "Un espacio para romper con lo establecido, cuestionar la actualidad desde una mirada ácida y divertida, y ofrecer un diálogo con el espectador.",
-      "inicio": "2027-01-01T22:30:00",
-      "fin": "2027-01-02T00:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/otrodiaperdido.jpg"
-    },
-    {
-      "titulo": "Síntesis",
-      "descripcion": "Un programa que muestra un resumen con la información más importante de la jornada de manera ágil y clara. La actualidad argentina y del mundo.",
-      "inicio": "2027-01-02T00:00:00",
-      "fin": "2027-01-02T00:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0003_fallback.jpg"
-    },
-    {
-      "titulo": "Cucinare",
-      "descripcion": "Un programa compuesto de videos breves que explican el paso a paso para realizar las mejores y más sencillas recetas de cocina.",
-      "inicio": "2027-01-02T00:45:00",
-      "fin": "2027-01-02T01:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0003_fallback.jpg"
-    },
-    {
-      "titulo": "Cierre de transmisiones",
-      "descripcion": "El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.",
-      "inicio": "2027-01-02T01:00:00",
-      "fin": "2027-01-02T07:30:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
-    },
-    {
-      "titulo": "Apertura de transmisiones",
-      "descripcion": "Inicio de emisión diaria del canal.",
-      "inicio": "2027-01-02T07:30:00",
-      "fin": "2027-01-02T07:45:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0003_fallback.jpg"
-    },
-    {
-      "titulo": "El ratón Pérez",
-      "descripcion": "Una niña ha perdido un diente y sus considerados padres le dicen que por la noche el Ratón Pérez pasará a recogerlo y dejará una moneda en su lugar.",
-      "inicio": "2027-01-02T07:45:00",
-      "fin": "2027-01-02T09:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0003_fallback.jpg"
-    },
-    {
-      "titulo": "Agro TV",
-      "descripcion": "Toda la tecnología agropecuaria, exhibiendo las experiencias más exitosas y rentables de los productores de punta. Con la opinión de los productores y los agentes del cambio del agro argentino.",
-      "inicio": "2027-01-02T09:00:00",
-      "fin": "2027-01-02T10:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0003_fallback.jpg"
-    },
-    {
-      "titulo": "Los Tres Chiflados",
-      "descripcion": "Serie de TV (1930-1970). 26 temporadas. 190 episodios. Serie cómica que alcanzó un reconocimiento mundial. El conjunto conoció varias formaciones, y sus integrantes más festejados son mejor conocidos por sus apodos que por sus nombres.",
-      "inicio": "2027-01-02T10:00:00",
-      "fin": "2027-01-02T11:00:00",
-      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lostreschiflados.jpg"
-    },
     {
       "titulo": "La familia Ingalls",
       "descripcion": "Basada en las novelas infantiles de Laura Ingalls Wilder, fue una popular serie de televisión de los años setenta que narraba las aventuras y desventuras de los Ingalls, una ejemplar, bondadosa y cristiana familia establecida en un pueblo fronterizo del Oeste americano hacia 1870.",
       "inicio": "2027-01-02T11:00:00",
       "fin": "2027-01-02T18:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lafamiliaingalls.jpg"
+    },
+    {
+      "titulo": "Falsa influencer",
+      "descripcion": "Una joven ambiciosa (Zoey Deutch) encuentra seguidores y fama cuando se hace pasar por la sobreviviente de un ataque mortal, pero pronto descubre que la notoriedad en línea tiene un precio terrible.",
+      "inicio": "2027-01-02T18:00:00",
+      "fin": "2027-01-02T19:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/falsainfluencer.jpg"
+    },
+    {
+      "titulo": "60 segundos",
+      "descripcion": "Hace ya tiempo que Randall Raines ha dejado su pasado delictivo. Pero recibe la desagradable visita de un viejo compañero y, para salvar a su hermano, se ve obligado a hacer lo que mejor hace: robar coches en sesenta segundos.",
+      "inicio": "2027-01-02T19:30:00",
+      "fin": "2027-01-02T21:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/60segundos.jpg"
+    },
+    {
+      "titulo": "Todo sigue igual",
+      "descripcion": "Espacio que combina actualidad, análisis y humor para repasar los acontecimientos que marcaron la semana con un invitado especial en cada edición.",
+      "inicio": "2027-01-02T21:30:00",
+      "fin": "2027-01-02T22:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/todosigueigual.jpg"
+    },
+    {
+      "titulo": "4x4",
+      "descripcion": "Una lujosa 4x4 está estacionada en la vereda en un barrio como tantos de Buenos Aires. Un chico entra en ella para robar. Cuando quiere salir, no puede. La situación es desesperante: está encerrado. Alguien desde afuera tiene el control del vehículo.",
+      "inicio": "2027-01-02T22:30:00",
+      "fin": "2027-01-03T00:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/4x4.jpg"
+    },
+    {
+      "titulo": "Resto del mundo",
+      "descripcion": "Un recorrido por los lugares más alucinantes del mundo.",
+      "inicio": "2027-01-03T00:00:00",
+      "fin": "2027-01-03T00:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/restodelmundo.jpg"
+    },
+    {
+      "titulo": "Cucinare",
+      "descripcion": "Un programa compuesto de videos breves que explican el paso a paso para realizar las mejores y más sencillas recetas de cocina.",
+      "inicio": "2027-01-03T00:45:00",
+      "fin": "2027-01-03T01:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cucinare.jpg"
+    },
+    {
+      "titulo": "Cierre de transmisiones",
+      "descripcion": "El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.",
+      "inicio": "2027-01-03T01:00:00",
+      "fin": "2027-01-03T08:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg"
+    },
+    {
+      "titulo": "Apertura de transmisiones",
+      "descripcion": "Inicio de emisión diaria del canal.",
+      "inicio": "2027-01-03T08:30:00",
+      "fin": "2027-01-03T08:45:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0003_fallback.jpg"
+    },
+    {
+      "titulo": "El Garage TV",
+      "descripcion": "Como hace más de 25 años, El Garage sigue descubriendo y mostrando las 'joyitas' clásicas y actuales del mundo automotor, que dan vida a la inexplicable pasión argentina por los motores.",
+      "inicio": "2027-01-03T08:45:00",
+      "fin": "2027-01-03T09:30:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elgaragetv.jpg"
+    },
+    {
+      "titulo": "Mi villano favorito 4",
+      "descripcion": "Gru y su familia deben adoptar identidades falsas para ocultarse de un supervillano, un antiguo compañero de la escuela de Gru que le guarda rencor desde pequeño y pretende convertir a la familia en híbridos entre humano y cucaracha.",
+      "inicio": "2027-01-03T09:30:00",
+      "fin": "2027-01-03T11:00:00",
+      "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mivillanofavorito4.jpg"
+    },
+    {
+      "titulo": "La familia Ingalls",
+      "descripcion": "Basada en las novelas infantiles de Laura Ingalls Wilder, fue una popular serie de televisión de los años setenta que narraba las aventuras y desventuras de los Ingalls, una ejemplar, bondadosa y cristiana familia establecida en un pueblo fronterizo del Oeste americano hacia 1870.",
+      "inicio": "2027-01-03T11:00:00",
+      "fin": "2027-01-03T14:15:00",
       "icono": "https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lafamiliaingalls.jpg"
     }
   ]
